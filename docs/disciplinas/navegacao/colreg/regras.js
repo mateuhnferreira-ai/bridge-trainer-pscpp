@@ -3105,3 +3105,1443 @@ if (
 // INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
 // =====================================================
 
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+//
+// RIPEAM INTERACTIVE TRAINER
+//
+// PART B — STEERING AND SAILING RULES
+//
+// SECTION I — CONDUCT OF VESSELS
+// IN ANY CONDITION OF VISIBILITY
+//
+// BLOCO 2 — REGRAS 7 E 8
+//
+// Referência:
+// IMO — COLREG 1972
+// Consolidated Edition 2018
+//
+// Texto inglês: transcrição do PDF fornecido.
+// Texto português: tradução técnica não oficial.
+// =====================================================
+
+
+window.COLREG_REGRAS.push(
+
+
+    // =================================================
+    // REGRA 7 — RISCO DE ABALROAMENTO
+    // RULE 7 — RISK OF COLLISION
+    // =================================================
+
+    {
+
+        id: "regra-7",
+
+        numero: 7,
+
+        parte: "B",
+
+        tituloPt: "Regra 7 — Risco de abalroamento",
+
+        tituloEn: "Rule 7 — Risk of Collision",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // Tradução técnica não oficial
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Toda embarcação deverá utilizar todos os meios disponíveis apropriados às circunstâncias e condições predominantes para determinar se existe risco de abalroamento. Se houver qualquer dúvida, deverá ser considerado que tal risco existe."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Deverá ser feito uso apropriado do equipamento radar, se instalado e operacional, incluindo a varredura de longo alcance para obter aviso antecipado do risco de abalroamento e a plotagem radar ou observação sistemática equivalente dos objetos detectados."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Não deverão ser feitas suposições com base em informações insuficientes, especialmente informações radar insuficientes."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "Na determinação da existência de risco de abalroamento, as seguintes considerações deverão estar entre aquelas levadas em conta:",
+
+                itens: [
+
+                    "(i) Deverá ser considerado que tal risco existe se a marcação de agulha de uma embarcação que se aproxima não variar apreciavelmente;",
+
+                    "(ii) tal risco poderá, algumas vezes, existir mesmo quando for evidente uma variação apreciável da marcação, particularmente quando houver aproximação de uma embarcação muito grande ou de um reboque, ou quando houver aproximação de uma embarcação a curta distância."
+
+                ]
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Every vessel shall use all available means appropriate to the prevailing circumstances and conditions to determine if risk of collision exists. If there is any doubt such risk shall be deemed to exist."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Proper use shall be made of radar equipment if fitted and operational, including long-range scanning to obtain early warning of risk of collision and radar plotting or equivalent systematic observation of detected objects."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Assumptions shall not be made on the basis of scanty information, especially scanty radar information."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "In determining if risk of collision exists the following considerations shall be among those taken into account:",
+
+                itens: [
+
+                    "(i) Such risk shall be deemed to exist if the compass bearing of an approaching vessel does not appreciably change;",
+
+                    "(ii) such risk may sometimes exist even when an appreciable bearing change is evident, particularly when approaching a very large vessel or a tow or when approaching a vessel at close range."
+
+                ]
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Regra 7(a) — Determinação do risco",
+
+                texto:
+                    "A determinação do risco de abalroamento deve utilizar todos os meios disponíveis apropriados às circunstâncias e condições predominantes. A avaliação não deve depender exclusivamente de um único equipamento ou método de observação."
+            },
+
+            {
+                titulo: "If there is any doubt",
+
+                texto:
+                    "A existência de qualquer dúvida quanto ao risco de abalroamento determina que esse risco seja considerado existente. A regra não exige certeza absoluta da ocorrência futura de uma colisão para reconhecer a existência do risco."
+            },
+
+            {
+                titulo: "Regra 7(b) — Utilização apropriada do radar",
+
+                texto:
+                    "Quando o equipamento radar estiver instalado e operacional, seu uso apropriado deverá incluir os procedimentos expressamente mencionados na regra.",
+
+                itens: [
+
+                    "Long-range scanning — varredura de longo alcance.",
+
+                    "Early warning — aviso antecipado do risco de abalroamento.",
+
+                    "Radar plotting — plotagem radar.",
+
+                    "Equivalent systematic observation — observação sistemática equivalente dos objetos detectados."
+
+                ]
+            },
+
+            {
+                titulo: "Long-range scanning",
+
+                texto:
+                    "A varredura de longo alcance tem por finalidade permitir a identificação antecipada de situações potencialmente perigosas, proporcionando tempo para avaliação e tomada de decisão."
+            },
+
+            {
+                titulo: "Radar plotting",
+
+                texto:
+                    "A plotagem radar permite acompanhar a evolução das posições relativas de um alvo mediante observações sucessivas. A análise dessas observações possibilita estimar parâmetros associados ao movimento relativo e à aproximação entre embarcações."
+            },
+
+            {
+                titulo: "Observação sistemática equivalente",
+
+                texto:
+                    "A regra admite métodos equivalentes de observação sistemática dos objetos detectados. Recursos automáticos de acompanhamento radar podem contribuir para essa finalidade, desde que utilizados adequadamente e consideradas suas limitações."
+            },
+
+            {
+                titulo: "CPA — Closest Point of Approach",
+
+                texto:
+                    "O CPA representa a menor distância prevista entre duas embarcações, considerando a manutenção dos movimentos utilizados na previsão. Trata-se de um parâmetro auxiliar à avaliação do risco, e não de um limite numérico estabelecido pela Regra 7."
+            },
+
+            {
+                titulo: "TCPA — Time to Closest Point of Approach",
+
+                texto:
+                    "O TCPA representa o intervalo de tempo previsto até a ocorrência do CPA, considerando os movimentos utilizados na previsão. Auxilia na avaliação da evolução temporal de uma situação de aproximação."
+            },
+
+            {
+                titulo: "Limitações das previsões",
+
+                texto:
+                    "Alterações de rumo ou velocidade, erros de sensores, instabilidade do acompanhamento e informações insuficientes podem modificar os valores estimados de CPA e TCPA. A avaliação deve acompanhar a evolução da situação."
+            },
+
+            {
+                titulo: "Regra 7(c) — Scanty information",
+
+                texto:
+                    "A norma proíbe a formulação de suposições com base em informações insuficientes, destacando especialmente as informações radar insuficientes."
+            },
+
+            {
+                titulo: "Regra 7(d)(i) — Compass bearing",
+
+                texto:
+                    "Quando uma embarcação está se aproximando e sua marcação de agulha não apresenta variação apreciável, deverá ser considerado que existe risco de abalroamento."
+            },
+
+            {
+                titulo: "Marcação constante e distância decrescente",
+
+                texto:
+                    "A combinação de marcação aproximadamente constante com distância decrescente constitui uma indicação clássica de risco de abalroamento. A constância da marcação indica que a direção da linha de visada permanece aproximadamente inalterada durante a aproximação."
+            },
+
+            {
+                titulo: "Marcação de agulha e marcação relativa",
+
+                texto:
+                    "O texto normativo utiliza compass bearing. A marcação relativa é medida em relação à proa da própria embarcação, enquanto a marcação de agulha utiliza a referência da agulha. Uma alteração de proa pode modificar a marcação relativa sem produzir alteração equivalente na direção da linha de visada em relação a uma referência fixa."
+            },
+
+            {
+                titulo: "Regra 7(d)(ii) — Variação apreciável da marcação",
+
+                texto:
+                    "Uma variação apreciável da marcação não permite concluir automaticamente que inexiste risco de abalroamento. A própria norma identifica situações nas quais o risco pode permanecer presente.",
+
+                itens: [
+
+                    "Aproximação de uma embarcação muito grande.",
+
+                    "Aproximação de um reboque.",
+
+                    "Aproximação de uma embarcação a curta distância."
+
+                ]
+            },
+
+            {
+                titulo: "Dimensões físicas das embarcações",
+
+                texto:
+                    "A avaliação geométrica baseada em pontos representativos das embarcações não elimina a necessidade de considerar suas dimensões físicas. Uma embarcação muito grande ou um conjunto rebocador-reboque pode ocupar uma extensão significativa da área de navegação."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Qualquer dúvida",
+
+                texto:
+                    "If there is any doubt such risk shall be deemed to exist. A existência de dúvida determina que o risco seja considerado existente."
+            },
+
+            {
+                titulo: "Radar instalado e operacional",
+
+                texto:
+                    "A Regra 7(b) utiliza a expressão if fitted and operational. Preserve as duas condições na interpretação do dispositivo."
+            },
+
+            {
+                titulo: "Varredura de longo alcance",
+
+                texto:
+                    "Long-range scanning é uma expressão presente no texto normativo. Não deve ser substituída por short-range scanning."
+            },
+
+            {
+                titulo: "Plotagem ou observação equivalente",
+
+                texto:
+                    "A regra estabelece radar plotting OR equivalent systematic observation. A conjunção or admite a observação sistemática equivalente como alternativa à plotagem."
+            },
+
+            {
+                titulo: "Informações insuficientes",
+
+                texto:
+                    "A proibição da Regra 7(c) não se limita às informações radar. O termo especially confere destaque às informações radar insuficientes, sem excluir outras fontes."
+            },
+
+            {
+                titulo: "Compass bearing",
+
+                texto:
+                    "A expressão normativa é compass bearing, e não relative bearing."
+            },
+
+            {
+                titulo: "Embarcação que se aproxima",
+
+                texto:
+                    "A Regra 7(d)(i) refere-se expressamente à marcação de uma approaching vessel. Não omita a condição de aproximação."
+            },
+
+            {
+                titulo: "Variação apreciável não elimina necessariamente o risco",
+
+                texto:
+                    "A afirmação de que toda variação apreciável da marcação demonstra inexistência de risco de abalroamento contraria a Regra 7(d)(ii)."
+            },
+
+            {
+                titulo: "Três situações expressamente mencionadas",
+
+                itens: [
+
+                    "Very large vessel.",
+
+                    "A tow.",
+
+                    "A vessel at close range."
+
+                ]
+            },
+
+            {
+                titulo: "CPA mínimo",
+
+                texto:
+                    "A Regra 7 não estabelece um valor numérico universal de CPA ou TCPA para determinar a existência ou inexistência de risco de abalroamento."
+            },
+
+            {
+                titulo: "AIS",
+
+                texto:
+                    "O AIS não é expressamente mencionado na Regra 7. Sua utilização como recurso complementar não elimina as obrigações relativas ao emprego apropriado do radar quando instalado e operacional."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Risk of collision",
+
+                pt: "Risco de abalroamento",
+
+                significado:
+                    "Risco cuja determinação deve observar os critérios estabelecidos pela Regra 7."
+            },
+
+            {
+                en: "Shall be deemed to exist",
+
+                pt: "Deverá ser considerado existente",
+
+                significado:
+                    "Determinação normativa de reconhecer a existência do risco nas condições previstas."
+            },
+
+            {
+                en: "Long-range scanning",
+
+                pt: "Varredura de longo alcance",
+
+                significado:
+                    "Observação radar destinada à identificação antecipada de situações de risco."
+            },
+
+            {
+                en: "Early warning",
+
+                pt: "Aviso antecipado",
+
+                significado:
+                    "Identificação de uma situação potencialmente perigosa com antecedência."
+            },
+
+            {
+                en: "Radar plotting",
+
+                pt: "Plotagem radar",
+
+                significado:
+                    "Acompanhamento sistemático das posições de um alvo detectado pelo radar."
+            },
+
+            {
+                en: "Systematic observation",
+
+                pt: "Observação sistemática",
+
+                significado:
+                    "Observação organizada e sucessiva que permite avaliar a evolução do movimento de um alvo."
+            },
+
+            {
+                en: "Scanty information",
+
+                pt: "Informações insuficientes",
+
+                significado:
+                    "Informações inadequadas em quantidade ou qualidade para fundamentar uma avaliação confiável."
+            },
+
+            {
+                en: "Compass bearing",
+
+                pt: "Marcação de agulha",
+
+                significado:
+                    "Direção de um objeto medida utilizando a referência da agulha."
+            },
+
+            {
+                en: "Relative bearing",
+
+                pt: "Marcação relativa",
+
+                significado:
+                    "Direção de um objeto medida em relação à proa da própria embarcação."
+            },
+
+            {
+                en: "Approaching vessel",
+
+                pt: "Embarcação que se aproxima",
+
+                significado:
+                    "Embarcação cuja distância em relação à embarcação de referência está diminuindo."
+            },
+
+            {
+                en: "Appreciable bearing change",
+
+                pt: "Variação apreciável da marcação",
+
+                significado:
+                    "Alteração perceptível e significativa da direção observada de um alvo."
+            },
+
+            {
+                en: "Tow",
+
+                pt: "Reboque",
+
+                significado:
+                    "Objeto, embarcação ou conjunto rebocado."
+            },
+
+            {
+                en: "Close range",
+
+                pt: "Curta distância",
+
+                significado:
+                    "Condição de proximidade que deve ser avaliada conforme as circunstâncias da navegação."
+            },
+
+            {
+                en: "Closest Point of Approach — CPA",
+
+                pt: "Ponto de maior aproximação",
+
+                significado:
+                    "Menor distância prevista entre embarcações para os movimentos considerados."
+            },
+
+            {
+                en: "Time to Closest Point of Approach — TCPA",
+
+                pt: "Tempo até o ponto de maior aproximação",
+
+                significado:
+                    "Intervalo de tempo previsto até a ocorrência do CPA."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Marcação constante",
+
+                texto:
+                    "Considere uma embarcação observada sucessivamente nas seguintes marcações de agulha e distâncias:",
+
+                itens: [
+
+                    "Observação inicial: 045° — 6 milhas náuticas.",
+
+                    "Segunda observação: 045° — 4 milhas náuticas.",
+
+                    "Terceira observação: 045° — 2 milhas náuticas."
+
+                ]
+            },
+
+            {
+                titulo: "Avaliação normativa da situação 1",
+
+                texto:
+                    "A distância diminui enquanto a marcação de agulha permanece constante. Conforme a Regra 7(d)(i), deverá ser considerado que existe risco de abalroamento."
+            },
+
+            {
+                titulo: "Situação 2 — Aproximação de um reboque",
+
+                texto:
+                    "Durante a aproximação de um conjunto rebocador-reboque, observa-se uma variação apreciável da marcação do rebocador. Essa observação, isoladamente, não permite excluir o risco associado à extensão e ao movimento do conjunto rebocado."
+            },
+
+            {
+                titulo: "Situação 3 — Aproximação a curta distância",
+
+                texto:
+                    "Uma embarcação apresenta variação apreciável da marcação, mas encontra-se a curta distância. A Regra 7(d)(ii) exige reconhecer que o risco de abalroamento ainda pode existir."
+            },
+
+            {
+                titulo: "Situação 4 — Aquisição recente de alvo radar",
+
+                texto:
+                    "Um alvo acaba de ser adquirido pelo sistema de acompanhamento radar. Os parâmetros de movimento ainda apresentam instabilidade. Não se deve fundamentar uma conclusão definitiva exclusivamente nessas informações insuficientes."
+            },
+
+            {
+                titulo: "Situação 5 — Informações contraditórias",
+
+                texto:
+                    "A observação visual indica aproximação potencialmente perigosa, enquanto informações eletrônicas apresentam resultados divergentes. A avaliação deverá utilizar os meios apropriados disponíveis e considerar existente o risco caso permaneça qualquer dúvida."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Visibilidade restrita e radar",
+
+                href: "#colreg-radar"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+
+                href: "#colreg-treinamento"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part B — Section I, Rule 7, paragraphs (a), (b), (c), (d)(i) and (d)(ii). Conteúdo programático PSCPP: 39.1.2.1."
+
+    },
+
+
+    // =================================================
+    // REGRA 8 — MANOBRA PARA EVITAR ABALROAMENTO
+    // RULE 8 — ACTION TO AVOID COLLISION
+    // =================================================
+
+    {
+
+        id: "regra-8",
+
+        numero: 8,
+
+        parte: "B",
+
+        tituloPt: "Regra 8 — Manobra para evitar abalroamento",
+
+        tituloEn: "Rule 8 — Action to avoid Collision",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // Tradução técnica não oficial
+        //
+        // Observação:
+        // A tradução da alínea (e) considera o sentido
+        // da expressão aparentemente incompleta no
+        // PDF fornecido.
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Qualquer ação para evitar abalroamento deverá ser tomada de acordo com as Regras desta Parte e deverá, se as circunstâncias do caso permitirem, ser positiva, realizada com ampla antecedência e com a devida consideração à observância da boa prática marinheira."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Qualquer alteração de rumo e/ou velocidade para evitar abalroamento deverá, se as circunstâncias do caso permitirem, ser suficientemente ampla para ser prontamente perceptível a outra embarcação que esteja observando visualmente ou por radar; uma sucessão de pequenas alterações de rumo e/ou velocidade deverá ser evitada."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Se houver espaço marítimo suficiente, a alteração de rumo por si só poderá ser a ação mais eficaz para evitar uma situação de aproximação excessiva, desde que seja realizada em tempo hábil, seja substancial e não resulte em outra situação de aproximação excessiva."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "A ação tomada para evitar abalroamento com outra embarcação deverá ser tal que resulte em uma passagem a uma distância segura. A eficácia da ação deverá ser cuidadosamente verificada até que a outra embarcação tenha finalmente passado e esteja safa."
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "Se necessário para evitar abalroamento ou permitir mais tempo para avaliar a situação, uma embarcação deverá reduzir sua velocidade ou retirar todo o seu seguimento, parando ou invertendo seus meios de propulsão."
+            },
+
+            {
+                titulo: "(f)",
+
+                itens: [
+
+                    "(i) Uma embarcação que, por qualquer destas Regras, seja obrigada a não impedir a passagem ou a passagem segura de outra embarcação deverá, quando exigido pelas circunstâncias do caso, tomar ação antecipada para permitir espaço marítimo suficiente para a passagem segura da outra embarcação.",
+
+                    "(ii) Uma embarcação obrigada a não impedir a passagem ou a passagem segura de outra embarcação não fica dispensada dessa obrigação se estiver se aproximando da outra embarcação de modo a envolver risco de abalroamento e deverá, ao tomar uma ação, considerar plenamente a ação que possa ser exigida pelas Regras desta Parte.",
+
+                    "(iii) Uma embarcação cuja passagem não deva ser impedida permanece plenamente obrigada a cumprir as Regras desta Parte quando as duas embarcações estiverem se aproximando uma da outra de modo a envolver risco de abalroamento."
+
+                ]
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        //
+        // Transcrição do PDF fornecido.
+        //
+        // A expressão "allow more to assess"
+        // da alínea (e) foi preservada.
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Any action to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive, made in ample time and with due regard to the observance of good seamanship."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Any alteration of course and/or speed to avoid collision, shall, if the circumstances of the case admit, be large enough to be readily apparent to another vessel observing visually or by radar; a succession of small alterations of course and/or speed should be avoided."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "If there is sufficient sea room, alteration of course alone may be the most effective action to avoid a close-quarters situation provided that it is made in good time, is substantial and does not result in another close-quarters situation."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "Action taken to avoid collision with another vessel shall be such as to result in passing at a safe distance. The effectiveness of the action shall be carefully checked until the other vessel is finally past and clear."
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "If necessary to avoid collision or allow more to assess the situation, a vessel shall slacken her speed or take all way off by stopping or reversing her means of propulsion."
+            },
+
+            {
+                titulo: "(f)",
+
+                itens: [
+
+                    "(i) A vessel which, by any of these Rules, is required not to impede the passage or safe passage of another vessel shall, when required by the circumstances of the case, take early action to allow sufficient sea room for the safe passage of the other vessel.",
+
+                    "(ii) A vessel required not to impede the passage or safe passage of another vessel is not relieved of this obligation if approaching the other vessel so as to involve risk of collision and shall, when taking action, have full regard to the action which may be required by the Rules of this part.",
+
+                    "(iii) A vessel the passage of which is not to be impeded remains fully obliged to comply with the rules of this part when the two vessels are approaching one another so as to involve risk of collision."
+
+                ]
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Nota de conferência documental",
+
+                texto:
+                    "O PDF fornecido apresenta, na Regra 8(e), a expressão allow more to assess the situation, aparentemente sem a palavra time. A redação inglesa foi preservada conforme o documento consultado. A tradução portuguesa considera o sentido de permitir mais tempo para avaliar a situação. A confirmação da redação em outra versão oficial permanece pendente."
+            },
+
+            {
+                titulo: "Nota editorial da publicação",
+
+                texto:
+                    "O documento fornecido apresenta uma nota anterior à alínea (a), indicando a entrada em vigor da alteração em 29 de novembro de 2003, conforme a Resolução A.919(22). Essa nota editorial não constitui uma alínea da Regra 8."
+            },
+
+            {
+                titulo: "Regra 8(a) — Conformidade normativa",
+
+                texto:
+                    "A ação para evitar abalroamento deverá observar as Regras da Parte B. A manobra não pode ser avaliada exclusivamente pelo seu resultado geométrico, desconsiderando as obrigações normativas aplicáveis."
+            },
+
+            {
+                titulo: "Positive action",
+
+                texto:
+                    "A ação positiva corresponde a uma atuação efetiva e definida para evitar abalroamento, observadas as circunstâncias do caso."
+            },
+
+            {
+                titulo: "Made in ample time",
+
+                texto:
+                    "A manobra deve ser realizada com ampla antecedência, quando as circunstâncias permitirem. A antecedência contribui para disponibilizar tempo e espaço para execução, observação e avaliação de sua eficácia."
+            },
+
+            {
+                titulo: "Good seamanship",
+
+                texto:
+                    "A boa prática marinheira deve orientar a execução da manobra, considerando as características da embarcação, as condições ambientais, o tráfego, os perigos à navegação e as demais circunstâncias relevantes."
+            },
+
+            {
+                titulo: "Regra 8(b) — Alterações perceptíveis",
+
+                texto:
+                    "Quando as circunstâncias permitirem, uma alteração de rumo e/ou velocidade deve apresentar magnitude suficiente para ser prontamente percebida por outra embarcação que esteja observando visualmente ou por radar."
+            },
+
+            {
+                titulo: "Course and/or speed",
+
+                texto:
+                    "A regra contempla alterações de rumo, alterações de velocidade ou a combinação de ambas. A escolha deve observar as circunstâncias da situação e as demais regras aplicáveis."
+            },
+
+            {
+                titulo: "Succession of small alterations",
+
+                texto:
+                    "Uma sucessão de pequenas alterações de rumo e/ou velocidade deve ser evitada, pois pode dificultar a identificação da manobra pela outra embarcação e a avaliação da evolução da situação."
+            },
+
+            {
+                titulo: "Regra 8(c) — Alteração exclusiva de rumo",
+
+                texto:
+                    "A alteração de rumo por si só poderá ser a ação mais eficaz para evitar uma situação de aproximação excessiva, desde que sejam observadas as condições estabelecidas na própria regra.",
+
+                itens: [
+
+                    "Existência de espaço marítimo suficiente.",
+
+                    "Realização da alteração em tempo hábil.",
+
+                    "Alteração substancial de rumo.",
+
+                    "A manobra não resultar em outra situação de aproximação excessiva."
+
+                ]
+            },
+
+            {
+                titulo: "Close-quarters situation",
+
+                texto:
+                    "A expressão caracteriza uma situação de aproximação excessiva entre embarcações. A Regra 8 não estabelece uma distância numérica universal para sua caracterização."
+            },
+
+            {
+                titulo: "Sea room",
+
+                texto:
+                    "O espaço marítimo disponível condiciona a possibilidade de executar uma manobra. Em canais estreitos, áreas portuárias ou regiões próximas a perigos à navegação, a alteração de rumo pode encontrar limitações importantes."
+            },
+
+            {
+                titulo: "Regra 8(d) — Passagem a distância segura",
+
+                texto:
+                    "A ação para evitar abalroamento deverá produzir uma passagem a uma distância segura. Não basta modificar o movimento relativo se a distância de passagem resultante permanecer inadequada."
+            },
+
+            {
+                titulo: "Monitoramento da eficácia",
+
+                texto:
+                    "A avaliação da manobra não termina no momento da execução da alteração de rumo ou velocidade. A eficácia da ação deverá ser cuidadosamente verificada até que a outra embarcação tenha finalmente passado e esteja safa."
+            },
+
+            {
+                titulo: "Regra 8(e) — Controle da velocidade e do seguimento",
+
+                texto:
+                    "Quando necessário para evitar abalroamento ou permitir a avaliação da situação, a regra prevê a redução da velocidade ou a retirada de todo o seguimento mediante parada ou inversão dos meios de propulsão."
+            },
+
+            {
+                titulo: "Stopping propulsion e stopping the vessel",
+
+                texto:
+                    "Parar os meios de propulsão não significa interromper instantaneamente o movimento da embarcação. A inércia, a resistência hidrodinâmica e as condições ambientais influenciam a evolução do seguimento."
+            },
+
+            {
+                titulo: "Reversing her means of propulsion",
+
+                texto:
+                    "A inversão dos meios de propulsão pode ser utilizada para retirar o seguimento da embarcação. Sua eficácia depende das características do sistema propulsivo e da resposta dinâmica da embarcação."
+            },
+
+            {
+                titulo: "Regra 8(f) — Not to impede",
+
+                texto:
+                    "A alínea (f) disciplina as obrigações associadas às disposições que determinam que uma embarcação não impeça a passagem ou a passagem segura de outra embarcação."
+            },
+
+            {
+                titulo: "Regra 8(f)(i) — Ação antecipada",
+
+                texto:
+                    "A embarcação obrigada a não impedir a passagem deverá, quando exigido pelas circunstâncias, atuar antecipadamente para proporcionar espaço marítimo suficiente à passagem segura da outra embarcação."
+            },
+
+            {
+                titulo: "Regra 8(f)(ii) — Permanência da obrigação",
+
+                texto:
+                    "A obrigação de não impedir a passagem não desaparece quando a aproximação passa a envolver risco de abalroamento. Ao atuar, a embarcação deverá considerar plenamente as ações que possam ser exigidas pelas Regras da Parte B."
+            },
+
+            {
+                titulo: "Regra 8(f)(iii) — Obrigações da outra embarcação",
+
+                texto:
+                    "A embarcação cuja passagem não deva ser impedida permanece plenamente obrigada a cumprir as Regras da Parte B quando a aproximação entre as duas embarcações envolver risco de abalroamento."
+            },
+
+            {
+                titulo: "Not to impede e keep out of the way",
+
+                texto:
+                    "As expressões não devem ser tratadas automaticamente como equivalentes. A obrigação de não impedir a passagem possui disciplina específica na Regra 8(f), enquanto as obrigações de manter-se fora do caminho são estabelecidas por outras disposições do regulamento."
+            },
+
+            {
+                titulo: "Ausência de direito absoluto de passagem",
+
+                texto:
+                    "A Regra 8(f)(iii) impede interpretar a obrigação de não impedir a passagem como uma dispensa geral de cumprimento das regras de governo e navegação pela embarcação cuja passagem não deva ser impedida."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "In accordance with the Rules of this Part",
+
+                texto:
+                    "A Regra 8(a) exige que a ação para evitar abalroamento seja tomada de acordo com as Regras da Parte B."
+            },
+
+            {
+                titulo: "If the circumstances of the case admit",
+
+                texto:
+                    "Essa condição está expressamente presente nas alíneas (a) e (b). Não deve ser omitida em questões que reproduzam o texto normativo."
+            },
+
+            {
+                titulo: "Positive, ample time and good seamanship",
+
+                itens: [
+
+                    "Ação positiva.",
+
+                    "Ampla antecedência.",
+
+                    "Devida consideração à boa prática marinheira."
+
+                ]
+            },
+
+            {
+                titulo: "Course and/or speed",
+
+                texto:
+                    "A norma admite alteração de rumo e/ou velocidade. Não determina exclusivamente a alteração de rumo."
+            },
+
+            {
+                titulo: "Visually or by radar",
+
+                texto:
+                    "A alínea (b) menciona expressamente a percepção da manobra por observação visual ou radar."
+            },
+
+            {
+                titulo: "Shall e should",
+
+                texto:
+                    "Na alínea (b), a exigência de uma alteração suficientemente ampla utiliza shall, enquanto a disposição sobre evitar uma sucessão de pequenas alterações utiliza should. Preserve essa diferença em questões de reprodução literal."
+            },
+
+            {
+                titulo: "Magnitude da alteração",
+
+                texto:
+                    "A Regra 8(b) não estabelece um número mínimo universal de graus de alteração de rumo ou de nós de alteração de velocidade."
+            },
+
+            {
+                titulo: "May be the most effective action",
+
+                texto:
+                    "A Regra 8(c) estabelece que a alteração exclusiva de rumo poderá ser a ação mais eficaz. Não afirma que ela será sempre a ação mais eficaz."
+            },
+
+            {
+                titulo: "Quatro condições da Regra 8(c)",
+
+                itens: [
+
+                    "Sufficient sea room.",
+
+                    "Made in good time.",
+
+                    "Substantial alteration.",
+
+                    "Does not result in another close-quarters situation."
+
+                ]
+            },
+
+            {
+                titulo: "Safe distance",
+
+                texto:
+                    "A Regra 8(d) exige uma passagem a distância segura, mas não estabelece um valor numérico universal para essa distância."
+            },
+
+            {
+                titulo: "Finally past and clear",
+
+                texto:
+                    "O monitoramento da eficácia da ação deve continuar até que a outra embarcação tenha finalmente passado e esteja safa."
+            },
+
+            {
+                titulo: "Slacken her speed",
+
+                texto:
+                    "A Regra 8(e) prevê expressamente a redução da velocidade quando necessária nas circunstâncias descritas."
+            },
+
+            {
+                titulo: "Take all way off",
+
+                texto:
+                    "Retirar todo o seguimento não é sinônimo de simplesmente colocar a máquina em posição de parada. A expressão refere-se à retirada do movimento da embarcação."
+            },
+
+            {
+                titulo: "Not to impede — Ação antecipada",
+
+                texto:
+                    "A Regra 8(f)(i) exige ação antecipada quando as circunstâncias do caso assim determinarem."
+            },
+
+            {
+                titulo: "Not relieved of this obligation",
+
+                texto:
+                    "A existência de risco de abalroamento não dispensa a embarcação de sua obrigação de não impedir a passagem."
+            },
+
+            {
+                titulo: "Remains fully obliged",
+
+                texto:
+                    "A embarcação cuja passagem não deva ser impedida permanece plenamente obrigada a cumprir as Regras da Parte B quando houver aproximação envolvendo risco de abalroamento."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Action to avoid collision",
+
+                pt: "Manobra para evitar abalroamento",
+
+                significado:
+                    "Ação executada de acordo com as disposições aplicáveis para evitar abalroamento."
+            },
+
+            {
+                en: "Positive action",
+
+                pt: "Ação positiva",
+
+                significado:
+                    "Atuação efetiva e definida diante da situação de risco."
+            },
+
+            {
+                en: "Ample time",
+
+                pt: "Ampla antecedência",
+
+                significado:
+                    "Disponibilidade de tempo suficiente para a execução e avaliação da ação."
+            },
+
+            {
+                en: "Good seamanship",
+
+                pt: "Boa prática marinheira",
+
+                significado:
+                    "Aplicação prudente dos conhecimentos, habilidades e práticas profissionais de navegação."
+            },
+
+            {
+                en: "Alteration of course",
+
+                pt: "Alteração de rumo",
+
+                significado:
+                    "Mudança da direção de navegação da embarcação."
+            },
+
+            {
+                en: "Alteration of speed",
+
+                pt: "Alteração de velocidade",
+
+                significado:
+                    "Modificação da velocidade da embarcação."
+            },
+
+            {
+                en: "Readily apparent",
+
+                pt: "Prontamente perceptível",
+
+                significado:
+                    "Característica de uma alteração que pode ser identificada com facilidade pela outra embarcação."
+            },
+
+            {
+                en: "Succession of small alterations",
+
+                pt: "Sucessão de pequenas alterações",
+
+                significado:
+                    "Sequência de modificações de pequena magnitude de rumo e/ou velocidade."
+            },
+
+            {
+                en: "Sea room",
+
+                pt: "Espaço marítimo disponível",
+
+                significado:
+                    "Espaço existente para a navegação e execução segura de manobras."
+            },
+
+            {
+                en: "Sufficient sea room",
+
+                pt: "Espaço marítimo suficiente",
+
+                significado:
+                    "Disponibilidade de espaço adequado para a manobra considerada."
+            },
+
+            {
+                en: "Close-quarters situation",
+
+                pt: "Situação de aproximação excessiva",
+
+                significado:
+                    "Condição de proximidade entre embarcações que deve ser avaliada conforme as circunstâncias da navegação."
+            },
+
+            {
+                en: "Substantial alteration",
+
+                pt: "Alteração substancial",
+
+                significado:
+                    "Alteração de magnitude significativa para a situação considerada."
+            },
+
+            {
+                en: "Safe distance",
+
+                pt: "Distância segura",
+
+                significado:
+                    "Distância de passagem adequada às circunstâncias e condições da navegação."
+            },
+
+            {
+                en: "Past and clear",
+
+                pt: "Passada e safa",
+
+                significado:
+                    "Condição na qual a outra embarcação já passou e encontra-se livre da situação de encontro considerada."
+            },
+
+            {
+                en: "Slacken her speed",
+
+                pt: "Reduzir sua velocidade",
+
+                significado:
+                    "Diminuir a velocidade da embarcação."
+            },
+
+            {
+                en: "Take all way off",
+
+                pt: "Retirar todo o seguimento",
+
+                significado:
+                    "Eliminar o seguimento da embarcação através da água."
+            },
+
+            {
+                en: "Means of propulsion",
+
+                pt: "Meios de propulsão",
+
+                significado:
+                    "Sistemas utilizados para produzir o empuxo propulsivo da embarcação."
+            },
+
+            {
+                en: "Reversing propulsion",
+
+                pt: "Inversão da propulsão",
+
+                significado:
+                    "Utilização dos meios propulsivos para produzir ação propulsiva em sentido contrário."
+            },
+
+            {
+                en: "Not to impede",
+
+                pt: "Não impedir",
+
+                significado:
+                    "Obrigação normativa de não impedir a passagem ou a passagem segura de outra embarcação, conforme as disposições aplicáveis."
+            },
+
+            {
+                en: "Safe passage",
+
+                pt: "Passagem segura",
+
+                significado:
+                    "Passagem realizada com condições adequadas de segurança."
+            },
+
+            {
+                en: "Early action",
+
+                pt: "Ação antecipada",
+
+                significado:
+                    "Ação executada com antecedência suficiente para atender à obrigação normativa aplicável."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Alterações sucessivas de rumo",
+
+                texto:
+                    "Uma embarcação executa diversas pequenas alterações de rumo durante uma situação de aproximação. A outra embarcação encontra dificuldades para identificar a intenção e avaliar a eficácia da manobra."
+            },
+
+            {
+                titulo: "Avaliação normativa da situação 1",
+
+                texto:
+                    "A Regra 8(b) estabelece que uma sucessão de pequenas alterações de rumo e/ou velocidade deve ser evitada. Quando as circunstâncias permitirem, a alteração deverá ser suficientemente ampla para ser prontamente perceptível."
+            },
+
+            {
+                titulo: "Situação 2 — Manobra que cria outro risco",
+
+                texto:
+                    "Uma alteração de rumo aumenta a distância prevista de passagem em relação a determinado alvo, mas cria uma situação de aproximação excessiva com uma terceira embarcação."
+            },
+
+            {
+                titulo: "Avaliação normativa da situação 2",
+
+                texto:
+                    "A Regra 8(c) estabelece que a alteração exclusiva de rumo, nas condições nela previstas, não deverá resultar em outra situação de aproximação excessiva. A avaliação deve considerar a situação de tráfego como um todo."
+            },
+
+            {
+                titulo: "Situação 3 — Verificação da eficácia",
+
+                texto:
+                    "Após executar uma alteração de rumo, uma embarcação observa inicialmente um aumento do CPA previsto. Posteriormente, a outra embarcação modifica seu movimento e o CPA volta a diminuir."
+            },
+
+            {
+                titulo: "Avaliação normativa da situação 3",
+
+                texto:
+                    "A Regra 8(d) exige a verificação cuidadosa da eficácia da ação até que a outra embarcação tenha finalmente passado e esteja safa. Uma avaliação favorável imediatamente após a manobra não encerra essa obrigação."
+            },
+
+            {
+                titulo: "Situação 4 — Espaço limitado para alteração de rumo",
+
+                texto:
+                    "Um navio navega em águas restritas, com limitações laterais decorrentes da profundidade disponível e da proximidade de perigos à navegação. A alteração exclusiva de rumo pode não oferecer espaço suficiente para uma passagem segura."
+            },
+
+            {
+                titulo: "Avaliação normativa da situação 4",
+
+                texto:
+                    "A condição sufficient sea room da Regra 8(c) deve ser considerada. A redução da velocidade ou a retirada do seguimento, quando necessárias, encontram previsão na Regra 8(e), observadas as demais disposições aplicáveis."
+            },
+
+            {
+                titulo: "Situação 5 — Parada da propulsão",
+
+                texto:
+                    "Um navio de grande deslocamento interrompe a ação propulsiva, mas mantém seguimento devido à sua inércia. A interrupção da propulsão não representa uma parada instantânea da embarcação."
+            },
+
+            {
+                titulo: "Aplicação dos conhecimentos de manobrabilidade",
+
+                texto:
+                    "A avaliação da eficácia de uma ação prevista na Regra 8(e) deve considerar as características de parada, a resposta da propulsão, o seguimento existente e as condições ambientais."
+            },
+
+            {
+                titulo: "Situação 6 — Obrigação de não impedir a passagem",
+
+                texto:
+                    "Uma embarcação sujeita a uma disposição de não impedir a passagem de outra encontra-se em uma situação que exige atuação antecipada para proporcionar espaço suficiente à passagem segura."
+            },
+
+            {
+                titulo: "Avaliação normativa da situação 6",
+
+                texto:
+                    "A Regra 8(f)(i) disciplina a ação antecipada. Caso a aproximação evolua para uma situação envolvendo risco de abalroamento, deverão ser observadas também as disposições das alíneas (f)(ii) e (f)(iii)."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Visibilidade restrita e radar",
+
+                href: "#colreg-radar"
+            },
+
+            {
+                titulo: "Canais estreitos",
+
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Separação de tráfego",
+
+                href: "#colreg-tss"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+
+                href: "#colreg-treinamento"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part B — Section I, Rule 8, paragraphs (a) to (f), including (f)(i), (f)(ii) and (f)(iii). Nota editorial referente à Resolução A.919(22). Conteúdo programático PSCPP: 39.1.2.1."
+
+    }
+
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 2 — PARTE B
+//
+// REGRAS DESENVOLVIDAS:
+//
+// RULE 7 — RISK OF COLLISION
+// RULE 8 — ACTION TO AVOID COLLISION
+//
+// PRÓXIMO BLOCO:
+//
+// RULE 9 — NARROW CHANNELS
+// RULE 10 — TRAFFIC SEPARATION SCHEMES
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
