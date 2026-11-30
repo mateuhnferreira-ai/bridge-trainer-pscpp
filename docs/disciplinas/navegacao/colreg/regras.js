@@ -14462,3 +14462,1574 @@ if (
 //
 // INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
 // =====================================================
+
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// PART C — LIGHTS AND SHAPES
+//
+// BLOCO 8 — REGRAS 23 E 24
+//
+// Referência:
+// IMO — COLREG 1972
+// Consolidated Edition 2018
+//
+// Inglês: transcrição da publicação fornecida.
+// Português: tradução técnica não oficial.
+// =====================================================
+
+
+window.COLREG_REGRAS.push(
+
+
+    // =================================================
+    // REGRA 23 — EMBARCAÇÕES DE PROPULSÃO
+    // MECÂNICA EM MOVIMENTO
+    //
+    // RULE 23 — POWER-DRIVEN VESSELS UNDERWAY
+    // =================================================
+
+    {
+
+        id: "regra-23",
+
+        numero: 23,
+
+        parte: "C",
+
+        tituloPt:
+            "Regra 23 — Embarcações de propulsão mecânica em movimento",
+
+        tituloEn:
+            "Rule 23 — Power-driven Vessels underway",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Uma embarcação de propulsão mecânica em movimento deverá exibir:",
+
+                itens: [
+
+                    "(i) uma luz de mastro a vante;",
+
+                    "(ii) uma segunda luz de mastro por ante-a-ré e mais alta que a de vante; exceto que uma embarcação de comprimento inferior a 50 metros não será obrigada a exibir tal luz, mas poderá fazê-lo;",
+
+                    "(iii) luzes de bordos;",
+
+                    "(iv) uma luz de alcançado."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Uma embarcação sobre colchão de ar, quando operando no modo sem deslocamento, deverá, além das luzes prescritas na alínea (a) desta Regra, exibir uma luz circular intermitente amarela."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Uma embarcação WIG, somente quando decolando, pousando e em voo próximo à superfície, deverá, além das luzes prescritas na alínea (a) desta Regra, exibir uma luz circular intermitente encarnada de alta intensidade."
+            },
+
+            {
+                titulo: "(d)",
+
+                itens: [
+
+                    "(i) Uma embarcação de propulsão mecânica de comprimento inferior a 12 metros poderá, em lugar das luzes prescritas na alínea (a) desta Regra, exibir uma luz circular branca e luzes de bordos;",
+
+                    "(ii) uma embarcação de propulsão mecânica de comprimento inferior a 7 metros, cuja velocidade máxima não exceda 7 nós, poderá, em lugar das luzes prescritas na alínea (a) desta Regra, exibir uma luz circular branca e deverá, se praticável, exibir também luzes de bordos;",
+
+                    "(iii) a luz de mastro ou a luz circular branca de uma embarcação de propulsão mecânica de comprimento inferior a 12 metros poderá ser deslocada da linha de centro longitudinal da embarcação se a instalação nessa linha não for praticável, desde que as luzes de bordos sejam combinadas em uma única lanterna, que deverá ser instalada sobre a linha de centro longitudinal da embarcação ou localizada, tão próximo quanto praticável, na mesma linha longitudinal da luz de mastro ou da luz circular branca."
+
+                ]
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "A power-driven vessel underway shall exhibit:",
+
+                itens: [
+
+                    "(i) a masthead light forward;",
+
+                    "(ii) a second masthead light abaft of and higher than the forward one; except that a vessel of less than 50 meters in length shall not be obliged to exhibit such light but may do so;",
+
+                    "(iii) sidelights;",
+
+                    "(iv) a sternlight."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "An air-cushion vessel when operating in the non-displacement mode shall, in addition to the lights prescribed in paragraph (a) of this Rule exhibit an all-round flashing yellow light."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "A WIG craft only when taking off, landing and in flight near the surface shall, in addition to the lights prescribed in paragraph (a) of this Rule, exhibit a high intensity all-round flashing red light."
+            },
+
+            {
+                titulo: "(d)",
+
+                itens: [
+
+                    "(i) A power-driven vessel of less than 12 meters in length may in lieu of the lights prescribed in paragraph (a) of this Rule exhibit an all-round white light and sidelights:",
+
+                    "(ii) a power-driven vessel of less than 7 meters in length whose maximum speed does not exceed 7 knots may in lieu of the lights prescribed in paragraph (a) of this Rule exhibit an all-round white light and shall, if practicable, also exhibit sidelights;",
+
+                    "(iii) the masthead light or all-round white light on a power-driven vessel of less than 12 meters in length may be displaced from the fore and aft centreline of the vessel if centreline fitting is not practicable, provided that the sidelights are combined in one lantern which shall be carried on the fore and aft centreline of the vessel or located as nearly as practicable in the same fore and aft line as the masthead light or the all-round white light."
+
+                ]
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Nota editorial da publicação",
+
+                texto:
+                    "A publicação apresenta, antes da Regra 23(a), a seguinte nota: (The new paragraph (c) shall enter into force on 29 November 2003, as amended by Resolution A.919(22)). Trata-se de uma informação relativa à entrada em vigor da alínea (c)."
+            },
+
+            {
+                titulo: "Underway versus making way",
+
+                texto:
+                    "A Regra 23 utiliza a expressão underway, cuja definição consta da Regra 3(i). Uma embarcação está underway quando não está fundeada, amarrada à terra ou encalhada. Portanto, a aplicação da Regra 23 não depende necessariamente da existência de seguimento através da água."
+            },
+
+            {
+                titulo: "Configuração geral — Regra 23(a)",
+
+                itens: [
+
+                    "Uma luz branca de mastro a vante.",
+
+                    "Uma segunda luz branca de mastro por ante-a-ré e mais alta que a primeira, observada a exceção de comprimento.",
+
+                    "Uma luz verde de boreste.",
+
+                    "Uma luz encarnada de bombordo.",
+
+                    "Uma luz branca de alcançado."
+
+                ]
+            },
+
+            {
+                titulo: "Posicionamento relativo das luzes de mastro",
+
+                texto:
+                    "A segunda luz de mastro deverá estar simultaneamente por ante-a-ré e mais alta que a luz de mastro de vante. Os requisitos técnicos de posicionamento deverão ser estudados conjuntamente com o Anexo I."
+            },
+
+            {
+                titulo: "Embarcações inferiores a 50 metros",
+
+                texto:
+                    "A segunda luz de mastro não é obrigatória para embarcações de comprimento inferior a 50 metros. Entretanto, a Regra 23(a)(ii) permite sua exibição."
+            },
+
+            {
+                titulo: "Air-cushion vessel",
+
+                texto:
+                    "A embarcação sobre colchão de ar deverá exibir uma luz circular intermitente amarela quando estiver operando no modo sem deslocamento. Essa luz é adicional à configuração prescrita na alínea (a)."
+            },
+
+            {
+                titulo: "WIG craft — Wing-in-ground craft",
+
+                texto:
+                    "A Regra 23(c) exige uma luz circular intermitente encarnada de alta intensidade, adicionalmente às luzes da alínea (a), somente nas condições operacionais expressamente indicadas.",
+
+                itens: [
+
+                    "Taking off — decolando.",
+
+                    "Landing — pousando.",
+
+                    "In flight near the surface — em voo próximo à superfície."
+
+                ]
+            },
+
+            {
+                titulo: "Embarcações inferiores a 12 metros",
+
+                texto:
+                    "A Regra 23(d)(i) permite substituir a configuração geral da alínea (a) por uma luz circular branca e luzes de bordos. Trata-se de uma configuração alternativa permitida pelo regulamento."
+            },
+
+            {
+                titulo: "Embarcações inferiores a 7 metros",
+
+                texto:
+                    "A configuração alternativa da Regra 23(d)(ii) depende simultaneamente do comprimento da embarcação e de sua velocidade máxima.",
+
+                itens: [
+
+                    "Comprimento inferior a 7 metros.",
+
+                    "Velocidade máxima que não exceda 7 nós.",
+
+                    "Exibição de uma luz circular branca.",
+
+                    "Exibição adicional de luzes de bordos, se praticável."
+
+                ]
+            },
+
+            {
+                titulo: "Maximum speed",
+
+                texto:
+                    "O critério estabelecido pela Regra 23(d)(ii) é a velocidade máxima da embarcação, e não a velocidade instantânea desenvolvida durante determinada situação de navegação."
+            },
+
+            {
+                titulo: "Deslocamento da luz da linha de centro",
+
+                texto:
+                    "A Regra 23(d)(iii) estabelece uma exceção de posicionamento para embarcações inferiores a 12 metros quando a instalação da luz de mastro ou da luz circular branca sobre a linha de centro não for praticável."
+            },
+
+            {
+                titulo: "Condições da instalação alternativa",
+
+                texto:
+                    "A exceção da Regra 23(d)(iii) exige que as luzes de bordos estejam combinadas em uma única lanterna, instalada sobre a linha de centro longitudinal ou, tão próximo quanto praticável, na mesma linha longitudinal da luz de mastro ou da luz circular branca."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Underway não significa necessariamente making way",
+
+                texto:
+                    "Uma embarcação pode estar em movimento, no sentido normativo de underway, mesmo sem seguimento através da água."
+            },
+
+            {
+                titulo: "Exatamente 50 metros",
+
+                texto:
+                    "A embarcação de comprimento exatamente igual a 50 metros não está abrangida pela dispensa da segunda luz de mastro prevista na Regra 23(a)(ii)."
+            },
+
+            {
+                titulo: "Segunda luz de mastro",
+
+                texto:
+                    "Em embarcações inferiores a 50 metros, sua exibição é facultativa nos termos da Regra 23(a)(ii), e não proibida."
+            },
+
+            {
+                titulo: "Abaft of and higher than",
+
+                texto:
+                    "A segunda luz deverá estar por ante-a-ré e mais alta que a luz de vante. As duas condições são cumulativas."
+            },
+
+            {
+                titulo: "Air-cushion vessel",
+
+                texto:
+                    "Luz circular intermitente amarela quando operando no modo sem deslocamento."
+            },
+
+            {
+                titulo: "WIG craft",
+
+                texto:
+                    "Luz circular intermitente encarnada de alta intensidade nas condições previstas na Regra 23(c)."
+            },
+
+            {
+                titulo: "In addition to",
+
+                texto:
+                    "As luzes especiais previstas nas alíneas (b) e (c) são adicionais às luzes da alínea (a), não substitutivas."
+            },
+
+            {
+                titulo: "In lieu of",
+
+                texto:
+                    "Nas disposições da Regra 23(d)(i) e (ii), a expressão indica substituição da configuração prevista na alínea (a)."
+            },
+
+            {
+                titulo: "Exatamente 12 metros",
+
+                texto:
+                    "As permissões específicas das Regras 23(d)(i) e 23(d)(iii) aplicam-se a embarcações inferiores a 12 metros."
+            },
+
+            {
+                titulo: "7 metros versus 7 nós",
+
+                texto:
+                    "O comprimento deverá ser inferior a 7 metros, enquanto a velocidade máxima poderá ser igual a 7 nós."
+            },
+
+            {
+                titulo: "If practicable",
+
+                texto:
+                    "Na Regra 23(d)(ii), a exibição das luzes de bordos é obrigatória quando praticável."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Power-driven vessel",
+
+                pt: "Embarcação de propulsão mecânica",
+
+                significado:
+                    "Embarcação propulsionada por máquinas, conforme a Regra 3(b)."
+            },
+
+            {
+                en: "Underway",
+
+                pt: "Em movimento",
+
+                significado:
+                    "Condição de uma embarcação que não está fundeada, amarrada à terra ou encalhada."
+            },
+
+            {
+                en: "Making way through the water",
+
+                pt: "Com seguimento através da água",
+
+                significado:
+                    "Condição cinemática distinta da definição normativa de underway."
+            },
+
+            {
+                en: "Air-cushion vessel",
+
+                pt: "Embarcação sobre colchão de ar",
+
+                significado:
+                    "Embarcação abrangida pela disposição especial da Regra 23(b)."
+            },
+
+            {
+                en: "Non-displacement mode",
+
+                pt: "Modo sem deslocamento",
+
+                significado:
+                    "Condição operacional que determina a exibição da luz adicional prevista na Regra 23(b)."
+            },
+
+            {
+                en: "Wing-in-ground craft — WIG",
+
+                pt: "Embarcação de efeito solo",
+
+                significado:
+                    "Embarcação definida na Regra 3(m), sujeita às disposições especiais da Regra 23(c)."
+            },
+
+            {
+                en: "High intensity",
+
+                pt: "Alta intensidade",
+
+                significado:
+                    "Característica da luz circular intermitente encarnada prescrita para embarcações WIG."
+            },
+
+            {
+                en: "In addition to",
+
+                pt: "Além de",
+
+                significado:
+                    "Expressão que estabelece a adição de determinado sinal ou equipamento."
+            },
+
+            {
+                en: "In lieu of",
+
+                pt: "Em lugar de",
+
+                significado:
+                    "Expressão que estabelece a substituição de uma configuração por outra."
+            },
+
+            {
+                en: "Centreline fitting",
+
+                pt: "Instalação sobre a linha de centro",
+
+                significado:
+                    "Posicionamento referido na Regra 23(d)(iii)."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Navio mercante de 180 metros",
+
+                texto:
+                    "Considerando um navio de propulsão mecânica em movimento, sujeito à configuração geral da Regra 23(a), deverão ser exibidas duas luzes de mastro, luzes de bordos e uma luz de alcançado."
+            },
+
+            {
+                titulo: "Situação 2 — Embarcação de 45 metros",
+
+                texto:
+                    "A segunda luz de mastro não é obrigatória, mas poderá ser exibida conforme a Regra 23(a)(ii)."
+            },
+
+            {
+                titulo: "Situação 3 — Navio sem seguimento",
+
+                texto:
+                    "Um navio encontra-se com a máquina parada e sem seguimento, mas não está fundeado, amarrado à terra ou encalhado. A ausência de seguimento, isoladamente, não elimina sua condição de underway."
+            },
+
+            {
+                titulo: "Situação 4 — Embarcação de 10 metros",
+
+                texto:
+                    "A Regra 23(d)(i) permite a exibição de uma luz circular branca e luzes de bordos em substituição à configuração da alínea (a)."
+            },
+
+            {
+                titulo: "Situação 5 — Embarcação de 6 metros e velocidade máxima de 7 nós",
+
+                texto:
+                    "Os critérios de comprimento e velocidade máxima da Regra 23(d)(ii) são satisfeitos. A embarcação poderá utilizar uma luz circular branca e deverá exibir também luzes de bordos, se praticável."
+            },
+
+            {
+                titulo: "Situação 6 — Embarcação de 6 metros e velocidade máxima de 15 nós",
+
+                texto:
+                    "Mesmo navegando momentaneamente a 5 nós, a embarcação não satisfaz o critério de velocidade máxima da Regra 23(d)(ii). Poderá, entretanto, utilizar a alternativa da Regra 23(d)(i), quando aplicável."
+            },
+
+            {
+                titulo: "Situação 7 — Embarcação sobre colchão de ar",
+
+                texto:
+                    "Quando operando no modo sem deslocamento, deverá exibir a luz circular intermitente amarela adicional prevista na Regra 23(b)."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part C — Rule 23, paragraphs (a) to (d). Referências cruzadas: Rules 3(b), 3(i), 3(m), 20, 21, 22 and Annex I. Conteúdo programático PSCPP: 39.1.3 e 39.1.6."
+
+    },
+
+
+    // =================================================
+    // REGRA 24 — REBOQUE E EMPURRA
+    //
+    // RULE 24 — TOWING AND PUSHING
+    // =================================================
+
+    {
+
+        id: "regra-24",
+
+        numero: 24,
+
+        parte: "C",
+
+        tituloPt: "Regra 24 — Reboque e empurra",
+
+        tituloEn: "Rule 24 — Towing and Pushing",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Uma embarcação de propulsão mecânica, quando rebocando, deverá exibir:",
+
+                itens: [
+
+                    "(i) em lugar da luz prescrita na Regra 23(a)(i) ou (a)(ii), duas luzes de mastro em uma linha vertical. Quando o comprimento do reboque, medido da popa da embarcação rebocadora até a extremidade de ré do reboque, exceder 200 metros, três dessas luzes em uma linha vertical;",
+
+                    "(ii) luzes de bordos;",
+
+                    "(iii) uma luz de alcançado;",
+
+                    "(iv) uma luz de reboque em uma linha vertical acima da luz de alcançado;",
+
+                    "(v) quando o comprimento do reboque exceder 200 metros, uma marca em forma de losango onde possa ser mais bem vista."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Quando uma embarcação empurradora e uma embarcação sendo empurrada para vante estiverem rigidamente conectadas em uma unidade composta, deverão ser consideradas como uma embarcação de propulsão mecânica e exibir as luzes prescritas na Regra 23."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Uma embarcação de propulsão mecânica, quando empurrando para vante ou rebocando a contrabordo, exceto no caso de uma unidade composta, deverá exibir:",
+
+                itens: [
+
+                    "(i) em lugar da luz prescrita na Regra 23(a)(i) ou (a)(ii), duas luzes de mastro em uma linha vertical;",
+
+                    "(ii) luzes de bordos;",
+
+                    "(iii) uma luz de alcançado."
+
+                ]
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "Uma embarcação de propulsão mecânica à qual se aplique a alínea (a) ou (c) desta Regra deverá também cumprir a Regra 23(a)(ii)."
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "Uma embarcação ou objeto sendo rebocado, exceto aqueles mencionados na alínea (g) desta Regra, deverá exibir:",
+
+                itens: [
+
+                    "(i) luzes de bordos;",
+
+                    "(ii) uma luz de alcançado;",
+
+                    "(iii) quando o comprimento do reboque exceder 200 metros, uma marca em forma de losango onde possa ser mais bem vista."
+
+                ]
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "Desde que qualquer número de embarcações sendo rebocadas a contrabordo ou empurradas em grupo seja iluminado como uma única embarcação,",
+
+                itens: [
+
+                    "(i) uma embarcação sendo empurrada para vante, que não faça parte de uma unidade composta, deverá exibir, na extremidade de vante, luzes de bordos;",
+
+                    "(ii) uma embarcação sendo rebocada a contrabordo deverá exibir uma luz de alcançado e, na extremidade de vante, luzes de bordos."
+
+                ]
+            },
+
+            {
+                titulo: "(g)",
+
+                texto:
+                    "Uma embarcação ou objeto pouco conspícuo, parcialmente submerso, ou uma combinação de tais embarcações ou objetos sendo rebocados, deverá exibir:",
+
+                itens: [
+
+                    "(i) se tiver largura inferior a 25 metros, uma luz circular branca na extremidade de vante ou próximo dela e uma na extremidade de ré ou próximo dela, exceto que os dracones não precisam exibir uma luz na extremidade de vante ou próximo dela;",
+
+                    "(ii) se tiver largura igual ou superior a 25 metros, duas luzes circulares brancas adicionais nas extremidades de sua largura ou próximo delas;",
+
+                    "(iii) se exceder 100 metros de comprimento, luzes circulares brancas adicionais entre as luzes prescritas nas subalíneas (i) e (ii), de modo que a distância entre as luzes não exceda 100 metros;",
+
+                    "(iv) uma marca em forma de losango na extremidade mais a ré, ou próximo dela, da última embarcação ou objeto sendo rebocado e, se o comprimento do reboque exceder 200 metros, uma marca adicional em forma de losango onde possa ser mais bem vista e localizada tão a vante quanto praticável."
+
+                ]
+            },
+
+            {
+                titulo: "(h)",
+
+                texto:
+                    "Quando, por qualquer causa suficiente, for impraticável para uma embarcação ou objeto sendo rebocado exibir as luzes ou marcas prescritas na alínea (e) ou (g) desta Regra, todas as medidas possíveis deverão ser tomadas para iluminar a embarcação ou objeto rebocado ou, pelo menos, indicar a presença de tal embarcação ou objeto."
+            },
+
+            {
+                titulo: "(i)",
+
+                texto:
+                    "Quando, por qualquer causa suficiente, for impraticável para uma embarcação não normalmente empregada em operações de reboque exibir as luzes prescritas na alínea (a) ou (c) desta Regra, tal embarcação não será obrigada a exibir essas luzes quando estiver rebocando outra embarcação em perigo ou que, de outra forma, necessite de assistência. Todas as medidas possíveis deverão ser tomadas para indicar a natureza da relação entre a embarcação rebocadora e a embarcação sendo rebocada, conforme autorizado pela Regra 36, particularmente mediante a iluminação do cabo de reboque."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "A power-driven vessel when towing shall exhibit:",
+
+                itens: [
+
+                    "(i) instead of the light prescribed in Rule 23(a)(i) or (a)(ii), two masthead lights in a vertical line. When the length of the tow, measuring from the stern of the towing vessel to the after end of the tow exceeds 200 metres, three such lights in a vertical line;",
+
+                    "(ii) sidelights;",
+
+                    "(iii) a sternlight;",
+
+                    "(iv) a towing light in a vertical line above the sternlight;",
+
+                    "(v) when the length of the tow exceeds 200 metres, a diamond shape where it can best be seen."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "When a pushing vessel and a vessel being pushed ahead are rigidly connected in a composite unit they shall be regarded as a power-driven vessel and exhibit the lights prescribed in Rule 23."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "A power-driven vessel when pushing ahead or towing alongside, except in the case of a composite unit, shall exhibit:",
+
+                itens: [
+
+                    "(i) instead of the light prescribed in Rule 23(a)(i) or (a)(ii), two masthead lights in a vertical line;",
+
+                    "(ii) sidelights;",
+
+                    "(iii) a sternlight."
+
+                ]
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "A power-driven vessel to which paragraph (a) or (c) of this Rule applies shall also comply with Rule 23(a)(ii)."
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "A vessel or object being towed, other than those mentioned in paragraph (g) of this Rule, shall exhibit:",
+
+                itens: [
+
+                    "(i) sidelights;",
+
+                    "(ii) a sternlight;",
+
+                    "(iii) when the length of the tow exceeds 200 metres, a diamond shape where it can best be seen."
+
+                ]
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "Provided that any number of vessels being towed alongside or pushed in a group shall be lighted as one vessel,",
+
+                itens: [
+
+                    "(i) a vessel being pushed ahead, not being part of a composite unit, shall exhibit at the forward end, sidelights;",
+
+                    "(ii) a vessel being towed alongside shall exhibit a sternlight and at the forward end, sidelights."
+
+                ]
+            },
+
+            {
+                titulo: "(g)",
+
+                texto:
+                    "An inconspicuous, partly submerged vessel or object, or combination of such vessels or objects being towed, shall exhibit:",
+
+                itens: [
+
+                    "(i) if it is less than 25 metres in breadth, one all-round white light at or near the forward end and one at or near the after end except that dracones need not exhibit a light at or near the forward end;",
+
+                    "(ii) if it is 25 metres or more in breadth, two additional all-round white lights at or near the extremities of its breadth;",
+
+                    "(iii) if it exceeds 100 metres in length, additional all-round white lights between the lights prescribed in sub-paragraphs (i) and (ii) so that the distance between the lights shall not exceed 100 metres;",
+
+                    "(iv) a diamond shape at or near the after most extremity of the last vessel or object being towed and if the length of the tow exceeds 200 metres an additional diamond shape where it can best be seen and located as far forward as is practicable."
+
+                ]
+            },
+
+            {
+                titulo: "(h)",
+
+                texto:
+                    "Where from any sufficient cause it is impracticable for a vessel or object being towed to exhibit the lights or shapes prescribed in paragraph (e) or (g) of this Rule, all possible measures shall be taken to light the vessel or object towed or at least to indicate the presence of such vessel or object."
+            },
+
+            {
+                titulo: "(i)",
+
+                texto:
+                    "Where from any sufficient cause it is impracticable for a vessel not normally engaged in towing operations to display the lights prescribed in paragraph (a) or (c) of this Rule, such vessel shall not be required to exhibit those lights when engaged in towing another vessel in distress or otherwise in need of assistance. All possible measures shall be taken to indicate the nature of the relationship between the towing vessel and the vessel being towed as authorized by Rule 36, in particular by illuminating the towline."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Organização da Regra 24",
+
+                itens: [
+
+                    "Alínea (a): embarcação rebocadora.",
+
+                    "Alínea (b): unidade composta.",
+
+                    "Alínea (c): embarcação empurradora ou rebocando a contrabordo.",
+
+                    "Alínea (d): cumprimento adicional da Regra 23(a)(ii).",
+
+                    "Alínea (e): embarcação ou objeto rebocado.",
+
+                    "Alínea (f): embarcações empurradas ou rebocadas a contrabordo.",
+
+                    "Alínea (g): objetos pouco conspícuos e parcialmente submersos.",
+
+                    "Alínea (h): impossibilidade de exibição pelo objeto rebocado.",
+
+                    "Alínea (i): reboque de assistência por embarcação não normalmente empregada nessa atividade."
+
+                ]
+            },
+
+            {
+                titulo: "Reboque pela popa — Configuração básica",
+
+                texto:
+                    "A Regra 24(a) estabelece uma configuração de duas luzes de mastro em linha vertical quando o comprimento do reboque não exceder 200 metros, observando-se também a alínea (d).",
+
+                itens: [
+
+                    "Duas luzes de mastro em linha vertical.",
+
+                    "Luzes de bordos.",
+
+                    "Luz de alcançado.",
+
+                    "Luz amarela de reboque acima da luz de alcançado, na mesma linha vertical."
+
+                ]
+            },
+
+            {
+                titulo: "Reboque superior a 200 metros",
+
+                texto:
+                    "Quando o comprimento do reboque exceder 200 metros, deverão ser exibidas três luzes de mastro em linha vertical e uma marca em forma de losango, além das demais luzes prescritas."
+            },
+
+            {
+                titulo: "Length of the tow",
+
+                texto:
+                    "O comprimento do reboque é medido da popa da embarcação rebocadora até a extremidade de ré do reboque. Não corresponde simplesmente ao comprimento do cabo de reboque."
+            },
+
+            {
+                titulo: "Towing light",
+
+                texto:
+                    "A luz de reboque é definida pela Regra 21(d). Possui cor amarela e as mesmas características angulares da luz de alcançado, com arco horizontal de 135 graus."
+            },
+
+            {
+                titulo: "Posição relativa das luzes de popa",
+
+                texto:
+                    "A luz amarela de reboque deverá estar em uma linha vertical acima da luz branca de alcançado, conforme a Regra 24(a)(iv)."
+            },
+
+            {
+                titulo: "Composite unit — Unidade composta",
+
+                texto:
+                    "Quando a embarcação empurradora e a embarcação empurrada estiverem rigidamente conectadas em uma unidade composta, deverão ser consideradas como uma única embarcação de propulsão mecânica para a exibição das luzes prescritas na Regra 23."
+            },
+
+            {
+                titulo: "Pushing ahead — Empurrando para vante",
+
+                texto:
+                    "Quando não constituir uma unidade composta, a embarcação empurradora deverá cumprir a Regra 24(c), conjuntamente com a alínea (d)."
+            },
+
+            {
+                titulo: "Towing alongside — Reboque a contrabordo",
+
+                texto:
+                    "A embarcação rebocadora deverá exibir duas luzes de mastro em linha vertical, luzes de bordos e uma luz de alcançado, observando também a Regra 24(d)."
+            },
+
+            {
+                titulo: "Ausência da towing light na alínea (c)",
+
+                texto:
+                    "A luz amarela de reboque acima da luz de alcançado está expressamente prescrita na alínea (a)(iv), mas não integra a configuração estabelecida pela alínea (c)."
+            },
+
+            {
+                titulo: "Regra 24(d) — Luz de mastro adicional",
+
+                texto:
+                    "As embarcações às quais se aplicam as alíneas (a) ou (c) deverão também cumprir a Regra 23(a)(ii). Portanto, o conjunto vertical de duas ou três luzes não representa necessariamente a totalidade das luzes de mastro exibidas pela embarcação."
+            },
+
+            {
+                titulo: "Aplicação do limite de 50 metros",
+
+                texto:
+                    "A Regra 24(d) incorpora a disposição da Regra 23(a)(ii), incluindo a exceção aplicável às embarcações inferiores a 50 metros. O posicionamento do conjunto vertical deverá ser estudado também conforme o Anexo I."
+            },
+
+            {
+                titulo: "Embarcação ou objeto rebocado — Regra 24(e)",
+
+                texto:
+                    "A configuração geral do objeto rebocado compreende luzes de bordos e luz de alcançado. Quando o comprimento do reboque exceder 200 metros, deverá também exibir uma marca em forma de losango."
+            },
+
+            {
+                titulo: "Marcas no rebocador e no rebocado",
+
+                texto:
+                    "Em um reboque convencional superior a 200 metros, as obrigações de exibir losangos decorrem tanto da Regra 24(a)(v), para o rebocador, quanto da Regra 24(e)(iii), para a embarcação ou objeto rebocado."
+            },
+
+            {
+                titulo: "Embarcações agrupadas — Regra 24(f)",
+
+                texto:
+                    "As embarcações rebocadas a contrabordo ou empurradas em grupo deverão ser iluminadas como uma única embarcação."
+            },
+
+            {
+                titulo: "Embarcação empurrada para vante",
+
+                texto:
+                    "Quando não integrar uma unidade composta, deverá exibir luzes de bordos na extremidade de vante, conforme a Regra 24(f)(i)."
+            },
+
+            {
+                titulo: "Embarcação rebocada a contrabordo",
+
+                texto:
+                    "Deverá exibir uma luz de alcançado e luzes de bordos na extremidade de vante, conforme a Regra 24(f)(ii)."
+            },
+
+            {
+                titulo: "Inconspicuous, partly submerged objects",
+
+                texto:
+                    "A Regra 24(g) estabelece uma configuração específica para embarcações e objetos pouco conspícuos e parcialmente submersos, inclusive combinações desses elementos."
+            },
+
+            {
+                titulo: "Largura inferior a 25 metros",
+
+                texto:
+                    "Uma luz circular branca deverá ser exibida na extremidade de vante ou próximo dela e outra na extremidade de ré ou próximo dela, observada a exceção relativa aos dracones."
+            },
+
+            {
+                titulo: "Largura igual ou superior a 25 metros",
+
+                texto:
+                    "Duas luzes circulares brancas adicionais deverão ser exibidas nas extremidades da largura ou próximo delas."
+            },
+
+            {
+                titulo: "Comprimento superior a 100 metros",
+
+                texto:
+                    "Deverão ser acrescentadas luzes circulares brancas entre as luzes prescritas nas subalíneas (i) e (ii), de modo que a distância entre as luzes não exceda 100 metros."
+            },
+
+            {
+                titulo: "Marcas dos objetos parcialmente submersos",
+
+                texto:
+                    "A Regra 24(g)(iv) exige uma marca em forma de losango na extremidade mais a ré, ou próximo dela, da última embarcação ou objeto rebocado. Se o comprimento do reboque exceder 200 metros, deverá ser exibido um losango adicional tão a vante quanto praticável e onde possa ser mais bem visto."
+            },
+
+            {
+                titulo: "Alcance luminoso especial",
+
+                texto:
+                    "As luzes circulares brancas referidas para objetos pouco conspícuos e parcialmente submersos sendo rebocados possuem alcance mínimo de 3 milhas, conforme a Regra 22(d)."
+            },
+
+            {
+                titulo: "Regra 24(h) — Impraticabilidade",
+
+                texto:
+                    "A impossibilidade de exibir as luzes ou marcas prescritas nas alíneas (e) ou (g), por causa suficiente, não elimina a obrigação de tomar todas as medidas possíveis para iluminar o objeto rebocado ou pelo menos indicar sua presença."
+            },
+
+            {
+                titulo: "Regra 24(i) — Reboque de assistência",
+
+                texto:
+                    "A dispensa das luzes previstas nas alíneas (a) ou (c) depende das condições expressamente estabelecidas pela alínea (i).",
+
+                itens: [
+
+                    "A embarcação não é normalmente empregada em operações de reboque.",
+
+                    "Existe causa suficiente que torna impraticável a exibição das luzes prescritas.",
+
+                    "A embarcação está rebocando outra embarcação em perigo ou que necessite de assistência.",
+
+                    "Todas as medidas possíveis deverão ser tomadas para indicar a natureza da relação entre as embarcações."
+
+                ]
+            },
+
+            {
+                titulo: "Illuminating the towline",
+
+                texto:
+                    "A iluminação do cabo de reboque é expressamente mencionada na Regra 24(i), em associação com a autorização estabelecida pela Regra 36."
+            },
+
+            {
+                titulo: "Relação com a Regra 27(c)",
+
+                texto:
+                    "O simples fato de uma embarcação estar rebocando não significa automaticamente que esteja com capacidade de manobra restrita. A aplicação adicional da Regra 27(c) dependerá das características da operação de reboque e da restrição à capacidade de desviar-se do rumo."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Exceeds 200 metres",
+
+                texto:
+                    "A exigência de três luzes de mastro em linha vertical e de losango na Regra 24(a) aplica-se quando o comprimento do reboque exceder 200 metros, não quando for exatamente igual a 200 metros."
+            },
+
+            {
+                titulo: "Medição do comprimento do reboque",
+
+                texto:
+                    "Da popa da embarcação rebocadora até a extremidade de ré do reboque."
+            },
+
+            {
+                titulo: "Luz amarela acima da branca",
+
+                texto:
+                    "A towing light deverá estar acima da sternlight, na mesma linha vertical."
+            },
+
+            {
+                titulo: "Duas ou três luzes em linha vertical",
+
+                texto:
+                    "Não confundir o número de luzes do conjunto vertical com o número total de luzes de mastro da embarcação. Observar a Regra 24(d)."
+            },
+
+            {
+                titulo: "Rigidly connected",
+
+                texto:
+                    "A conexão rígida é condição expressa da unidade composta definida na Regra 24(b)."
+            },
+
+            {
+                titulo: "Composite unit",
+
+                texto:
+                    "Exibe as luzes prescritas pela Regra 23, não a configuração geral da Regra 24(c)."
+            },
+
+            {
+                titulo: "Empurra e reboque a contrabordo",
+
+                texto:
+                    "A Regra 24(c) não prescreve a luz amarela de reboque acima da luz de alcançado."
+            },
+
+            {
+                titulo: "Regra 24(d)",
+
+                texto:
+                    "Aplica-se às embarcações abrangidas pelas alíneas (a) ou (c) e exige também o cumprimento da Regra 23(a)(ii)."
+            },
+
+            {
+                titulo: "25 metres or more in breadth",
+
+                texto:
+                    "Uma largura exatamente igual a 25 metros já determina a aplicação da Regra 24(g)(ii)."
+            },
+
+            {
+                titulo: "Exceeds 100 metres in length",
+
+                texto:
+                    "A exigência de luzes intermediárias da Regra 24(g)(iii) aplica-se quando o comprimento exceder 100 metros."
+            },
+
+            {
+                titulo: "Distância máxima entre luzes",
+
+                texto:
+                    "A distância entre as luzes, na condição prevista pela Regra 24(g)(iii), não deverá exceder 100 metros."
+            },
+
+            {
+                titulo: "Dracones",
+
+                texto:
+                    "A exceção expressa da Regra 24(g)(i) refere-se à luz situada na extremidade de vante ou próximo dela."
+            },
+
+            {
+                titulo: "Losango na extremidade de ré",
+
+                texto:
+                    "A primeira marca da Regra 24(g)(iv) não depende de o comprimento do reboque exceder 200 metros. Esse limite determina a necessidade do losango adicional."
+            },
+
+            {
+                titulo: "Regra 24(h) versus Regra 24(i)",
+
+                texto:
+                    "A alínea (h) refere-se à impraticabilidade de exibição pelo objeto rebocado. A alínea (i) refere-se à embarcação não normalmente empregada em operações de reboque que presta assistência."
+            },
+
+            {
+                titulo: "All possible measures",
+
+                texto:
+                    "As exceções das alíneas (h) e (i) não representam dispensa absoluta de sinalização."
+            },
+
+            {
+                titulo: "Towing não implica automaticamente RAM",
+
+                texto:
+                    "A condição de capacidade de manobra restrita deverá ser avaliada conforme as Regras 3(g) e 27(c)."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Towing vessel",
+
+                pt: "Embarcação rebocadora",
+
+                significado:
+                    "Embarcação que realiza a operação de reboque."
+            },
+
+            {
+                en: "Vessel being towed",
+
+                pt: "Embarcação sendo rebocada",
+
+                significado:
+                    "Embarcação submetida à operação de reboque."
+            },
+
+            {
+                en: "Length of the tow",
+
+                pt: "Comprimento do reboque",
+
+                significado:
+                    "Distância medida da popa do rebocador até a extremidade de ré do reboque."
+            },
+
+            {
+                en: "Towing astern",
+
+                pt: "Reboque pela popa",
+
+                significado:
+                    "Modalidade em que o elemento rebocado se encontra a ré da embarcação rebocadora."
+            },
+
+            {
+                en: "Towing alongside",
+
+                pt: "Reboque a contrabordo",
+
+                significado:
+                    "Modalidade de reboque em que a embarcação rebocada permanece ao lado da rebocadora."
+            },
+
+            {
+                en: "Pushing ahead",
+
+                pt: "Empurrando para vante",
+
+                significado:
+                    "Modalidade em que a embarcação empurradora atua sobre outra embarcação situada a vante."
+            },
+
+            {
+                en: "Composite unit",
+
+                pt: "Unidade composta",
+
+                significado:
+                    "Conjunto formado por embarcação empurradora e embarcação empurrada rigidamente conectadas."
+            },
+
+            {
+                en: "Rigidly connected",
+
+                pt: "Rigidamente conectadas",
+
+                significado:
+                    "Condição exigida pela Regra 24(b) para caracterização da unidade composta."
+            },
+
+            {
+                en: "Vertical line",
+
+                pt: "Linha vertical",
+
+                significado:
+                    "Disposição relativa das luzes especificadas na Regra 24."
+            },
+
+            {
+                en: "Towing light",
+
+                pt: "Luz de reboque",
+
+                significado:
+                    "Luz amarela com as características angulares da luz de alcançado."
+            },
+
+            {
+                en: "Diamond shape",
+
+                pt: "Marca em forma de losango",
+
+                significado:
+                    "Marca diurna prescrita nas condições estabelecidas pela Regra 24."
+            },
+
+            {
+                en: "Towline",
+
+                pt: "Cabo de reboque",
+
+                significado:
+                    "Elemento de ligação empregado na operação de reboque."
+            },
+
+            {
+                en: "Inconspicuous",
+
+                pt: "Pouco conspícuo",
+
+                significado:
+                    "Característica de reduzida facilidade de percepção visual."
+            },
+
+            {
+                en: "Partly submerged",
+
+                pt: "Parcialmente submerso",
+
+                significado:
+                    "Condição física dos objetos abrangidos pela Regra 24(g)."
+            },
+
+            {
+                en: "Breadth",
+
+                pt: "Largura",
+
+                significado:
+                    "Dimensão transversal empregada nos critérios da Regra 24(g)."
+            },
+
+            {
+                en: "Dracone",
+
+                pt: "Dracone",
+
+                significado:
+                    "Recipiente flexível rebocável, empregado no transporte de líquidos, mencionado na exceção da Regra 24(g)(i)."
+            },
+
+            {
+                en: "After most extremity",
+
+                pt: "Extremidade mais a ré",
+
+                significado:
+                    "Posição de referência para a marca prevista na Regra 24(g)(iv)."
+            },
+
+            {
+                en: "Vessel in distress",
+
+                pt: "Embarcação em perigo",
+
+                significado:
+                    "Condição mencionada na disposição especial de assistência da Regra 24(i)."
+            },
+
+            {
+                en: "In need of assistance",
+
+                pt: "Necessitando de assistência",
+
+                significado:
+                    "Condição também abrangida pela Regra 24(i)."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Reboque de 180 metros",
+
+                texto:
+                    "Uma embarcação rebocadora realiza um reboque convencional cujo comprimento total, medido conforme a Regra 24(a)(i), é de 180 metros.",
+
+                itens: [
+
+                    "Duas luzes de mastro em linha vertical.",
+
+                    "Luzes de bordos.",
+
+                    "Luz de alcançado.",
+
+                    "Luz amarela de reboque acima da luz de alcançado.",
+
+                    "Cumprimento adicional da Regra 24(d)."
+
+                ]
+            },
+
+            {
+                titulo: "Situação 2 — Reboque de exatamente 200 metros",
+
+                texto:
+                    "O comprimento do reboque não excede 200 metros. Portanto, não se aplicam as exigências adicionais de três luzes de mastro em linha vertical e losango decorrentes desse limite na Regra 24(a)."
+            },
+
+            {
+                titulo: "Situação 3 — Reboque de 201 metros",
+
+                texto:
+                    "O comprimento do reboque excede 200 metros. A embarcação rebocadora deverá exibir três luzes de mastro em linha vertical e uma marca em forma de losango, além das demais disposições aplicáveis."
+            },
+
+            {
+                titulo: "Situação 4 — Cabo de reboque inferior a 200 metros",
+
+                texto:
+                    "Um cabo de reboque possui comprimento inferior a 200 metros, mas a distância da popa do rebocador até a extremidade de ré do reboque é superior a 200 metros. Aplica-se a configuração correspondente ao reboque superior a 200 metros."
+            },
+
+            {
+                titulo: "Situação 5 — Rebocador de 55 metros",
+
+                texto:
+                    "Um rebocador de 55 metros realiza um reboque pela popa. Além do conjunto vertical previsto na Regra 24(a)(i), deverá ser observada a exigência adicional decorrente das Regras 24(d) e 23(a)(ii)."
+            },
+
+            {
+                titulo: "Situação 6 — Empurrador rigidamente conectado",
+
+                texto:
+                    "Uma embarcação empurradora está rigidamente conectada à embarcação empurrada, constituindo uma unidade composta. Aplica-se a Regra 24(b), com exibição das luzes prescritas pela Regra 23."
+            },
+
+            {
+                titulo: "Situação 7 — Empurra sem unidade composta",
+
+                texto:
+                    "Uma embarcação empurra outra para vante, sem constituir uma unidade composta. A embarcação empurradora deverá cumprir as Regras 24(c) e 24(d), enquanto a embarcação empurrada deverá cumprir a Regra 24(f)(i)."
+            },
+
+            {
+                titulo: "Situação 8 — Reboque a contrabordo",
+
+                texto:
+                    "A embarcação rebocadora deverá cumprir as Regras 24(c) e 24(d). A embarcação rebocada a contrabordo deverá exibir uma luz de alcançado e luzes de bordos na extremidade de vante."
+            },
+
+            {
+                titulo: "Situação 9 — Objeto parcialmente submerso com 20 metros de largura",
+
+                texto:
+                    "Considerando um objeto que não seja um dracone, com comprimento não superior a 100 metros, deverão ser exibidas as luzes circulares brancas de vante e de ré previstas na Regra 24(g)(i), além da marca prescrita na Regra 24(g)(iv)."
+            },
+
+            {
+                titulo: "Situação 10 — Objeto parcialmente submerso com 25 metros de largura",
+
+                texto:
+                    "A largura é exatamente igual a 25 metros. Deverão ser exibidas as duas luzes circulares brancas adicionais previstas na Regra 24(g)(ii), além das demais luzes e marcas aplicáveis."
+            },
+
+            {
+                titulo: "Situação 11 — Objeto parcialmente submerso com 150 metros de comprimento",
+
+                texto:
+                    "O comprimento excede 100 metros. Deverão ser acrescentadas luzes circulares brancas conforme a Regra 24(g)(iii), de modo que a distância entre as luzes não exceda 100 metros."
+            },
+
+            {
+                titulo: "Situação 12 — Reboque de emergência",
+
+                texto:
+                    "Um navio mercante não normalmente empregado em operações de reboque presta assistência a uma embarcação em perigo. Caso exista causa suficiente que torne impraticável a exibição das luzes prescritas nas alíneas (a) ou (c), deverá ser observada a disposição especial da Regra 24(i), inclusive a obrigação de indicar a natureza da relação entre as embarcações."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Canais estreitos",
+
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part C — Rule 24, paragraphs (a) to (i). Referências cruzadas: Rules 3(g), 20, 21, 22(d), 23(a)(ii), 27(c), 36 and Annex I. Conteúdo programático PSCPP: 39.1.3 e 39.1.6."
+
+    }
+
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 8
+//
+// PART C — LIGHTS AND SHAPES
+//
+// RULE 23 — POWER-DRIVEN VESSELS UNDERWAY
+// RULE 24 — TOWING AND PUSHING
+//
+// PRÓXIMO BLOCO:
+//
+// RULE 25 — SAILING VESSELS UNDERWAY
+//           AND VESSELS UNDER OARS
+//
+// RULE 26 — FISHING VESSELS
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
