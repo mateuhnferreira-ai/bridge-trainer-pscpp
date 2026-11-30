@@ -21907,3 +21907,1374 @@ if (
 //
 // INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
 // =====================================================
+
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// PART D — SOUND AND LIGHT SIGNALS
+//
+// BLOCO 13 — REGRAS 35, 36 E 37
+//
+// Referência:
+// IMO — COLREG 1972
+// Consolidated Edition 2018
+//
+// Inglês: transcrição da publicação fornecida.
+// Português: tradução técnica não oficial.
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // REGRA 35 — SINAIS SONOROS EM VISIBILIDADE RESTRITA
+    // RULE 35 — SOUND SIGNALS IN RESTRICTED VISIBILITY
+    // =================================================
+
+    {
+
+        id: "regra-35",
+
+        numero: 35,
+
+        parte: "D",
+
+        tituloPt:
+            "Regra 35 — Sinais sonoros em visibilidade restrita",
+
+        tituloEn:
+            "Rule 35 — Sound Signals in restricted Visibility",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "Nota constante da publicação",
+
+                texto:
+                    "Uma nova alínea (i) entrará em vigor em 29 de novembro de 2003, conforme emendada pela Resolução A.919(22)."
+            },
+
+            {
+                texto:
+                    "Dentro ou nas proximidades de uma área de visibilidade restrita, durante o dia ou à noite, os sinais prescritos nesta Regra deverão ser utilizados da seguinte forma:"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Uma embarcação de propulsão mecânica com seguimento através da água deverá emitir, a intervalos não superiores a 2 minutos, um apito prolongado."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Uma embarcação de propulsão mecânica em movimento, porém parada e sem seguimento através da água, deverá emitir, a intervalos não superiores a 2 minutos, dois apitos prolongados sucessivos, com um intervalo de aproximadamente 2 segundos entre eles."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Uma embarcação sem governo, uma embarcação com capacidade de manobra restrita, uma embarcação restrita devido ao seu calado, uma embarcação a vela, uma embarcação engajada na pesca e uma embarcação engajada no reboque ou empurra de outra embarcação deverão, em lugar dos sinais prescritos nas alíneas (a) ou (b) desta Regra, emitir, a intervalos não superiores a 2 minutos, três apitos sucessivos, a saber, um prolongado seguido de dois curtos."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "Uma embarcação engajada na pesca, quando fundeada, e uma embarcação com capacidade de manobra restrita, quando executando seu trabalho fundeada, deverão, em lugar dos sinais prescritos na alínea (g) desta Regra, emitir o sinal prescrito na alínea (c) desta Regra."
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "Uma embarcação rebocada ou, se mais de uma embarcação estiver sendo rebocada, a última embarcação do reboque, se tripulada, deverá emitir, a intervalos não superiores a 2 minutos, quatro apitos sucessivos, a saber, um prolongado seguido de três curtos. Quando praticável, esse sinal deverá ser emitido imediatamente após o sinal emitido pela embarcação rebocadora."
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "Quando uma embarcação que empurra e uma embarcação sendo empurrada para vante estiverem rigidamente conectadas em uma unidade composta, deverão ser consideradas uma embarcação de propulsão mecânica e deverão emitir os sinais prescritos nas alíneas (a) ou (b) desta Regra."
+            },
+
+            {
+                titulo: "(g)",
+
+                texto:
+                    "Uma embarcação fundeada deverá, a intervalos não superiores a um minuto, tocar rapidamente o sino durante aproximadamente 5 segundos. Em uma embarcação de comprimento igual ou superior a 100 metros, o sino deverá ser tocado na parte de vante da embarcação e, imediatamente após o toque do sino, o gongo deverá ser tocado rapidamente durante aproximadamente 5 segundos na parte de ré da embarcação. Uma embarcação fundeada poderá, adicionalmente, emitir três apitos sucessivos, a saber, um curto, um prolongado e um curto, para advertir uma embarcação que se aproxima sobre sua posição e a possibilidade de abalroamento."
+            },
+
+            {
+                titulo: "(h)",
+
+                texto:
+                    "Uma embarcação encalhada deverá emitir o sinal de sino e, se exigido, o sinal de gongo prescritos na alínea (g) desta Regra e deverá, adicionalmente, dar três badaladas separadas e distintas no sino, imediatamente antes e depois do toque rápido do sino. Uma embarcação encalhada poderá, adicionalmente, emitir um sinal apropriado de apito."
+            },
+
+            {
+                titulo: "(i)",
+
+                texto:
+                    "Uma embarcação de comprimento igual ou superior a 12 metros, mas inferior a 20 metros, não será obrigada a emitir os sinais de sino prescritos nas alíneas (g) e (h) desta Regra. Entretanto, se não os emitir, deverá produzir algum outro sinal sonoro eficiente a intervalos não superiores a 2 minutos."
+            },
+
+            {
+                titulo: "(j)",
+
+                texto:
+                    "Uma embarcação de comprimento inferior a 12 metros não será obrigada a emitir os sinais acima mencionados, mas, se não os emitir, deverá produzir algum outro sinal sonoro eficiente a intervalos não superiores a 2 minutos."
+            },
+
+            {
+                titulo: "(k)",
+
+                texto:
+                    "Uma embarcação de praticagem, quando engajada em serviço de praticagem, poderá, além dos sinais prescritos nas alíneas (a), (b) ou (g) desta Regra, emitir um sinal de identificação constituído de quatro apitos curtos."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "Note",
+
+                texto:
+                    "(A new paragraph (i) shall enter into force on 29 November 2003, as amended by Resolution A.919(22))"
+            },
+
+            {
+                texto:
+                    "In or near an area of restricted visibility, whether by day or night, the signals prescribed in this Rule shall be used as follows:"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "A power-driven vessel making way through the water shall sound at intervals of not more than 2 minutes one prolonged blast."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "A power-driven vessel underway but stopped and making no way through the water shall sound at intervals of not more than 2 minutes two prolonged blasts in succession with an interval of about 2 seconds between them."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "A vessel not under command, a vessel restricted in her ability to manoeuvre, a vessel constrained by her draught, a sailing vessel, a vessel engaged in fishing and a vessel engaged in towing or pushing another vessel shall, instead of the signals prescribed in paragraphs (a) or (b) of this Rule sound at intervals of not more than 2 minutes three blasts in succession, namely one prolonged followed by two short blasts."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "A vessel engaged in fishing, when at anchor, and a vessel restricted in her ability to manoeuvre when carrying out her work at anchor, shall instead of the signals prescribed in paragraph (g) of this Rule sound the signal prescribed in paragraph (c) of this Rule."
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "A vessel towed or if more than one vessel is towed the last vessel of the tow, if manned, shall at intervals of not more than 2 minutes sound four blasts in succession, namely one prolonged followed by three short blasts. When practicable, this signal shall be made immediately after the signal made by the towing vessel."
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "When a pushing vessel and a vessel being pushed ahead are rigidly connected in a composite unit they shall be regarded as a power-driven vessel and shall give the signals prescribed in paragraphs (a) or (b) of this Rule."
+            },
+
+            {
+                titulo: "(g)",
+
+                texto:
+                    "A vessel at anchor shall at intervals of not more than one minute ring the bell rapidly for about 5 seconds. In a vessel of 100 metres or more in length the bell shall be sounded in the forepart of the vessel and immediately after the ringing of the bell the gong shall be sounded rapidly for about 5 seconds in the after part of the vessel. A vessel at anchor may in addition sound three blasts in succession, namely one short, one prolonged and one short blast, to give warning of her position and of the possibility of collision to an approaching vessel."
+            },
+
+            {
+                titulo: "(h)",
+
+                texto:
+                    "A vessel aground shall give the bell signal and if required the gone signal prescribed in paragraph (g) of this Rule and shall, in addition, give three separate and distinct strokes on the bell immediately before and after the rapid ringing of the bell. A vessel aground may in addition sound an appropriate whistle signal."
+            },
+
+            {
+                titulo: "(i)",
+
+                texto:
+                    "A vessel of 12 metres or more but less than 20 metres in length shall not be obliged to give the bell signals prescribed in paragraphs (g) and (h) of this Rule. However, if she does not, she shall make some other efficient sound signal at intervals of not more than 2 minutes."
+            },
+
+            {
+                titulo: "(j)",
+
+                texto:
+                    "A vessel of less than 12 metres in length shall not be obliged to give the above-mentioned signals but, if she does not, shall make some other efficient sound signal at intervals of not more than 2 minutes."
+            },
+
+            {
+                titulo: "(k)",
+
+                texto:
+                    "A pilot vessel when engaged on pilotage duty may in addition to the signals prescribed in paragraphs (a), (b) or (g) of this Rule sound an identity signal consisting of four short blasts."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "In or near an area of restricted visibility",
+
+                texto:
+                    "A aplicação da Regra 35 não está limitada às embarcações que se encontram dentro de uma área de visibilidade restrita. Abrange também as embarcações nas proximidades dessa área, durante o dia ou à noite."
+            },
+
+            {
+                titulo: "Regra 19 versus Regra 35",
+
+                texto:
+                    "A Regra 19 disciplina a condução de embarcações que não estejam no visual umas das outras quando navegando dentro ou próximo de uma área de visibilidade restrita. A Regra 35 estabelece os sinais sonoros aplicáveis dentro ou nas proximidades dessa área, sem exigir expressamente que as embarcações não estejam no visual umas das outras."
+            },
+
+            {
+                titulo: "Making way through the water",
+
+                texto:
+                    "O critério da Regra 35(a) é a existência de seguimento através da água, e não a velocidade em relação ao fundo. A corrente pode produzir diferenças significativas entre essas duas referências."
+            },
+
+            {
+                titulo: "Underway but stopped",
+
+                texto:
+                    "A embarcação da Regra 35(b) continua enquadrada na definição de underway da Regra 3(i), embora esteja parada e sem seguimento através da água."
+            },
+
+            {
+                titulo: "Máquina parada versus ausência de seguimento",
+
+                texto:
+                    "Uma embarcação com máquina parada pode continuar apresentando seguimento através da água devido à sua inércia. A simples condição de máquina parada não determina a aplicação da Regra 35(b)."
+            },
+
+            {
+                titulo: "Intervalo interno da Regra 35(b)",
+
+                texto:
+                    "Os dois apitos prolongados deverão ser separados por aproximadamente 2 segundos. A sequência deverá ser emitida a intervalos não superiores a 2 minutos."
+            },
+
+            {
+                titulo: "Categorias abrangidas pela Regra 35(c)",
+
+                itens: [
+
+                    "NUC — Vessel not under command.",
+
+                    "RAM — Vessel restricted in her ability to manoeuvre.",
+
+                    "CBD — Vessel constrained by her draught.",
+
+                    "Sailing vessel — Embarcação a vela.",
+
+                    "Vessel engaged in fishing — Embarcação engajada na pesca.",
+
+                    "Vessel engaged in towing or pushing another vessel — Embarcação engajada no reboque ou empurra de outra embarcação."
+
+                ]
+            },
+
+            {
+                titulo: "Instead of — Substituição dos sinais",
+
+                texto:
+                    "As embarcações abrangidas pela Regra 35(c) emitem um apito prolongado seguido de dois curtos em substituição aos sinais das alíneas (a) e (b). Não se trata de um sinal adicional."
+            },
+
+            {
+                titulo: "Limitação do reconhecimento acústico",
+
+                texto:
+                    "A sequência de um prolongado e dois curtos é comum a seis categorias de embarcações. Portanto, sua identificação auditiva, isoladamente, não permite determinar qual dessas categorias está presente."
+            },
+
+            {
+                titulo: "Pesca e RAM fundeadas",
+
+                texto:
+                    "A Regra 35(d) estabelece uma exceção à sinalização geral de fundeio. A embarcação engajada na pesca quando fundeada e a embarcação RAM executando seu trabalho fundeada deverão emitir o sinal da alínea (c) em substituição ao sinal da alínea (g)."
+            },
+
+            {
+                titulo: "Embarcação rebocada",
+
+                texto:
+                    "O sinal de um prolongado seguido de três curtos é aplicável à embarcação rebocada ou, existindo várias embarcações rebocadas, à última embarcação do reboque, desde que tripulada."
+            },
+
+            {
+                titulo: "When practicable",
+
+                texto:
+                    "A Regra 35(e) estabelece que o sinal da embarcação rebocada deverá, quando praticável, ser emitido imediatamente após o sinal da embarcação rebocadora."
+            },
+
+            {
+                titulo: "Composite unit",
+
+                texto:
+                    "Uma embarcação que empurra e outra sendo empurrada para vante, quando rigidamente conectadas em uma unidade composta, são consideradas uma embarcação de propulsão mecânica. Seus sinais serão os das alíneas (a) ou (b), conforme a condição de seguimento."
+            },
+
+            {
+                titulo: "Embarcação fundeada",
+
+                texto:
+                    "A configuração geral de fundeio consiste no toque rápido do sino durante aproximadamente 5 segundos, a intervalos não superiores a um minuto, observadas as exceções da própria Regra."
+            },
+
+            {
+                titulo: "Embarcações fundeadas de 100 metros ou mais",
+
+                texto:
+                    "O sino deverá ser tocado na parte de vante e, imediatamente depois, o gongo deverá ser tocado na parte de ré. Cada toque rápido terá duração aproximada de 5 segundos."
+            },
+
+            {
+                titulo: "Sinal adicional de advertência de fundeio",
+
+                texto:
+                    "A sequência curto, prolongado e curto é facultativa e adicional. Destina-se a advertir uma embarcação que se aproxima sobre a posição da embarcação fundeada e a possibilidade de abalroamento."
+            },
+
+            {
+                titulo: "Embarcação encalhada",
+
+                texto:
+                    "A configuração sonora de encalhe acrescenta três badaladas separadas e distintas imediatamente antes e três imediatamente depois do toque rápido do sino. O gongo também deverá ser utilizado quando exigido pela referência à alínea (g)."
+            },
+
+            {
+                titulo: "Sinal adicional de apito da embarcação encalhada",
+
+                texto:
+                    "A Regra 35(h) permite a emissão adicional de um sinal apropriado de apito, mas não estabelece uma sequência específica para esse sinal."
+            },
+
+            {
+                titulo: "Embarcações entre 12 e 20 metros",
+
+                texto:
+                    "A dispensa da Regra 35(i) refere-se especificamente aos sinais de sino das alíneas (g) e (h). Caso esses sinais não sejam emitidos, deverá ser produzido outro sinal sonoro eficiente a intervalos não superiores a 2 minutos."
+            },
+
+            {
+                titulo: "Embarcações inferiores a 12 metros",
+
+                texto:
+                    "A Regra 35(j) estabelece uma dispensa mais abrangente dos sinais anteriormente mencionados. Caso não sejam emitidos, deverá ser produzido outro sinal sonoro eficiente a intervalos não superiores a 2 minutos."
+            },
+
+            {
+                titulo: "Identificação acústica da praticagem",
+
+                texto:
+                    "Uma embarcação engajada em serviço de praticagem poderá acrescentar quatro apitos curtos aos sinais aplicáveis das alíneas (a), (b) ou (g). Trata-se de um sinal facultativo de identificação, não de um substituto dos sinais regulamentares."
+            },
+
+            {
+                titulo: "Precisão da publicação",
+
+                texto:
+                    "A publicação fornecida apresenta a expressão gone signal na alínea (h). A grafia foi preservada na transcrição inglesa. A tradução emprega sinal de gongo, considerando a referência expressa à alínea (g)."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "In or near",
+
+                texto:
+                    "Dentro ou nas proximidades de uma área de visibilidade restrita."
+            },
+
+            {
+                titulo: "Whether by day or night",
+
+                texto:
+                    "Os sinais são aplicáveis tanto durante o dia quanto à noite."
+            },
+
+            {
+                titulo: "Um prolongado",
+
+                texto:
+                    "Embarcação de propulsão mecânica com seguimento através da água."
+            },
+
+            {
+                titulo: "Dois prolongados",
+
+                texto:
+                    "Embarcação de propulsão mecânica underway, porém parada e sem seguimento através da água. Intervalo interno de aproximadamente 2 segundos."
+            },
+
+            {
+                titulo: "Um prolongado e dois curtos",
+
+                texto:
+                    "Sinal comum às seis categorias previstas na Regra 35(c), além das condições específicas de fundeio da alínea (d)."
+            },
+
+            {
+                titulo: "Um prolongado e três curtos",
+
+                texto:
+                    "Embarcação rebocada ou última embarcação do reboque, se tripulada."
+            },
+
+            {
+                titulo: "Not more than 2 minutes",
+
+                texto:
+                    "Intervalo máximo de 2 minutos. Não significa obrigatoriamente um intervalo de exatamente 2 minutos."
+            },
+
+            {
+                titulo: "Not more than one minute",
+
+                texto:
+                    "Intervalo máximo de um minuto para a sinalização geral de sino das embarcações fundeadas e encalhadas."
+            },
+
+            {
+                titulo: "About 5 seconds",
+
+                texto:
+                    "Duração aproximada do toque rápido do sino e, quando exigido, do gongo."
+            },
+
+            {
+                titulo: "100 metres or more",
+
+                texto:
+                    "Sino na parte de vante e gongo na parte de ré. O limite de 100 metros é inclusivo."
+            },
+
+            {
+                titulo: "Three separate and distinct strokes",
+
+                texto:
+                    "Três badaladas distintas antes e três depois do toque rápido do sino na configuração de encalhe."
+            },
+
+            {
+                titulo: "Curto, prolongado, curto",
+
+                texto:
+                    "Sinal facultativo de advertência da embarcação fundeada."
+            },
+
+            {
+                titulo: "Four short blasts",
+
+                texto:
+                    "Sinal facultativo e adicional de identificação da embarcação engajada em serviço de praticagem."
+            },
+
+            {
+                titulo: "Regra 35(i) versus Regra 35(j)",
+
+                texto:
+                    "A alínea (i) dispensa determinados sinais de sino para embarcações de 12 a menos de 20 metros. A alínea (j) estabelece dispensa mais abrangente para embarcações inferiores a 12 metros. Ambas exigem sinal sonoro eficiente alternativo quando utilizada a respectiva dispensa."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Restricted visibility",
+
+                pt: "Visibilidade restrita",
+
+                significado:
+                    "Condição definida na Regra 3(l)."
+            },
+
+            {
+                en: "Making way through the water",
+
+                pt: "Com seguimento através da água",
+
+                significado:
+                    "Condição de deslocamento da embarcação em relação à massa de água."
+            },
+
+            {
+                en: "Making no way through the water",
+
+                pt: "Sem seguimento através da água",
+
+                significado:
+                    "Ausência de deslocamento da embarcação em relação à massa de água."
+            },
+
+            {
+                en: "Vessel towed",
+
+                pt: "Embarcação rebocada",
+
+                significado:
+                    "Embarcação sujeita às condições de sinalização da Regra 35(e)."
+            },
+
+            {
+                en: "Manned",
+
+                pt: "Tripulada",
+
+                significado:
+                    "Condição expressamente estabelecida para a emissão do sinal da embarcação rebocada."
+            },
+
+            {
+                en: "Composite unit",
+
+                pt: "Unidade composta",
+
+                significado:
+                    "Conjunto rigidamente conectado tratado como embarcação de propulsão mecânica."
+            },
+
+            {
+                en: "Ring the bell rapidly",
+
+                pt: "Tocar rapidamente o sino",
+
+                significado:
+                    "Sinalização acústica prescrita para as condições gerais de fundeio e encalhe."
+            },
+
+            {
+                en: "Forepart",
+
+                pt: "Parte de vante",
+
+                significado:
+                    "Localização do sino nas embarcações de 100 metros ou mais abrangidas pela Regra 35(g)."
+            },
+
+            {
+                en: "After part",
+
+                pt: "Parte de ré",
+
+                significado:
+                    "Localização do gongo nas embarcações de 100 metros ou mais abrangidas pela Regra 35(g)."
+            },
+
+            {
+                en: "Separate and distinct strokes",
+
+                pt: "Badaladas separadas e distintas",
+
+                significado:
+                    "Toques adicionais do sino que identificam a condição de encalhe."
+            },
+
+            {
+                en: "Identity signal",
+
+                pt: "Sinal de identificação",
+
+                significado:
+                    "Sinal facultativo de quatro apitos curtos da embarcação engajada em serviço de praticagem."
+            },
+
+            {
+                en: "Efficient sound signal",
+
+                pt: "Sinal sonoro eficiente",
+
+                significado:
+                    "Sinal alternativo exigido nas condições das alíneas (i) e (j)."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Máquina parada com seguimento",
+
+                texto:
+                    "Um navio de propulsão mecânica de 150 metros navega em nevoeiro e coloca sua máquina em STOP. Enquanto continuar apresentando seguimento através da água, permanecerá sujeito ao sinal da Regra 35(a): um apito prolongado."
+            },
+
+            {
+                titulo: "Situação 2 — Corrente contrária",
+
+                texto:
+                    "Um navio apresenta velocidade de 4 nós através da água e enfrenta uma corrente contrária de 4 nós. Embora sua velocidade em relação ao fundo seja nula, existe seguimento através da água. Nas condições gerais da Regra 35(a), deverá emitir um apito prolongado."
+            },
+
+            {
+                titulo: "Situação 3 — Deriva com a corrente",
+
+                texto:
+                    "Um navio de propulsão mecânica, não fundeado, amarrado à terra ou encalhado, encontra-se parado em relação à massa de água, mas desloca-se em relação ao fundo devido à corrente. Nas condições da Regra 35(b), deverá emitir dois apitos prolongados separados por aproximadamente 2 segundos."
+            },
+
+            {
+                titulo: "Situação 4 — Draga trabalhando fundeada",
+
+                texto:
+                    "Uma draga enquadrada como RAM encontra-se executando seu trabalho fundeada. Deverá emitir um prolongado seguido de dois curtos, conforme a Regra 35(d), em substituição ao sinal geral de fundeio."
+            },
+
+            {
+                titulo: "Situação 5 — Comboio rebocado",
+
+                texto:
+                    "Um rebocador conduz três embarcações rebocadas, sendo a última tripulada.",
+
+                itens: [
+
+                    "Rebocador: um prolongado e dois curtos.",
+
+                    "Última embarcação rebocada: um prolongado e três curtos.",
+
+                    "Intervalo máximo de 2 minutos para os sinais.",
+
+                    "Quando praticável, o sinal da embarcação rebocada deverá ser emitido imediatamente após o sinal do rebocador."
+
+                ]
+            },
+
+            {
+                titulo: "Situação 6 — Unidade composta",
+
+                texto:
+                    "Um empurrador e uma embarcação empurrada para vante estão rigidamente conectados, constituindo uma unidade composta. Com seguimento através da água, deverão emitir um prolongado conforme as Regras 35(f) e 35(a)."
+            },
+
+            {
+                titulo: "Situação 7 — Navio fundeado de 180 metros",
+
+                itens: [
+
+                    "Toque rápido do sino na parte de vante durante aproximadamente 5 segundos.",
+
+                    "Imediatamente depois, toque rápido do gongo na parte de ré durante aproximadamente 5 segundos.",
+
+                    "Intervalo máximo de um minuto.",
+
+                    "Possibilidade de acrescentar curto, prolongado e curto para advertir uma embarcação que se aproxima."
+
+                ]
+            },
+
+            {
+                titulo: "Situação 8 — Navio encalhado de 180 metros",
+
+                itens: [
+
+                    "Três badaladas separadas e distintas.",
+
+                    "Toque rápido do sino durante aproximadamente 5 segundos.",
+
+                    "Três badaladas separadas e distintas.",
+
+                    "Sinal de gongo exigido pela referência à Regra 35(g).",
+
+                    "Possibilidade de acrescentar um sinal apropriado de apito."
+
+                ]
+            },
+
+            {
+                titulo: "Situação 9 — Embarcação fundeada de 18 metros",
+
+                texto:
+                    "Poderá deixar de emitir o sinal de sino da alínea (g), mas, nesse caso, deverá produzir outro sinal sonoro eficiente a intervalos não superiores a 2 minutos, conforme a Regra 35(i)."
+            },
+
+            {
+                titulo: "Situação 10 — Embarcação de praticagem",
+
+                texto:
+                    "Uma embarcação engajada em serviço de praticagem, de 25 metros, com seguimento através da água, deverá emitir um apito prolongado e poderá acrescentar quatro apitos curtos como sinal de identificação."
+            },
+
+            {
+                titulo: "Situação 11 — Reconhecimento acústico",
+
+                texto:
+                    "Ao ouvir um prolongado seguido de dois curtos em visibilidade restrita, o oficial de quarto não deverá concluir automaticamente que se trata de uma embarcação sem governo. O mesmo sinal é utilizado por outras categorias regulamentares. A avaliação deverá considerar as demais informações disponíveis e as regras de governo aplicáveis."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Visibilidade restrita",
+                href: "#colreg-radar"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part D — Rule 35, paragraphs (a) to (k). Referências cruzadas: Rules 3, 19, 24, 26, 27, 29, 30, 32, 33 and Annex III. Conteúdo programático PSCPP: 39.1.2.3, 39.1.4 e 39.1.8."
+
+    },
+
+
+    // =================================================
+    // REGRA 36 — SINAIS PARA CHAMAR A ATENÇÃO
+    // RULE 36 — SIGNALS TO ATTRACT ATTENTION
+    // =================================================
+
+    {
+
+        id: "regra-36",
+
+        numero: 36,
+
+        parte: "D",
+
+        tituloPt:
+            "Regra 36 — Sinais para chamar a atenção",
+
+        tituloEn:
+            "Rule 36 — Signals to attract Attention",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "Se necessário para chamar a atenção de outra embarcação, qualquer embarcação poderá emitir sinais luminosos ou sonoros que não possam ser confundidos com qualquer sinal autorizado em outra parte deste Regulamento, ou poderá dirigir o feixe de seu holofote na direção do perigo, de maneira a não perturbar qualquer embarcação. Qualquer luz destinada a chamar a atenção de outra embarcação deverá ser tal que não possa ser confundida com qualquer auxílio à navegação. Para os fins desta Regra, deverá ser evitada a utilização de luzes intermitentes ou giratórias de alta intensidade, tais como luzes estroboscópicas."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "If necessary to attract the attention of another vessel any vessel may make light or sound signals that cannot be mistaken for any signal authorized elsewhere in these Rules, or may direct the beam of her searchlight in the direction of the danger, in such a way as not to embarrass any vessel. Any light to attract the attention of another vessel shall be such that it can not be mistaken for any aid to navigation. For the purpose of this Rule the use of high intensity intermittent or revolving lights, such as strove lights, shall be avoided."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "If necessary",
+
+                texto:
+                    "A utilização dos sinais previstos na Regra 36 está associada à necessidade de chamar a atenção de outra embarcação."
+            },
+
+            {
+                titulo: "Any vessel",
+
+                texto:
+                    "A faculdade estabelecida pela Regra 36 não está limitada a determinada categoria de embarcação."
+            },
+
+            {
+                titulo: "Sinais luminosos ou sonoros",
+
+                texto:
+                    "A Regra permite a utilização de sinais adicionais, desde que não possam ser confundidos com qualquer sinal autorizado em outra parte do regulamento."
+            },
+
+            {
+                titulo: "Utilização de holofotes",
+
+                texto:
+                    "O feixe do holofote poderá ser dirigido na direção do perigo, desde que sua utilização não perturbe qualquer embarcação."
+            },
+
+            {
+                titulo: "Proteção da capacidade visual",
+
+                texto:
+                    "Uma aplicação operacional dessa limitação consiste em evitar direcionar o feixe luminoso de modo a prejudicar a visão da equipe de passadiço de outra embarcação."
+            },
+
+            {
+                titulo: "Auxílios à navegação",
+
+                texto:
+                    "Qualquer luz utilizada para chamar a atenção não poderá ser confundida com um auxílio à navegação, como uma luz de balizamento ou outro sinal luminoso de auxílio à navegação."
+            },
+
+            {
+                titulo: "Luzes de alta intensidade",
+
+                texto:
+                    "A Regra determina que seja evitado o emprego de luzes intermitentes ou giratórias de alta intensidade para os fins específicos da Regra 36."
+            },
+
+            {
+                titulo: "Regra 36 versus Regra 34",
+
+                texto:
+                    "A Regra 36 não substitui os sinais obrigatórios de manobra e advertência da Regra 34. Os sinais adicionais de atenção deverão ser distinguíveis daqueles autorizados pelo regulamento."
+            },
+
+            {
+                titulo: "Precisão da publicação",
+
+                texto:
+                    "A expressão strove lights aparece na edição fornecida. Essa grafia foi preservada no texto inglês. A tradução utiliza luzes estroboscópicas, correspondente ao sentido técnico da expressão."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "May make",
+
+                texto:
+                    "A utilização dos sinais adicionais de atenção é facultativa nas condições previstas pela Regra."
+            },
+
+            {
+                titulo: "Cannot be mistaken",
+
+                texto:
+                    "Os sinais não poderão ser confundidos com outros sinais autorizados pelo regulamento."
+            },
+
+            {
+                titulo: "Direction of the danger",
+
+                texto:
+                    "O feixe do holofote poderá ser dirigido na direção do perigo."
+            },
+
+            {
+                titulo: "Not to embarrass any vessel",
+
+                texto:
+                    "A utilização do holofote não deverá perturbar qualquer embarcação."
+            },
+
+            {
+                titulo: "Aid to navigation",
+
+                texto:
+                    "A luz utilizada para chamar a atenção não poderá ser confundida com um auxílio à navegação."
+            },
+
+            {
+                titulo: "Shall be avoided",
+
+                texto:
+                    "Deverá ser evitada a utilização de luzes intermitentes ou giratórias de alta intensidade para os fins desta Regra. Preservar a distinção entre essa redação e uma proibição absoluta."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Attract attention",
+
+                pt: "Chamar a atenção",
+
+                significado:
+                    "Finalidade dos sinais adicionais previstos na Regra 36."
+            },
+
+            {
+                en: "Searchlight",
+
+                pt: "Holofote",
+
+                significado:
+                    "Equipamento cujo feixe poderá ser dirigido na direção do perigo."
+            },
+
+            {
+                en: "Beam",
+
+                pt: "Feixe luminoso",
+
+                significado:
+                    "Emissão luminosa direcionada do holofote."
+            },
+
+            {
+                en: "Aid to navigation",
+
+                pt: "Auxílio à navegação",
+
+                significado:
+                    "Referência com a qual os sinais luminosos adicionais não poderão ser confundidos."
+            },
+
+            {
+                en: "High intensity intermittent lights",
+
+                pt: "Luzes intermitentes de alta intensidade",
+
+                significado:
+                    "Categoria de luzes cuja utilização deverá ser evitada para os fins da Regra 36."
+            },
+
+            {
+                en: "Revolving lights",
+
+                pt: "Luzes giratórias",
+
+                significado:
+                    "Luzes rotativas mencionadas na disposição final da Regra."
+            },
+
+            {
+                en: "Strobe lights",
+
+                pt: "Luzes estroboscópicas",
+
+                significado:
+                    "Termo técnico para luzes que produzem lampejos intensos. A edição fornecida apresenta a grafia strove lights."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Perigo nas proximidades",
+
+                texto:
+                    "Uma embarcação necessita chamar a atenção de outra para um perigo existente nas proximidades. Poderá dirigir o feixe de seu holofote na direção do perigo, desde que não perturbe qualquer embarcação."
+            },
+
+            {
+                titulo: "Situação 2 — Luz semelhante ao balizamento",
+
+                texto:
+                    "Uma luz adicional que possa ser confundida com um auxílio à navegação não satisfaz as condições estabelecidas pela Regra 36."
+            },
+
+            {
+                titulo: "Situação 3 — Dúvida quanto à manobra",
+
+                texto:
+                    "Quando estiverem satisfeitas as condições da Regra 34(d), a embarcação em dúvida deverá emitir o sinal obrigatório daquela Regra. A possibilidade de utilizar sinais adicionais da Regra 36 não elimina essa obrigação."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Sinais luminosos",
+                href: "#colreg-sinais-luminosos"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part D — Rule 36. Referências cruzadas: Rules 20, 34 and 37. Conteúdo programático PSCPP: 39.1.4."
+
+    },
+
+
+    // =================================================
+    // REGRA 37 — SINAIS DE PERIGO
+    // RULE 37 — DISTRESS SIGNALS
+    // =================================================
+
+    {
+
+        id: "regra-37",
+
+        numero: 37,
+
+        parte: "D",
+
+        tituloPt:
+            "Regra 37 — Sinais de perigo",
+
+        tituloEn:
+            "Rule 37 — Distress Signals",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "Quando uma embarcação estiver em perigo e necessitar de assistência, deverá utilizar ou exibir os sinais descritos no Anexo IV deste Regulamento."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "When a vessel is in distress and requires assistance she shall use or exhibit the signals described in Annex IV to these Regulations."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "In distress and requires assistance",
+
+                texto:
+                    "A Regra 37 estabelece duas condições expressamente associadas: a embarcação encontra-se em perigo e necessita de assistência."
+            },
+
+            {
+                titulo: "Shall use or exhibit",
+
+                texto:
+                    "A redação estabelece uma obrigação de utilizar ou exibir os sinais de perigo descritos no Anexo IV."
+            },
+
+            {
+                titulo: "Referência normativa ao Anexo IV",
+
+                texto:
+                    "A Regra 37 não enumera individualmente os sinais de perigo. A identificação e as disposições específicas desses sinais deverão ser estudadas diretamente no Anexo IV."
+            },
+
+            {
+                titulo: "Distress versus warning",
+
+                texto:
+                    "Os sinais de perigo da Regra 37 não deverão ser confundidos com os sinais de dúvida ou advertência da Regra 34(d), nem com os sinais destinados a chamar a atenção da Regra 36."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "And requires assistance",
+
+                texto:
+                    "Preservar a conjunção and. A redação associa a condição de perigo à necessidade de assistência."
+            },
+
+            {
+                titulo: "Shall",
+
+                texto:
+                    "A utilização ou exibição dos sinais de perigo constitui obrigação nas condições da Regra 37."
+            },
+
+            {
+                titulo: "Annex IV",
+
+                texto:
+                    "Os sinais de perigo estão descritos no Anexo IV. Não confundir com os Anexos I, II ou III."
+            },
+
+            {
+                titulo: "Delimitação normativa",
+
+                texto:
+                    "A Regra 37 estabelece a obrigação geral. O estudo individualizado dos sinais de perigo será desenvolvido no módulo correspondente ao Anexo IV."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Distress",
+
+                pt: "Perigo",
+
+                significado:
+                    "Condição mencionada na Regra 37 em associação à necessidade de assistência."
+            },
+
+            {
+                en: "Distress signals",
+
+                pt: "Sinais de perigo",
+
+                significado:
+                    "Sinais descritos no Anexo IV do COLREG."
+            },
+
+            {
+                en: "Requires assistance",
+
+                pt: "Necessita de assistência",
+
+                significado:
+                    "Condição expressamente associada à situação de perigo na Regra 37."
+            },
+
+            {
+                en: "Use or exhibit",
+
+                pt: "Utilizar ou exibir",
+
+                significado:
+                    "Ações prescritas pela Regra 37 para a sinalização de perigo."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Embarcação em perigo",
+
+                texto:
+                    "Uma embarcação encontra-se em perigo e necessita de assistência. Deverá utilizar ou exibir os sinais descritos no Anexo IV."
+            },
+
+            {
+                titulo: "Situação 2 — Dúvida quanto à ação de outra embarcação",
+
+                texto:
+                    "A existência de dúvida quanto à ação de outra embarcação para evitar um abalroamento deverá ser analisada conforme a Regra 34(d), quando satisfeitas suas condições. Essa disposição não se confunde com a sinalização de perigo da Regra 37."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Sinais luminosos",
+                href: "#colreg-sinais-luminosos"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part D — Rule 37. Referência direta: Annex IV. Conteúdo programático PSCPP: 39.1.4 e 39.1.9."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 13
+//
+// RULE 35 — SOUND SIGNALS IN RESTRICTED VISIBILITY
+//
+// RULE 36 — SIGNALS TO ATTRACT ATTENTION
+//
+// RULE 37 — DISTRESS SIGNALS
+//
+// PART D — SOUND AND LIGHT SIGNALS
+// CONCLUÍDA
+//
+// PRÓXIMO BLOCO:
+//
+// PART E — EXEMPTIONS
+//
+// RULE 38 — EXEMPTIONS
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
