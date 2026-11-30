@@ -23278,3 +23278,662 @@ if (
 //
 // INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
 // =====================================================
+
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// PART E — EXEMPTIONS
+//
+// BLOCO 14 — REGRA 38
+//
+// Referência:
+// IMO — COLREG 1972
+// Consolidated Edition 2018
+//
+// Inglês: transcrição da publicação fornecida.
+// Português: tradução técnica não oficial.
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // REGRA 38 — ISENÇÕES
+    // RULE 38 — EXEMPTIONS
+    // =================================================
+
+    {
+
+        id: "regra-38",
+
+        numero: 38,
+
+        parte: "E",
+
+        tituloPt:
+            "Regra 38 — Isenções",
+
+        tituloEn:
+            "Rule 38 — Exemptions",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "Qualquer embarcação (ou classe de embarcações), desde que satisfaça os requisitos do Regulamento Internacional para Evitar Abalroamento no Mar de 1960, cuja quilha tenha sido batida ou que se encontre em estágio correspondente de construção antes da entrada em vigor deste Regulamento, poderá ser isentada do cumprimento de suas disposições da seguinte forma:"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "A instalação de luzes com os alcances prescritos na Regra 22, até quatro anos após a data de entrada em vigor deste Regulamento."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "A instalação de luzes com as especificações de cor prescritas na Seção 7 do Anexo I deste Regulamento, até quatro anos após a data de entrada em vigor deste Regulamento."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "O reposicionamento de luzes em decorrência da conversão de unidades imperiais para unidades métricas e do arredondamento dos valores das medidas, isenção permanente."
+            },
+
+            {
+                titulo: "(d)(i)",
+
+                texto:
+                    "O reposicionamento das luzes de mastro em embarcações de comprimento inferior a 150 metros, decorrente das prescrições da Seção 3(a) do Anexo I deste Regulamento, isenção permanente."
+            },
+
+            {
+                titulo: "(d)(ii)",
+
+                texto:
+                    "O reposicionamento das luzes de mastro em embarcações de comprimento igual ou superior a 150 metros, decorrente das prescrições da Seção 3(a) do Anexo I deste Regulamento, até nove anos após a data de entrada em vigor deste Regulamento."
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "O reposicionamento das luzes de mastro decorrente das prescrições da Seção 2(b) do Anexo I deste Regulamento, até nove anos após a data de entrada em vigor deste Regulamento."
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "O reposicionamento das luzes de bordo decorrente das prescrições das Seções 2(g) e 3(b) do Anexo I deste Regulamento, até nove anos após a data de entrada em vigor deste Regulamento."
+            },
+
+            {
+                titulo: "(g)",
+
+                texto:
+                    "Os requisitos para aparelhos de sinalização sonora prescritos no Anexo III deste Regulamento, até nove anos após a data de entrada em vigor deste Regulamento."
+            },
+
+            {
+                titulo: "(h)",
+
+                texto:
+                    "O reposicionamento das luzes circulares decorrente da prescrição da Seção 9(b) do Anexo I deste Regulamento, isenção permanente."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "Any vessel (or class of vessels) provided that she complies with the requirements of the International Regulations for Preventing Collisions at Sea, 1960, the keel of which is laid or which is at a corresponding stage of construction before the entry into force of these Regulations may be exempted from compliance therewith as follows:"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "The installation of lights with ranges prescribed in Rule 22, until four years after the date of entry into force of these Regulations."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "The installation of lights with colour specifications as prescribed in Section 7 of Annex I to these Regulations, until four years after the date of entry into force of these Regulations."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "The repositioning of lights as a result of conversion from Imperial to metric units and rounding off measurement figures, permanent exemption."
+            },
+
+            {
+                titulo: "(d)(i)",
+
+                texto:
+                    "The repositioning of masthead lights on vessels of less than 150 meters in length, resulting from the prescriptions of Section 3(a) of Annex I to these Regulations, permanent exemption."
+            },
+
+            {
+                titulo: "(d)(ii)",
+
+                texto:
+                    "The repositioning of masthead lights on vessels of 150 meters or more in length, resulting from the prescriptions of Section 3(a) of Annex I to these Regulations, until nine years after the date of entry into force of these Regulations."
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "The repositioning of masthead lights resulting from the prescriptions of Section 2(b) of Annex I to these Regulations, until nine years after the date of entry into force of these Regulations."
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "The repositioning of sidelights resulting from the prescriptions of Sections 2(g) and 3(b) of Annex I to these Regulations, until nine years after the date of entry into force of these Regulations."
+            },
+
+            {
+                titulo: "(g)",
+
+                texto:
+                    "The requirements for sound signal appliances prescribed in Annex III to these regulations, until nine years after the date of entry into force of these Regulations."
+            },
+
+            {
+                titulo: "(h)",
+
+                texto:
+                    "The repositioning of all-round lights resulting from the prescription of Section 9(b) of AnnexI to these Regulations, permanent exemption."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Natureza da Regra 38",
+
+                texto:
+                    "A Regra 38 estabelece disposições de transição entre o Regulamento Internacional para Evitar Abalroamento no Mar de 1960 e o COLREG 1972. Seu objetivo é permitir determinadas isenções relacionadas à adaptação de embarcações preexistentes aos novos requisitos técnicos."
+            },
+
+            {
+                titulo: "Condições de enquadramento",
+
+                texto:
+                    "A possibilidade de isenção está condicionada aos requisitos estabelecidos no parágrafo introdutório da Regra.",
+
+                itens: [
+
+                    "Cumprimento dos requisitos do Regulamento Internacional para Evitar Abalroamento no Mar de 1960.",
+
+                    "Quilha batida ou estágio correspondente de construção anterior à entrada em vigor do novo Regulamento.",
+
+                    "Enquadramento em uma das hipóteses específicas de isenção previstas nas alíneas (a) a (h)."
+
+                ]
+            },
+
+            {
+                titulo: "May be exempted",
+
+                texto:
+                    "A expressão may be exempted estabelece a possibilidade de concessão de isenção. Não significa que toda embarcação antiga esteja automaticamente dispensada do cumprimento das disposições do COLREG."
+            },
+
+            {
+                titulo: "Marco temporal das isenções",
+
+                texto:
+                    "Os períodos de quatro e nove anos são contados a partir da data de entrada em vigor do Regulamento, e não da data de construção, lançamento, entrega ou entrada em serviço de cada embarcação."
+            },
+
+            {
+                titulo: "Isenções temporárias de quatro anos",
+
+                itens: [
+
+                    "Regra 38(a): instalação de luzes com os alcances prescritos na Regra 22.",
+
+                    "Regra 38(b): instalação de luzes com as especificações de cor prescritas na Seção 7 do Anexo I."
+
+                ]
+            },
+
+            {
+                titulo: "Isenções temporárias de nove anos",
+
+                itens: [
+
+                    "Regra 38(d)(ii): reposicionamento das luzes de mastro em embarcações de 150 metros ou mais, conforme a Seção 3(a) do Anexo I.",
+
+                    "Regra 38(e): reposicionamento das luzes de mastro conforme a Seção 2(b) do Anexo I.",
+
+                    "Regra 38(f): reposicionamento das luzes de bordo conforme as Seções 2(g) e 3(b) do Anexo I.",
+
+                    "Regra 38(g): requisitos dos aparelhos de sinalização sonora prescritos no Anexo III."
+
+                ]
+            },
+
+            {
+                titulo: "Isenções permanentes",
+
+                itens: [
+
+                    "Regra 38(c): reposicionamento de luzes decorrente da conversão de unidades imperiais para métricas e do arredondamento das medidas.",
+
+                    "Regra 38(d)(i): reposicionamento das luzes de mastro em embarcações inferiores a 150 metros, conforme a Seção 3(a) do Anexo I.",
+
+                    "Regra 38(h): reposicionamento das luzes circulares conforme a Seção 9(b) do Anexo I."
+
+                ]
+            },
+
+            {
+                titulo: "Limite de 150 metros",
+
+                texto:
+                    "A Regra 38(d) estabelece dois tratamentos distintos para o reposicionamento das luzes de mastro decorrente da Seção 3(a) do Anexo I.",
+
+                itens: [
+
+                    "Comprimento inferior a 150 metros: isenção permanente.",
+
+                    "Comprimento igual ou superior a 150 metros: isenção temporária de nove anos."
+
+                ]
+            },
+
+            {
+                titulo: "Repositioning versus installation",
+
+                texto:
+                    "As alíneas (a) e (b) referem-se à instalação de luzes com determinadas características de alcance e cor. As alíneas (c), (d), (e), (f) e (h) referem-se ao reposicionamento de luzes. Essa distinção é fundamental para determinar o alcance de cada isenção."
+            },
+
+            {
+                titulo: "Isenção permanente não significa isenção geral",
+
+                texto:
+                    "A permanência da isenção está limitada ao requisito técnico especificamente mencionado na respectiva alínea. Uma isenção de reposicionamento não representa dispensa geral da instalação, utilização ou manutenção das luzes regulamentares."
+            },
+
+            {
+                titulo: "Aplicabilidade contemporânea",
+
+                texto:
+                    "Os períodos transitórios de quatro e nove anos previstos na Regra 38 já transcorreram. A Regra não estabelece novos períodos de adaptação contados a partir da data de construção de embarcações atuais."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Regulamento de 1960",
+
+                texto:
+                    "O cumprimento dos requisitos do Regulamento de 1960 constitui condição expressa para o enquadramento na Regra 38."
+            },
+
+            {
+                titulo: "Keel laid",
+
+                texto:
+                    "A referência é à quilha batida ou ao estágio correspondente de construção, e não necessariamente à conclusão da construção."
+            },
+
+            {
+                titulo: "Four years",
+
+                texto:
+                    "Alíneas (a) e (b): alcance e especificações de cor das luzes."
+            },
+
+            {
+                titulo: "Nine years",
+
+                texto:
+                    "Alíneas (d)(ii), (e), (f) e (g): determinados reposicionamentos de luzes e requisitos dos aparelhos de sinalização sonora."
+            },
+
+            {
+                titulo: "Permanent exemption",
+
+                texto:
+                    "Alíneas (c), (d)(i) e (h)."
+            },
+
+            {
+                titulo: "Less than 150 meters",
+
+                texto:
+                    "A isenção permanente da Regra 38(d)(i) não inclui embarcações de exatamente 150 metros."
+            },
+
+            {
+                titulo: "150 meters or more",
+
+                texto:
+                    "Uma embarcação de exatamente 150 metros enquadra-se no limite dimensional da Regra 38(d)(ii)."
+            },
+
+            {
+                titulo: "Section 3(a) versus Section 2(b)",
+
+                texto:
+                    "A distinção por comprimento de 150 metros refere-se ao reposicionamento decorrente da Seção 3(a) do Anexo I. O reposicionamento decorrente da Seção 2(b), tratado na alínea (e), possui isenção temporária de nove anos, sem essa distinção dimensional."
+            },
+
+            {
+                titulo: "Annex III",
+
+                texto:
+                    "A isenção referente aos requisitos dos aparelhos de sinalização sonora é temporária, de nove anos, e não permanente."
+            },
+
+            {
+                titulo: "Entry into force",
+
+                texto:
+                    "Todos os períodos transitórios são contados a partir da entrada em vigor do Regulamento."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Exemption",
+
+                pt: "Isenção",
+
+                significado:
+                    "Possibilidade de dispensa do cumprimento de determinado requisito nas condições estabelecidas pelo regulamento."
+            },
+
+            {
+                en: "Permanent exemption",
+
+                pt: "Isenção permanente",
+
+                significado:
+                    "Isenção para a qual a Regra 38 não estabelece prazo de término."
+            },
+
+            {
+                en: "Keel laid",
+
+                pt: "Quilha batida",
+
+                significado:
+                    "Marco construtivo utilizado como condição temporal de enquadramento na Regra 38."
+            },
+
+            {
+                en: "Corresponding stage of construction",
+
+                pt: "Estágio correspondente de construção",
+
+                significado:
+                    "Estágio construtivo alternativo à condição de quilha batida, conforme mencionado no parágrafo introdutório."
+            },
+
+            {
+                en: "Entry into force",
+
+                pt: "Entrada em vigor",
+
+                significado:
+                    "Marco temporal a partir do qual são contados os períodos de quatro e nove anos."
+            },
+
+            {
+                en: "Repositioning of lights",
+
+                pt: "Reposicionamento de luzes",
+
+                significado:
+                    "Alteração da localização das luzes em decorrência de determinados requisitos técnicos."
+            },
+
+            {
+                en: "Masthead light",
+
+                pt: "Luz de mastro",
+
+                significado:
+                    "Luz definida na Regra 21(a), cujo posicionamento é tratado no Anexo I."
+            },
+
+            {
+                en: "Sidelights",
+
+                pt: "Luzes de bordo",
+
+                significado:
+                    "Luzes definidas na Regra 21(b)."
+            },
+
+            {
+                en: "All-round light",
+
+                pt: "Luz circular",
+
+                significado:
+                    "Luz definida na Regra 21(e), com arco de visibilidade de 360 graus."
+            },
+
+            {
+                en: "Imperial units",
+
+                pt: "Unidades imperiais",
+
+                significado:
+                    "Sistema de unidades cuja conversão para unidades métricas é contemplada pela Regra 38(c)."
+            },
+
+            {
+                en: "Rounding off measurement figures",
+
+                pt: "Arredondamento dos valores das medidas",
+
+                significado:
+                    "Ajuste numérico das medidas mencionado na hipótese de isenção permanente da alínea (c)."
+            },
+
+            {
+                en: "Sound signal appliances",
+
+                pt: "Aparelhos de sinalização sonora",
+
+                significado:
+                    "Equipamentos cujos requisitos técnicos são prescritos no Anexo III."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Alcance das luzes",
+
+                texto:
+                    "Uma embarcação que satisfizesse as condições introdutórias da Regra 38 poderia ser isentada temporariamente da instalação de luzes com os alcances prescritos na Regra 22. O período previsto seria de quatro anos após a entrada em vigor do Regulamento."
+            },
+
+            {
+                titulo: "Situação 2 — Navio de 149 metros",
+
+                texto:
+                    "Considerando satisfeitas as condições gerais de enquadramento, o reposicionamento das luzes de mastro decorrente da Seção 3(a) do Anexo I poderia receber isenção permanente, conforme a Regra 38(d)(i)."
+            },
+
+            {
+                titulo: "Situação 3 — Navio de exatamente 150 metros",
+
+                texto:
+                    "Nas mesmas condições, o reposicionamento das luzes de mastro decorrente da Seção 3(a) do Anexo I estaria sujeito à hipótese de isenção temporária de nove anos da Regra 38(d)(ii)."
+            },
+
+            {
+                titulo: "Situação 4 — Reposicionamento vertical das luzes de mastro",
+
+                texto:
+                    "Quando o reposicionamento decorrer das prescrições da Seção 2(b) do Anexo I, a hipótese aplicável será a Regra 38(e), com período de nove anos. Não se deverá aplicar automaticamente a isenção permanente da alínea (d)(i) apenas porque o navio possui menos de 150 metros."
+            },
+
+            {
+                titulo: "Situação 5 — Conversão de unidades",
+
+                texto:
+                    "Quando o reposicionamento das luzes resultar da conversão de unidades imperiais para métricas e do arredondamento dos valores das medidas, a Regra 38(c) prevê a possibilidade de isenção permanente, observadas as condições gerais da Regra."
+            },
+
+            {
+                titulo: "Situação 6 — Aparelhos de sinalização sonora",
+
+                texto:
+                    "A hipótese de isenção dos requisitos técnicos do Anexo III possui duração de nove anos após a entrada em vigor do Regulamento, conforme a Regra 38(g)."
+            },
+
+            {
+                titulo: "Situação 7 — Luzes circulares",
+
+                texto:
+                    "O reposicionamento das luzes circulares decorrente especificamente da Seção 9(b) do Anexo I constitui hipótese de isenção permanente prevista na Regra 38(h)."
+            },
+
+            {
+                titulo: "Situação 8 — Embarcação construída após a entrada em vigor",
+
+                texto:
+                    "Uma embarcação cuja quilha tenha sido batida e cujo estágio correspondente de construção tenha sido atingido somente após a entrada em vigor do Regulamento não satisfaz a condição temporal introdutória da Regra 38."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part E — Exemptions, Rule 38, introductory paragraph and paragraphs (a) to (h). Referências cruzadas: Rule 22; Annex I, Sections 2(b), 2(g), 3(a), 3(b), 7 and 9(b); Annex III. Conteúdo programático PSCPP: 39.1.5 — Isenções."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 14
+//
+// PART E — EXEMPTIONS
+//
+// RULE 38 — EXEMPTIONS
+//
+// PARTES A, B, C, D E E CONCLUÍDAS
+//
+// TOTAL: 38 REGRAS
+//
+// PRÓXIMA ETAPA:
+//
+// ANNEX I
+//
+// POSITIONING AND TECHNICAL DETAILS
+// OF LIGHTS AND SHAPES
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
