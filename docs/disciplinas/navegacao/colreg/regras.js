@@ -17391,3 +17391,1493 @@ if (
 //
 // INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
 // =====================================================
+
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// PART C — LIGHTS AND SHAPES
+//
+// BLOCO 10 — REGRAS 27 E 28
+//
+// Referência:
+// IMO — COLREG 1972
+// Consolidated Edition 2018
+//
+// Inglês: transcrição da publicação fornecida.
+// Português: tradução técnica não oficial.
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // REGRA 27 — EMBARCAÇÕES SEM GOVERNO OU
+    // COM CAPACIDADE DE MANOBRA RESTRITA
+    // =================================================
+
+    {
+
+        id: "regra-27",
+
+        numero: 27,
+
+        parte: "C",
+
+        tituloPt:
+            "Regra 27 — Embarcações sem governo ou com capacidade de manobra restrita",
+
+        tituloEn:
+            "Rule 27 — Vessels not under Command or Restricted in their Ability to Manoeuvre",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Uma embarcação sem governo deverá exibir:",
+
+                itens: [
+
+                    "(i) duas luzes circulares encarnadas em uma linha vertical, onde possam ser mais bem vistas;",
+
+                    "(ii) duas esferas ou marcas semelhantes em uma linha vertical, onde possam ser mais bem vistas;",
+
+                    "(iii) quando com seguimento através da água, além das luzes prescritas nesta alínea, luzes de bordos e uma luz de alcançado."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Uma embarcação com capacidade de manobra restrita, exceto uma embarcação engajada em operações de remoção de minas, deverá exibir:",
+
+                itens: [
+
+                    "(i) três luzes circulares em uma linha vertical, onde possam ser mais bem vistas. A mais alta e a mais baixa dessas luzes deverão ser encarnadas e a luz intermediária deverá ser branca;",
+
+                    "(ii) três marcas em uma linha vertical, onde possam ser mais bem vistas. A mais alta e a mais baixa dessas marcas deverão ser esferas e a intermediária um losango;",
+
+                    "(iii) quando com seguimento através da água, uma luz ou luzes de mastro, luzes de bordos e uma luz de alcançado, além das luzes prescritas na subalínea (i);",
+
+                    "(iv) quando fundeada, além das luzes ou marcas prescritas nas subalíneas (i) e (ii), a luz, luzes ou marca prescritas na Regra 30."
+
+                ]
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Uma embarcação de propulsão mecânica engajada em uma operação de reboque que restrinja severamente a capacidade da embarcação rebocadora e de seu reboque de se desviarem de seu rumo deverá, além das luzes ou marcas prescritas na Regra 24(a), exibir as luzes ou marcas prescritas nas subalíneas (b)(i) e (ii) desta Regra."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "Uma embarcação engajada em operações de dragagem ou operações submarinas, quando com capacidade de manobra restrita, deverá exibir as luzes e marcas prescritas nas subalíneas (b)(i), (ii) e (iii) desta Regra e deverá, adicionalmente, quando existir uma obstrução, exibir:",
+
+                itens: [
+
+                    "(i) duas luzes circulares encarnadas ou duas esferas em uma linha vertical para indicar o bordo no qual existe a obstrução;",
+
+                    "(ii) duas luzes circulares verdes ou dois losangos em uma linha vertical para indicar o bordo pelo qual outra embarcação poderá passar;",
+
+                    "(iii) quando fundeada, as luzes ou marcas prescritas nesta alínea, em lugar das luzes ou marca prescritas na Regra 30."
+
+                ]
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "Sempre que o tamanho de uma embarcação engajada em operações de mergulho tornar impraticável a exibição de todas as luzes e marcas prescritas na alínea (d) desta Regra, deverão ser exibidas as seguintes:",
+
+                itens: [
+
+                    "(i) três luzes circulares em uma linha vertical, onde possam ser mais bem vistas. A mais alta e a mais baixa dessas luzes deverão ser encarnadas e a luz intermediária deverá ser branca;",
+
+                    "(ii) uma réplica rígida da bandeira \"A\" do Código Internacional de Sinais, com altura não inferior a 1 metro. Deverão ser tomadas medidas para assegurar sua visibilidade em todo o horizonte."
+
+                ]
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "Uma embarcação engajada em operações de remoção de minas deverá, além das luzes prescritas para uma embarcação de propulsão mecânica na Regra 23 ou das luzes ou marca prescritas para uma embarcação fundeada na Regra 30, conforme apropriado, exibir três luzes circulares verdes ou três esferas. Uma dessas luzes ou marcas deverá ser exibida próximo ao tope do mastro de vante e uma em cada extremidade da verga de vante. Essas luzes ou marcas indicam que é perigoso para outra embarcação aproximar-se a menos de 1000 metros da embarcação engajada na remoção de minas."
+            },
+
+            {
+                titulo: "(g)",
+
+                texto:
+                    "Embarcações de comprimento inferior a 12 metros, exceto aquelas engajadas em operações de mergulho, não serão obrigadas a exibir as luzes e marcas prescritas nesta Regra."
+            },
+
+            {
+                titulo: "(h)",
+
+                texto:
+                    "Os sinais prescritos nesta Regra não são sinais de embarcações em perigo e necessitando de assistência. Tais sinais estão contidos no Anexo IV deste Regulamento."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "A vessel not under command shall exhibit:",
+
+                itens: [
+
+                    "(i) two all-round red lights in a vertical line where they can best be seen;",
+
+                    "(ii) two balls or similar shapes in a vertical line where they can best be seen;",
+
+                    "(iii) when making way through the water, in addition to the lights prescribed in this paragraph, sidelights and a sternlight."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "A vessel restricted in her ability to manoeuvre, except a vessel engaged in mineclearance operations, shall exhibit:",
+
+                itens: [
+
+                    "(i) three all-round lights in a vertical line where they can best be seen. The highest and lowest of these lights shall be red and the middle light shall be white;",
+
+                    "(ii) three shapes in a vertical line where they can best be seen. The highest and lowest of these shapes shall be balls and the middle one a diamond;",
+
+                    "(iii) when making way through the water, a masthead light or lights, sidelights and a sternlight in addition to the lights prescribed in subparagraph (i);",
+
+                    "(iv) when at anchor, in addition to the lights or shapes prescribed in sub-paragraphs (i) and (ii), the light, lights or shape prescribed in Rule 30."
+
+                ]
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "A power-driven vessel engaged in a towing operation such as severely restricts the towing vessel and her tow in their ability to deviate from their course shall, in addition to the lights or shapes prescribed in Rule 24(a), exhibit the lights or shapes prescribed in sub-paragraphs (b)(i) and (ii) of this Rule."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "A vessel engaged in dredging or underwater operations, when restricted in her ability to manoeuvre, shall exhibit the lights and shapes prescribed in sub-paragraphs (b) (i),(ii) and (iii) of this Rule and shall in addition, when an obstruction exists, exhibit:",
+
+                itens: [
+
+                    "(i) two all-round red lights or two balls in a vertical line to indicate the side on which the obstruction exists;",
+
+                    "(ii) two all-round green lights or two diamonds in a vertical line to indicate the side on which another vessel may pass;",
+
+                    "(iii) when at anchor, the lights or shapes prescribed in this paragraph instead of the lights or shape prescribed in Rule 30."
+
+                ]
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "Whenever the size of a vessel engaged in diving operations makes it impracticable to exhibit all lights and shapes prescribed in paragraph (d) of this Rule, the following shall be exhibited:",
+
+                itens: [
+
+                    "(i) three all-round lights in a vertical line where they can best be seen. The highest and lowest of these lights shall be red and the middle light shall be white;",
+
+                    "(ii) a rigid replica of the International Code flag \"A\" not less than 1 metre in height. Measures shall be taken to ensure its all-round visibility."
+
+                ]
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "A vessel engaged in mineclearance operations shall in addition to the lights prescribed for a power-driven vessel in Rule 23 or to the lights or shape prescribed for a vessel at anchor in Rule 30 as appropriate, exhibit three all-round green lights or three balls. One of these lights or shapes shall be exhibited near the foremast head and one at each end of the fore yard. These lights or shapes indicate that it is dangerous for another vessel to approach within 1000 metres of the mineclearance vessel."
+            },
+
+            {
+                titulo: "(g)",
+
+                texto:
+                    "Vessels of less than 12 metres in length, except those engaged in diving operations, shall not be required to exhibit the lights and shapes prescribed in this Rule."
+            },
+
+            {
+                titulo: "(h)",
+
+                texto:
+                    "The signals prescribed in this Rule are not signals of vessels in distress and requiring assistance. Such signals are contained in Annex IV to these Regulations"
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "NUC — Not Under Command",
+
+                texto:
+                    "Conforme a Regra 3(f), a condição de embarcação sem governo decorre de uma circunstância excepcional que impossibilita a embarcação de manobrar conforme exigido pelo regulamento e, consequentemente, de manter-se fora do caminho de outra embarcação."
+            },
+
+            {
+                titulo: "RAM — Restricted in her Ability to Manoeuvre",
+
+                texto:
+                    "Conforme a Regra 3(g), a restrição decorre da natureza do trabalho executado pela embarcação, que limita sua capacidade de manobrar conforme exigido pelo regulamento e, consequentemente, de manter-se fora do caminho de outra embarcação."
+            },
+
+            {
+                titulo: "Diferença fundamental entre NUC e RAM",
+
+                itens: [
+
+                    "NUC: circunstância excepcional.",
+
+                    "RAM: natureza do trabalho executado.",
+
+                    "Ambas possuem definições próprias na Regra 3.",
+
+                    "Uma dificuldade de manobra, isoladamente, não caracteriza necessariamente nenhuma dessas condições."
+
+                ]
+            },
+
+            {
+                titulo: "Configuração básica NUC",
+
+                itens: [
+
+                    "Duas luzes circulares encarnadas em linha vertical.",
+
+                    "Duas esferas ou marcas semelhantes em linha vertical.",
+
+                    "Quando com seguimento através da água: luzes de bordos e luz de alcançado adicionais."
+
+                ]
+            },
+
+            {
+                titulo: "Ausência de luz de mastro na configuração NUC",
+
+                texto:
+                    "A Regra 27(a)(iii) não prescreve luz de mastro para a embarcação sem governo quando esta apresenta seguimento através da água. Prescreve somente luzes de bordos e luz de alcançado, adicionalmente às duas luzes circulares encarnadas."
+            },
+
+            {
+                titulo: "Configuração básica RAM",
+
+                itens: [
+
+                    "Luz circular encarnada superior.",
+
+                    "Luz circular branca intermediária.",
+
+                    "Luz circular encarnada inferior.",
+
+                    "Marca superior: esfera.",
+
+                    "Marca intermediária: losango.",
+
+                    "Marca inferior: esfera."
+
+                ]
+            },
+
+            {
+                titulo: "RAM com seguimento através da água",
+
+                texto:
+                    "Além das três luzes circulares de identificação, deverão ser exibidas uma luz ou luzes de mastro, luzes de bordos e luz de alcançado, conforme a Regra 27(b)(iii)."
+            },
+
+            {
+                titulo: "RAM fundeada",
+
+                texto:
+                    "A configuração geral da Regra 27(b)(iv) exige a exibição das luzes ou marca de fundeio prescritas na Regra 30, adicionalmente às luzes ou marcas de identificação RAM."
+            },
+
+            {
+                titulo: "Reboque com restrição severa de manobra",
+
+                texto:
+                    "A Regra 27(c) aplica-se quando a operação de reboque restringe severamente a capacidade da embarcação rebocadora e de seu reboque de se desviarem de seu rumo."
+            },
+
+            {
+                titulo: "Configuração cumulativa do reboque RAM",
+
+                texto:
+                    "As luzes ou marcas da Regra 27(b)(i) e (ii) deverão ser acrescentadas às luzes ou marcas prescritas na Regra 24(a). Não se trata de substituir a configuração de reboque pela configuração RAM."
+            },
+
+            {
+                titulo: "Dredging and underwater operations",
+
+                texto:
+                    "A Regra 27(d) estabelece disposições específicas para embarcações engajadas em dragagem ou operações submarinas quando apresentarem capacidade de manobra restrita."
+            },
+
+            {
+                titulo: "Bordo obstruído",
+
+                itens: [
+
+                    "Duas luzes circulares encarnadas em linha vertical.",
+
+                    "Duas esferas em linha vertical.",
+
+                    "Indicam o bordo no qual existe a obstrução."
+
+                ]
+            },
+
+            {
+                titulo: "Bordo pelo qual outra embarcação poderá passar",
+
+                itens: [
+
+                    "Duas luzes circulares verdes em linha vertical.",
+
+                    "Dois losangos em linha vertical.",
+
+                    "Indicam o bordo pelo qual outra embarcação poderá passar."
+
+                ]
+            },
+
+            {
+                titulo: "Condição para exibição dos sinais laterais",
+
+                texto:
+                    "A expressão when an obstruction exists, presente na Regra 27(d), estabelece a condição para a exibição adicional dos sinais indicativos dos bordos."
+            },
+
+            {
+                titulo: "Interpretação operacional dos sinais laterais",
+
+                texto:
+                    "Os sinais identificam o bordo obstruído e aquele pelo qual outra embarcação poderá passar. Não constituem, isoladamente, garantia de profundidade, largura navegável ou ausência de outros perigos."
+            },
+
+            {
+                titulo: "Dragagem ou operações submarinas com a embarcação fundeada",
+
+                texto:
+                    "A Regra 27(d)(iii) determina a exibição das luzes ou marcas prescritas na própria alínea (d), em substituição às luzes ou marca de fundeio da Regra 30."
+            },
+
+            {
+                titulo: "Diferença entre as Regras 27(b)(iv) e 27(d)(iii)",
+
+                texto:
+                    "Na configuração geral RAM fundeada, os sinais da Regra 30 são adicionais. Na situação específica da Regra 27(d)(iii), os sinais prescritos na alínea (d) substituem os sinais da Regra 30."
+            },
+
+            {
+                titulo: "Diving operations",
+
+                texto:
+                    "A Regra 27(e) estabelece uma configuração especial quando o tamanho da embarcação engajada em operações de mergulho torna impraticável a exibição de todas as luzes e marcas prescritas na alínea (d)."
+            },
+
+            {
+                titulo: "Configuração especial para operações de mergulho",
+
+                itens: [
+
+                    "Três luzes circulares em linha vertical: encarnada, branca e encarnada.",
+
+                    "Réplica rígida da bandeira A do Código Internacional de Sinais.",
+
+                    "Altura da réplica não inferior a 1 metro.",
+
+                    "Medidas destinadas a assegurar sua visibilidade em todo o horizonte."
+
+                ]
+            },
+
+            {
+                titulo: "Mineclearance operations",
+
+                texto:
+                    "A embarcação engajada em operações de remoção de minas possui configuração específica na Regra 27(f), sendo expressamente excluída da configuração geral da Regra 27(b)."
+            },
+
+            {
+                titulo: "Configuração de remoção de minas",
+
+                itens: [
+
+                    "Três luzes circulares verdes ou três esferas.",
+
+                    "Uma próxima ao tope do mastro de vante.",
+
+                    "Uma em cada extremidade da verga de vante.",
+
+                    "Configuração adicional às luzes da Regra 23 ou aos sinais de fundeio da Regra 30, conforme apropriado."
+
+                ]
+            },
+
+            {
+                titulo: "Distância de perigo",
+
+                texto:
+                    "Os sinais da Regra 27(f) indicam que é perigoso para outra embarcação aproximar-se a menos de 1000 metros da embarcação engajada na remoção de minas."
+            },
+
+            {
+                titulo: "Embarcações inferiores a 12 metros",
+
+                texto:
+                    "A Regra 27(g) dispensa as embarcações de comprimento inferior a 12 metros da obrigação de exibir as luzes e marcas prescritas nesta Regra, exceto aquelas engajadas em operações de mergulho."
+            },
+
+            {
+                titulo: "Distress signals",
+
+                texto:
+                    "A Regra 27(h) esclarece expressamente que os sinais previstos nesta Regra não constituem sinais de embarcações em perigo e necessitando de assistência. Os sinais de perigo encontram-se no Anexo IV."
+            },
+
+            {
+                titulo: "Interpretação unificada — MSC.1/Circ.1260",
+
+                texto:
+                    "A publicação fornecida apresenta, após a Regra 27, uma interpretação unificada relativa à possibilidade de utilizar as luzes circulares encarnadas NUC como parte da configuração RAM, desde que sejam respeitadas as distâncias verticais e horizontais exigidas pelo COLREG e que o sistema elétrico permita acionar independentemente a luz circular branca RAM."
+            },
+
+            {
+                titulo: "MSC.1/Circ.1260 — Texto reproduzido na publicação",
+
+                texto:
+                    "“Not under command” (NUC) all-round red lights (Rule 27(a)(ii)) may be used as part of the “Restricted Ability to Manoeuvre” (RAM) lights provided the vertical and horizontal distances required by COLREG 1972 are complied with and the electrical system is arranged so that the all-round white light (RAM) may be switched on independently from the two all-round red lights (NUC)."
+            },
+
+            {
+                titulo: "Nota de conferência bibliográfica",
+
+                texto:
+                    "O trecho da interpretação unificada reproduzido na publicação fornecida contém a referência Rule 27(a)(ii) ao mencionar as luzes circulares encarnadas NUC. Essa referência foi preservada na transcrição. No texto da própria Regra 27, as luzes NUC estão prescritas na subalínea (a)(i), enquanto a subalínea (a)(ii) trata das marcas diurnas."
+
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Red over red — NUC",
+
+                texto:
+                    "Duas luzes circulares encarnadas em linha vertical identificam a configuração básica da embarcação sem governo."
+            },
+
+            {
+                titulo: "Red-white-red — RAM",
+
+                texto:
+                    "Três luzes circulares em linha vertical: encarnada, branca e encarnada."
+            },
+
+            {
+                titulo: "Ball-diamond-ball",
+
+                texto:
+                    "Esfera, losango e esfera constituem a configuração básica de marcas diurnas RAM."
+            },
+
+            {
+                titulo: "NUC versus RAM com seguimento",
+
+                texto:
+                    "A configuração NUC não inclui luz de mastro na Regra 27(a)(iii). A configuração RAM geral inclui uma luz ou luzes de mastro na Regra 27(b)(iii)."
+            },
+
+            {
+                titulo: "Making way through the water",
+
+                texto:
+                    "A exigência das luzes adicionais previstas nas Regras 27(a)(iii) e 27(b)(iii) depende do seguimento através da água."
+            },
+
+            {
+                titulo: "In addition to versus instead of",
+
+                texto:
+                    "A Regra 27(b)(iv) acrescenta os sinais de fundeio. A Regra 27(d)(iii) substitui os sinais de fundeio pelos sinais prescritos na alínea (d)."
+            },
+
+            {
+                titulo: "Severely restricts",
+
+                texto:
+                    "O simples fato de uma embarcação estar rebocando não determina a aplicação da Regra 27(c). A restrição à capacidade de desviar-se do rumo deverá ser severa."
+            },
+
+            {
+                titulo: "Towing vessel and her tow",
+
+                texto:
+                    "A redação da Regra 27(c) refere-se à capacidade da embarcação rebocadora e de seu reboque de se desviarem de seu rumo."
+            },
+
+            {
+                titulo: "Duas luzes encarnadas laterais",
+
+                texto:
+                    "Na configuração de dragagem ou operações submarinas, indicam o bordo no qual existe a obstrução."
+            },
+
+            {
+                titulo: "Duas luzes verdes laterais",
+
+                texto:
+                    "Indicam o bordo pelo qual outra embarcação poderá passar."
+            },
+
+            {
+                titulo: "Duas esferas versus dois losangos",
+
+                texto:
+                    "Duas esferas indicam o bordo obstruído. Dois losangos indicam o bordo pelo qual outra embarcação poderá passar."
+            },
+
+            {
+                titulo: "Bandeira A",
+
+                texto:
+                    "A Regra 27(e)(ii) exige uma réplica rígida, e não simplesmente uma bandeira flexível."
+            },
+
+            {
+                titulo: "Not less than 1 metre",
+
+                texto:
+                    "A altura mínima da réplica rígida da bandeira A é de 1 metro."
+            },
+
+            {
+                titulo: "All-round visibility",
+
+                texto:
+                    "Deverão ser tomadas medidas para assegurar a visibilidade da réplica rígida em todo o horizonte."
+            },
+
+            {
+                titulo: "Três luzes verdes — Remoção de minas",
+
+                texto:
+                    "Não estão dispostas em uma única linha vertical. Uma é exibida próximo ao tope do mastro de vante e uma em cada extremidade da verga de vante."
+            },
+
+            {
+                titulo: "1000 metres",
+
+                texto:
+                    "Distância de perigo expressamente indicada pela Regra 27(f)."
+            },
+
+            {
+                titulo: "Less than 12 metres",
+
+                texto:
+                    "A dispensa da Regra 27(g) aplica-se a embarcações inferiores a 12 metros, exceto aquelas engajadas em operações de mergulho."
+            },
+
+            {
+                titulo: "Exatamente 12 metros",
+
+                texto:
+                    "Uma embarcação de comprimento exatamente igual a 12 metros não está abrangida pela dispensa da Regra 27(g)."
+            },
+
+            {
+                titulo: "Sinais de perigo",
+
+                texto:
+                    "As luzes e marcas da Regra 27 não constituem, por si mesmas, sinais de perigo do Anexo IV."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Not Under Command — NUC",
+
+                pt: "Sem governo",
+
+                significado:
+                    "Condição normativa definida na Regra 3(f)."
+            },
+
+            {
+                en: "Restricted in her Ability to Manoeuvre — RAM",
+
+                pt: "Com capacidade de manobra restrita",
+
+                significado:
+                    "Condição normativa definida na Regra 3(g)."
+            },
+
+            {
+                en: "Exceptional circumstance",
+
+                pt: "Circunstância excepcional",
+
+                significado:
+                    "Elemento fundamental da definição de embarcação sem governo."
+            },
+
+            {
+                en: "Nature of her work",
+
+                pt: "Natureza de seu trabalho",
+
+                significado:
+                    "Elemento fundamental da definição de embarcação com capacidade de manobra restrita."
+            },
+
+            {
+                en: "Red over red",
+
+                pt: "Encarnada sobre encarnada",
+
+                significado:
+                    "Configuração luminosa básica NUC."
+            },
+
+            {
+                en: "Red-white-red",
+
+                pt: "Encarnada-branca-encarnada",
+
+                significado:
+                    "Configuração luminosa básica RAM."
+            },
+
+            {
+                en: "Ball",
+
+                pt: "Esfera",
+
+                significado:
+                    "Marca diurna utilizada em diferentes configurações previstas na Regra 27."
+            },
+
+            {
+                en: "Diamond",
+
+                pt: "Losango",
+
+                significado:
+                    "Marca diurna intermediária da configuração RAM e componente da sinalização lateral da Regra 27(d)(ii)."
+            },
+
+            {
+                en: "Severely restricts",
+
+                pt: "Restringe severamente",
+
+                significado:
+                    "Expressão empregada na condição de aplicação da Regra 27(c)."
+            },
+
+            {
+                en: "Deviate from their course",
+
+                pt: "Desviar-se de seu rumo",
+
+                significado:
+                    "Capacidade cuja restrição severa é considerada na Regra 27(c)."
+            },
+
+            {
+                en: "Dredging",
+
+                pt: "Dragagem",
+
+                significado:
+                    "Operação contemplada pela Regra 27(d)."
+            },
+
+            {
+                en: "Underwater operations",
+
+                pt: "Operações submarinas",
+
+                significado:
+                    "Operações contempladas pela Regra 27(d)."
+            },
+
+            {
+                en: "Obstruction",
+
+                pt: "Obstrução",
+
+                significado:
+                    "Condição que determina a sinalização lateral adicional prevista na Regra 27(d)."
+            },
+
+            {
+                en: "Side on which another vessel may pass",
+
+                pt: "Bordo pelo qual outra embarcação poderá passar",
+
+                significado:
+                    "Bordo identificado pelas duas luzes verdes ou pelos dois losangos da Regra 27(d)(ii)."
+            },
+
+            {
+                en: "Diving operations",
+
+                pt: "Operações de mergulho",
+
+                significado:
+                    "Operações abrangidas pelas disposições especiais das Regras 27(e) e 27(g)."
+            },
+
+            {
+                en: "Rigid replica",
+
+                pt: "Réplica rígida",
+
+                significado:
+                    "Forma de apresentação da bandeira A prescrita na Regra 27(e)(ii)."
+            },
+
+            {
+                en: "International Code flag A",
+
+                pt: "Bandeira A do Código Internacional de Sinais",
+
+                significado:
+                    "Sinal empregado na configuração especial das operações de mergulho."
+            },
+
+            {
+                en: "Mineclearance operations",
+
+                pt: "Operações de remoção de minas",
+
+                significado:
+                    "Operações sujeitas à configuração específica da Regra 27(f)."
+            },
+
+            {
+                en: "Foremast head",
+
+                pt: "Tope do mastro de vante",
+
+                significado:
+                    "Local de referência para uma das luzes ou marcas da Regra 27(f)."
+            },
+
+            {
+                en: "Fore yard",
+
+                pt: "Verga de vante",
+
+                significado:
+                    "Elemento transversal em cujas extremidades são exibidas duas das luzes ou marcas da Regra 27(f)."
+            },
+
+            {
+                en: "Distress signals",
+
+                pt: "Sinais de perigo",
+
+                significado:
+                    "Sinais tratados no Anexo IV, distintos daqueles prescritos pela Regra 27."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Navio sem governo e sem seguimento",
+
+                texto:
+                    "Um navio de comprimento superior a 12 metros apresenta uma avaria que efetivamente o impossibilita de manobrar conforme exigido pelo regulamento. Não possui seguimento através da água. Deverá exibir as luzes ou marcas de identificação NUC, conforme a Regra 27(a)."
+            },
+
+            {
+                titulo: "Situação 2 — Navio sem governo com seguimento residual",
+
+                texto:
+                    "O navio permanece na condição NUC, mas ainda apresenta seguimento através da água. Além das duas luzes circulares encarnadas, deverá exibir luzes de bordos e luz de alcançado."
+            },
+
+            {
+                titulo: "Situação 3 — Navio lançador de cabos submarinos",
+
+                texto:
+                    "Considerando que a natureza da operação efetivamente restringe sua capacidade de manobra e que o navio apresenta seguimento através da água, deverão ser observadas as configurações RAM previstas nas Regras 27(b)(i), (ii) e (iii)."
+            },
+
+            {
+                titulo: "Situação 4 — Embarcação RAM fundeada",
+
+                texto:
+                    "Uma embarcação permanece com capacidade de manobra restrita enquanto fundeada, sem estar abrangida pela disposição especial da Regra 27(d). Deverá acrescentar os sinais de fundeio da Regra 30 à configuração RAM."
+            },
+
+            {
+                titulo: "Situação 5 — Reboque com restrição severa",
+
+                texto:
+                    "Uma operação restringe severamente a capacidade do rebocador e de seu reboque de se desviarem de seu rumo. A configuração RAM deverá ser acrescentada à configuração de reboque da Regra 24(a)."
+            },
+
+            {
+                titulo: "Situação 6 — Draga com obstrução por bombordo",
+
+                texto:
+                    "Considerando uma draga com capacidade de manobra restrita e passagem possível pelo bordo de boreste, deverão ser exibidos os sinais RAM e os sinais laterais pertinentes.",
+
+                itens: [
+
+                    "Bombordo: duas luzes circulares encarnadas ou duas esferas.",
+
+                    "Boreste: duas luzes circulares verdes ou dois losangos."
+
+                ]
+            },
+
+            {
+                titulo: "Situação 7 — Draga fundeada",
+
+                texto:
+                    "Quando abrangida pela Regra 27(d)(iii), a draga deverá exibir os sinais prescritos na alínea (d) em lugar dos sinais de fundeio prescritos na Regra 30."
+            },
+
+            {
+                titulo: "Situação 8 — Pequena embarcação de apoio ao mergulho",
+
+                texto:
+                    "Uma embarcação de 8 metros está engajada em operações de mergulho e seu tamanho torna impraticável a exibição de todos os sinais da Regra 27(d). Deverá cumprir a configuração especial da Regra 27(e). A dispensa da alínea (g) não se aplica às embarcações engajadas em operações de mergulho."
+            },
+
+            {
+                titulo: "Situação 9 — Réplica da bandeira A com 80 centímetros",
+
+                texto:
+                    "A altura da réplica não satisfaz a exigência mínima de 1 metro estabelecida pela Regra 27(e)(ii)."
+            },
+
+            {
+                titulo: "Situação 10 — Embarcação em remoção de minas",
+
+                texto:
+                    "Deverá exibir a configuração específica de três luzes circulares verdes ou três esferas, adicionalmente aos sinais da Regra 23 ou da Regra 30, conforme apropriado."
+            },
+
+            {
+                titulo: "Situação 11 — Aproximação a 800 metros",
+
+                texto:
+                    "A distância encontra-se dentro da região de perigo indicada pelos sinais da Regra 27(f), que estabelece o limite de 1000 metros."
+            },
+
+            {
+                titulo: "Situação 12 — Identificação de embarcação sem governo",
+
+                texto:
+                    "A observação das luzes NUC indica a condição normativa correspondente, mas não significa automaticamente que a embarcação esteja emitindo um sinal de perigo ou solicitando assistência."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Separação de tráfego",
+                href: "#colreg-tss"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part C — Rule 27, paragraphs (a) to (h). MSC.1/Circ.1260, conforme reproduzida na publicação fornecida. Referências cruzadas: Rules 3(f), 3(g), 18, 20, 21, 22, 23, 24, 30, Annex I and Annex IV. Conteúdo programático PSCPP: 39.1.3, 39.1.6 e 39.1.9."
+
+    },
+
+
+    // =================================================
+    // REGRA 28 — EMBARCAÇÕES RESTRITAS
+    // DEVIDO AO SEU CALADO
+    //
+    // RULE 28 — VESSEL CONSTRAINED BY THEIR DRAUGHT
+    // =================================================
+
+    {
+
+        id: "regra-28",
+
+        numero: 28,
+
+        parte: "C",
+
+        tituloPt:
+            "Regra 28 — Embarcações restritas devido ao seu calado",
+
+        tituloEn:
+            "Rule 28 — Vessel constrained by their draught",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "Uma embarcação restrita devido ao seu calado poderá, além das luzes prescritas para embarcações de propulsão mecânica na Regra 23, exibir, onde possam ser mais bem vistas, três luzes circulares encarnadas em uma linha vertical, ou um cilindro."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "A vessel constrained by her draught may, in addition to the lights prescribed for power-driven vessels in rule 23, exhibit where they can best be seen three all-round red lights in a vertical line, or a cylinder."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "CBD — Constrained by her Draught",
+
+                texto:
+                    "Conforme a Regra 3(h), uma embarcação restrita devido ao seu calado é uma embarcação de propulsão mecânica que, em razão de seu calado em relação à profundidade e à largura disponíveis das águas navegáveis, encontra-se severamente restrita em sua capacidade de desviar-se do rumo que está seguindo."
+            },
+
+            {
+                titulo: "Condições da definição normativa",
+
+                itens: [
+
+                    "Embarcação de propulsão mecânica.",
+
+                    "Relação entre o calado e a profundidade disponível.",
+
+                    "Relação entre o calado e a largura disponível das águas navegáveis.",
+
+                    "Restrição severa à capacidade de desviar-se do rumo que está seguindo."
+
+                ]
+            },
+
+            {
+                titulo: "Configuração luminosa CBD",
+
+                texto:
+                    "A Regra 28 permite a exibição de três luzes circulares encarnadas em linha vertical, onde possam ser mais bem vistas."
+            },
+
+            {
+                titulo: "Marca diurna CBD",
+
+                texto:
+                    "A marca correspondente à condição de embarcação restrita devido ao seu calado é um cilindro."
+            },
+
+            {
+                titulo: "May — Natureza facultativa",
+
+                texto:
+                    "Diferentemente da redação geral da Regra 27, que utiliza shall exhibit, a Regra 28 utiliza may exhibit. A exibição das luzes ou marca específicas da condição CBD é facultativa nos termos dessa Regra."
+            },
+
+            {
+                titulo: "In addition to",
+
+                texto:
+                    "As três luzes circulares encarnadas são adicionais às luzes prescritas para embarcações de propulsão mecânica na Regra 23."
+            },
+
+            {
+                titulo: "Diferença entre NUC, RAM e CBD",
+
+                itens: [
+
+                    "NUC: duas luzes circulares encarnadas.",
+
+                    "RAM: três luzes circulares, encarnada, branca e encarnada.",
+
+                    "CBD: três luzes circulares encarnadas."
+
+                ]
+            },
+
+            {
+                titulo: "Diferença entre as marcas diurnas",
+
+                itens: [
+
+                    "NUC: duas esferas ou marcas semelhantes.",
+
+                    "RAM: esfera, losango e esfera.",
+
+                    "CBD: cilindro."
+
+                ]
+            },
+
+            {
+                titulo: "Calado absoluto versus restrição efetiva",
+
+                texto:
+                    "A definição da Regra 3(h) não estabelece um valor absoluto de calado a partir do qual uma embarcação passa automaticamente à condição CBD. A avaliação depende da relação entre o calado, as dimensões disponíveis das águas navegáveis e a severidade da restrição à alteração do rumo."
+            },
+
+            {
+                titulo: "Relação com a Regra 18(d)(i)",
+
+                texto:
+                    "As embarcações, exceto as embarcações sem governo ou com capacidade de manobra restrita, deverão, se as circunstâncias do caso o permitirem, evitar impedir a passagem segura de uma embarcação restrita devido ao seu calado que esteja exibindo os sinais da Regra 28."
+            },
+
+            {
+                titulo: "Relação com a Regra 18(d)(ii)",
+
+                texto:
+                    "Uma embarcação restrita devido ao seu calado deverá navegar com particular cautela, levando plenamente em consideração sua condição especial."
+            },
+
+            {
+                titulo: "Not to impede versus keep out of the way",
+
+                texto:
+                    "A obrigação de evitar impedir a passagem segura não deve ser automaticamente confundida com a obrigação de manter-se fora do caminho. A interpretação deverá considerar também as disposições da Regra 8(f)."
+            },
+
+            {
+                titulo: "Aplicação em águas restritas",
+
+                texto:
+                    "A identificação CBD é especialmente relevante em canais de acesso, áreas dragadas e outras águas nas quais a relação entre o calado e as dimensões disponíveis restringe severamente a capacidade de alteração do rumo."
+            },
+
+            {
+                titulo: "Ausência de prioridade absoluta",
+
+                texto:
+                    "A exibição dos sinais da Regra 28 não dispensa a embarcação do cumprimento das demais disposições aplicáveis do COLREG. Devem ser consideradas, entre outras, as Regras 2, 8, 9, 10 e 18, conforme a situação."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "May exhibit",
+
+                texto:
+                    "A Regra 28 estabelece uma permissão de exibição, e não uma obrigação expressa de exibir os sinais específicos CBD."
+            },
+
+            {
+                titulo: "Three all-round red lights",
+
+                texto:
+                    "Três luzes circulares encarnadas em linha vertical."
+            },
+
+            {
+                titulo: "Cylinder",
+
+                texto:
+                    "A marca diurna CBD é um cilindro, não uma esfera, um cone ou um losango."
+            },
+
+            {
+                titulo: "In addition to Rule 23",
+
+                texto:
+                    "As luzes específicas CBD não substituem as luzes de propulsão mecânica da Regra 23."
+            },
+
+            {
+                titulo: "Depth and width",
+
+                texto:
+                    "A definição da Regra 3(h) considera tanto a profundidade quanto a largura disponíveis das águas navegáveis."
+            },
+
+            {
+                titulo: "Severely restricted",
+
+                texto:
+                    "A restrição à capacidade de desviar-se do rumo deverá ser severa."
+            },
+
+            {
+                titulo: "Power-driven vessel",
+
+                texto:
+                    "A definição CBD refere-se especificamente a uma embarcação de propulsão mecânica."
+            },
+
+            {
+                titulo: "Ausência de limite fixo de calado",
+
+                texto:
+                    "A Regra 3(h) não estabelece um valor numérico universal de calado para caracterizar uma embarcação como CBD."
+            },
+
+            {
+                titulo: "Exhibiting the signals",
+
+                texto:
+                    "A redação da Regra 18(d)(i) menciona expressamente a embarcação CBD que esteja exibindo os sinais da Regra 28."
+            },
+
+            {
+                titulo: "Particular caution",
+
+                texto:
+                    "A Regra 18(d)(ii) exige que a própria embarcação CBD navegue com particular cautela."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Constrained by her Draught — CBD",
+
+                pt: "Restrita devido ao seu calado",
+
+                significado:
+                    "Condição normativa definida na Regra 3(h)."
+            },
+
+            {
+                en: "Draught",
+
+                pt: "Calado",
+
+                significado:
+                    "Dimensão vertical da parte imersa da embarcação, relevante para sua relação com a profundidade disponível."
+            },
+
+            {
+                en: "Available depth",
+
+                pt: "Profundidade disponível",
+
+                significado:
+                    "Elemento considerado na definição normativa da condição CBD."
+            },
+
+            {
+                en: "Available width",
+
+                pt: "Largura disponível",
+
+                significado:
+                    "Elemento considerado conjuntamente com a profundidade na definição da condição CBD."
+            },
+
+            {
+                en: "Navigable water",
+
+                pt: "Águas navegáveis",
+
+                significado:
+                    "Águas cujas dimensões disponíveis são consideradas na avaliação da restrição."
+            },
+
+            {
+                en: "Cylinder",
+
+                pt: "Cilindro",
+
+                significado:
+                    "Marca diurna específica da Regra 28."
+            },
+
+            {
+                en: "May exhibit",
+
+                pt: "Poderá exibir",
+
+                significado:
+                    "Expressão que estabelece a natureza facultativa da exibição dos sinais CBD."
+            },
+
+            {
+                en: "Safe passage",
+
+                pt: "Passagem segura",
+
+                significado:
+                    "Expressão empregada na obrigação estabelecida pela Regra 18(d)(i)."
+            },
+
+            {
+                en: "Particular caution",
+
+                pt: "Particular cautela",
+
+                significado:
+                    "Conduta exigida da embarcação CBD pela Regra 18(d)(ii)."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Navio de grande calado em mar aberto",
+
+                texto:
+                    "Um navio possui grande calado, mas dispõe de profundidade e largura suficientes para alterar livremente seu rumo. O grande calado, isoladamente, não caracteriza a condição CBD."
+            },
+
+            {
+                titulo: "Situação 2 — Navio em canal de acesso dragado",
+
+                texto:
+                    "Um navio de propulsão mecânica encontra-se severamente restrito em sua capacidade de desviar-se do rumo devido à relação entre seu calado e as dimensões disponíveis das águas navegáveis. Satisfeita a definição da Regra 3(h), poderá exibir os sinais da Regra 28."
+            },
+
+            {
+                titulo: "Situação 3 — Identificação noturna",
+
+                texto:
+                    "Uma embarcação CBD opta por exibir sua configuração específica. Deverá apresentar três luzes circulares encarnadas em linha vertical, adicionalmente às luzes de propulsão mecânica aplicáveis."
+            },
+
+            {
+                titulo: "Situação 4 — Identificação diurna",
+
+                texto:
+                    "A marca específica da condição CBD é um cilindro, exibido onde possa ser mais bem visto."
+            },
+
+            {
+                titulo: "Situação 5 — Encontro com embarcação a vela",
+
+                texto:
+                    "Considerando uma embarcação CBD exibindo os sinais da Regra 28, deverá ser observada a obrigação de evitar impedir sua passagem segura, conforme as condições estabelecidas pela Regra 18(d)(i), sem desconsiderar as demais regras aplicáveis."
+            },
+
+            {
+                titulo: "Situação 6 — Encontro com embarcação RAM",
+
+                texto:
+                    "A embarcação com capacidade de manobra restrita encontra-se expressamente excluída da obrigação específica estabelecida pela Regra 18(d)(i). A situação deverá ser avaliada considerando as demais disposições aplicáveis."
+            },
+
+            {
+                titulo: "Situação 7 — Navegação sob praticagem",
+
+                texto:
+                    "A avaliação da condição CBD deverá considerar as dimensões efetivamente disponíveis das águas navegáveis e a capacidade de alteração do rumo. A utilização dos sinais da Regra 28 não elimina a obrigação de navegar com particular cautela."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Separação de tráfego",
+                href: "#colreg-tss"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part C — Rule 28. Referências cruzadas: Rules 3(h), 8(f), 9, 10, 18(d), 20, 21, 22, 23 and Annex I. Conteúdo programático PSCPP: 39.1.2, 39.1.3 e 39.1.6."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 10
+//
+// RULE 27 — VESSELS NOT UNDER COMMAND OR
+//           RESTRICTED IN THEIR ABILITY TO MANOEUVRE
+//
+// RULE 28 — VESSEL CONSTRAINED BY THEIR DRAUGHT
+//
+// PRÓXIMO BLOCO:
+//
+// RULE 29 — PILOT VESSELS
+//
+// RULE 30 — ANCHORED VESSELS AND VESSELS AGROUND
+//
+// RULE 31 — SEAPLANES
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
