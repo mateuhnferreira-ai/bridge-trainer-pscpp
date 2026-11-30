@@ -20335,3 +20335,1575 @@ if (
 //
 // INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
 // =====================================================
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// PART D — SOUND AND LIGHT SIGNALS
+//
+// BLOCO 12 — REGRAS 32, 33 E 34
+//
+// Referência:
+// IMO — COLREG 1972
+// Consolidated Edition 2018
+//
+// Inglês: transcrição da publicação fornecida.
+// Português: tradução técnica não oficial.
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // REGRA 32 — DEFINIÇÕES
+    // RULE 32 — DEFINITIONS
+    // =================================================
+
+    {
+
+        id: "regra-32",
+
+        numero: 32,
+
+        parte: "D",
+
+        tituloPt:
+            "Regra 32 — Definições",
+
+        tituloEn:
+            "Rule 32 — Definitions",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "A palavra 'apito' significa qualquer aparelho de sinalização sonora capaz de produzir os sons prescritos e que esteja em conformidade com as especificações do Anexo III deste Regulamento."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "O termo 'apito curto' significa um som com duração de aproximadamente um segundo."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "O termo 'apito prolongado' significa um som com duração de quatro a seis segundos."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "The word 'whistle' means any sound signalling appliance capable of producing the prescribed blasts and which complies with the specifications in Annex III to these Regulations."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "The term 'short blast' means a blast of about one second's duration."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "The term 'prolonged blast' means a blast of from four to six seconds's duration."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Whistle — Definição normativa",
+
+                texto:
+                    "A definição de whistle não está limitada a um determinado princípio construtivo ou mecanismo de produção sonora. O aparelho deverá ser capaz de produzir os sons prescritos e atender às especificações técnicas do Anexo III."
+            },
+
+            {
+                titulo: "Short blast",
+
+                texto:
+                    "O apito curto possui duração de aproximadamente um segundo. A expressão about indica que a Regra não estabelece uma duração matematicamente exata de um segundo."
+            },
+
+            {
+                titulo: "Prolonged blast",
+
+                texto:
+                    "O apito prolongado possui duração compreendida entre quatro e seis segundos. Diferentemente do apito curto, a definição estabelece expressamente um intervalo de duração."
+            },
+
+            {
+                titulo: "Relação com o Anexo III",
+
+                texto:
+                    "A Regra 32 estabelece as definições fundamentais. As características técnicas dos aparelhos de sinalização sonora, incluindo frequências e intensidades sonoras, são tratadas no Anexo III."
+            },
+
+            {
+                titulo: "Duração versus intervalo",
+
+                texto:
+                    "A duração de um apito corresponde ao período durante o qual o som é produzido. O intervalo entre apitos corresponde ao período de separação entre emissões sonoras. A Regra 32 define a duração dos apitos, não um intervalo universal entre eles."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "About one second",
+
+                texto:
+                    "Apito curto: aproximadamente um segundo."
+            },
+
+            {
+                titulo: "Four to six seconds",
+
+                texto:
+                    "Apito prolongado: duração de quatro a seis segundos."
+            },
+
+            {
+                titulo: "Anexo III",
+
+                texto:
+                    "A conformidade com o Anexo III integra a própria definição normativa de whistle."
+            },
+
+            {
+                titulo: "Precisão normativa",
+
+                texto:
+                    "Não confundir a duração dos apitos com os intervalos entre sinais sucessivos estabelecidos em outras regras."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Whistle",
+
+                pt: "Apito",
+
+                significado:
+                    "Aparelho de sinalização sonora definido na Regra 32(a)."
+            },
+
+            {
+                en: "Sound signalling appliance",
+
+                pt: "Aparelho de sinalização sonora",
+
+                significado:
+                    "Equipamento destinado à produção dos sinais sonoros regulamentares."
+            },
+
+            {
+                en: "Short blast",
+
+                pt: "Apito curto",
+
+                significado:
+                    "Som com duração aproximada de um segundo."
+            },
+
+            {
+                en: "Prolonged blast",
+
+                pt: "Apito prolongado",
+
+                significado:
+                    "Som com duração de quatro a seis segundos."
+            },
+
+            {
+                en: "Duration",
+
+                pt: "Duração",
+
+                significado:
+                    "Tempo durante o qual determinado sinal é emitido."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Apito de cinco segundos",
+
+                texto:
+                    "Uma emissão sonora com duração de cinco segundos encontra-se dentro do intervalo estabelecido para um apito prolongado."
+            },
+
+            {
+                titulo: "Situação 2 — Apito de aproximadamente um segundo",
+
+                texto:
+                    "Corresponde à definição de short blast da Regra 32(b)."
+            },
+
+            {
+                titulo: "Situação 3 — Equipamento de sinalização",
+
+                texto:
+                    "A capacidade de produzir sons curtos e prolongados não é suficiente, isoladamente, para satisfazer a definição normativa de whistle. O aparelho também deverá atender às especificações do Anexo III."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part D — Rule 32, paragraphs (a) to (c). Referência cruzada: Annex III. Conteúdo programático PSCPP: 39.1.4 e 39.1.8."
+
+    },
+
+
+    // =================================================
+    // REGRA 33 — EQUIPAMENTOS DE SINALIZAÇÃO SONORA
+    // RULE 33 — EQUIPMENT FOR SOUND SIGNALS
+    // =================================================
+
+    {
+
+        id: "regra-33",
+
+        numero: 33,
+
+        parte: "D",
+
+        tituloPt:
+            "Regra 33 — Equipamentos de sinalização sonora",
+
+        tituloEn:
+            "Rule 33 — Equipment for Sound Signals",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "Nota constante da publicação",
+
+                texto:
+                    "A alínea (a) entrará em vigor em 29 de novembro de 2003, conforme emendada pela Resolução A.910(22)."
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Uma embarcação de comprimento igual ou superior a 12 metros deverá ser provida de um apito, uma embarcação de comprimento igual ou superior a 20 metros deverá ser provida de um sino, além de um apito, e uma embarcação de comprimento igual ou superior a 100 metros deverá, adicionalmente, ser provida de um gongo, cujo tom e som não possam ser confundidos com os do sino. O apito, o sino e o gongo deverão estar em conformidade com a especificação do Anexo III deste Regulamento. O sino ou o gongo, ou ambos, poderão ser substituídos por outros equipamentos que possuam as mesmas características sonoras respectivas, desde que seja sempre possível a emissão manual dos sinais exigidos."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Uma embarcação de comprimento inferior a 12 metros não será obrigada a portar os aparelhos de sinalização sonora prescritos na alínea (a) desta Regra, mas, caso não os possua, deverá ser provida de algum outro meio de produzir um sinal sonoro eficiente."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "Note",
+
+                texto:
+                    "(Paragraph (a) shall enter into force on 29 November 2003, as amended by Resolution A.910(22) )"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "A vessel of 12 metres or more in length shall be provided with a whistle, a vessel of 20 metres or more in length shall be provided with a bell in addition to a whistle, and a vessel of 100 metres or more in length shall, in addition, be provided with a gong, the tone and sound of which cannot be confused with that of the bell. The whistle, bell and gong shall comply with the specification in Annex III to these Regulations. The bell or gong or both may be replaced by other equipment having the same respective sound characteristics, provided that manual sounding of the required signals shall always be possible."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "A vessel of less than 12 metres in length shall not be obliged to carry the sound signalling appliances prescribed in paragraph (a) of this Rule but if she does not, she shall be provided with some other means of making an efficient sound signal."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Requisitos cumulativos",
+
+                texto:
+                    "A Regra 33 estabelece requisitos de dotação de equipamentos de sinalização sonora que aumentam cumulativamente de acordo com o comprimento da embarcação."
+            },
+
+            {
+                titulo: "Comprimento inferior a 12 metros",
+
+                texto:
+                    "Não existe obrigação de portar os aparelhos especificados na alínea (a). Entretanto, caso não os possua, a embarcação deverá dispor de outro meio de produzir um sinal sonoro eficiente."
+            },
+
+            {
+                titulo: "Comprimento igual ou superior a 12 metros e inferior a 20 metros",
+
+                texto:
+                    "É obrigatória a dotação de um apito."
+            },
+
+            {
+                titulo: "Comprimento igual ou superior a 20 metros e inferior a 100 metros",
+
+                texto:
+                    "É obrigatória a dotação de um apito e de um sino, observada a possibilidade de substituição do sino por equipamento equivalente."
+            },
+
+            {
+                titulo: "Comprimento igual ou superior a 100 metros",
+
+                texto:
+                    "É obrigatória a dotação de um apito, um sino e um gongo, observadas as possibilidades de substituição previstas na própria Regra."
+            },
+
+            {
+                titulo: "Distinção acústica entre sino e gongo",
+
+                texto:
+                    "O tom e o som do gongo não poderão ser confundidos com os do sino. Essa diferenciação permite distinguir os sinais produzidos pelos respectivos equipamentos."
+            },
+
+            {
+                titulo: "Substituição de equipamentos",
+
+                texto:
+                    "A Regra 33(a) permite a substituição do sino, do gongo ou de ambos por outros equipamentos que apresentem as mesmas características sonoras respectivas."
+            },
+
+            {
+                titulo: "Manual sounding",
+
+                texto:
+                    "A possibilidade de emissão manual dos sinais exigidos deverá ser sempre preservada quando forem utilizados equipamentos substitutos."
+            },
+
+            {
+                titulo: "Limite da autorização de substituição",
+
+                texto:
+                    "A autorização expressa de substituição por equipamentos equivalentes refere-se ao sino e ao gongo. O apito deverá satisfazer a definição da Regra 32(a) e as especificações do Anexo III."
+            },
+
+            {
+                titulo: "Dotação versus utilização",
+
+                texto:
+                    "A Regra 33 determina os equipamentos que deverão estar disponíveis a bordo. As situações em que esses equipamentos deverão ser utilizados são estabelecidas nas demais regras aplicáveis, especialmente nas Regras 34 e 35."
+            },
+
+            {
+                titulo: "Nota histórica",
+
+                texto:
+                    "A publicação fornecida apresenta a referência A.910(22) na nota introdutória da Regra 33. Essa referência foi preservada literalmente, sem correção editorial. Sua correspondência com a resolução de emenda deverá ser objeto de conferência específica em fonte oficial da IMO."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "12 metres or more",
+
+                texto:
+                    "Apito obrigatório a partir de 12 metros, inclusive."
+            },
+
+            {
+                titulo: "20 metres or more",
+
+                texto:
+                    "Sino adicional obrigatório a partir de 20 metros, inclusive."
+            },
+
+            {
+                titulo: "100 metres or more",
+
+                texto:
+                    "Gongo adicional obrigatório a partir de 100 metros, inclusive."
+            },
+
+            {
+                titulo: "In addition",
+
+                texto:
+                    "Os equipamentos são cumulativos. A exigência do sino não elimina a do apito, e a exigência do gongo não elimina as anteriores."
+            },
+
+            {
+                titulo: "Same respective sound characteristics",
+
+                texto:
+                    "Os equipamentos substitutos deverão possuir as mesmas características sonoras respectivas do sino ou do gongo substituído."
+            },
+
+            {
+                titulo: "Always be possible",
+
+                texto:
+                    "A emissão manual dos sinais exigidos deverá ser sempre possível."
+            },
+
+            {
+                titulo: "Less than 12 metres",
+
+                texto:
+                    "A dispensa dos equipamentos prescritos não significa dispensa da capacidade de produzir um sinal sonoro eficiente."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Whistle",
+
+                pt: "Apito",
+
+                significado:
+                    "Equipamento de sinalização sonora exigido a partir de 12 metros."
+            },
+
+            {
+                en: "Bell",
+
+                pt: "Sino",
+
+                significado:
+                    "Equipamento adicional exigido a partir de 20 metros."
+            },
+
+            {
+                en: "Gong",
+
+                pt: "Gongo",
+
+                significado:
+                    "Equipamento adicional exigido a partir de 100 metros, com características sonoras distinguíveis das do sino."
+            },
+
+            {
+                en: "Tone and sound",
+
+                pt: "Tom e som",
+
+                significado:
+                    "Características acústicas utilizadas para distinguir o gongo do sino."
+            },
+
+            {
+                en: "Manual sounding",
+
+                pt: "Emissão manual do sinal sonoro",
+
+                significado:
+                    "Possibilidade de produzir manualmente os sinais exigidos."
+            },
+
+            {
+                en: "Efficient sound signal",
+
+                pt: "Sinal sonoro eficiente",
+
+                significado:
+                    "Capacidade de sinalização exigida das embarcações inferiores a 12 metros que não disponham dos aparelhos prescritos na alínea (a)."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Embarcação de 11 metros",
+
+                texto:
+                    "Não está obrigada a portar os equipamentos prescritos na Regra 33(a), mas deverá possuir outro meio de produzir um sinal sonoro eficiente caso não disponha desses aparelhos."
+            },
+
+            {
+                titulo: "Situação 2 — Embarcação de exatamente 12 metros",
+
+                texto:
+                    "Deverá possuir um apito."
+            },
+
+            {
+                titulo: "Situação 3 — Embarcação de 19 metros",
+
+                texto:
+                    "Deverá possuir um apito. A Regra 33 não exige sino para esse comprimento."
+            },
+
+            {
+                titulo: "Situação 4 — Embarcação de exatamente 20 metros",
+
+                texto:
+                    "Deverá possuir apito e sino, observada a possibilidade regulamentar de substituição do sino."
+            },
+
+            {
+                titulo: "Situação 5 — Navio de 99 metros",
+
+                texto:
+                    "Deverá possuir apito e sino. O gongo ainda não é exigido pela Regra 33."
+            },
+
+            {
+                titulo: "Situação 6 — Navio de exatamente 100 metros",
+
+                texto:
+                    "Deverá possuir apito, sino e gongo, observadas as possibilidades de substituição previstas na alínea (a)."
+            },
+
+            {
+                titulo: "Situação 7 — Sistema eletrônico substituto",
+
+                texto:
+                    "A substituição do sino ou do gongo por outro equipamento somente satisfará a autorização da Regra 33(a) quando forem preservadas as características sonoras respectivas e a possibilidade permanente de emissão manual dos sinais exigidos."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Visibilidade restrita",
+                href: "#colreg-radar"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part D — Rule 33, paragraphs (a) and (b). Nota histórica reproduzida conforme a publicação fornecida. Referências cruzadas: Rules 32, 34, 35 and Annex III. Conteúdo programático PSCPP: 39.1.4 e 39.1.8."
+
+    },
+
+
+    // =================================================
+    // REGRA 34 — SINAIS DE MANOBRA E ADVERTÊNCIA
+    // RULE 34 — MANOEUVRING AND WARNING SIGNALS
+    // =================================================
+
+    {
+
+        id: "regra-34",
+
+        numero: 34,
+
+        parte: "D",
+
+        tituloPt:
+            "Regra 34 — Sinais de manobra e advertência",
+
+        tituloEn:
+            "Rule 34 — Manoeuvring and Warning Signals",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Quando embarcações estiverem no visual umas das outras, uma embarcação de propulsão mecânica em movimento, quando manobrando conforme autorizado ou exigido por estas Regras, deverá indicar essa manobra pelos seguintes sinais em seu apito:",
+
+                itens: [
+
+                    "- um apito curto para significar 'Estou alterando meu rumo para boreste';",
+
+                    "- dois apitos curtos para significar 'Estou alterando meu rumo para bombordo';",
+
+                    "- três apitos curtos para significar 'Estou operando a propulsão a ré'."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Qualquer embarcação poderá complementar os sinais de apito prescritos na alínea (a) desta Regra por sinais luminosos, repetidos conforme apropriado, enquanto a manobra estiver sendo executada:"
+            },
+
+            {
+                titulo: "(b)(i)",
+
+                texto:
+                    "Esses sinais luminosos deverão ter os seguintes significados:",
+
+                itens: [
+
+                    "- um lampejo para significar 'Estou alterando meu rumo para boreste';",
+
+                    "- dois lampejos para significar 'Estou alterando meu rumo para bombordo';",
+
+                    "- três lampejos para significar 'Estou operando a propulsão a ré';"
+
+                ]
+            },
+
+            {
+                titulo: "(b)(ii)",
+
+                texto:
+                    "A duração de cada lampejo deverá ser de aproximadamente um segundo, o intervalo entre lampejos deverá ser de aproximadamente um segundo, e o intervalo entre sinais sucessivos não deverá ser inferior a dez segundos;"
+            },
+
+            {
+                titulo: "(b)(iii)",
+
+                texto:
+                    "A luz utilizada para esses sinais deverá, se instalada, ser uma luz circular branca, visível a uma distância mínima de 5 milhas, e deverá estar em conformidade com as disposições do Anexo I deste Regulamento."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Quando estiverem no visual umas das outras em um canal estreito ou via navegável:"
+            },
+
+            {
+                titulo: "(c)(i)",
+
+                texto:
+                    "Uma embarcação que pretenda ultrapassar outra deverá, em conformidade com a Regra 9(e)(i), indicar sua intenção pelos seguintes sinais em seu apito:",
+
+                itens: [
+
+                    "- dois apitos prolongados seguidos de um apito curto para significar 'Pretendo ultrapassá-lo pelo seu bordo de boreste';",
+
+                    "- dois apitos prolongados seguidos de dois apitos curtos para significar 'Pretendo ultrapassá-lo pelo seu bordo de bombordo';"
+
+                ]
+            },
+
+            {
+                titulo: "(c)(ii)",
+
+                texto:
+                    "A embarcação prestes a ser ultrapassada, quando agindo de acordo com a Regra 9(e)(i), deverá indicar sua concordância pelo seguinte sinal em seu apito:",
+
+                itens: [
+
+                    "- um apito prolongado, um curto, um prolongado e um curto, nessa ordem."
+
+                ]
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "Quando embarcações no visual umas das outras estiverem se aproximando e, por qualquer motivo, uma delas não compreender as intenções ou ações da outra, ou estiver em dúvida quanto à suficiência da ação que está sendo tomada pela outra para evitar o abalroamento, a embarcação em dúvida deverá indicar imediatamente essa dúvida emitindo pelo menos cinco apitos curtos e rápidos. Esse sinal poderá ser complementado por um sinal luminoso de pelo menos cinco lampejos curtos e rápidos."
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "Uma embarcação que se aproxime de uma curva ou de uma área de um canal ou via navegável onde outras embarcações possam estar ocultas por uma obstrução interposta deverá emitir um apito prolongado. Esse sinal deverá ser respondido com um apito prolongado por qualquer embarcação que esteja se aproximando e que possa estar dentro do alcance auditivo, do outro lado da curva ou atrás da obstrução interposta."
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "Se apitos estiverem instalados em uma embarcação a uma distância entre si superior a 100 metros, somente um apito deverá ser utilizado para emitir sinais de manobra e advertência."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "When vessels are in sight of one another, a power-driven vessel underway, when manoeuvring as authorized or required by these Rules, shall indicate that manoeuvre by the following signals on her whistle:",
+
+                itens: [
+
+                    "- one short blast to mean 'I am altering my course to starboard ';",
+
+                    "- two short blasts to mean 'I am altering my course to port ';",
+
+                    "- three short blasts to mean 'I am operating astern propulsion'."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Any vessel may supplement the whistle signals prescribed in paragraph (a) of this Rule by light signals, repeated as appropriate, whilst the manoeuvre is being carried out:"
+            },
+
+            {
+                titulo: "(b)(i)",
+
+                texto:
+                    "these light signals shall have the following significance:",
+
+                itens: [
+
+                    "- one flash to mean 'I am altering my course to starboard ';",
+
+                    "- two flashes to mean 'I am altering my course to port ';",
+
+                    "- three flashes to mean 'I am operating astern propulsion';"
+
+                ]
+            },
+
+            {
+                titulo: "(b)(ii)",
+
+                texto:
+                    "the duration of each flash shall be about one second, the interval between flashes shall be about one second, and the interval between successive signals shall be not less than ten seconds;"
+            },
+
+            {
+                titulo: "(b)(iii)",
+
+                texto:
+                    "the light used for this signals shall, if fitted, be an all-round white light, visible at a minimum range of 5 miles and shall comply with the provisions of Annex I to these Regulations."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "When in sight of one another in a narrow channel or fairway:"
+            },
+
+            {
+                titulo: "(c)(i)",
+
+                texto:
+                    "a vessel intending to overtake another shall in compliance with Rule 9(e) (i) indicate her intention by the following signals on her whistle :",
+
+                itens: [
+
+                    "- two prolonged blasts followed by one short blast to mean 'I intend to overtake you on your starboard side';",
+
+                    "- two prolonged blasts followed by two short blasts to mean 'I intend to overtake you on your port side';"
+
+                ]
+            },
+
+            {
+                titulo: "(c)(ii)",
+
+                texto:
+                    "the vessel about to be overtaken when acting in accordance with Rule 9(e)(i) shall indicate her agreement by the following signal on her whistle:",
+
+                itens: [
+
+                    "- one prolonged, one short, one prolonged and one short blast, in that order."
+
+                ]
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "When vessels in sight of one another are approaching each other and from any cause either vessel fails to understand the intentions or actions of the other, or is in doubt whether sufficient action is being taken by the other to avoid collision, the vessel in doubt shall immediately indicate such doubt by giving at least five short and rapid blasts on the whistle. Such signal may be supplemented by a light signal of at least five short and rapid flashes."
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "A vessel nearing a bend or an area of a channel or fairway where other vessels may be obscured by an intervening obstruction shall sound one prolonged blast. Such signal shall be answered with a prolonged blast by any approaching vessel that may be within hearing around the bend or behind the intervening obstruction."
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "If whistles are fitted on a vessel at a distance apart of more than 100 metres, one whistle only shall be used for giving manoeuvring and warning signals."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Condições de aplicação da Regra 34(a)",
+
+                itens: [
+
+                    "Embarcações no visual umas das outras.",
+
+                    "Embarcação de propulsão mecânica.",
+
+                    "Embarcação em movimento — underway.",
+
+                    "Manobra autorizada ou exigida pelo regulamento."
+
+                ]
+            },
+
+            {
+                titulo: "One short blast — Alteração para boreste",
+
+                texto:
+                    "Indica que a embarcação está alterando seu rumo para boreste. A expressão I am altering indica uma manobra em execução, não simplesmente uma intenção futura."
+            },
+
+            {
+                titulo: "Two short blasts — Alteração para bombordo",
+
+                texto:
+                    "Indica que a embarcação está alterando seu rumo para bombordo."
+            },
+
+            {
+                titulo: "Three short blasts — Astern propulsion",
+
+                texto:
+                    "Indica que a embarcação está operando a propulsão a ré. O sinal refere-se à operação do sistema propulsivo, e não necessariamente ao sentido instantâneo do deslocamento da embarcação."
+            },
+
+            {
+                titulo: "Propulsão a ré versus seguimento a ré",
+
+                texto:
+                    "Um navio pode operar a propulsão a ré enquanto ainda apresenta seguimento avante devido à sua inércia. Portanto, três apitos curtos não significam necessariamente que o navio esteja deslocando-se para ré."
+            },
+
+            {
+                titulo: "Sinalização e autorização de manobra",
+
+                texto:
+                    "A emissão de um sinal de manobra não torna uma manobra automaticamente autorizada. A própria Regra 34(a) exige que a manobra seja autorizada ou requerida pelas demais regras."
+            },
+
+            {
+                titulo: "Sinais luminosos complementares",
+
+                texto:
+                    "A Regra 34(b) permite complementar os sinais sonoros da alínea (a) com sinais luminosos. A expressão may supplement estabelece uma faculdade de complementação, não uma autorização para substituir os sinais sonoros obrigatórios."
+            },
+
+            {
+                titulo: "Características temporais dos sinais luminosos",
+
+                itens: [
+
+                    "Duração de cada lampejo: aproximadamente um segundo.",
+
+                    "Intervalo entre lampejos: aproximadamente um segundo.",
+
+                    "Intervalo entre sinais sucessivos: não inferior a dez segundos."
+
+                ]
+            },
+
+            {
+                titulo: "Características da luz de manobra",
+
+                itens: [
+
+                    "Luz circular branca.",
+
+                    "Alcance mínimo de cinco milhas.",
+
+                    "Conformidade com as disposições do Anexo I."
+
+                ]
+            },
+
+            {
+                titulo: "Ultrapassagem em canais estreitos",
+
+                texto:
+                    "A Regra 34(c) deverá ser interpretada conjuntamente com a Regra 9(e)(i), especialmente quando a ultrapassagem somente puder ser realizada com segurança mediante ação da embarcação a ser ultrapassada."
+            },
+
+            {
+                titulo: "Intenção de ultrapassar por boreste",
+
+                texto:
+                    "Dois apitos prolongados seguidos de um apito curto indicam a intenção de ultrapassar pelo bordo de boreste da embarcação a ser ultrapassada."
+            },
+
+            {
+                titulo: "Intenção de ultrapassar por bombordo",
+
+                texto:
+                    "Dois apitos prolongados seguidos de dois apitos curtos indicam a intenção de ultrapassar pelo bordo de bombordo da embarcação a ser ultrapassada."
+            },
+
+            {
+                titulo: "Referencial do bordo de ultrapassagem",
+
+                texto:
+                    "As expressões your starboard side e your port side referem-se aos bordos da embarcação a ser ultrapassada."
+            },
+
+            {
+                titulo: "Sinal de concordância",
+
+                texto:
+                    "A embarcação a ser ultrapassada, quando agindo conforme a Regra 9(e)(i), deverá indicar sua concordância mediante a sequência prolongado, curto, prolongado e curto."
+            },
+
+            {
+                titulo: "Responsabilidade da embarcação alcançadora",
+
+                texto:
+                    "A concordância da embarcação a ser ultrapassada não elimina as obrigações da embarcação alcançadora previstas na Regra 13, conforme expressamente estabelecido pela Regra 9(e)(ii)."
+            },
+
+            {
+                titulo: "Sinal de dúvida ou advertência",
+
+                texto:
+                    "A Regra 34(d) estabelece duas situações fundamentais: incompreensão das intenções ou ações da outra embarcação, ou dúvida quanto à suficiência da ação tomada para evitar o abalroamento."
+            },
+
+            {
+                titulo: "At least five short and rapid blasts",
+
+                texto:
+                    "A embarcação em dúvida deverá emitir imediatamente pelo menos cinco apitos curtos e rápidos. A expressão at least estabelece uma quantidade mínima, não uma quantidade máxima."
+            },
+
+            {
+                titulo: "Complementação luminosa do sinal de dúvida",
+
+                texto:
+                    "O sinal sonoro de dúvida poderá ser complementado por pelo menos cinco lampejos curtos e rápidos."
+            },
+
+            {
+                titulo: "Curvas e obstruções em canais",
+
+                texto:
+                    "A Regra 34(e) estabelece a emissão de um apito prolongado quando uma embarcação se aproxima de uma curva ou área de um canal ou via navegável onde outras embarcações possam estar ocultas por uma obstrução interposta."
+            },
+
+            {
+                titulo: "Resposta ao sinal de aproximação",
+
+                texto:
+                    "Qualquer embarcação que esteja se aproximando e possa estar dentro do alcance auditivo, do outro lado da curva ou atrás da obstrução, deverá responder com um apito prolongado."
+            },
+
+            {
+                titulo: "Relação com a Regra 9(f)",
+
+                texto:
+                    "A Regra 9(f) exige particular atenção e cautela na navegação próxima a curvas ou áreas de canais estreitos onde outras embarcações possam estar ocultas, além da emissão do sinal apropriado previsto na Regra 34(e)."
+            },
+
+            {
+                titulo: "Apitos separados por mais de 100 metros",
+
+                texto:
+                    "Quando a distância entre os apitos instalados for superior a 100 metros, somente um deverá ser utilizado para os sinais de manobra e advertência."
+            },
+
+            {
+                titulo: "Distância entre apitos versus comprimento do navio",
+
+                texto:
+                    "O critério da Regra 34(f) é a distância entre os apitos instalados, e não o comprimento total da embarcação."
+            },
+
+            {
+                titulo: "Regra 34 versus Regra 35",
+
+                texto:
+                    "Os sinais de manobra e advertência da Regra 34 não devem ser confundidos com os sinais sonoros em condições de visibilidade restrita da Regra 35. Cada disposição possui condições específicas de aplicação."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "One short blast",
+
+                texto:
+                    "Estou alterando meu rumo para boreste."
+            },
+
+            {
+                titulo: "Two short blasts",
+
+                texto:
+                    "Estou alterando meu rumo para bombordo."
+            },
+
+            {
+                titulo: "Three short blasts",
+
+                texto:
+                    "Estou operando a propulsão a ré. Não significa necessariamente que a embarcação esteja com seguimento a ré."
+            },
+
+            {
+                titulo: "I am altering",
+
+                texto:
+                    "A Regra 34(a) indica a execução da manobra. Não confundir com I intend to, expressão utilizada na ultrapassagem prevista na Regra 34(c)."
+            },
+
+            {
+                titulo: "May supplement",
+
+                texto:
+                    "Os sinais luminosos complementam os sinais sonoros. Não os substituem."
+            },
+
+            {
+                titulo: "Not less than ten seconds",
+
+                texto:
+                    "O intervalo entre sinais luminosos sucessivos não poderá ser inferior a dez segundos."
+            },
+
+            {
+                titulo: "Minimum range of 5 miles",
+
+                texto:
+                    "Alcance mínimo da luz branca circular utilizada para os sinais luminosos de manobra da Regra 34(b)."
+            },
+
+            {
+                titulo: "Dois prolongados e um curto",
+
+                texto:
+                    "Intenção de ultrapassar pelo bordo de boreste da embarcação a ser ultrapassada."
+            },
+
+            {
+                titulo: "Dois prolongados e dois curtos",
+
+                texto:
+                    "Intenção de ultrapassar pelo bordo de bombordo da embarcação a ser ultrapassada."
+            },
+
+            {
+                titulo: "Prolongado, curto, prolongado, curto",
+
+                texto:
+                    "Sinal de concordância da embarcação a ser ultrapassada."
+            },
+
+            {
+                titulo: "At least five",
+
+                texto:
+                    "Pelo menos cinco apitos curtos e rápidos. Não necessariamente exatamente cinco."
+            },
+
+            {
+                titulo: "Immediately",
+
+                texto:
+                    "A indicação da dúvida deverá ser imediata."
+            },
+
+            {
+                titulo: "Curva ou obstrução",
+
+                texto:
+                    "Um apito prolongado, respondido por outro apito prolongado pela embarcação que esteja se aproximando e possa estar dentro do alcance auditivo."
+            },
+
+            {
+                titulo: "More than 100 metres",
+
+                texto:
+                    "A Regra 34(f) utiliza distância superior a 100 metros entre apitos, e não comprimento igual ou superior a 100 metros da embarcação."
+            },
+
+            {
+                titulo: "Precisão da transcrição",
+
+                texto:
+                    "A expressão 'the light used for this signals', presente na publicação fornecida, foi mantida literalmente no texto inglês da Regra 34(b)(iii), sem correção gramatical editorial."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Manoeuvring signals",
+
+                pt: "Sinais de manobra",
+
+                significado:
+                    "Sinais utilizados para indicar as manobras nas condições previstas pelo regulamento."
+            },
+
+            {
+                en: "Warning signals",
+
+                pt: "Sinais de advertência",
+
+                significado:
+                    "Sinais destinados a advertir outras embarcações nas situações regulamentares aplicáveis."
+            },
+
+            {
+                en: "Altering course",
+
+                pt: "Alterando o rumo",
+
+                significado:
+                    "Expressão utilizada nos sinais de um e dois apitos curtos."
+            },
+
+            {
+                en: "Astern propulsion",
+
+                pt: "Propulsão a ré",
+
+                significado:
+                    "Operação do sistema propulsivo no sentido de produzir propulsão a ré, independentemente do sentido instantâneo do seguimento."
+            },
+
+            {
+                en: "Flash",
+
+                pt: "Lampejo",
+
+                significado:
+                    "Emissão luminosa individual utilizada na sinalização complementar."
+            },
+
+            {
+                en: "Successive signals",
+
+                pt: "Sinais sucessivos",
+
+                significado:
+                    "Sequências completas de sinais emitidas consecutivamente."
+            },
+
+            {
+                en: "Intending to overtake",
+
+                pt: "Pretendendo ultrapassar",
+
+                significado:
+                    "Intenção comunicada mediante os sinais previstos na Regra 34(c)(i)."
+            },
+
+            {
+                en: "Vessel about to be overtaken",
+
+                pt: "Embarcação prestes a ser ultrapassada",
+
+                significado:
+                    "Embarcação que deverá indicar sua concordância nas condições da Regra 34(c)(ii)."
+            },
+
+            {
+                en: "Agreement",
+
+                pt: "Concordância",
+
+                significado:
+                    "Resposta regulamentar à intenção de ultrapassagem nas condições previstas pela Regra 9(e)(i)."
+            },
+
+            {
+                en: "Vessel in doubt",
+
+                pt: "Embarcação em dúvida",
+
+                significado:
+                    "Embarcação obrigada a emitir o sinal de advertência previsto na Regra 34(d)."
+            },
+
+            {
+                en: "Short and rapid blasts",
+
+                pt: "Apitos curtos e rápidos",
+
+                significado:
+                    "Emissões sonoras utilizadas no sinal de dúvida ou advertência."
+            },
+
+            {
+                en: "Bend",
+
+                pt: "Curva",
+
+                significado:
+                    "Trecho de canal ou via navegável contemplado pela Regra 34(e)."
+            },
+
+            {
+                en: "Intervening obstruction",
+
+                pt: "Obstrução interposta",
+
+                significado:
+                    "Obstrução que pode ocultar outras embarcações."
+            },
+
+            {
+                en: "Within hearing",
+
+                pt: "Dentro do alcance auditivo",
+
+                significado:
+                    "Condição considerada para a resposta ao sinal da Regra 34(e)."
+            },
+
+            {
+                en: "Distance apart",
+
+                pt: "Distância entre si",
+
+                significado:
+                    "Separação entre os apitos instalados, utilizada como critério na Regra 34(f)."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Alteração de rumo para boreste",
+
+                texto:
+                    "Uma embarcação de propulsão mecânica em movimento, no visual de outra embarcação, executa uma alteração de rumo para boreste autorizada ou exigida pelo regulamento. Deverá indicar a manobra com um apito curto."
+            },
+
+            {
+                titulo: "Situação 2 — Alteração de rumo para bombordo",
+
+                texto:
+                    "Nas condições de aplicação da Regra 34(a), deverá emitir dois apitos curtos."
+            },
+
+            {
+                titulo: "Situação 3 — Máquina a ré com seguimento avante",
+
+                texto:
+                    "Durante uma manobra de desaceleração, um navio passa a operar a propulsão a ré, embora ainda apresente seguimento avante. Nas condições da Regra 34(a), o sinal correspondente é de três apitos curtos."
+            },
+
+            {
+                titulo: "Situação 4 — Complementação luminosa",
+
+                texto:
+                    "Uma embarcação complementa o sinal sonoro de alteração para bombordo mediante dois lampejos, observando as características temporais e luminosas da Regra 34(b)."
+            },
+
+            {
+                titulo: "Situação 5 — Ultrapassagem por boreste",
+
+                texto:
+                    "Nas condições da Regra 9(e)(i), uma embarcação pretende ultrapassar outra pelo bordo de boreste desta última. Deverá emitir dois apitos prolongados seguidos de um curto."
+            },
+
+            {
+                titulo: "Situação 6 — Ultrapassagem por bombordo",
+
+                texto:
+                    "Nas mesmas condições, a intenção de ultrapassar pelo bordo de bombordo da embarcação alcançada deverá ser indicada por dois apitos prolongados seguidos de dois curtos."
+            },
+
+            {
+                titulo: "Situação 7 — Concordância com a ultrapassagem",
+
+                texto:
+                    "A embarcação alcançada, quando agindo de acordo com a Regra 9(e)(i), deverá emitir a sequência prolongado, curto, prolongado e curto para indicar sua concordância."
+            },
+
+            {
+                titulo: "Situação 8 — Dúvida quanto à ação da outra embarcação",
+
+                texto:
+                    "Duas embarcações encontram-se no visual uma da outra e estão se aproximando. Uma delas possui dúvida quanto à suficiência da ação tomada pela outra para evitar o abalroamento. Deverá indicar imediatamente sua dúvida com pelo menos cinco apitos curtos e rápidos."
+            },
+
+            {
+                titulo: "Situação 9 — Aproximação de curva em canal",
+
+                texto:
+                    "Um navio aproxima-se de uma curva onde outras embarcações podem estar ocultas. Deverá emitir um apito prolongado, conforme a Regra 34(e), e observar as disposições da Regra 9(f)."
+            },
+
+            {
+                titulo: "Situação 10 — Resposta atrás da obstrução",
+
+                texto:
+                    "Uma embarcação que se aproxima pelo outro lado da curva e encontra-se dentro do alcance auditivo deverá responder com um apito prolongado."
+            },
+
+            {
+                titulo: "Situação 11 — Apitos separados por 130 metros",
+
+                texto:
+                    "Somente um dos apitos deverá ser utilizado para emitir os sinais de manobra e advertência."
+            },
+
+            {
+                titulo: "Situação 12 — Apitos separados por exatamente 100 metros",
+
+                texto:
+                    "A condição específica de distância superior a 100 metros estabelecida pela Regra 34(f) não está satisfeita. Isso não significa que a utilização simultânea seja automaticamente exigida ou autorizada por todas as demais disposições aplicáveis."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Sinais luminosos",
+                href: "#colreg-sinais-luminosos"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part D — Rule 34, paragraphs (a) to (f). Referências cruzadas: Rules 3(i), 3(k), 9(e), 9(f), 13, 32, 33, 35, Annex I and Annex III. Conteúdo programático PSCPP: 39.1.2.1, 39.1.2.2, 39.1.4, 39.1.6 e 39.1.8."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 12
+//
+// RULE 32 — DEFINITIONS
+//
+// RULE 33 — EQUIPMENT FOR SOUND SIGNALS
+//
+// RULE 34 — MANOEUVRING AND WARNING SIGNALS
+//
+// PRÓXIMO BLOCO:
+//
+// RULE 35 — SOUND SIGNALS IN RESTRICTED VISIBILITY
+//
+// RULE 36 — SIGNALS TO ATTRACT ATTENTION
+//
+// RULE 37 — DISTRESS SIGNALS
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
