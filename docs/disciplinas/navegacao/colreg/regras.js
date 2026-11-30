@@ -16033,3 +16033,1361 @@ if (
 //
 // INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
 // =====================================================
+
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// PART C — LIGHTS AND SHAPES
+//
+// BLOCO 9 — REGRAS 25 E 26
+//
+// Referência:
+// IMO — COLREG 1972
+// Consolidated Edition 2018
+//
+// Inglês: transcrição da publicação fornecida.
+// Português: tradução técnica não oficial.
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // REGRA 25 — EMBARCAÇÕES A VELA EM MOVIMENTO
+    // E EMBARCAÇÕES A REMO
+    // =================================================
+
+    {
+
+        id: "regra-25",
+
+        numero: 25,
+
+        parte: "C",
+
+        tituloPt:
+            "Regra 25 — Embarcações a vela em movimento e embarcações a remo",
+
+        tituloEn:
+            "Rule 25 — Sailing Vessels underway and Vessels under Oars",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Uma embarcação a vela em movimento deverá exibir:",
+
+                itens: [
+
+                    "(i) luzes de bordos;",
+
+                    "(ii) uma luz de alcançado."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Em uma embarcação a vela de comprimento inferior a 20 metros, as luzes prescritas na alínea (a) desta Regra poderão ser combinadas em uma única lanterna instalada no tope do mastro ou próximo dele, onde possa ser mais bem vista."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Uma embarcação a vela em movimento poderá, além das luzes prescritas na alínea (a) desta Regra, exibir no tope do mastro ou próximo dele, onde possam ser mais bem vistas, duas luzes circulares em uma linha vertical, sendo a superior encarnada e a inferior verde, mas essas luzes não deverão ser exibidas em conjunto com a lanterna combinada permitida pela alínea (b) desta Regra."
+            },
+
+            {
+                titulo: "(d)",
+
+                itens: [
+
+                    "(i) Uma embarcação a vela de comprimento inferior a 7 metros deverá, se praticável, exibir as luzes prescritas na alínea (a) ou (b) desta Regra, mas, se não o fizer, deverá ter à mão uma lanterna elétrica ou uma lanterna acesa exibindo uma luz branca, que deverá ser mostrada com antecedência suficiente para evitar abalroamento.",
+
+                    "(ii) Uma embarcação a remo poderá exibir as luzes prescritas nesta Regra para embarcações a vela, mas, se não o fizer, deverá ter à mão uma lanterna elétrica ou uma lanterna acesa exibindo uma luz branca, que deverá ser mostrada com antecedência suficiente para evitar abalroamento."
+
+                ]
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "Uma embarcação navegando a vela, quando também estiver sendo propulsionada por máquinas, deverá exibir a vante, onde possa ser mais bem vista, uma marca cônica com o vértice voltado para baixo."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "A sailing vessel underway shall exhibit:",
+
+                itens: [
+
+                    "(i) sidelights;",
+
+                    "(ii) a sternlight."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "In a sailing vessel of less than 20 metres in length the lights prescribed in paragraph (a) of this Rule may be combined in one lantern carried at or near the top of the mast where it can best be seen."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "A sailing vessel underway may, in addition to the lights prescribed in paragraph (a) of this Rule, exhibit at or near the top of the mast, where they can best be seen, two all-round lights in a vertical line, the upper being red and the lower green, but these lights shall not be exhibited in conjunction with the combined lantern permitted by paragraph (b) of this Rule."
+            },
+
+            {
+                titulo: "(d)",
+
+                itens: [
+
+                    "(i) A sailing vessel of less than 7 metres in length shall, if practicable, exhibit the lights prescribed in paragraph (a) or (b) of this Rule, but if she does not, she shall have ready at hand an electric torch or lighted lantern showing a white light which shall be exhibited in sufficient time to prevent collision.",
+
+                    "(ii) A vessel under oars may exhibit the lights prescribed in this Rule for sailing vessels, but if she does not, she shall have ready at hand an electric torch or lighted lantern showing a white light which shall be exhibited in sufficient time to prevent collision."
+
+                ]
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "A vessel proceeding under sail when also being propelled by machinery shall exhibit forward where it can best be seen a conical shape, apex down wards."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Definição de sailing vessel",
+
+                texto:
+                    "Conforme a Regra 3(c), uma embarcação a vela é uma embarcação navegando a vela, desde que suas máquinas propulsoras, se instaladas, não estejam sendo utilizadas."
+            },
+
+            {
+                titulo: "Configuração geral — Regra 25(a)",
+
+                itens: [
+
+                    "Luz verde de boreste — 112,5 graus.",
+
+                    "Luz encarnada de bombordo — 112,5 graus.",
+
+                    "Luz branca de alcançado — 135 graus."
+
+                ]
+            },
+
+            {
+                titulo: "Ausência de masthead light",
+
+                texto:
+                    "A configuração geral da embarcação navegando exclusivamente a vela não inclui a luz branca de mastro definida na Regra 21(a)."
+            },
+
+            {
+                titulo: "Lanterna combinada — Regra 25(b)",
+
+                texto:
+                    "Em embarcações a vela inferiores a 20 metros, as três luzes prescritas na alínea (a) poderão ser reunidas em uma única lanterna instalada no tope do mastro ou próximo dele, onde possa ser mais bem vista."
+            },
+
+            {
+                titulo: "Diferença entre as Regras 21(b) e 25(b)",
+
+                texto:
+                    "A Regra 21(b) permite combinar as duas luzes de bordos em embarcações inferiores a 20 metros. A Regra 25(b) permite combinar as luzes de bordos e a luz de alcançado em uma única lanterna para embarcações a vela inferiores a 20 metros."
+            },
+
+            {
+                titulo: "Red over green — Regra 25(c)",
+
+                texto:
+                    "Uma embarcação a vela em movimento poderá exibir duas luzes circulares adicionais em linha vertical, sendo a superior encarnada e a inferior verde.",
+
+                itens: [
+
+                    "Luz superior: encarnada.",
+
+                    "Luz inferior: verde.",
+
+                    "Ambas possuem arco horizontal de 360 graus.",
+
+                    "Instalação no tope do mastro ou próximo dele.",
+
+                    "Exibição facultativa."
+
+                ]
+            },
+
+            {
+                titulo: "Incompatibilidade entre configurações",
+
+                texto:
+                    "As luzes circulares encarnada e verde da Regra 25(c) não deverão ser exibidas em conjunto com a lanterna combinada permitida pela Regra 25(b)."
+            },
+
+            {
+                titulo: "Embarcações a vela inferiores a 7 metros",
+
+                texto:
+                    "A Regra 25(d)(i) estabelece que essas embarcações deverão, se praticável, exibir as luzes da alínea (a) ou (b). Quando não o fizerem, deverão manter à mão uma lanterna elétrica ou uma lanterna acesa exibindo luz branca."
+            },
+
+            {
+                titulo: "Exibição em tempo suficiente",
+
+                texto:
+                    "A luz branca prevista na Regra 25(d) deverá ser mostrada com antecedência suficiente para evitar abalroamento. Não basta possuir a lanterna a bordo sem condições de utilizá-la oportunamente."
+            },
+
+            {
+                titulo: "Embarcações a remo",
+
+                texto:
+                    "A Regra 25(d)(ii) permite que embarcações a remo exibam as luzes prescritas para embarcações a vela. Caso não o façam, deverão manter à mão a luz branca prevista na própria disposição."
+            },
+
+            {
+                titulo: "Diferença entre as subalíneas (d)(i) e (d)(ii)",
+
+                texto:
+                    "Para embarcações a vela inferiores a 7 metros, a exibição das luzes regulamentares é obrigatória quando praticável. Para embarcações a remo, a exibição das luzes prescritas para embarcações a vela é facultativa, observada a alternativa obrigatória da luz branca."
+            },
+
+            {
+                titulo: "Propulsão simultânea por velas e máquinas",
+
+                texto:
+                    "Uma embarcação navegando a vela e utilizando simultaneamente suas máquinas propulsoras não satisfaz a definição de sailing vessel da Regra 3(c)."
+            },
+
+            {
+                titulo: "Marca diurna — Regra 25(e)",
+
+                texto:
+                    "A embarcação que navega a vela e simultaneamente utiliza propulsão mecânica deverá exibir uma marca cônica com o vértice voltado para baixo, localizada a vante, onde possa ser mais bem vista."
+            },
+
+            {
+                titulo: "Configuração noturna sob propulsão mecânica",
+
+                texto:
+                    "Quando utilizando suas máquinas propulsoras, a embarcação deverá observar as disposições aplicáveis às embarcações de propulsão mecânica, incluindo a Regra 23, conforme sua condição operacional."
+            },
+
+            {
+                titulo: "Relação com a Regra 18",
+
+                texto:
+                    "A presença de velas içadas não é suficiente para determinar as responsabilidades entre embarcações. É necessário considerar se as máquinas propulsoras estão sendo utilizadas e as demais condições normativas aplicáveis."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Less than 20 metres",
+
+                texto:
+                    "A lanterna combinada da Regra 25(b) é permitida para embarcações a vela inferiores a 20 metros. Uma embarcação de exatamente 20 metros não está abrangida por essa permissão."
+            },
+
+            {
+                titulo: "Red over green",
+
+                texto:
+                    "Encarnada sobre verde identifica a configuração adicional facultativa da embarcação a vela prevista na Regra 25(c)."
+            },
+
+            {
+                titulo: "May exhibit",
+
+                texto:
+                    "As duas luzes circulares da Regra 25(c) são facultativas, não obrigatórias."
+            },
+
+            {
+                titulo: "Shall not be exhibited in conjunction",
+
+                texto:
+                    "É proibida a exibição simultânea das luzes circulares da Regra 25(c) com a lanterna combinada da Regra 25(b)."
+            },
+
+            {
+                titulo: "Less than 7 metres",
+
+                texto:
+                    "A disposição especial da Regra 25(d)(i) não inclui embarcações de comprimento exatamente igual a 7 metros."
+            },
+
+            {
+                titulo: "Embarcações a remo",
+
+                texto:
+                    "A Regra 25(d)(ii) não estabelece limite de comprimento para a alternativa nela prevista."
+            },
+
+            {
+                titulo: "Não confundir com a Regra 23(d)(ii)",
+
+                texto:
+                    "A Regra 25(d)(i) estabelece um limite de comprimento inferior a 7 metros, mas não estabelece limite de velocidade máxima."
+            },
+
+            {
+                titulo: "Apex down wards",
+
+                texto:
+                    "O vértice do cone deverá estar voltado para baixo."
+            },
+
+            {
+                titulo: "Forward",
+
+                texto:
+                    "A Regra 25(e) exige que a marca cônica seja exibida a vante, onde possa ser mais bem vista."
+            },
+
+            {
+                titulo: "Máquina em funcionamento",
+
+                texto:
+                    "A condição relevante é a utilização da maquinaria para propulsão, e não simplesmente a existência de um motor instalado a bordo."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Sailing vessel",
+
+                pt: "Embarcação a vela",
+
+                significado:
+                    "Embarcação abrangida pela definição da Regra 3(c)."
+            },
+
+            {
+                en: "Vessel under oars",
+
+                pt: "Embarcação a remo",
+
+                significado:
+                    "Embarcação abrangida pela Regra 25(d)(ii)."
+            },
+
+            {
+                en: "Combined lantern",
+
+                pt: "Lanterna combinada",
+
+                significado:
+                    "Lanterna que reúne as luzes previstas na Regra 25(a), conforme a permissão da alínea (b)."
+            },
+
+            {
+                en: "Top of the mast",
+
+                pt: "Tope do mastro",
+
+                significado:
+                    "Local de instalação referido nas alíneas (b) e (c)."
+            },
+
+            {
+                en: "Red over green",
+
+                pt: "Encarnada sobre verde",
+
+                significado:
+                    "Expressão mnemônica para a configuração adicional da Regra 25(c)."
+            },
+
+            {
+                en: "Electric torch",
+
+                pt: "Lanterna elétrica",
+
+                significado:
+                    "Equipamento de iluminação mencionado na Regra 25(d)."
+            },
+
+            {
+                en: "Lighted lantern",
+
+                pt: "Lanterna acesa",
+
+                significado:
+                    "Alternativa de iluminação prevista na Regra 25(d)."
+            },
+
+            {
+                en: "Ready at hand",
+
+                pt: "À mão",
+
+                significado:
+                    "Condição de disponibilidade imediata para utilização."
+            },
+
+            {
+                en: "In sufficient time",
+
+                pt: "Com antecedência suficiente",
+
+                significado:
+                    "Exigência temporal para exibição da luz branca de modo a evitar abalroamento."
+            },
+
+            {
+                en: "Proceeding under sail",
+
+                pt: "Navegando a vela",
+
+                significado:
+                    "Condição de navegação mencionada na Regra 25(e)."
+            },
+
+            {
+                en: "Conical shape",
+
+                pt: "Marca cônica",
+
+                significado:
+                    "Marca diurna em forma de cone."
+            },
+
+            {
+                en: "Apex downwards",
+
+                pt: "Vértice para baixo",
+
+                significado:
+                    "Orientação da marca prescrita na Regra 25(e)."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Veleiro de 25 metros",
+
+                texto:
+                    "Navegando exclusivamente a vela, deverá exibir luzes de bordos e luz de alcançado. Poderá acrescentar as luzes circulares encarnada sobre verde da Regra 25(c)."
+            },
+
+            {
+                titulo: "Situação 2 — Veleiro de 15 metros",
+
+                texto:
+                    "Poderá utilizar uma lanterna combinada no tope do mastro ou próximo dele, conforme a Regra 25(b). Nesse caso, não deverá exibir simultaneamente as luzes adicionais da Regra 25(c)."
+            },
+
+            {
+                titulo: "Situação 3 — Veleiro de exatamente 20 metros",
+
+                texto:
+                    "Não está abrangido pela permissão de combinar as três luzes em uma única lanterna conforme a Regra 25(b)."
+            },
+
+            {
+                titulo: "Situação 4 — Veleiro de 6 metros",
+
+                texto:
+                    "Deverá exibir as luzes regulamentares se praticável. Caso não o faça, deverá manter à mão uma lanterna exibindo luz branca, conforme a Regra 25(d)(i)."
+            },
+
+            {
+                titulo: "Situação 5 — Embarcação a remo",
+
+                texto:
+                    "Poderá exibir as luzes prescritas para embarcações a vela ou utilizar a alternativa prevista na Regra 25(d)(ii)."
+            },
+
+            {
+                titulo: "Situação 6 — Veleiro utilizando o motor",
+
+                texto:
+                    "Uma embarcação navega com velas içadas e utiliza simultaneamente seu motor para propulsão. Durante o dia, deverá exibir a marca cônica com vértice para baixo, conforme a Regra 25(e)."
+            },
+
+            {
+                titulo: "Situação 7 — Identificação noturna",
+
+                texto:
+                    "A observação de duas luzes circulares, encarnada sobre verde, constitui um elemento de identificação da configuração facultativa de uma embarcação a vela. A avaliação deverá considerar também as demais luzes visíveis e as circunstâncias da navegação."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part C — Rule 25, paragraphs (a) to (e). Referências cruzadas: Rules 3(b), 3(c), 18, 20, 21, 22, 23 and Annex I. Conteúdo programático PSCPP: 39.1.3 e 39.1.6."
+
+    },
+
+
+    // =================================================
+    // REGRA 26 — EMBARCAÇÕES DE PESCA
+    // RULE 26 — FISHING VESSELS
+    // =================================================
+
+    {
+
+        id: "regra-26",
+
+        numero: 26,
+
+        parte: "C",
+
+        tituloPt:
+            "Regra 26 — Embarcações de pesca",
+
+        tituloEn:
+            "Rule 26 — Fishing Vessels",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Uma embarcação engajada na pesca, esteja em movimento ou fundeada, deverá exibir somente as luzes e marcas prescritas nesta Regra."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Uma embarcação, quando engajada na pesca de arrasto, pela qual se entende o arrasto através da água de uma rede de arrasto ou outro aparelho utilizado como equipamento de pesca, deverá exibir:",
+
+                itens: [
+
+                    "(i) duas luzes circulares em uma linha vertical, sendo a superior verde e a inferior branca, ou uma marca constituída por dois cones com seus vértices unidos, em uma linha vertical, um acima do outro;",
+
+                    "(ii) uma luz de mastro por ante-a-ré e mais alta que a luz circular verde; uma embarcação de comprimento inferior a 50 metros não será obrigada a exibir tal luz, mas poderá fazê-lo;",
+
+                    "(iii) quando com seguimento através da água, além das luzes prescritas nesta alínea, luzes de bordos e uma luz de alcançado."
+
+                ]
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Uma embarcação engajada na pesca, distinta da pesca de arrasto, deverá exibir:",
+
+                itens: [
+
+                    "(i) duas luzes circulares em uma linha vertical, sendo a superior encarnada e a inferior branca, ou uma marca constituída por dois cones com seus vértices unidos, em uma linha vertical, um acima do outro;",
+
+                    "(ii) quando houver aparelho de pesca estendendo-se horizontalmente por mais de 150 metros a partir da embarcação, uma luz circular branca ou um cone com o vértice voltado para cima, na direção do aparelho de pesca;",
+
+                    "(iii) quando com seguimento através da água, além das luzes prescritas nesta alínea, luzes de bordos e uma luz de alcançado."
+
+                ]
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "Os sinais adicionais descritos no Anexo II deste Regulamento aplicam-se a uma embarcação engajada na pesca muito próxima de outras embarcações engajadas na pesca."
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "Uma embarcação, quando não estiver engajada na pesca, não deverá exibir as luzes ou marcas prescritas nesta Regra, mas somente aquelas prescritas para uma embarcação de seu comprimento."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "A vessel engaged in fishing, whether underway or at anchor, shall exhibit only the lights and shapes prescribed in this Rule."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "A vessel when engaged in trawling, by which is meant the dragging through the water of a dredge net or other apparatus used as a fishing appliance, shall exhibit:",
+
+                itens: [
+
+                    "(i) two all-round lights in a vertical line, the upper being green and the lower white, or a shape consisting of two cones with their apexes together in a vertical line one above the other;",
+
+                    "(ii) a masthead light abaft of and higher than the all-round green light; a vessel of less than 50 metres in length shall not be obliged to exhibit such a light but may do so;",
+
+                    "(iii) when making way through the water, in addition to the lights prescribed in this paragraph, sidelights and a sternlight."
+
+                ]
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "A vessel engaged in fishing, other than trawling, shall exhibit:",
+
+                itens: [
+
+                    "(i) two all-round lights in a vertical line, the upper being red and the lower white, or a shape consisting of two cones with apexes together in a vertical line one above the other;",
+
+                    "(ii) when there is outlying gear extending more than 150 metres horizontally from the vessel, an all-round white light or a cone apex upwards in the direction of the gear;",
+
+                    "(iii) when making way through the water, in addition to the lights prescribed in this paragraph, sidelights and a sternlight."
+
+                ]
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "The additional signals described in Annex II to these Regulations apply to a vessel engaged in fishing in close proximity to other vessels engaged in fishing."
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "A vessel when not engaged in fishing shall not exhibit the lights or shapes prescribed in this Rule, but only those prescribed for a vessel of her length."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Vessel engaged in fishing",
+
+                texto:
+                    "A aplicação da Regra 26 deverá considerar a definição da Regra 3(d). A embarcação deverá estar pescando com redes, linhas, aparelhos de arrasto ou outros equipamentos de pesca que restrinjam sua capacidade de manobra."
+            },
+
+            {
+                titulo: "Pesca sem restrição da capacidade de manobra",
+
+                texto:
+                    "A definição da Regra 3(d) não inclui embarcações pescando com linhas de corrico ou outros aparelhos de pesca que não restrinjam sua capacidade de manobra."
+            },
+
+            {
+                titulo: "Tipo de embarcação versus condição operacional",
+
+                texto:
+                    "Uma embarcação construída ou equipada para a atividade pesqueira não está automaticamente engajada na pesca para os efeitos do COLREG. A condição operacional deverá satisfazer a definição da Regra 3(d)."
+            },
+
+            {
+                titulo: "Whether underway or at anchor",
+
+                texto:
+                    "A Regra 26(a) aplica-se à embarcação engajada na pesca tanto em movimento quanto fundeada."
+            },
+
+            {
+                titulo: "Shall exhibit only",
+
+                texto:
+                    "A embarcação engajada na pesca deverá exibir somente as luzes e marcas prescritas pela Regra 26, incluindo os sinais adicionais aplicáveis por força da alínea (d)."
+            },
+
+            {
+                titulo: "Embarcação engajada na pesca e fundeada",
+
+                texto:
+                    "A Regra 26(a) não determina a adição das luzes e marcas gerais de fundeio da Regra 30 à configuração de uma embarcação efetivamente engajada na pesca."
+            },
+
+            {
+                titulo: "Trawling — Pesca de arrasto",
+
+                texto:
+                    "A própria Regra 26(b) caracteriza a pesca de arrasto como o arrasto através da água de uma rede ou outro aparelho utilizado como equipamento de pesca."
+            },
+
+            {
+                titulo: "Green over white",
+
+                texto:
+                    "A embarcação engajada na pesca de arrasto deverá exibir duas luzes circulares em linha vertical.",
+
+                itens: [
+
+                    "Luz superior: verde.",
+
+                    "Luz inferior: branca.",
+
+                    "Arco horizontal de cada luz: 360 graus."
+
+                ]
+            },
+
+            {
+                titulo: "Luz de mastro do arrasteiro",
+
+                texto:
+                    "A Regra 26(b)(ii) prescreve uma luz de mastro por ante-a-ré e mais alta que a luz circular verde."
+            },
+
+            {
+                titulo: "Exceção para embarcações inferiores a 50 metros",
+
+                texto:
+                    "A luz de mastro prevista na Regra 26(b)(ii) não é obrigatória para embarcações inferiores a 50 metros, mas poderá ser exibida."
+            },
+
+            {
+                titulo: "Diferença entre as Regras 23 e 26",
+
+                texto:
+                    "A luz de mastro prevista na Regra 26(b)(ii) pertence à configuração específica da pesca de arrasto. Não se deve aplicar automaticamente a configuração geral de duas luzes de mastro da Regra 23(a)."
+            },
+
+            {
+                titulo: "Fishing other than trawling",
+
+                texto:
+                    "A Regra 26(c) estabelece uma configuração distinta para embarcações engajadas na pesca por métodos diferentes do arrasto."
+            },
+
+            {
+                titulo: "Red over white",
+
+                texto:
+                    "A embarcação engajada na pesca distinta do arrasto deverá exibir duas luzes circulares em linha vertical.",
+
+                itens: [
+
+                    "Luz superior: encarnada.",
+
+                    "Luz inferior: branca.",
+
+                    "Arco horizontal de cada luz: 360 graus."
+
+                ]
+            },
+
+            {
+                titulo: "Marca diurna comum",
+
+                texto:
+                    "As embarcações engajadas na pesca de arrasto e na pesca distinta do arrasto possuem a mesma configuração básica de marca diurna: dois cones em linha vertical com seus vértices unidos."
+            },
+
+            {
+                titulo: "Outlying gear",
+
+                texto:
+                    "Quando o aparelho de pesca, na pesca distinta do arrasto, se estender horizontalmente por mais de 150 metros a partir da embarcação, deverá ser exibido um sinal adicional na direção desse aparelho."
+            },
+
+            {
+                titulo: "Sinal adicional noturno",
+
+                texto:
+                    "A Regra 26(c)(ii) prescreve uma luz circular branca na direção do aparelho de pesca quando satisfeita a condição de extensão horizontal superior a 150 metros."
+            },
+
+            {
+                titulo: "Sinal adicional diurno",
+
+                texto:
+                    "A marca adicional consiste em um cone com o vértice voltado para cima, exibido na direção do aparelho de pesca."
+            },
+
+            {
+                titulo: "Extensão horizontal do aparelho de pesca",
+
+                texto:
+                    "O limite de 150 metros refere-se à extensão horizontal a partir da embarcação. Não deve ser confundido automaticamente com o comprimento total de uma rede ou linha de pesca."
+            },
+
+            {
+                titulo: "Making way through the water",
+
+                texto:
+                    "As Regras 26(b)(iii) e 26(c)(iii) condicionam a exibição adicional das luzes de bordos e da luz de alcançado à existência de seguimento através da água."
+            },
+
+            {
+                titulo: "Underway versus making way",
+
+                texto:
+                    "Uma embarcação engajada na pesca pode estar underway sem apresentar seguimento através da água. Nessa situação, a configuração de identificação da atividade pesqueira permanece aplicável, mas as luzes adicionais previstas nas subalíneas (b)(iii) e (c)(iii) não são exigidas."
+            },
+
+            {
+                titulo: "Anexo II",
+
+                texto:
+                    "A Regra 26(d) estabelece a aplicação dos sinais adicionais descritos no Anexo II às embarcações engajadas na pesca muito próximas de outras embarcações também engajadas na pesca."
+            },
+
+            {
+                titulo: "Encerramento da atividade pesqueira",
+
+                texto:
+                    "Quando a embarcação deixar de estar engajada na pesca, não deverá continuar exibindo as luzes ou marcas prescritas pela Regra 26."
+            },
+
+            {
+                titulo: "Relação com as regras de governo",
+
+                texto:
+                    "A identificação de uma embarcação engajada na pesca é relevante para a aplicação das Regras 9, 10 e 18. Sua condição não representa uma prioridade absoluta em todas as situações de navegação."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Green over white",
+
+                texto:
+                    "Verde sobre branca: embarcação engajada na pesca de arrasto."
+            },
+
+            {
+                titulo: "Red over white",
+
+                texto:
+                    "Encarnada sobre branca: embarcação engajada na pesca distinta do arrasto."
+            },
+
+            {
+                titulo: "Red over green",
+
+                texto:
+                    "Encarnada sobre verde pertence à configuração facultativa da embarcação a vela, conforme a Regra 25(c), e não à Regra 26."
+            },
+
+            {
+                titulo: "Only",
+
+                texto:
+                    "A palavra only na Regra 26(a) é relevante para determinar a configuração de luzes e marcas da embarcação efetivamente engajada na pesca."
+            },
+
+            {
+                titulo: "At anchor",
+
+                texto:
+                    "A Regra 26 também se aplica à embarcação engajada na pesca enquanto fundeada."
+            },
+
+            {
+                titulo: "Dois cones com vértices unidos",
+
+                texto:
+                    "A marca diurna básica é a mesma para a pesca de arrasto e para a pesca distinta do arrasto."
+            },
+
+            {
+                titulo: "Exatamente 50 metros",
+
+                texto:
+                    "Um arrasteiro de comprimento exatamente igual a 50 metros deverá exibir a luz de mastro prevista na Regra 26(b)(ii)."
+            },
+
+            {
+                titulo: "Abaft of and higher than",
+
+                texto:
+                    "A luz de mastro do arrasteiro deverá estar por ante-a-ré e mais alta que a luz circular verde."
+            },
+
+            {
+                titulo: "More than 150 metres",
+
+                texto:
+                    "A exigência adicional da Regra 26(c)(ii) aplica-se quando a extensão horizontal do aparelho de pesca for superior a 150 metros, não quando for exatamente igual a 150 metros."
+            },
+
+            {
+                titulo: "Horizontally from the vessel",
+
+                texto:
+                    "A referência é a extensão horizontal do aparelho a partir da embarcação."
+            },
+
+            {
+                titulo: "In the direction of the gear",
+
+                texto:
+                    "A luz circular branca ou o cone adicional deverá ser exibido na direção do aparelho de pesca."
+            },
+
+            {
+                titulo: "Apex upwards",
+
+                texto:
+                    "O cone adicional da Regra 26(c)(ii) possui vértice para cima. Não confundir com o cone de vértice para baixo da Regra 25(e)."
+            },
+
+            {
+                titulo: "Making way through the water",
+
+                texto:
+                    "As luzes de bordos e de alcançado são adicionais quando a embarcação engajada na pesca apresenta seguimento através da água."
+            },
+
+            {
+                titulo: "Annex II",
+
+                texto:
+                    "Os sinais adicionais para embarcações engajadas na pesca muito próximas umas das outras são tratados no Anexo II."
+            },
+
+            {
+                titulo: "Not engaged in fishing",
+
+                texto:
+                    "A Regra 26(e) proíbe a exibição das luzes e marcas da atividade pesqueira quando a embarcação não estiver efetivamente engajada na pesca."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Vessel engaged in fishing",
+
+                pt: "Embarcação engajada na pesca",
+
+                significado:
+                    "Embarcação que satisfaz a definição normativa da Regra 3(d)."
+            },
+
+            {
+                en: "Trawling",
+
+                pt: "Pesca de arrasto",
+
+                significado:
+                    "Arrasto através da água de uma rede ou outro aparelho utilizado como equipamento de pesca."
+            },
+
+            {
+                en: "Trawler",
+
+                pt: "Arrasteiro",
+
+                significado:
+                    "Embarcação empregada na pesca de arrasto."
+            },
+
+            {
+                en: "Dredge net",
+
+                pt: "Rede de arrasto",
+
+                significado:
+                    "Equipamento mencionado na definição de trawling da Regra 26(b)."
+            },
+
+            {
+                en: "Fishing appliance",
+
+                pt: "Equipamento de pesca",
+
+                significado:
+                    "Aparelho empregado na atividade pesqueira."
+            },
+
+            {
+                en: "Green over white",
+
+                pt: "Verde sobre branca",
+
+                significado:
+                    "Expressão mnemônica da configuração luminosa da pesca de arrasto."
+            },
+
+            {
+                en: "Red over white",
+
+                pt: "Encarnada sobre branca",
+
+                significado:
+                    "Expressão mnemônica da configuração luminosa da pesca distinta do arrasto."
+            },
+
+            {
+                en: "Fishing other than trawling",
+
+                pt: "Pesca distinta do arrasto",
+
+                significado:
+                    "Modalidade abrangida pela Regra 26(c)."
+            },
+
+            {
+                en: "Outlying gear",
+
+                pt: "Aparelho de pesca que se estende para fora da embarcação",
+
+                significado:
+                    "Equipamento cuja extensão horizontal poderá determinar a exibição do sinal adicional da Regra 26(c)(ii)."
+            },
+
+            {
+                en: "Apexes together",
+
+                pt: "Vértices unidos",
+
+                significado:
+                    "Disposição dos dois cones que constituem a marca diurna básica da atividade pesqueira."
+            },
+
+            {
+                en: "Cone apex upwards",
+
+                pt: "Cone com vértice para cima",
+
+                significado:
+                    "Marca adicional que indica a direção do aparelho de pesca na condição prevista pela Regra 26(c)(ii)."
+            },
+
+            {
+                en: "At anchor",
+
+                pt: "Fundeada",
+
+                significado:
+                    "Condição também abrangida pela Regra 26(a)."
+            },
+
+            {
+                en: "Making way through the water",
+
+                pt: "Com seguimento através da água",
+
+                significado:
+                    "Condição que determina a exibição adicional das luzes de bordos e de alcançado."
+            },
+
+            {
+                en: "Close proximity",
+
+                pt: "Muito próximas",
+
+                significado:
+                    "Condição operacional mencionada na Regra 26(d), relativa à aplicação dos sinais adicionais do Anexo II."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Arrasteiro de 35 metros com seguimento",
+
+                texto:
+                    "A embarcação encontra-se efetivamente engajada na pesca de arrasto e apresenta seguimento através da água.",
+
+                itens: [
+
+                    "Luz circular verde sobre luz circular branca.",
+
+                    "Luzes de bordos.",
+
+                    "Luz de alcançado.",
+
+                    "Luz de mastro facultativa, conforme a Regra 26(b)(ii)."
+
+                ]
+            },
+
+            {
+                titulo: "Situação 2 — Arrasteiro de 65 metros com seguimento",
+
+                itens: [
+
+                    "Luz circular verde sobre luz circular branca.",
+
+                    "Luz de mastro por ante-a-ré e mais alta que a luz circular verde.",
+
+                    "Luzes de bordos.",
+
+                    "Luz de alcançado."
+
+                ]
+            },
+
+            {
+                titulo: "Situação 3 — Arrasteiro sem seguimento",
+
+                texto:
+                    "Considerando que a embarcação permanece engajada na pesca, deverá manter as luzes de identificação da atividade e a luz de mastro, quando aplicável. As luzes adicionais da Regra 26(b)(iii) dependem da existência de seguimento através da água."
+            },
+
+            {
+                titulo: "Situação 4 — Pesca distinta do arrasto",
+
+                texto:
+                    "Uma embarcação engajada na pesca distinta do arrasto deverá exibir luz circular encarnada sobre luz circular branca, observadas as demais condições da Regra 26(c)."
+            },
+
+            {
+                titulo: "Situação 5 — Aparelho de pesca a 150 metros",
+
+                texto:
+                    "O aparelho de pesca estende-se horizontalmente por exatamente 150 metros a partir da embarcação. A exigência adicional da Regra 26(c)(ii) não é acionada por esse comprimento."
+            },
+
+            {
+                titulo: "Situação 6 — Aparelho de pesca a 180 metros",
+
+                texto:
+                    "Considerando uma embarcação engajada na pesca distinta do arrasto, deverá ser exibida uma luz circular branca ou uma marca cônica com vértice para cima, na direção do aparelho de pesca, conforme o período de aplicação estabelecido pela Regra 20."
+            },
+
+            {
+                titulo: "Situação 7 — Embarcação engajada na pesca e fundeada",
+
+                texto:
+                    "A configuração deverá ser determinada pela Regra 26, que expressamente contempla a embarcação engajada na pesca enquanto fundeada."
+            },
+
+            {
+                titulo: "Situação 8 — Embarcação pesqueira em trânsito",
+
+                texto:
+                    "Uma embarcação pesqueira recolheu seus equipamentos e navega em direção ao porto sem estar engajada na pesca. Não deverá exibir as luzes ou marcas da Regra 26, observando as disposições aplicáveis à sua condição."
+            },
+
+            {
+                titulo: "Situação 9 — Pesca com linhas de corrico",
+
+                texto:
+                    "Quando os aparelhos empregados não restringirem a capacidade de manobra, a embarcação não satisfará a definição de vessel engaged in fishing da Regra 3(d)."
+            },
+
+            {
+                titulo: "Situação 10 — Embarcações pescando muito próximas",
+
+                texto:
+                    "Além das configurações pertinentes da Regra 26, deverão ser observadas as disposições aplicáveis do Anexo II."
+            },
+
+            {
+                titulo: "Situação 11 — Identificação diurna",
+
+                texto:
+                    "A observação de dois cones com vértices unidos indica a marca básica de uma embarcação engajada na pesca. Essa marca, isoladamente, não permite distinguir a pesca de arrasto da pesca distinta do arrasto."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Separação de tráfego",
+                href: "#colreg-tss"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part C — Rule 26, paragraphs (a) to (e). Referências cruzadas: Rules 3(d), 3(i), 9, 10, 18, 20, 21, 22, Annex I and Annex II. Conteúdo programático PSCPP: 39.1.3, 39.1.6 e 39.1.7."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 9
+//
+// RULE 25 — SAILING VESSELS UNDERWAY
+//           AND VESSELS UNDER OARS
+//
+// RULE 26 — FISHING VESSELS
+//
+// PRÓXIMO BLOCO:
+//
+// RULE 27 — VESSELS NOT UNDER COMMAND OR
+//           RESTRICTED IN THEIR ABILITY TO MANOEUVRE
+//
+// RULE 28 — VESSELS CONSTRAINED BY THEIR DRAUGHT
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
