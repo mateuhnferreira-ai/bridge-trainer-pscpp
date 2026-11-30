@@ -4545,3 +4545,1950 @@ if (
 //
 // INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
 // =====================================================
+
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+//
+// RIPEAM INTERACTIVE TRAINER
+//
+// PART B — STEERING AND SAILING RULES
+//
+// SECTION I — CONDUCT OF VESSELS
+// IN ANY CONDITION OF VISIBILITY
+//
+// BLOCO 3 — REGRAS 9 E 10
+//
+// Referência:
+// IMO — COLREG 1972
+// Consolidated Edition 2018
+//
+// Texto inglês: transcrição do PDF fornecido.
+// Texto português: tradução técnica não oficial.
+// =====================================================
+
+
+window.COLREG_REGRAS.push(
+
+
+    // =================================================
+    // REGRA 9 — CANAIS ESTREITOS
+    // RULE 9 — NARROW CHANNELS
+    // =================================================
+
+    {
+
+        id: "regra-9",
+
+        numero: 9,
+
+        parte: "B",
+
+        tituloPt: "Regra 9 — Canais estreitos",
+
+        tituloEn: "Rule 9 — Narrow Channels",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // Tradução técnica não oficial
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Uma embarcação que navegue ao longo de um canal estreito ou via de acesso deverá manter-se tão próxima do limite exterior do canal ou via de acesso situado a seu boreste quanto seja seguro e praticável."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Uma embarcação de comprimento inferior a 20 metros ou uma embarcação a vela não deverá impedir a passagem de uma embarcação que somente possa navegar com segurança dentro de um canal estreito ou via de acesso."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Uma embarcação engajada na pesca não deverá impedir a passagem de qualquer outra embarcação que esteja navegando dentro de um canal estreito ou via de acesso."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "Uma embarcação não deverá cruzar um canal estreito ou via de acesso se tal cruzamento impedir a passagem de uma embarcação que somente possa navegar com segurança dentro desse canal ou via de acesso. Esta última embarcação poderá utilizar o sinal sonoro prescrito na Regra 34(d), se estiver em dúvida quanto à intenção da embarcação que cruza."
+            },
+
+            {
+                titulo: "(e)",
+
+                itens: [
+
+                    "(i) Em um canal estreito ou via de acesso, quando a ultrapassagem somente puder ocorrer se a embarcação a ser ultrapassada tiver de tomar uma ação para permitir uma passagem segura, a embarcação que pretende ultrapassar deverá indicar sua intenção emitindo o sinal apropriado prescrito na Regra 34(c)(i). A embarcação a ser ultrapassada deverá, se estiver de acordo, emitir o sinal apropriado prescrito na Regra 34(c)(ii) e tomar medidas para permitir uma passagem segura. Se estiver em dúvida, poderá emitir os sinais prescritos na Regra 34(d).",
+
+                    "(ii) Esta Regra não dispensa a embarcação que ultrapassa de sua obrigação prevista na Regra 13."
+
+                ]
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "Uma embarcação que se aproxime de uma curva ou de uma área de um canal estreito ou via de acesso onde outras embarcações possam estar ocultas por uma obstrução intermediária deverá navegar com particular vigilância e cautela e deverá emitir o sinal apropriado prescrito na Regra 34(e)."
+            },
+
+            {
+                titulo: "(g)",
+
+                texto:
+                    "Qualquer embarcação deverá, se as circunstâncias do caso permitirem, evitar fundear em um canal estreito."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // COLREG — Consolidated Edition 2018
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "A vessel proceeding along the course of a narrow channel or fairway shall keep as near to the outer limit of the channel or fairway which lies on her starboard side as is safe and practicable."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "A vessel of less than 20 metres in length or a sailing vessel shall not impede the passage of a vessel which can safely navigate only within a narrow channel or fairway."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "A vessel engaged in fishing shall not impede the passage of any other vessel navigating within a narrow channel or fairway."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "A vessel shall not cross a narrow channel or fairway if such crossing impedes the passage of a vessel which can safely navigate only within such channel or fairway. The latter vessel may use the sound signal prescribed in Rule 34(d) if in doubt as to the intention of the crossing vessel."
+            },
+
+            {
+                titulo: "(e)",
+
+                itens: [
+
+                    "(i) In a narrow channel or fairway when overtaking can take place only if the vessel to be overtaken has to take action to permit safe passing, the vessel intending to overtake shall indicate her intention by sounding the appropriate signal prescribed in Rule 34(c)(i). The vessel to be overtaken shall, if in agreement, sound the appropriate signal prescribed in Rule 34(c)(ii) and take steps to permit safe passing. If in doubt she may sound the signals prescribed in Rule 34(d).",
+
+                    "(ii) This Rule does not relieve the overtaking vessel of her obligation under Rule 13."
+
+                ]
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "A vessel nearing a bend or an area of a narrow channel or fairway where other vessels may be obscured by an intervening obstruction shall navigate with particular alertness and caution and shall sound the appropriate signal prescribed in Rule 34(e)."
+            },
+
+            {
+                titulo: "(g)",
+
+                texto:
+                    "Any vessel shall, if the circumstances of the case admit, avoid anchoring in a narrow channel."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Regra 9(a) — Posicionamento no canal",
+
+                texto:
+                    "A embarcação que navega longitudinalmente em um canal estreito ou fairway deverá manter-se próxima do limite exterior situado a seu boreste, respeitando simultaneamente as condições de segurança e praticabilidade."
+            },
+
+            {
+                titulo: "As is safe and practicable",
+
+                texto:
+                    "A obrigação de aproximação do limite exterior não é absoluta. A própria regra condiciona o posicionamento da embarcação ao que seja seguro e praticável."
+            },
+
+            {
+                titulo: "Limite exterior e margem física",
+
+                texto:
+                    "O limite exterior do canal navegável não corresponde necessariamente à margem física do rio ou da via aquática. A avaliação operacional deve considerar a área efetivamente disponível para navegação."
+            },
+
+            {
+                titulo: "Aplicação dos conhecimentos de manobrabilidade",
+
+                texto:
+                    "A determinação de uma posição lateral segura pode exigir a consideração de fatores hidrodinâmicos e geométricos estudados na disciplina de Manobrabilidade.",
+
+                itens: [
+
+                    "Bank effect — efeito de margem.",
+
+                    "Bank suction — sucção de margem.",
+
+                    "Bow cushion — efeito de repulsão na proa.",
+
+                    "Squat — aumento do calado dinâmico e alteração do trim.",
+
+                    "Under-keel clearance — folga abaixo da quilha.",
+
+                    "Largura disponível para navegação.",
+
+                    "Capacidade de governo da embarcação."
+
+                ]
+            },
+
+            {
+                titulo: "Regra 9(b) — Embarcações menores e embarcações a vela",
+
+                texto:
+                    "A obrigação de não impedir a passagem é atribuída às embarcações de comprimento inferior a 20 metros ou às embarcações a vela, em relação às embarcações que somente possam navegar com segurança dentro do canal estreito ou fairway."
+            },
+
+            {
+                titulo: "Less than 20 metres",
+
+                texto:
+                    "A expressão significa comprimento estritamente inferior a 20 metros. Uma embarcação com exatamente 20 metros não se enquadra nessa condição específica de comprimento."
+            },
+
+            {
+                titulo: "Sailing vessel",
+
+                texto:
+                    "A condição relativa à embarcação a vela é independente da condição de comprimento. A alínea (b) não limita sua aplicação às embarcações a vela menores que 20 metros."
+            },
+
+            {
+                titulo: "Can safely navigate only within",
+
+                texto:
+                    "A condição da embarcação cuja passagem não deverá ser impedida está relacionada à possibilidade de navegar com segurança somente dentro do canal ou fairway. A regra não exige expressamente uma categoria específica de comprimento, tonelagem ou calado."
+            },
+
+            {
+                titulo: "Regra 9(c) — Embarcações engajadas na pesca",
+
+                texto:
+                    "A embarcação engajada na pesca não deverá impedir a passagem de qualquer outra embarcação que esteja navegando dentro do canal estreito ou fairway."
+            },
+
+            {
+                titulo: "Diferença entre as alíneas (b) e (c)",
+
+                itens: [
+
+                    "Alínea (b): protege a passagem da embarcação que somente possa navegar com segurança dentro do canal ou fairway.",
+
+                    "Alínea (c): protege a passagem de qualquer outra embarcação que esteja navegando dentro do canal ou fairway."
+
+                ]
+            },
+
+            {
+                titulo: "Regra 9(d) — Cruzamento do canal",
+
+                texto:
+                    "A regra não estabelece uma proibição absoluta de cruzamento. O cruzamento é proibido quando impedir a passagem de uma embarcação que somente possa navegar com segurança dentro daquele canal ou fairway."
+            },
+
+            {
+                titulo: "Dúvida quanto à intenção da embarcação que cruza",
+
+                texto:
+                    "A embarcação cuja passagem possa ser impedida poderá utilizar o sinal sonoro previsto na Regra 34(d), caso esteja em dúvida quanto à intenção da embarcação que realiza o cruzamento."
+            },
+
+            {
+                titulo: "Regra 9(e)(i) — Ultrapassagem condicionada à cooperação",
+
+                texto:
+                    "O procedimento específico da alínea (e)(i) aplica-se quando a ultrapassagem somente puder ocorrer mediante uma ação da embarcação a ser ultrapassada para permitir uma passagem segura."
+            },
+
+            {
+                titulo: "Sequência normativa da ultrapassagem",
+
+                itens: [
+
+                    "A embarcação que pretende ultrapassar indica sua intenção mediante o sinal da Regra 34(c)(i).",
+
+                    "A embarcação a ser ultrapassada, se estiver de acordo, emite o sinal previsto na Regra 34(c)(ii).",
+
+                    "A embarcação a ser ultrapassada toma medidas para permitir uma passagem segura.",
+
+                    "Em caso de dúvida, a embarcação a ser ultrapassada poderá emitir os sinais previstos na Regra 34(d)."
+
+                ]
+            },
+
+            {
+                titulo: "Regra 9(e)(ii) — Permanência da obrigação da Regra 13",
+
+                texto:
+                    "A concordância da embarcação a ser ultrapassada não transfere nem elimina a obrigação da embarcação que ultrapassa estabelecida pela Regra 13."
+            },
+
+            {
+                titulo: "Interação hidrodinâmica durante a ultrapassagem",
+
+                texto:
+                    "Como complemento operacional, a ultrapassagem em águas restritas pode envolver forças laterais e momentos de guinada decorrentes da interação entre os cascos. A concordância por sinais sonoros não constitui, isoladamente, garantia de segurança hidrodinâmica."
+            },
+
+            {
+                titulo: "Regra 9(f) — Curvas e obstruções",
+
+                texto:
+                    "A aproximação de uma curva ou área onde outras embarcações possam estar ocultas por uma obstrução exige particular vigilância e cautela, além da emissão do sinal sonoro previsto na Regra 34(e)."
+            },
+
+            {
+                titulo: "Particular alertness and caution",
+
+                texto:
+                    "A expressão estabelece uma exigência de atenção especial diante da possibilidade de existirem embarcações ocultas por uma obstrução intermediária."
+            },
+
+            {
+                titulo: "Regra 9(g) — Fundeio",
+
+                texto:
+                    "Qualquer embarcação deverá evitar fundear em um canal estreito quando as circunstâncias do caso permitirem. O dispositivo não estabelece uma proibição absoluta de fundeio em todas as circunstâncias."
+            },
+
+            {
+                titulo: "Relação com a Regra 8(f)",
+
+                texto:
+                    "As obrigações de não impedir a passagem previstas na Regra 9 devem ser interpretadas em conjunto com a Regra 8(f), incluindo a necessidade de ação antecipada quando exigida pelas circunstâncias e a permanência das obrigações quando houver risco de abalroamento."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Boreste — Starboard side",
+
+                texto:
+                    "A Regra 9(a) estabelece a aproximação do limite exterior situado a boreste, e não a bombordo."
+            },
+
+            {
+                titulo: "Seguro E praticável",
+
+                texto:
+                    "A expressão safe and practicable estabelece duas condições que devem ser preservadas na interpretação do posicionamento lateral."
+            },
+
+            {
+                titulo: "Comprimento inferior a 20 metros",
+
+                texto:
+                    "Less than 20 metres não inclui uma embarcação de exatamente 20 metros."
+            },
+
+            {
+                titulo: "Conjunção OR",
+
+                texto:
+                    "A Regra 9(b) utiliza or entre a condição de comprimento inferior a 20 metros e a condição de embarcação a vela. Não é necessário reunir simultaneamente as duas características."
+            },
+
+            {
+                titulo: "Embarcação restrita pelo canal",
+
+                texto:
+                    "A expressão can safely navigate only within não deve ser automaticamente confundida com a definição de vessel constrained by her draught da Regra 3(h)."
+            },
+
+            {
+                titulo: "Embarcação engajada na pesca",
+
+                texto:
+                    "A alínea (c) utiliza any other vessel. Sua obrigação não se limita às embarcações que somente possam navegar com segurança dentro do canal."
+            },
+
+            {
+                titulo: "Cruzamento condicionado",
+
+                texto:
+                    "A Regra 9(d) não proíbe indiscriminadamente todos os cruzamentos de canais estreitos."
+            },
+
+            {
+                titulo: "Sinal de dúvida",
+
+                texto:
+                    "A alínea (d) utiliza may ao tratar da possibilidade de emissão do sinal sonoro previsto na Regra 34(d)."
+            },
+
+            {
+                titulo: "Ultrapassagem",
+
+                texto:
+                    "A condição específica da Regra 9(e)(i) é a necessidade de ação da embarcação a ser ultrapassada para permitir uma passagem segura."
+            },
+
+            {
+                titulo: "If in agreement",
+
+                texto:
+                    "A emissão do sinal de concordância pela embarcação a ser ultrapassada está condicionada à sua concordância com a ultrapassagem."
+            },
+
+            {
+                titulo: "Regra 13 permanece aplicável",
+
+                texto:
+                    "A Regra 9(e)(ii) declara expressamente que a embarcação que ultrapassa não fica dispensada de sua obrigação prevista na Regra 13."
+            },
+
+            {
+                titulo: "Curvas e obstruções",
+
+                texto:
+                    "A Regra 9(f) exige tanto a navegação com particular vigilância e cautela quanto a emissão do sinal sonoro apropriado."
+            },
+
+            {
+                titulo: "Fundeio",
+
+                texto:
+                    "A expressão if the circumstances of the case admit impede interpretar a Regra 9(g) como uma proibição absoluta."
+            },
+
+            {
+                titulo: "Narrow channel e fairway",
+
+                texto:
+                    "As alíneas anteriores mencionam narrow channel or fairway. A alínea (g), entretanto, utiliza especificamente narrow channel."
+            },
+
+            {
+                titulo: "Aplicação em qualquer visibilidade",
+
+                texto:
+                    "A Regra 9 pertence à Seção I da Parte B. Seu campo geral de aplicação deve ser interpretado conforme a Regra 4."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Narrow channel",
+
+                pt: "Canal estreito",
+
+                significado:
+                    "Canal cuja condição de navegação deve ser avaliada considerando suas características e as circunstâncias das embarcações envolvidas."
+            },
+
+            {
+                en: "Fairway",
+
+                pt: "Via de acesso ou via navegável",
+
+                significado:
+                    "Via utilizada para a navegação das embarcações."
+            },
+
+            {
+                en: "Outer limit",
+
+                pt: "Limite exterior",
+
+                significado:
+                    "Limite lateral exterior do canal ou fairway."
+            },
+
+            {
+                en: "Starboard side",
+
+                pt: "Boreste",
+
+                significado:
+                    "Lado direito da embarcação quando observado em direção à proa."
+            },
+
+            {
+                en: "Safe and practicable",
+
+                pt: "Seguro e praticável",
+
+                significado:
+                    "Condição que considera tanto a segurança quanto a possibilidade prática de execução."
+            },
+
+            {
+                en: "Shall not impede",
+
+                pt: "Não deverá impedir",
+
+                significado:
+                    "Obrigação de não impedir a passagem, interpretada em conjunto com a Regra 8(f)."
+            },
+
+            {
+                en: "Vessel engaged in fishing",
+
+                pt: "Embarcação engajada na pesca",
+
+                significado:
+                    "Categoria normativa definida na Regra 3(d)."
+            },
+
+            {
+                en: "Crossing vessel",
+
+                pt: "Embarcação que cruza",
+
+                significado:
+                    "Embarcação que realiza o cruzamento da via navegável considerada."
+            },
+
+            {
+                en: "Overtaking vessel",
+
+                pt: "Embarcação que ultrapassa",
+
+                significado:
+                    "Embarcação sujeita às obrigações de ultrapassagem previstas na Regra 13."
+            },
+
+            {
+                en: "Vessel to be overtaken",
+
+                pt: "Embarcação a ser ultrapassada",
+
+                significado:
+                    "Embarcação que será ultrapassada por outra."
+            },
+
+            {
+                en: "Safe passing",
+
+                pt: "Passagem segura",
+
+                significado:
+                    "Passagem executada em condições adequadas de segurança."
+            },
+
+            {
+                en: "If in agreement",
+
+                pt: "Se estiver de acordo",
+
+                significado:
+                    "Condição de concordância da embarcação a ser ultrapassada."
+            },
+
+            {
+                en: "Bend",
+
+                pt: "Curva",
+
+                significado:
+                    "Trecho curvo do canal ou fairway."
+            },
+
+            {
+                en: "Intervening obstruction",
+
+                pt: "Obstrução intermediária",
+
+                significado:
+                    "Obstrução situada entre as embarcações, capaz de ocultar sua presença."
+            },
+
+            {
+                en: "Particular alertness and caution",
+
+                pt: "Particular vigilância e cautela",
+
+                significado:
+                    "Atenção especial exigida nas condições previstas pela Regra 9(f)."
+            },
+
+            {
+                en: "Anchoring",
+
+                pt: "Fundeio",
+
+                significado:
+                    "Operação de fundear uma embarcação."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Navegação próxima ao limite do canal",
+
+                texto:
+                    "Um navio navega em um canal estreito cuja margem de boreste apresenta profundidade limitada e possibilidade de efeitos hidrodinâmicos de margem."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A Regra 9(a) determina a aproximação do limite exterior de boreste somente até onde seja seguro e praticável. Não exige que o navio adote uma posição lateral que comprometa sua segurança."
+            },
+
+            {
+                titulo: "Situação 2 — Embarcação a vela de 25 metros",
+
+                texto:
+                    "Uma embarcação a vela de 25 metros encontra um navio que somente pode navegar com segurança dentro de um canal estreito."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A embarcação a vela permanece sujeita à obrigação da Regra 9(b), independentemente de possuir comprimento superior a 20 metros."
+            },
+
+            {
+                titulo: "Situação 3 — Embarcação engajada na pesca",
+
+                texto:
+                    "Uma embarcação engajada na pesca encontra uma embarcação de pequeno porte navegando dentro do canal."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A Regra 9(c) estabelece a obrigação de não impedir a passagem de qualquer outra embarcação navegando dentro do canal ou fairway."
+            },
+
+            {
+                titulo: "Situação 4 — Cruzamento de um canal",
+
+                texto:
+                    "Uma embarcação pretende cruzar um canal utilizado por um navio que somente pode navegar com segurança dentro de seus limites."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "O cruzamento não deverá ser realizado se impedir a passagem daquele navio. A obrigação de não impedir deve ser interpretada também conforme a Regra 8(f)."
+            },
+
+            {
+                titulo: "Situação 5 — Ultrapassagem com cooperação",
+
+                texto:
+                    "Uma embarcação pretende ultrapassar outra em um canal estreito, mas a passagem segura depende de uma ação da embarcação a ser ultrapassada."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "Deverá ser observado o procedimento previsto na Regra 9(e)(i), incluindo os sinais sonoros correspondentes. A embarcação que ultrapassa permanece sujeita à Regra 13."
+            },
+
+            {
+                titulo: "Situação 6 — Curva com visibilidade obstruída",
+
+                texto:
+                    "Um navio aproxima-se de uma curva do canal onde uma obstrução impede a observação de embarcações que possam estar navegando no sentido contrário."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A Regra 9(f) exige particular vigilância e cautela, além da emissão do sinal sonoro previsto na Regra 34(e)."
+            },
+
+            {
+                titulo: "Situação 7 — Necessidade de fundeio",
+
+                texto:
+                    "Uma embarcação enfrenta uma situação em que o fundeio dentro do canal pode tornar-se necessário para preservar a segurança."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A Regra 9(g) determina evitar o fundeio quando as circunstâncias permitirem. A avaliação da situação concreta deve considerar também as demais obrigações normativas aplicáveis."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Canais estreitos",
+
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Sinais sonoros",
+
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+
+                href: "#colreg-treinamento"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part B — Section I, Rule 9, paragraphs (a) to (g), including (e)(i) and (e)(ii). Referências cruzadas: Rules 4, 8(f), 13, 34(c), 34(d) and 34(e). Conteúdo programático PSCPP: 39.1.2.1."
+
+    },
+
+
+    // =================================================
+    // REGRA 10 — ESQUEMAS DE SEPARAÇÃO DE TRÁFEGO
+    // RULE 10 — TRAFFIC SEPARATION SCHEMES
+    // =================================================
+
+    {
+
+        id: "regra-10",
+
+        numero: 10,
+
+        parte: "B",
+
+        tituloPt: "Regra 10 — Esquemas de separação de tráfego",
+
+        tituloEn: "Rule 10 — Traffic Separation Schemes",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // Tradução técnica não oficial
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Esta Regra aplica-se aos esquemas de separação de tráfego adotados pela Organização e não dispensa qualquer embarcação de sua obrigação prevista em qualquer outra regra."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Uma embarcação que utilize um esquema de separação de tráfego deverá:",
+
+                itens: [
+
+                    "(i) seguir na via de tráfego apropriada, na direção geral do fluxo de tráfego daquela via;",
+
+                    "(ii) tanto quanto praticável, manter-se afastada de uma linha de separação de tráfego ou zona de separação;",
+
+                    "(iii) normalmente entrar ou sair de uma via de tráfego em sua extremidade, mas, quando entrar ou sair por qualquer dos lados, deverá fazê-lo formando um ângulo tão pequeno quanto praticável com a direção geral do fluxo de tráfego."
+
+                ]
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Uma embarcação deverá, tanto quanto praticável, evitar cruzar vias de tráfego, mas, se obrigada a fazê-lo, deverá cruzá-las com uma proa tão próxima quanto praticável de um ângulo reto com a direção geral do fluxo de tráfego."
+            },
+
+            {
+                titulo: "(d)",
+
+                itens: [
+
+                    "(i) Uma embarcação não deverá utilizar uma zona de tráfego costeiro quando puder utilizar com segurança a via de tráfego apropriada dentro do esquema de separação de tráfego adjacente. Entretanto, embarcações de comprimento inferior a 20 metros, embarcações a vela e embarcações engajadas na pesca poderão utilizar a zona de tráfego costeiro.",
+
+                    "(ii) Não obstante a subalínea (d)(i), uma embarcação poderá utilizar uma zona de tráfego costeiro quando estiver a caminho de ou procedente de um porto, instalação ou estrutura offshore, estação de práticos ou qualquer outro local situado dentro da zona de tráfego costeiro, ou para evitar perigo imediato."
+
+                ]
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "Uma embarcação, que não seja uma embarcação que esteja cruzando ou uma embarcação que esteja entrando ou saindo de uma via de tráfego, normalmente não deverá entrar em uma zona de separação ou cruzar uma linha de separação, exceto:",
+
+                itens: [
+
+                    "(i) em casos de emergência, para evitar perigo imediato;",
+
+                    "(ii) para engajar-se na pesca dentro de uma zona de separação."
+
+                ]
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "Uma embarcação que navegue em áreas próximas às extremidades dos esquemas de separação de tráfego deverá fazê-lo com particular cautela."
+            },
+
+            {
+                titulo: "(g)",
+
+                texto:
+                    "Uma embarcação deverá, tanto quanto praticável, evitar fundear em um esquema de separação de tráfego ou em áreas próximas às suas extremidades."
+            },
+
+            {
+                titulo: "(h)",
+
+                texto:
+                    "Uma embarcação que não esteja utilizando um esquema de separação de tráfego deverá evitá-lo mantendo uma distância tão ampla quanto praticável."
+            },
+
+            {
+                titulo: "(i)",
+
+                texto:
+                    "Uma embarcação engajada na pesca não deverá impedir a passagem de qualquer embarcação que esteja seguindo uma via de tráfego."
+            },
+
+            {
+                titulo: "(j)",
+
+                texto:
+                    "Uma embarcação de comprimento inferior a 20 metros ou uma embarcação a vela não deverá impedir a passagem segura de uma embarcação de propulsão mecânica que esteja seguindo uma via de tráfego."
+            },
+
+            {
+                titulo: "(k)",
+
+                texto:
+                    "Uma embarcação com capacidade de manobra restrita, quando engajada em uma operação para a manutenção da segurança da navegação em um esquema de separação de tráfego, fica dispensada de cumprir esta Regra na medida necessária para realizar a operação."
+            },
+
+            {
+                titulo: "(l)",
+
+                texto:
+                    "Uma embarcação com capacidade de manobra restrita, quando engajada em uma operação de lançamento, manutenção ou recolhimento de um cabo submarino dentro de um esquema de separação de tráfego, fica dispensada de cumprir esta Regra na medida necessária para realizar a operação."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        //
+        // Transcrição da edição fornecida.
+        //
+        // Preservadas inclusive as grafias
+        // Applies e meters encontradas no PDF.
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "This Rule Applies to traffic separation schemes adopted by the Organization and does not relieve any vessel of her obligation under any other rule."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "A vessel using a traffic separation scheme shall:",
+
+                itens: [
+
+                    "(i) proceed in the appropriate traffic lane in the general direction of traffic flow for that lane;",
+
+                    "(ii) so far as practicable keep clear of a traffic separation line or separation zone;",
+
+                    "(iii) normally join or leave a traffic lane at the termination of the lane, but when joining or leaving from either side shall do so at as small an angle to the general direction of traffic flow as practicable."
+
+                ]
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "A vessel shall so far as practicable avoid crossing traffic lanes, but if obliged to do so shall cross on a heading as nearly as practicable at right angles to the general direction of traffic flow."
+            },
+
+            {
+                titulo: "(d)",
+
+                itens: [
+
+                    "(i) A vessel shall not use an inshore traffic zone when she can safely use the appropriate traffic lane within the adjacent traffic separation scheme. However, vessels of less than 20 meters in length, sailing vessels and vessels engaged in fishing may use the inshore traffic zone.",
+
+                    "(ii) Notwithstanding subparagraph (d) (i), a vessel may use an inshore traffic zone when en route to or from a port, offshore installation or structure, pilot station or any other place situated within the inshore traffic zone, or to avoid immediate danger."
+
+                ]
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "A vessel, other than a crossing vessel, or a vessel joining or leaving a lane shall not normally enter a separation zone or cross a separation line except:",
+
+                itens: [
+
+                    "(i) in cases of emergency to avoid immediate danger;",
+
+                    "(ii) to engage in fishing within a separation zone."
+
+                ]
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "A vessel navigating in areas near the terminations of traffic separation schemes shall do so with particular caution."
+            },
+
+            {
+                titulo: "(g)",
+
+                texto:
+                    "A vessel shall so far as practicable avoid anchoring in a traffic separation scheme or in areas near its terminations."
+            },
+
+            {
+                titulo: "(h)",
+
+                texto:
+                    "A vessel not using a traffic separation scheme shall avoid it by as wide a margin as is practicable."
+            },
+
+            {
+                titulo: "(i)",
+
+                texto:
+                    "A vessel engaged in fishing shall not impede the passage of any vessel following a traffic lane."
+            },
+
+            {
+                titulo: "(j)",
+
+                texto:
+                    "A vessel of less than 20 meters in length or a sailing vessel shall not impede the safe passage of a power-driven vessel following a traffic lane."
+            },
+
+            {
+                titulo: "(k)",
+
+                texto:
+                    "A vessel restricted in her ability to manoeuvre when engaged in an operation for the maintenance of safety of navigation in a traffic separation scheme is exempted from complying with this Rule to the extent necessary to carry out the operation."
+            },
+
+            {
+                titulo: "(l)",
+
+                texto:
+                    "A vessel restricted in her ability to manoeuvre when engaged in an operation for the laying, servicing or picking up of a submarine cable, within a traffic separation scheme, is exempted from complying with this Rule to the extent necessary to carry out the operation."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Regra 10(a) — Campo de aplicação",
+
+                texto:
+                    "A Regra 10 aplica-se aos esquemas de separação de tráfego adotados pela Organização Marítima Internacional. Sua aplicação não dispensa as embarcações das obrigações estabelecidas pelas demais regras."
+            },
+
+            {
+                titulo: "Traffic Separation Scheme — TSS",
+
+                texto:
+                    "Um esquema de separação de tráfego organiza os fluxos de navegação mediante elementos destinados a separar e orientar o movimento das embarcações."
+            },
+
+            {
+                titulo: "Elementos fundamentais",
+
+                itens: [
+
+                    "Traffic lane — via de tráfego.",
+
+                    "Traffic separation line — linha de separação de tráfego.",
+
+                    "Separation zone — zona de separação.",
+
+                    "Inshore traffic zone — zona de tráfego costeiro.",
+
+                    "Termination — extremidade da via ou do esquema."
+
+                ]
+            },
+
+            {
+                titulo: "Regra 10(b)(i) — Direção geral do fluxo",
+
+                texto:
+                    "A embarcação que utiliza um TSS deverá seguir na via de tráfego apropriada e na direção geral do fluxo estabelecido para aquela via."
+            },
+
+            {
+                titulo: "General direction of traffic flow",
+
+                texto:
+                    "A expressão refere-se à direção geral do fluxo de tráfego da via. Não significa necessariamente que todas as embarcações devam manter um valor idêntico de proa."
+            },
+
+            {
+                titulo: "Regra 10(b)(ii) — Linha e zona de separação",
+
+                texto:
+                    "A embarcação que utiliza o esquema deverá manter-se afastada da linha ou zona de separação tanto quanto praticável."
+            },
+
+            {
+                titulo: "Regra 10(b)(iii) — Entrada e saída",
+
+                texto:
+                    "A entrada e a saída de uma via de tráfego deverão normalmente ocorrer em sua extremidade. Quando realizadas lateralmente, deverão ocorrer com um ângulo tão pequeno quanto praticável em relação à direção geral do fluxo."
+            },
+
+            {
+                titulo: "Regra 10(c) — Cruzamento das vias",
+
+                texto:
+                    "O cruzamento deverá ser evitado tanto quanto praticável. Quando a embarcação for obrigada a cruzar, deverá fazê-lo com uma proa tão próxima quanto praticável de um ângulo reto com a direção geral do fluxo."
+            },
+
+            {
+                titulo: "Heading não é Course Over Ground",
+
+                texto:
+                    "O texto da Regra 10(c) utiliza expressamente heading. A proa representa a orientação longitudinal da embarcação, enquanto o Course Over Ground representa a direção do deslocamento efetivo sobre o fundo."
+            },
+
+            {
+                titulo: "Influência da corrente durante o cruzamento",
+
+                texto:
+                    "Na presença de corrente, uma embarcação cuja proa esteja orientada perpendicularmente ao fluxo geral de tráfego poderá apresentar uma trajetória sobre o fundo que não seja perpendicular."
+            },
+
+            {
+                titulo: "Interpretação normativa do cruzamento",
+
+                texto:
+                    "Não se deve substituir a exigência de heading por uma exigência de Course Over Ground perpendicular. Essa distinção é particularmente importante em questões de reprodução literal da Regra 10(c)."
+            },
+
+            {
+                titulo: "Entrada lateral versus cruzamento",
+
+                itens: [
+
+                    "Entrada ou saída lateral — Regra 10(b)(iii): ângulo tão pequeno quanto praticável em relação ao fluxo.",
+
+                    "Cruzamento — Regra 10(c): proa tão próxima quanto praticável de um ângulo reto em relação ao fluxo."
+
+                ]
+            },
+
+            {
+                titulo: "Regra 10(d)(i) — Zona de tráfego costeiro",
+
+                texto:
+                    "Uma embarcação não deverá utilizar a zona de tráfego costeiro quando puder utilizar com segurança a via apropriada do esquema adjacente."
+            },
+
+            {
+                titulo: "Categorias expressamente autorizadas",
+
+                texto:
+                    "A própria Regra 10(d)(i) permite a utilização da zona de tráfego costeiro pelas seguintes categorias:",
+
+                itens: [
+
+                    "Embarcações de comprimento inferior a 20 metros.",
+
+                    "Embarcações a vela.",
+
+                    "Embarcações engajadas na pesca."
+
+                ]
+            },
+
+            {
+                titulo: "Regra 10(d)(ii) — Outras situações permitidas",
+
+                texto:
+                    "Não obstante a disposição anterior, uma embarcação poderá utilizar a zona de tráfego costeiro nas situações expressamente previstas.",
+
+                itens: [
+
+                    "Quando estiver a caminho de ou procedente de um porto situado na zona.",
+
+                    "Quando estiver a caminho de ou procedente de uma instalação ou estrutura offshore situada na zona.",
+
+                    "Quando estiver a caminho de ou procedente de uma estação de práticos situada na zona.",
+
+                    "Quando estiver a caminho de ou procedente de qualquer outro local situado na zona.",
+
+                    "Para evitar perigo imediato."
+
+                ]
+            },
+
+            {
+                titulo: "Regra 10(e) — Entrada na zona de separação",
+
+                texto:
+                    "A disposição geral determina que a embarcação normalmente não deverá entrar na zona de separação ou cruzar uma linha de separação, ressalvadas as embarcações que cruzam, entram ou saem de uma via e as exceções expressamente estabelecidas."
+            },
+
+            {
+                titulo: "Exceções da Regra 10(e)",
+
+                itens: [
+
+                    "Casos de emergência para evitar perigo imediato.",
+
+                    "Realização de atividade de pesca dentro de uma zona de separação."
+
+                ]
+            },
+
+            {
+                titulo: "Regra 10(f) — Extremidades dos esquemas",
+
+                texto:
+                    "A navegação em áreas próximas às extremidades dos esquemas de separação de tráfego exige particular cautela."
+            },
+
+            {
+                titulo: "Importância operacional das extremidades",
+
+                texto:
+                    "Nessas regiões podem ocorrer convergência, divergência, entrada, saída e cruzamento de fluxos de embarcações, aumentando a complexidade da avaliação do tráfego."
+            },
+
+            {
+                titulo: "Regra 10(g) — Fundeio",
+
+                texto:
+                    "O fundeio deverá ser evitado tanto quanto praticável, não apenas dentro do esquema de separação de tráfego, mas também nas áreas próximas às suas extremidades."
+            },
+
+            {
+                titulo: "Regra 10(h) — Embarcação que não utiliza o TSS",
+
+                texto:
+                    "Uma embarcação que não utiliza o esquema deverá evitá-lo mantendo uma margem de afastamento tão ampla quanto praticável."
+            },
+
+            {
+                titulo: "Regra 10(i) — Embarcações engajadas na pesca",
+
+                texto:
+                    "A embarcação engajada na pesca não deverá impedir a passagem de qualquer embarcação que esteja seguindo uma via de tráfego."
+            },
+
+            {
+                titulo: "Regra 10(j) — Embarcações menores e embarcações a vela",
+
+                texto:
+                    "Uma embarcação de comprimento inferior a 20 metros ou uma embarcação a vela não deverá impedir a passagem segura de uma embarcação de propulsão mecânica que esteja seguindo uma via de tráfego."
+            },
+
+            {
+                titulo: "Diferença entre as alíneas (i) e (j)",
+
+                itens: [
+
+                    "Alínea (i): any vessel following a traffic lane.",
+
+                    "Alínea (j): a power-driven vessel following a traffic lane.",
+
+                    "Alínea (i): passagem.",
+
+                    "Alínea (j): passagem segura."
+
+                ]
+            },
+
+            {
+                titulo: "Regra 10(k) — Manutenção da segurança da navegação",
+
+                texto:
+                    "A dispensa de cumprimento da Regra 10 aplica-se à embarcação com capacidade de manobra restrita quando engajada em operação destinada à manutenção da segurança da navegação no esquema."
+            },
+
+            {
+                titulo: "Regra 10(l) — Cabos submarinos",
+
+                texto:
+                    "A dispensa prevista nesta alínea aplica-se à embarcação com capacidade de manobra restrita quando engajada em operação de lançamento, manutenção ou recolhimento de cabo submarino dentro do esquema."
+            },
+
+            {
+                titulo: "To the extent necessary",
+
+                texto:
+                    "As dispensas previstas nas alíneas (k) e (l) são limitadas à extensão necessária para a realização da operação. Não representam autorização irrestrita para desconsiderar todas as disposições do COLREG."
+            },
+
+            {
+                titulo: "Relação com as demais regras",
+
+                texto:
+                    "A utilização de uma via de tráfego não confere, por si só, prioridade absoluta sobre todas as outras embarcações. A Regra 10(a) mantém expressamente as obrigações estabelecidas pelas demais regras aplicáveis."
+            },
+
+            {
+                titulo: "Relação com a Regra 8(f)",
+
+                texto:
+                    "As obrigações de não impedir a passagem ou a passagem segura previstas nas alíneas (i) e (j) devem ser interpretadas em conjunto com a Regra 8(f)."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Adopted by the Organization",
+
+                texto:
+                    "O campo de aplicação expresso da Regra 10 refere-se aos esquemas adotados pela Organização."
+            },
+
+            {
+                titulo: "Outras regras permanecem aplicáveis",
+
+                texto:
+                    "A Regra 10(a) declara expressamente que nenhuma embarcação fica dispensada de suas obrigações previstas nas demais regras."
+            },
+
+            {
+                titulo: "Appropriate traffic lane",
+
+                texto:
+                    "A embarcação deverá utilizar a via apropriada e seguir a direção geral do fluxo de tráfego daquela via."
+            },
+
+            {
+                titulo: "Normally",
+
+                texto:
+                    "A entrada e a saída pelas extremidades constituem o procedimento normal, não uma obrigação absoluta de utilizar exclusivamente as extremidades."
+            },
+
+            {
+                titulo: "Entrada e saída lateral",
+
+                texto:
+                    "A Regra 10(b)(iii) estabelece um ângulo tão pequeno quanto praticável em relação à direção geral do fluxo."
+            },
+
+            {
+                titulo: "Cruzamento",
+
+                texto:
+                    "A Regra 10(c) estabelece uma proa tão próxima quanto praticável de um ângulo reto com a direção geral do fluxo."
+            },
+
+            {
+                titulo: "Heading versus COG",
+
+                texto:
+                    "A palavra heading deve ser preservada. A norma não utiliza Course Over Ground para estabelecer a condição angular do cruzamento."
+            },
+
+            {
+                titulo: "90 graus",
+
+                texto:
+                    "A expressão as nearly as practicable at right angles não estabelece uma exigência absoluta de exatamente 90 graus em todas as circunstâncias."
+            },
+
+            {
+                titulo: "Zona de tráfego costeiro",
+
+                texto:
+                    "A proibição geral de utilização está condicionada à possibilidade de utilizar com segurança a via apropriada do esquema adjacente."
+            },
+
+            {
+                titulo: "Três categorias autorizadas pela Regra 10(d)(i)",
+
+                itens: [
+
+                    "Vessels of less than 20 meters in length.",
+
+                    "Sailing vessels.",
+
+                    "Vessels engaged in fishing."
+
+                ]
+            },
+
+            {
+                titulo: "Estação de práticos",
+
+                texto:
+                    "Pilot station é expressamente mencionada na Regra 10(d)(ii). A autorização relaciona-se à navegação de ou para a estação situada dentro da zona de tráfego costeiro."
+            },
+
+            {
+                titulo: "Perigo imediato",
+
+                texto:
+                    "A possibilidade de utilizar a zona de tráfego costeiro para evitar perigo imediato está expressamente prevista na Regra 10(d)(ii)."
+            },
+
+            {
+                titulo: "Zona de separação e zona de tráfego costeiro",
+
+                texto:
+                    "Separation zone e inshore traffic zone são elementos distintos. Suas condições de utilização não devem ser confundidas."
+            },
+
+            {
+                titulo: "Pesca na zona de separação",
+
+                texto:
+                    "A Regra 10(e)(ii) admite a entrada na zona de separação para a realização de atividade de pesca."
+            },
+
+            {
+                titulo: "Fundeio nas extremidades",
+
+                texto:
+                    "A Regra 10(g) inclui tanto o esquema de separação de tráfego quanto as áreas próximas às suas extremidades."
+            },
+
+            {
+                titulo: "Any vessel",
+
+                texto:
+                    "A Regra 10(i) estabelece que a embarcação engajada na pesca não deverá impedir a passagem de qualquer embarcação que siga uma via de tráfego."
+            },
+
+            {
+                titulo: "Power-driven vessel",
+
+                texto:
+                    "A Regra 10(j) refere-se especificamente à passagem segura de uma embarcação de propulsão mecânica que siga uma via de tráfego."
+            },
+
+            {
+                titulo: "Passage e safe passage",
+
+                texto:
+                    "A alínea (i) utiliza passage, enquanto a alínea (j) utiliza safe passage. Preserve essa distinção em questões de precisão literal."
+            },
+
+            {
+                titulo: "Dispensas específicas",
+
+                texto:
+                    "A simples condição de capacidade de manobra restrita não concede automaticamente as dispensas das alíneas (k) e (l). A embarcação deverá estar engajada nas operações expressamente previstas."
+            },
+
+            {
+                titulo: "Cabos submarinos",
+
+                texto:
+                    "A Regra 10(l) menciona especificamente laying, servicing or picking up of a submarine cable."
+            },
+
+            {
+                titulo: "Limitação da dispensa",
+
+                texto:
+                    "To the extent necessary significa que a dispensa se restringe ao necessário para a realização da operação."
+            },
+
+            {
+                titulo: "Aplicação em qualquer visibilidade",
+
+                texto:
+                    "A Regra 10 pertence à Seção I da Parte B, aplicável em qualquer condição de visibilidade conforme a Regra 4."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Traffic Separation Scheme — TSS",
+
+                pt: "Esquema de separação de tráfego",
+
+                significado:
+                    "Sistema de organização e separação dos fluxos de tráfego marítimo."
+            },
+
+            {
+                en: "Traffic lane",
+
+                pt: "Via de tráfego",
+
+                significado:
+                    "Área destinada à navegação em determinada direção geral do fluxo."
+            },
+
+            {
+                en: "Traffic flow",
+
+                pt: "Fluxo de tráfego",
+
+                significado:
+                    "Movimento geral das embarcações em determinada direção."
+            },
+
+            {
+                en: "Traffic separation line",
+
+                pt: "Linha de separação de tráfego",
+
+                significado:
+                    "Linha utilizada para separar os fluxos ou áreas de tráfego."
+            },
+
+            {
+                en: "Separation zone",
+
+                pt: "Zona de separação",
+
+                significado:
+                    "Área destinada à separação de fluxos ou áreas de tráfego."
+            },
+
+            {
+                en: "Inshore traffic zone — ITZ",
+
+                pt: "Zona de tráfego costeiro",
+
+                significado:
+                    "Zona costeira associada ao esquema de separação de tráfego, cuja utilização é disciplinada pela Regra 10(d)."
+            },
+
+            {
+                en: "Termination",
+
+                pt: "Extremidade",
+
+                significado:
+                    "Extremidade de uma via ou de um esquema de separação de tráfego, conforme o contexto."
+            },
+
+            {
+                en: "Joining a traffic lane",
+
+                pt: "Entrada em uma via de tráfego",
+
+                significado:
+                    "Ingresso da embarcação em uma via de tráfego."
+            },
+
+            {
+                en: "Leaving a traffic lane",
+
+                pt: "Saída de uma via de tráfego",
+
+                significado:
+                    "Retirada da embarcação de uma via de tráfego."
+            },
+
+            {
+                en: "Crossing traffic lanes",
+
+                pt: "Cruzamento de vias de tráfego",
+
+                significado:
+                    "Travessia de uma ou mais vias de tráfego."
+            },
+
+            {
+                en: "Heading — HDG",
+
+                pt: "Proa",
+
+                significado:
+                    "Direção para a qual está orientado o eixo longitudinal da embarcação."
+            },
+
+            {
+                en: "Course Over Ground — COG",
+
+                pt: "Rumo sobre o fundo",
+
+                significado:
+                    "Direção do deslocamento efetivo da embarcação em relação ao fundo."
+            },
+
+            {
+                en: "Right angles",
+
+                pt: "Ângulos retos",
+
+                significado:
+                    "Ângulos de 90 graus."
+            },
+
+            {
+                en: "So far as practicable",
+
+                pt: "Tanto quanto praticável",
+
+                significado:
+                    "Condição normativa que considera a possibilidade prática de cumprimento."
+            },
+
+            {
+                en: "Notwithstanding",
+
+                pt: "Não obstante",
+
+                significado:
+                    "Expressão que introduz uma disposição aplicável apesar da condição estabelecida anteriormente."
+            },
+
+            {
+                en: "En route to or from",
+
+                pt: "A caminho de ou procedente de",
+
+                significado:
+                    "Condição de deslocamento em direção a determinado local ou a partir dele."
+            },
+
+            {
+                en: "Offshore installation",
+
+                pt: "Instalação offshore",
+
+                significado:
+                    "Instalação situada no ambiente marítimo."
+            },
+
+            {
+                en: "Pilot station",
+
+                pt: "Estação de práticos",
+
+                significado:
+                    "Local associado às operações de praticagem, expressamente mencionado na Regra 10(d)(ii)."
+            },
+
+            {
+                en: "Immediate danger",
+
+                pt: "Perigo imediato",
+
+                significado:
+                    "Condição de perigo cuja necessidade de prevenção fundamenta as exceções normativas pertinentes."
+            },
+
+            {
+                en: "Particular caution",
+
+                pt: "Particular cautela",
+
+                significado:
+                    "Cautela especial exigida nas proximidades das extremidades dos esquemas."
+            },
+
+            {
+                en: "Power-driven vessel",
+
+                pt: "Embarcação de propulsão mecânica",
+
+                significado:
+                    "Categoria normativa definida na Regra 3(b)."
+            },
+
+            {
+                en: "Vessel restricted in her ability to manoeuvre — RAM",
+
+                pt: "Embarcação com capacidade de manobra restrita",
+
+                significado:
+                    "Categoria normativa definida na Regra 3(g)."
+            },
+
+            {
+                en: "Maintenance of safety of navigation",
+
+                pt: "Manutenção da segurança da navegação",
+
+                significado:
+                    "Finalidade da operação expressamente prevista na Regra 10(k)."
+            },
+
+            {
+                en: "Submarine cable",
+
+                pt: "Cabo submarino",
+
+                significado:
+                    "Cabo instalado no ambiente submarino."
+            },
+
+            {
+                en: "Laying",
+
+                pt: "Lançamento",
+
+                significado:
+                    "Operação de instalação de um cabo submarino."
+            },
+
+            {
+                en: "Servicing",
+
+                pt: "Manutenção",
+
+                significado:
+                    "Operação de manutenção ou assistência técnica de um cabo submarino."
+            },
+
+            {
+                en: "Picking up",
+
+                pt: "Recolhimento",
+
+                significado:
+                    "Operação de recuperação ou recolhimento de um cabo submarino."
+            },
+
+            {
+                en: "Exempted",
+
+                pt: "Dispensada",
+
+                significado:
+                    "Condição de dispensa normativa dentro dos limites expressamente estabelecidos."
+            },
+
+            {
+                en: "To the extent necessary",
+
+                pt: "Na medida necessária",
+
+                significado:
+                    "Limitação da dispensa à extensão necessária para realizar a operação."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Entrada lateral em uma via",
+
+                texto:
+                    "Um navio pretende ingressar lateralmente em uma via cujo fluxo geral de tráfego possui direção de 090°."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A entrada lateral deverá ser realizada formando um ângulo tão pequeno quanto praticável com a direção geral do fluxo, conforme a Regra 10(b)(iii). A norma não estabelece um valor angular fixo para essa entrada."
+            },
+
+            {
+                titulo: "Situação 2 — Cruzamento de uma via",
+
+                texto:
+                    "Uma embarcação necessita cruzar uma via cujo fluxo geral possui direção de 090°."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A embarcação deverá cruzar com uma proa tão próxima quanto praticável de um ângulo reto com a direção geral do fluxo, observando a Regra 10(c) e as demais regras aplicáveis."
+            },
+
+            {
+                titulo: "Situação 3 — Cruzamento sob influência de corrente",
+
+                texto:
+                    "Uma embarcação cruza uma via mantendo a proa orientada perpendicularmente à direção geral do fluxo. Uma corrente longitudinal à via produz deslocamento lateral da embarcação em relação à sua proa."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A trajetória sobre o fundo pode deixar de ser perpendicular mesmo quando a proa permanece perpendicular ao fluxo. A Regra 10(c) utiliza expressamente heading como referência angular."
+            },
+
+            {
+                titulo: "Situação 4 — Aproximação da estação de práticos",
+
+                texto:
+                    "Um navio mercante dirige-se a uma estação de práticos situada dentro de uma zona de tráfego costeiro."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A utilização da zona nessa condição está expressamente prevista na Regra 10(d)(ii), independentemente de a embarcação pertencer às categorias mencionadas na alínea (d)(i)."
+            },
+
+            {
+                titulo: "Situação 5 — Embarcação engajada na pesca",
+
+                texto:
+                    "Uma embarcação realiza atividade de pesca dentro de uma zona de separação."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A atividade encontra previsão na Regra 10(e)(ii). Entretanto, a embarcação engajada na pesca não deverá impedir a passagem de qualquer embarcação que esteja seguindo uma via de tráfego, conforme a Regra 10(i)."
+            },
+
+            {
+                titulo: "Situação 6 — Embarcação a vela",
+
+                texto:
+                    "Uma embarcação a vela cruza a trajetória de uma embarcação de propulsão mecânica que segue uma via de tráfego."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A embarcação a vela está sujeita à obrigação de não impedir a passagem segura prevista na Regra 10(j). A situação deverá ser avaliada também conforme a Regra 8(f) e as demais regras aplicáveis."
+            },
+
+            {
+                titulo: "Situação 7 — Embarcação de manutenção da segurança da navegação",
+
+                texto:
+                    "Uma embarcação com capacidade de manobra restrita realiza uma operação destinada à manutenção da segurança da navegação dentro de um esquema de separação de tráfego."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A Regra 10(k) estabelece dispensa de cumprimento da Regra 10 na medida necessária para a realização da operação."
+            },
+
+            {
+                titulo: "Situação 8 — Lançamento de cabo submarino",
+
+                texto:
+                    "Uma embarcação com capacidade de manobra restrita encontra-se engajada no lançamento de um cabo submarino dentro de um esquema."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A Regra 10(l) estabelece dispensa específica, limitada à extensão necessária para realizar a operação."
+            },
+
+            {
+                titulo: "Situação 9 — Navegação próxima à extremidade",
+
+                texto:
+                    "Um navio aproxima-se da extremidade de um esquema onde diferentes embarcações estão entrando, saindo ou convergindo para as vias de tráfego."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A Regra 10(f) exige particular cautela nessa região. As obrigações de vigilância, velocidade de segurança e avaliação do risco de abalroamento permanecem aplicáveis."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Separação de tráfego",
+
+                href: "#colreg-tss"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Visibilidade restrita e radar",
+
+                href: "#colreg-radar"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+
+                href: "#colreg-treinamento"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part B — Section I, Rule 10, paragraphs (a) to (l), including (b)(i) to (iii), (d)(i) and (ii), and (e)(i) and (ii). Referências cruzadas: Rules 4, 5, 6, 7 and 8(f). Conteúdo programático PSCPP: 39.1.2.1."
+
+    }
+
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 3 — PARTE B
+//
+// RULE 9 — NARROW CHANNELS
+// RULE 10 — TRAFFIC SEPARATION SCHEMES
+//
+// SECTION I — CONCLUÍDA
+//
+// PRÓXIMA ETAPA:
+//
+// SECTION II
+// CONDUCT OF VESSELS IN SIGHT OF ONE ANOTHER
+//
+// RULE 11 — APPLICATION
+// RULE 12 — SAILING VESSELS
+// RULE 13 — OVERTAKING
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
+
