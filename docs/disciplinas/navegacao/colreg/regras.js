@@ -18881,3 +18881,1457 @@ if (
 //
 // INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
 // =====================================================
+
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// PART C — LIGHTS AND SHAPES
+//
+// BLOCO 11 — REGRAS 29, 30 E 31
+//
+// Referência:
+// IMO — COLREG 1972
+// Consolidated Edition 2018
+//
+// Inglês: transcrição da publicação fornecida.
+// Português: tradução técnica não oficial.
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // REGRA 29 — EMBARCAÇÕES DE PRATICAGEM
+    // RULE 29 — PILOT VESSELS
+    // =================================================
+
+    {
+
+        id: "regra-29",
+
+        numero: 29,
+
+        parte: "C",
+
+        tituloPt:
+            "Regra 29 — Embarcações de praticagem",
+
+        tituloEn:
+            "Rule 29 — Pilot Vessels",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Uma embarcação engajada em serviço de praticagem deverá exibir:",
+
+                itens: [
+
+                    "(i) no tope do mastro ou próximo dele, duas luzes circulares em uma linha vertical, sendo a superior branca e a inferior encarnada;",
+
+                    "(ii) quando em movimento, adicionalmente, luzes de bordos e uma luz de alcançado;",
+
+                    "(iii) quando fundeada, além das luzes prescritas na subalínea (i), a luz, luzes ou marca prescritas na Regra 30 para embarcações fundeadas."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Uma embarcação de praticagem, quando não estiver engajada em serviço de praticagem, deverá exibir as luzes ou marcas prescritas para uma embarcação semelhante de seu comprimento."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "A vessel engaged on pilotage duty shall exhibit:",
+
+                itens: [
+
+                    "(i) at or near the masthead, two all-round lights in a vertical line, the upper being white and the lower red;",
+
+                    "(ii) when underway, in addition, sidelight and a sternlight;",
+
+                    "(iii) when at anchor, in addition to the lights prescribed in subparagraph (i), the light, lights or shape prescribed in Rule 30 for vessels at anchor."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "A pilot vessel when not engaged on pilotage duty shall exhibit the lights or shapes prescribed for a similar vessel of her length."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Engaged on pilotage duty",
+
+                texto:
+                    "A aplicação da configuração especial da Regra 29 depende de a embarcação estar efetivamente engajada em serviço de praticagem. Sua destinação permanente ao serviço de praticagem, isoladamente, não determina a exibição dessas luzes."
+            },
+
+            {
+                titulo: "White over red",
+
+                texto:
+                    "A configuração de identificação da embarcação engajada em serviço de praticagem consiste em duas luzes circulares dispostas verticalmente.",
+
+                itens: [
+
+                    "Luz superior: branca.",
+
+                    "Luz inferior: encarnada.",
+
+                    "Arco horizontal de cada luz: 360 graus.",
+
+                    "Localização: no tope do mastro ou próximo dele."
+
+                ]
+            },
+
+            {
+                titulo: "Configuração em movimento",
+
+                texto:
+                    "Quando underway, a embarcação engajada em serviço de praticagem deverá acrescentar as luzes de bordos e a luz de alcançado à configuração de identificação prevista na Regra 29(a)(i)."
+            },
+
+            {
+                titulo: "Underway versus making way through the water",
+
+                texto:
+                    "A Regra 29(a)(ii) utiliza a expressão when underway, diferentemente das Regras 26(b)(iii), 26(c)(iii), 27(a)(iii) e 27(b)(iii), que utilizam when making way through the water."
+            },
+
+            {
+                titulo: "Consequência normativa",
+
+                texto:
+                    "Uma embarcação engajada em serviço de praticagem que esteja em movimento, nos termos da Regra 3(i), deverá exibir as luzes adicionais da Regra 29(a)(ii), ainda que não apresente seguimento através da água."
+            },
+
+            {
+                titulo: "Embarcação de praticagem fundeada",
+
+                texto:
+                    "A Regra 29(a)(iii) estabelece uma configuração cumulativa. As luzes de identificação da praticagem deverão ser exibidas juntamente com os sinais de fundeio aplicáveis da Regra 30."
+            },
+
+            {
+                titulo: "Ausência de marca diurna específica",
+
+                texto:
+                    "A Regra 29 não estabelece uma marca diurna própria para identificar uma embarcação engajada em serviço de praticagem. Quando fundeada, deverá observar a marca de fundeio aplicável."
+            },
+
+            {
+                titulo: "Luz de mastro",
+
+                texto:
+                    "A configuração específica da Regra 29(a)(ii) não prescreve a luz de mastro definida na Regra 21(a). A luz circular branca superior da configuração de praticagem não deve ser confundida com uma masthead light de arco horizontal de 225 graus."
+            },
+
+            {
+                titulo: "Embarcação fora do serviço de praticagem",
+
+                texto:
+                    "Quando não estiver engajada em serviço de praticagem, a embarcação deverá exibir as luzes ou marcas prescritas para uma embarcação semelhante de seu comprimento, conforme a Regra 29(b)."
+            },
+
+            {
+                titulo: "Responsabilidades entre embarcações",
+
+                texto:
+                    "A condição de embarcação engajada em serviço de praticagem não constitui, por si só, uma categoria especial de preferência na Regra 18. A aplicação das regras de governo dependerá das condições normativas e operacionais efetivamente existentes."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "White over red",
+
+                texto:
+                    "Branca sobre encarnada: embarcação engajada em serviço de praticagem."
+            },
+
+            {
+                titulo: "Red over white",
+
+                texto:
+                    "Encarnada sobre branca identifica a configuração básica da pesca distinta do arrasto, conforme a Regra 26(c)(i). Não confundir com a praticagem."
+            },
+
+            {
+                titulo: "Shall exhibit",
+
+                texto:
+                    "A configuração da Regra 29(a) é obrigatória para a embarcação engajada em serviço de praticagem."
+            },
+
+            {
+                titulo: "When underway",
+
+                texto:
+                    "A exigência de luzes de bordos e de alcançado não está condicionada à existência de seguimento através da água."
+            },
+
+            {
+                titulo: "At or near the masthead",
+
+                texto:
+                    "A localização das duas luzes circulares deverá ser no tope do mastro ou próximo dele."
+            },
+
+            {
+                titulo: "At anchor",
+
+                texto:
+                    "A configuração de identificação da praticagem não substitui os sinais de fundeio da Regra 30."
+            },
+
+            {
+                titulo: "Not engaged on pilotage duty",
+
+                texto:
+                    "Quando fora do serviço de praticagem, a embarcação deverá observar a configuração correspondente a uma embarcação semelhante de seu comprimento."
+            },
+
+            {
+                titulo: "Precisão da publicação original",
+
+                texto:
+                    "A edição de 2018 fornecida ao projeto apresenta a palavra sidelight no singular na Regra 29(a)(ii). Essa grafia foi preservada na transcrição inglesa. A tradução técnica emprega luzes de bordos."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Pilot vessel",
+
+                pt: "Embarcação de praticagem",
+
+                significado:
+                    "Embarcação abrangida pelas disposições da Regra 29."
+            },
+
+            {
+                en: "Pilotage duty",
+
+                pt: "Serviço de praticagem",
+
+                significado:
+                    "Condição operacional que determina a aplicação da configuração específica da Regra 29(a)."
+            },
+
+            {
+                en: "White over red",
+
+                pt: "Branca sobre encarnada",
+
+                significado:
+                    "Expressão mnemônica da configuração luminosa de identificação da praticagem."
+            },
+
+            {
+                en: "Masthead",
+
+                pt: "Tope do mastro",
+
+                significado:
+                    "Local de referência para a instalação das luzes circulares da Regra 29(a)(i)."
+            },
+
+            {
+                en: "Underway",
+
+                pt: "Em movimento",
+
+                significado:
+                    "Condição definida na Regra 3(i), que não exige necessariamente seguimento através da água."
+            },
+
+            {
+                en: "Similar vessel of her length",
+
+                pt: "Embarcação semelhante de seu comprimento",
+
+                significado:
+                    "Referência utilizada pela Regra 29(b) para determinar a sinalização quando fora do serviço de praticagem."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Lancha de praticagem em serviço",
+
+                texto:
+                    "Uma lancha encontra-se em movimento e efetivamente engajada em serviço de praticagem.",
+
+                itens: [
+
+                    "Luz circular branca superior.",
+
+                    "Luz circular encarnada inferior.",
+
+                    "Luzes de bordos.",
+
+                    "Luz de alcançado."
+
+                ]
+            },
+
+            {
+                titulo: "Situação 2 — Aguardando o embarque do prático",
+
+                texto:
+                    "A embarcação permanece engajada em serviço de praticagem, não está fundeada, amarrada à terra ou encalhada, mas encontra-se sem seguimento através da água. Continua abrangida pela expressão underway e deverá observar a Regra 29(a)(ii)."
+            },
+
+            {
+                titulo: "Situação 3 — Embarcação de praticagem fundeada",
+
+                texto:
+                    "Permanecendo engajada em serviço de praticagem, deverá exibir as luzes circulares branca sobre encarnada e os sinais de fundeio aplicáveis da Regra 30."
+            },
+
+            {
+                titulo: "Situação 4 — Embarcação fora de serviço",
+
+                texto:
+                    "Uma embarcação de praticagem navega para manutenção, sem estar engajada em serviço de praticagem. Deverá observar a configuração prescrita para uma embarcação semelhante de seu comprimento."
+            },
+
+            {
+                titulo: "Situação 5 — Reconhecimento noturno",
+
+                texto:
+                    "A identificação de uma luz circular branca sobre uma encarnada permite reconhecer a configuração específica da praticagem. As demais luzes deverão ser avaliadas para determinar o aspecto e a condição operacional da embarcação."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part C — Rule 29, paragraphs (a) and (b). Referências cruzadas: Rules 3(i), 18, 20, 21, 22, 30 and Annex I. Conteúdo programático PSCPP: 39.1.3 e 39.1.6."
+
+    },
+
+
+    // =================================================
+    // REGRA 30 — EMBARCAÇÕES FUNDEADAS E ENCALHADAS
+    // RULE 30 — ANCHORED VESSELS AND VESSELS AGROUND
+    // =================================================
+
+    {
+
+        id: "regra-30",
+
+        numero: 30,
+
+        parte: "C",
+
+        tituloPt:
+            "Regra 30 — Embarcações fundeadas e embarcações encalhadas",
+
+        tituloEn:
+            "Rule 30 — Anchored Vessels and Vessels aground",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Uma embarcação fundeada deverá exibir, onde possa ser mais bem vista:",
+
+                itens: [
+
+                    "(i) na parte de vante, uma luz circular branca ou uma esfera;",
+
+                    "(ii) na popa ou próximo dela, e em um nível inferior ao da luz prescrita na subalínea (i), uma luz circular branca."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Uma embarcação de comprimento inferior a 50 metros poderá exibir uma luz circular branca, onde possa ser mais bem vista, em lugar das luzes prescritas na alínea (a) desta Regra."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Uma embarcação fundeada poderá, e uma embarcação de comprimento igual ou superior a 100 metros deverá, também utilizar as luzes de trabalho disponíveis ou luzes equivalentes para iluminar seus conveses."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "Uma embarcação encalhada deverá exibir as luzes prescritas na alínea (a) ou (b) desta Regra e, adicionalmente, onde possam ser mais bem vistas:",
+
+                itens: [
+
+                    "(i) duas luzes circulares encarnadas em uma linha vertical;",
+
+                    "(ii) três esferas em uma linha vertical."
+
+                ]
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "Uma embarcação de comprimento inferior a 7 metros, quando fundeada, que não esteja em um canal estreito, via navegável ou fundeadouro, nem próximo deles, ou onde outras embarcações normalmente navegam, não será obrigada a exibir as luzes ou marca prescritas nas alíneas (a) e (b) desta Regra."
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "Uma embarcação de comprimento inferior a 12 metros, quando encalhada, não será obrigada a exibir as luzes ou marcas prescritas nas subalíneas (d)(i) e (ii) desta Regra."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "A vessel at anchor shall exhibit where it can best be seen:",
+
+                itens: [
+
+                    "(i) in the fore part, an all-round white light or one ball;",
+
+                    "(ii) at or near the stern and at a lower level than the light prescribed in sub-paragraph (i), an all-round white light"
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "A vessel of less than 50 metres in length may exhibit an all-round white light where it can best be seen instead of the lights prescribed in paragraph (a) of this Rule."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "A vessel at anchor may, and a vessel of 100 metres and more in length shall, also use the available working or equivalent lights to illuminate her decks."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "A vessel aground shall exhibit the lights prescribed in paragraph (a) or (b) of this Rule and in addition, where they can best be seen:",
+
+                itens: [
+
+                    "(i) two all-round red lights in a vertical line;",
+
+                    "(ii) three balls in a vertical line."
+
+                ]
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "A vessel of less than 7 metres in length, when at anchor, not in or near a narrow channel, fairway or anchorage, or where other vessels normally navigate, shall not be required to exhibit the lights or shape prescribed in paragraphs (a), (b) of this Rule."
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "A vessel of less than 12 metres in length, when aground, shall not be required to exhibit the lights or shapes prescribed in sub-paragraphs (d)(i) and (ii) of this Rule."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Configuração geral de fundeio",
+
+                texto:
+                    "A Regra 30(a) estabelece a configuração geral das embarcações fundeadas.",
+
+                itens: [
+
+                    "Uma luz circular branca na parte de vante.",
+
+                    "Uma luz circular branca na popa ou próximo dela.",
+
+                    "A luz de ré deverá estar em nível inferior ao da luz de vante.",
+
+                    "Durante o dia, uma esfera na parte de vante."
+
+                ]
+            },
+
+            {
+                titulo: "Anchor light versus masthead light",
+
+                texto:
+                    "As luzes brancas de fundeio são luzes circulares, com arco horizontal de 360 graus. Não devem ser confundidas com as luzes de mastro da Regra 21(a), que possuem arco horizontal de 225 graus."
+            },
+
+            {
+                titulo: "Posicionamento relativo das luzes",
+
+                texto:
+                    "A Regra 30(a)(ii) exige que a luz de fundeio de ré esteja em nível inferior ao da luz de vante. Os requisitos técnicos complementares de posicionamento encontram-se no Anexo I."
+            },
+
+            {
+                titulo: "Embarcações inferiores a 50 metros",
+
+                texto:
+                    "A Regra 30(b) permite que uma embarcação de comprimento inferior a 50 metros substitua as duas luzes circulares brancas da configuração geral por uma única luz circular branca, onde possa ser mais bem vista."
+            },
+
+            {
+                titulo: "Natureza facultativa da configuração simplificada",
+
+                texto:
+                    "A expressão may exhibit indica que a embarcação inferior a 50 metros poderá utilizar a configuração simplificada. Não significa que esteja proibida de utilizar a configuração geral da alínea (a)."
+            },
+
+            {
+                titulo: "Marca diurna de fundeio",
+
+                texto:
+                    "A permissão da Regra 30(b) refere-se às luzes prescritas na alínea (a). A marca diurna de fundeio permanece sendo uma esfera na parte de vante, observada a dispensa específica da alínea (e)."
+            },
+
+            {
+                titulo: "Iluminação dos conveses",
+
+                texto:
+                    "A Regra 30(c) diferencia a iluminação dos conveses de acordo com o comprimento da embarcação fundeada.",
+
+                itens: [
+
+                    "Comprimento inferior a 100 metros: iluminação facultativa.",
+
+                    "Comprimento igual ou superior a 100 metros: iluminação obrigatória.",
+
+                    "Utilização das luzes de trabalho disponíveis ou de luzes equivalentes."
+
+                ]
+            },
+
+            {
+                titulo: "Iluminação adicional",
+
+                texto:
+                    "A iluminação dos conveses não substitui as luzes de fundeio. Trata-se de uma iluminação adicional, conforme a expressão also use presente na Regra 30(c)."
+            },
+
+            {
+                titulo: "Vessel aground",
+
+                texto:
+                    "A Regra 30(d) estabelece uma configuração específica para embarcações encalhadas, combinando as luzes prescritas para o fundeio com sinais adicionais de identificação do encalhe."
+            },
+
+            {
+                titulo: "Configuração noturna de encalhe",
+
+                itens: [
+
+                    "Luzes circulares brancas prescritas na Regra 30(a) ou (b), conforme aplicável.",
+
+                    "Duas luzes circulares encarnadas em linha vertical."
+
+                ]
+            },
+
+            {
+                titulo: "Configuração diurna de encalhe",
+
+                texto:
+                    "A marca específica da embarcação encalhada consiste em três esferas em linha vertical, exibidas onde possam ser mais bem vistas. A alínea (d) exige as luzes de fundeio, mas não acrescenta uma quarta esfera correspondente à marca diurna de fundeio."
+            },
+
+            {
+                titulo: "Embarcação encalhada versus embarcação sem governo",
+
+                texto:
+                    "Ambas podem apresentar duas luzes circulares encarnadas em linha vertical. Entretanto, a configuração de encalhe inclui as luzes circulares brancas de fundeio e possui três esferas como marca diurna, enquanto a configuração NUC possui duas esferas ou marcas semelhantes."
+            },
+
+            {
+                titulo: "Dispensa para embarcações inferiores a 7 metros",
+
+                texto:
+                    "A Regra 30(e) estabelece uma dispensa condicionada simultaneamente ao comprimento, à condição de fundeio e à localização da embarcação.",
+
+                itens: [
+
+                    "Comprimento inferior a 7 metros.",
+
+                    "Embarcação fundeada.",
+
+                    "Não estar em canal estreito, via navegável ou fundeadouro, nem próximo deles.",
+
+                    "Não estar onde outras embarcações normalmente navegam."
+
+                ]
+            },
+
+            {
+                titulo: "Dispensa para embarcações encalhadas inferiores a 12 metros",
+
+                texto:
+                    "A Regra 30(f) dispensa especificamente as luzes encarnadas e as três esferas previstas nas subalíneas (d)(i) e (ii). Não estabelece uma dispensa geral das luzes brancas prescritas na alínea (d) por referência às alíneas (a) ou (b)."
+            },
+
+            {
+                titulo: "Relação com a Regra 26",
+
+                texto:
+                    "Uma embarcação efetivamente engajada na pesca, mesmo fundeada, deverá observar a configuração específica da Regra 26(a), que determina a exibição somente das luzes e marcas prescritas naquela Regra."
+            },
+
+            {
+                titulo: "Relação com a Regra 27",
+
+                texto:
+                    "A configuração RAM geral fundeada acrescenta os sinais da Regra 30. Já a configuração específica de dragagem ou operações submarinas da Regra 27(d)(iii) substitui os sinais de fundeio pelos sinais prescritos naquela alínea."
+            },
+
+            {
+                titulo: "Relação com a Regra 29",
+
+                texto:
+                    "A embarcação engajada em serviço de praticagem enquanto fundeada acrescenta os sinais da Regra 30 às suas luzes circulares branca sobre encarnada."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Fore part",
+
+                texto:
+                    "A luz de fundeio de vante e a esfera da Regra 30(a)(i) são exibidas na parte de vante da embarcação."
+            },
+
+            {
+                titulo: "At a lower level",
+
+                texto:
+                    "A luz de fundeio de ré deverá estar em nível inferior ao da luz de vante."
+            },
+
+            {
+                titulo: "Less than 50 metres",
+
+                texto:
+                    "Somente embarcações inferiores a 50 metros estão abrangidas pela permissão da Regra 30(b)."
+            },
+
+            {
+                titulo: "Exatamente 50 metros",
+
+                texto:
+                    "Uma embarcação de exatamente 50 metros deverá observar a configuração geral de duas luzes circulares brancas."
+            },
+
+            {
+                titulo: "100 metres and more",
+
+                texto:
+                    "A iluminação dos conveses é obrigatória para embarcações fundeadas de comprimento igual ou superior a 100 metros."
+            },
+
+            {
+                titulo: "Exatamente 100 metros",
+
+                texto:
+                    "Uma embarcação fundeada de exatamente 100 metros já está abrangida pela obrigação de iluminação dos conveses."
+            },
+
+            {
+                titulo: "Three balls",
+
+                texto:
+                    "Três esferas em linha vertical identificam a marca diurna da embarcação encalhada."
+            },
+
+            {
+                titulo: "Duas luzes encarnadas",
+
+                texto:
+                    "A identificação de duas luzes encarnadas em linha vertical, isoladamente, não permite distinguir com segurança uma embarcação NUC de uma embarcação encalhada."
+            },
+
+            {
+                titulo: "Less than 7 metres",
+
+                texto:
+                    "A dispensa da Regra 30(e) não depende exclusivamente do comprimento. A localização da embarcação também deverá satisfazer as condições estabelecidas na alínea."
+            },
+
+            {
+                titulo: "Less than 12 metres",
+
+                texto:
+                    "A dispensa da Regra 30(f) refere-se somente aos sinais adicionais de encalhe previstos nas subalíneas (d)(i) e (ii)."
+            },
+
+            {
+                titulo: "Exatamente 12 metros",
+
+                texto:
+                    "Uma embarcação encalhada de exatamente 12 metros não está abrangida pela dispensa da Regra 30(f)."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "At anchor",
+
+                pt: "Fundeada",
+
+                significado:
+                    "Condição operacional abrangida pelas disposições de fundeio."
+            },
+
+            {
+                en: "Aground",
+
+                pt: "Encalhada",
+
+                significado:
+                    "Condição operacional abrangida pelas disposições específicas da Regra 30(d) e (f)."
+            },
+
+            {
+                en: "Anchor light",
+
+                pt: "Luz de fundeio",
+
+                significado:
+                    "Luz circular branca prescrita para a configuração de fundeio."
+            },
+
+            {
+                en: "Fore part",
+
+                pt: "Parte de vante",
+
+                significado:
+                    "Região de instalação da luz ou marca prescrita na Regra 30(a)(i)."
+            },
+
+            {
+                en: "At or near the stern",
+
+                pt: "Na popa ou próximo dela",
+
+                significado:
+                    "Localização da luz circular branca de ré."
+            },
+
+            {
+                en: "Lower level",
+
+                pt: "Nível inferior",
+
+                significado:
+                    "Posicionamento vertical da luz de fundeio de ré em relação à luz de vante."
+            },
+
+            {
+                en: "Working lights",
+
+                pt: "Luzes de trabalho",
+
+                significado:
+                    "Luzes disponíveis que poderão ou deverão ser utilizadas para iluminar os conveses, conforme a Regra 30(c)."
+            },
+
+            {
+                en: "Equivalent lights",
+
+                pt: "Luzes equivalentes",
+
+                significado:
+                    "Alternativa às luzes de trabalho para iluminação dos conveses."
+            },
+
+            {
+                en: "Fairway",
+
+                pt: "Via navegável",
+
+                significado:
+                    "Área de navegação mencionada entre as condições da Regra 30(e)."
+            },
+
+            {
+                en: "Anchorage",
+
+                pt: "Fundeadouro",
+
+                significado:
+                    "Área de fundeio mencionada na Regra 30(e)."
+            },
+
+            {
+                en: "Three balls in a vertical line",
+
+                pt: "Três esferas em linha vertical",
+
+                significado:
+                    "Configuração diurna específica da embarcação encalhada."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Embarcação fundeada de 35 metros",
+
+                texto:
+                    "Poderá exibir uma única luz circular branca, onde possa ser mais bem vista. A iluminação dos conveses é facultativa."
+            },
+
+            {
+                titulo: "Situação 2 — Embarcação fundeada de 50 metros",
+
+                texto:
+                    "Deverá exibir duas luzes circulares brancas, sendo a de ré mais baixa que a de vante. A iluminação dos conveses é facultativa."
+            },
+
+            {
+                titulo: "Situação 3 — Navio fundeado de 99 metros",
+
+                texto:
+                    "Deverá exibir as duas luzes circulares brancas da Regra 30(a). A iluminação dos conveses permanece facultativa."
+            },
+
+            {
+                titulo: "Situação 4 — Navio fundeado de 100 metros",
+
+                texto:
+                    "Deverá exibir as duas luzes circulares brancas e utilizar as luzes de trabalho disponíveis ou equivalentes para iluminar seus conveses."
+            },
+
+            {
+                titulo: "Situação 5 — Navio encalhado de 180 metros",
+
+                texto:
+                    "Deverá observar a configuração de encalhe prescrita na Regra 30(d).",
+
+                itens: [
+
+                    "Duas luzes circulares brancas conforme a Regra 30(a).",
+
+                    "Duas luzes circulares encarnadas em linha vertical.",
+
+                    "Durante o dia, três esferas em linha vertical."
+
+                ]
+            },
+
+            {
+                titulo: "Situação 6 — Embarcação de 6 metros fundeada em canal estreito",
+
+                texto:
+                    "Embora possua comprimento inferior a 7 metros, não satisfaz as condições de localização da Regra 30(e). Portanto, não está abrangida por essa dispensa."
+            },
+
+            {
+                titulo: "Situação 7 — Embarcação de 6 metros fundeada em área isolada",
+
+                texto:
+                    "Se não estiver em canal estreito, via navegável ou fundeadouro, nem próximo deles, ou onde outras embarcações normalmente navegam, poderá beneficiar-se da dispensa da Regra 30(e)."
+            },
+
+            {
+                titulo: "Situação 8 — Embarcação encalhada de 10 metros",
+
+                texto:
+                    "Está dispensada das duas luzes circulares encarnadas e das três esferas previstas na Regra 30(d)(i) e (ii). A dispensa não elimina a exigência das luzes brancas aplicáveis."
+            },
+
+            {
+                titulo: "Situação 9 — Embarcação encalhada de 12 metros",
+
+                texto:
+                    "Não está abrangida pela dispensa da Regra 30(f), devendo observar os sinais adicionais de encalhe."
+            },
+
+            {
+                titulo: "Situação 10 — Reconhecimento de embarcação encalhada",
+
+                texto:
+                    "Durante a navegação noturna, a observação de duas luzes circulares encarnadas juntamente com luzes circulares brancas de fundeio é compatível com a configuração da Regra 30(d). A avaliação deverá considerar o conjunto das luzes e as circunstâncias existentes."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Visibilidade restrita",
+                href: "#colreg-radar"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part C — Rule 30, paragraphs (a) to (f). Referências cruzadas: Rules 3(i), 20, 21, 22, 26, 27, 29, 35 and Annex I. Conteúdo programático PSCPP: 39.1.3 e 39.1.6."
+
+    },
+
+
+    // =================================================
+    // REGRA 31 — HIDROAVIÕES
+    // RULE 31 — SEAPLANES
+    // =================================================
+
+    {
+
+        id: "regra-31",
+
+        numero: 31,
+
+        parte: "C",
+
+        tituloPt:
+            "Regra 31 — Hidroaviões",
+
+        tituloEn:
+            "Rule 31 — Seaplanes",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "Nota constante da publicação",
+
+                texto:
+                    "Esta Regra entrará em vigor em 29 de novembro de 2003, conforme emendada pela Resolução A.919(22)."
+            },
+
+            {
+                texto:
+                    "Quando for impraticável para um hidroavião ou uma embarcação WIG exibir luzes e marcas com as características ou nas posições prescritas nas Regras desta Parte, deverá exibir luzes e marcas tão semelhantes quanto possível em características e posição."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "Note",
+
+                texto:
+                    "(This Rule shall enter into force on 29 November 2003, as amended by Resolution A.919(22))"
+            },
+
+            {
+                texto:
+                    "Where it is impracticable for a seaplane or a WIG craft to exhibit lights and shapes of the characteristics or in the positions prescribed in the Rules of this Part she shall exhibit lights and shapes as closely similar in characteristics and position as is possible."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Abrangência da Regra 31",
+
+                texto:
+                    "Embora seu título mencione somente os hidroaviões, a redação normativa da Regra 31 abrange tanto os hidroaviões quanto as embarcações WIG."
+            },
+
+            {
+                titulo: "Seaplane",
+
+                texto:
+                    "Conforme a Regra 3(e), o termo seaplane inclui qualquer aeronave projetada para manobrar sobre a água."
+            },
+
+            {
+                titulo: "WIG craft",
+
+                texto:
+                    "A Regra 3(m) define WIG craft como uma embarcação multimodal que, em seu principal modo operacional, voa nas proximidades da superfície utilizando a ação do efeito de superfície."
+            },
+
+            {
+                titulo: "Wing-in-Ground effect",
+
+                texto:
+                    "A sigla WIG refere-se ao efeito aerodinâmico de superfície utilizado por esse tipo de embarcação durante seu principal modo operacional."
+            },
+
+            {
+                titulo: "Where it is impracticable",
+
+                texto:
+                    "A disposição especial da Regra 31 aplica-se quando for impraticável exibir as luzes e marcas com as características ou nas posições prescritas nas demais regras da Parte C."
+            },
+
+            {
+                titulo: "Características e posicionamento",
+
+                texto:
+                    "A Regra 31 considera dois aspectos da sinalização: as características das luzes e marcas e suas posições de instalação."
+            },
+
+            {
+                titulo: "Obrigação de máxima semelhança",
+
+                texto:
+                    "A expressão shall exhibit estabelece uma obrigação. Quando a configuração regulamentar for impraticável, deverão ser exibidas luzes e marcas tão semelhantes quanto possível às prescritas."
+            },
+
+            {
+                titulo: "Ausência de dispensa integral",
+
+                texto:
+                    "A Regra 31 não estabelece uma autorização geral para deixar de exibir luzes e marcas. Estabelece uma solução alternativa baseada na máxima semelhança possível."
+            },
+
+            {
+                titulo: "Relação com a Regra 23(c)",
+
+                texto:
+                    "A Regra 23(c) estabelece uma disposição luminosa adicional para embarcações WIG quando decolando, pousando ou voando próximo à superfície. Essa disposição deverá ser estudada conjuntamente com a Regra 31."
+            },
+
+            {
+                titulo: "Relação com a Regra 18(e) e (f)",
+
+                texto:
+                    "As responsabilidades dos hidroaviões e das embarcações WIG nas situações de encontro são tratadas nas disposições específicas da Regra 18."
+            },
+
+            {
+                titulo: "Resolução A.919(22)",
+
+                texto:
+                    "A publicação fornecida apresenta expressamente a nota de entrada em vigor da Regra 31 em 29 de novembro de 2003, conforme emendada pela Resolução A.919(22)."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Seaplane or a WIG craft",
+
+                texto:
+                    "A Regra 31 aplica-se aos hidroaviões e às embarcações WIG, apesar de seu título mencionar somente os hidroaviões."
+            },
+
+            {
+                titulo: "Impracticable",
+
+                texto:
+                    "A configuração alternativa está condicionada à impraticabilidade de cumprir as características ou posições prescritas na Parte C."
+            },
+
+            {
+                titulo: "Shall exhibit",
+
+                texto:
+                    "A exibição da configuração alternativa é obrigatória quando satisfeita a condição prevista na Regra 31."
+            },
+
+            {
+                titulo: "As closely similar as is possible",
+
+                texto:
+                    "A configuração alternativa deverá apresentar a máxima semelhança possível com a configuração regulamentar."
+            },
+
+            {
+                titulo: "Characteristics and position",
+
+                texto:
+                    "A máxima semelhança deverá considerar tanto as características quanto a posição das luzes e marcas."
+            },
+
+            {
+                titulo: "29 November 2003",
+
+                texto:
+                    "Data de entrada em vigor indicada na nota constante da publicação para a Regra 31, conforme emendada pela Resolução A.919(22)."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Seaplane",
+
+                pt: "Hidroavião",
+
+                significado:
+                    "Aeronave abrangida pela definição da Regra 3(e)."
+            },
+
+            {
+                en: "WIG craft",
+
+                pt: "Embarcação de efeito de superfície",
+
+                significado:
+                    "Embarcação multimodal definida na Regra 3(m)."
+            },
+
+            {
+                en: "Wing-in-Ground effect",
+
+                pt: "Efeito de superfície",
+
+                significado:
+                    "Fenômeno aerodinâmico associado ao principal modo operacional das embarcações WIG."
+            },
+
+            {
+                en: "Impracticable",
+
+                pt: "Impraticável",
+
+                significado:
+                    "Condição que permite a utilização da configuração alternativa prevista na Regra 31."
+            },
+
+            {
+                en: "Characteristics",
+
+                pt: "Características",
+
+                significado:
+                    "Propriedades das luzes e marcas prescritas na Parte C."
+            },
+
+            {
+                en: "Position",
+
+                pt: "Posição",
+
+                significado:
+                    "Localização das luzes e marcas na embarcação."
+            },
+
+            {
+                en: "As closely similar as is possible",
+
+                pt: "Tão semelhantes quanto possível",
+
+                significado:
+                    "Critério normativo de máxima aproximação à configuração regulamentar."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Hidroavião com limitação construtiva",
+
+                texto:
+                    "Quando a configuração construtiva tornar impraticável a instalação das luzes nas posições prescritas na Parte C, deverão ser instaladas luzes com características e posições tão semelhantes quanto possível às regulamentares."
+            },
+
+            {
+                titulo: "Situação 2 — Embarcação WIG",
+
+                texto:
+                    "A impossibilidade prática de reproduzir integralmente determinada configuração da Parte C não elimina a obrigação de exibir uma configuração alternativa que satisfaça o critério da Regra 31."
+            },
+
+            {
+                titulo: "Situação 3 — Cumprimento integral praticável",
+
+                texto:
+                    "Quando for praticável cumprir as características e posições regulamentares, não estará satisfeita a condição de aplicação da alternativa prevista na Regra 31."
+            },
+
+            {
+                titulo: "Situação 4 — Interpretação incorreta",
+
+                texto:
+                    "A afirmação de que hidroaviões e embarcações WIG estão genericamente dispensados de exibir luzes e marcas é incompatível com a obrigação expressa na Regra 31."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part C — Rule 31. Resolution A.919(22), conforme nota constante da publicação. Referências cruzadas: Rules 3(e), 3(m), 18(e), 18(f), 20, 23(c) and Annex I. Conteúdo programático PSCPP: 39.1.3 e 39.1.6."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 11
+//
+// RULE 29 — PILOT VESSELS
+//
+// RULE 30 — ANCHORED VESSELS AND VESSELS AGROUND
+//
+// RULE 31 — SEAPLANES
+//
+// PART C — LIGHTS AND SHAPES
+// CONCLUÍDA
+//
+// PRÓXIMO BLOCO:
+//
+// PART D — SOUND AND LIGHT SIGNALS
+//
+// RULE 32 — DEFINITIONS
+// RULE 33 — EQUIPMENT FOR SOUND SIGNALS
+// RULE 34 — MANOEUVRING AND WARNING SIGNALS
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
