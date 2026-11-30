@@ -23937,3 +23937,2097 @@ if (
 //
 // INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
 // =====================================================
+
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 15 — ANNEX I
+//
+// POSITIONING AND TECHNICAL DETAILS
+// OF LIGHTS AND SHAPES
+//
+// SECTION 1 — DEFINITION
+// SECTION 2 — VERTICAL POSITIONING AND SPACING
+//
+// Referência: COLREG — Consolidated Edition 2018
+// Conteúdo programático: 39.1.6
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // ANEXO I — SEÇÃO 1
+    // =================================================
+
+    {
+
+        id: "anexo-1-secao-1",
+
+        numero: 39,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo I — Seção 1 — Definição",
+
+        tituloEn:
+            "Annex I — Section 1 — Definition",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "O termo 'altura acima do casco' significa a altura acima do convés contínuo mais elevado. Essa altura deverá ser medida a partir da posição verticalmente abaixo da localização da luz."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "The term 'height above the hull' means height above the uppermost continuous deck. This height shall be measured from the position vertically beneath the location of the light."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Referencial vertical",
+
+                texto:
+                    "A altura acima do casco, para os fins do Anexo I, não corresponde à altura acima da linha de flutuação, da quilha ou do fundo da embarcação. O referencial é o convés contínuo mais elevado."
+            },
+
+            {
+                titulo: "Posição de medição",
+
+                texto:
+                    "A medição deverá partir da posição do convés situada verticalmente abaixo da luz. Portanto, a referência é local, considerando a posição longitudinal e transversal da instalação."
+            },
+
+            {
+                titulo: "Height above the hull versus height above the gunwale",
+
+                texto:
+                    "O Anexo I utiliza referenciais distintos em determinadas prescrições. A altura acima do casco não deverá ser confundida com a altura acima da borda superior da embarcação, denominada gunwale."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Uppermost continuous deck",
+
+                texto:
+                    "Convés contínuo mais elevado. A palavra continuous integra expressamente a definição."
+            },
+
+            {
+                titulo: "Vertically beneath",
+
+                texto:
+                    "A altura deverá ser medida a partir da posição verticalmente abaixo da localização da luz."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Height above the hull",
+                pt: "Altura acima do casco",
+                significado:
+                    "Altura acima do convés contínuo mais elevado, conforme a definição do Anexo I."
+            },
+
+            {
+                en: "Uppermost continuous deck",
+                pt: "Convés contínuo mais elevado",
+                significado:
+                    "Referencial vertical estabelecido na Seção 1."
+            },
+
+            {
+                en: "Gunwale",
+                pt: "Borda superior da embarcação",
+                significado:
+                    "Referencial utilizado em determinadas prescrições dimensionais da Seção 2."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Verificação da altura de uma luz",
+
+                texto:
+                    "Se o convés contínuo mais elevado estiver a 8 metros acima da linha de flutuação, e a luz estiver a 18 metros acima dessa mesma linha, considerando a posição verticalmente abaixo da luz, sua altura acima do casco será de 10 metros."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex I — Section 1. Conteúdo programático PSCPP: 39.1.6."
+
+    },
+
+
+    // =================================================
+    // ANEXO I — SEÇÃO 2
+    // POSICIONAMENTO VERTICAL E ESPAÇAMENTO DAS LUZES
+    // =================================================
+
+    {
+
+        id: "anexo-1-secao-2",
+
+        numero: 40,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo I — Seção 2 — Posicionamento vertical e espaçamento das luzes",
+
+        tituloEn:
+            "Annex I — Section 2 — Vertical positioning and spacing of lights",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "2(a)",
+
+                texto:
+                    "Em uma embarcação de propulsão mecânica de comprimento igual ou superior a 20 metros, as luzes de mastro deverão ser posicionadas da seguinte forma:"
+            },
+
+            {
+                titulo: "2(a)(i)",
+
+                texto:
+                    "A luz de mastro de vante, ou, se apenas uma luz de mastro for utilizada, essa luz, a uma altura acima do casco não inferior a 6 metros e, se a boca da embarcação exceder 6 metros, a uma altura acima do casco não inferior a essa boca, não sendo necessário, entretanto, posicionar a luz a uma altura acima do casco superior a 12 metros;"
+            },
+
+            {
+                titulo: "2(a)(ii)",
+
+                texto:
+                    "Quando forem utilizadas duas luzes de mastro, a de ré deverá estar verticalmente pelo menos 4,5 metros acima da de vante."
+            },
+
+            {
+                titulo: "2(b)",
+
+                texto:
+                    "A separação vertical das luzes de mastro das embarcações de propulsão mecânica deverá ser tal que, em todas as condições normais de trim, a luz de ré seja vista acima e separada da luz de vante, a uma distância de 1.000 metros da roda de proa, quando observada ao nível do mar."
+            },
+
+            {
+                titulo: "2(c)",
+
+                texto:
+                    "A luz de mastro de uma embarcação de propulsão mecânica de comprimento igual ou superior a 12 metros, mas inferior a 20 metros, deverá ser posicionada a uma altura acima da borda superior da embarcação não inferior a 2,5 metros."
+            },
+
+            {
+                titulo: "2(d)",
+
+                texto:
+                    "Uma embarcação de propulsão mecânica de comprimento inferior a 12 metros poderá portar a luz mais elevada a uma altura inferior a 2,5 metros acima da borda superior da embarcação. Entretanto, quando uma luz de mastro for utilizada além das luzes de bordo e de uma luz de alcançado, ou quando a luz circular prescrita na Regra 23(c)(i) for utilizada além das luzes de bordo, essa luz de mastro ou luz circular deverá ser posicionada pelo menos 1 metro acima das luzes de bordo."
+            },
+
+            {
+                titulo: "2(e)",
+
+                texto:
+                    "Uma das duas ou três luzes de mastro prescritas para uma embarcação de propulsão mecânica quando engajada no reboque ou empurra de outra embarcação deverá ser posicionada no mesmo local da luz de mastro de vante ou da luz de mastro de ré; desde que, se instaladas no mastro de ré, a luz de mastro de ré mais baixa esteja verticalmente pelo menos 4,5 metros acima da luz de mastro de vante."
+            },
+
+            {
+                titulo: "2(f)(i)",
+
+                texto:
+                    "As luzes de mastro prescritas na Regra 23(a) deverão ser posicionadas acima e livres de todas as outras luzes e obstruções, exceto conforme descrito na subalínea (ii)."
+            },
+
+            {
+                titulo: "2(f)(ii)",
+
+                texto:
+                    "Quando for impraticável posicionar as luzes circulares prescritas na Regra 27(b)(i) ou na Regra 28 abaixo das luzes de mastro, elas poderão ser posicionadas acima da luz ou das luzes de mastro de ré, ou verticalmente entre a luz ou as luzes de mastro de vante e a luz ou as luzes de mastro de ré, desde que, neste último caso, seja cumprido o requisito da Seção 3(c) deste Anexo."
+            },
+
+            {
+                titulo: "2(g)",
+
+                texto:
+                    "As luzes de bordo de uma embarcação de propulsão mecânica deverão ser posicionadas a uma altura acima do casco não superior a três quartos da altura da luz de mastro de vante. Elas não deverão ser posicionadas tão baixas a ponto de sofrer interferência das luzes do convés."
+            },
+
+            {
+                titulo: "2(h)",
+
+                texto:
+                    "As luzes de bordo, quando reunidas em uma lanterna combinada e utilizadas em uma embarcação de propulsão mecânica de comprimento inferior a 20 metros, deverão ser posicionadas pelo menos 1 metro abaixo da luz de mastro."
+            },
+
+            {
+                titulo: "2(i)",
+
+                texto:
+                    "Quando as Regras prescreverem duas ou três luzes dispostas em uma linha vertical, elas deverão ser espaçadas da seguinte forma:"
+            },
+
+            {
+                titulo: "2(i)(i)",
+
+                texto:
+                    "Em uma embarcação de comprimento igual ou superior a 20 metros, essas luzes deverão estar separadas por uma distância não inferior a 2 metros, e a mais baixa dessas luzes deverá, exceto quando for exigida uma luz de reboque, ser posicionada a uma altura não inferior a 4 metros acima do casco;"
+            },
+
+            {
+                titulo: "2(i)(ii)",
+
+                texto:
+                    "Em uma embarcação de comprimento inferior a 20 metros, essas luzes deverão estar separadas por uma distância não inferior a 1 metro, e a mais baixa dessas luzes deverá, exceto quando for exigida uma luz de reboque, ser posicionada a uma altura não inferior a 2 metros acima da borda superior da embarcação."
+            },
+
+            {
+                titulo: "2(i)(iii)",
+
+                texto:
+                    "Quando forem utilizadas três luzes, elas deverão ser igualmente espaçadas."
+            },
+
+            {
+                titulo: "2(j)",
+
+                texto:
+                    "A mais baixa das duas luzes circulares prescritas para uma embarcação quando engajada na pesca deverá estar a uma altura acima das luzes de bordo não inferior ao dobro da distância entre as duas luzes verticais."
+            },
+
+            {
+                titulo: "2(k)",
+
+                texto:
+                    "A luz de fundeio de vante prescrita na Regra 30(a)(i), quando forem utilizadas duas luzes, deverá estar pelo menos 4,5 metros acima da de ré. Em uma embarcação de comprimento igual ou superior a 50 metros, essa luz de fundeio de vante deverá ser posicionada a uma altura não inferior a 6 metros acima do casco."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "2(a)",
+
+                texto:
+                    "On a power-driven vessel of 20 metres or more in length the masthead lights shall be placed as follows:"
+            },
+
+            {
+                titulo: "2(a)(i)",
+
+                texto:
+                    "the forward masthead light, or if only one masthead light is carried, then that light, at a height above the hull of not less than 6 meters, and, if the breadth of the vessel exceeds 6 meters, then at a height above the hull not less than such breadth, so however that the light need not be placed at a greater height above the hull than 12 metres;"
+            },
+
+            {
+                titulo: "2(a)(ii)",
+
+                texto:
+                    "when two masthead lights are carried the after one shall be at least 4.5 metres vertically higher than the forward one."
+            },
+
+            {
+                titulo: "2(b)",
+
+                texto:
+                    "The vertical separation of mastheadlights of power-driven vessels shall be such that in all normal conditions of trim the after light will be seen over and separate from the forward light at a distance of 1,000 meters from the stem when viewed from sea level."
+            },
+
+            {
+                titulo: "2(c)",
+
+                texto:
+                    "The masthead light of a power-driven vessel of 12 metres but less than 20 metres in length shall be placed at a height above the gunwale of not less than 2.5 metres."
+            },
+
+            {
+                titulo: "2(d)",
+
+                texto:
+                    "A power-driven vessel of less than 12 metres in length may carry the uppermost light at a height of less than 2.5 metres above the gunwale. When however a masthead light is carried in addition to sidelights and a sternlight or the all-round light prescribed in rule 23(c) (i) is carried in addition to sidelights, then such masthead light or all-round light shall be carried at least 1 metre higher than the sidelights."
+            },
+
+            {
+                titulo: "2(e)",
+
+                texto:
+                    "One of the two or three masthead lights prescribed for a power-driven vessel when engaged in towing or pushing another vessel shall be placed in the same position as either the forward masthead light or the after masthead light: provided that, if carried on the aftermast, the lowest after masthead light shall be at least 4.5 metres vertically higher than the forward masthead light."
+            },
+
+            {
+                titulo: "2(f)(i)",
+
+                texto:
+                    "The masthead lights prescribed in Rule 23 (a) shall be so placed as to be above and clear of all other lights and obstructions except as described in sub-paragraph (ii)"
+            },
+
+            {
+                titulo: "2(f)(ii)",
+
+                texto:
+                    "When it is impracticable to carry the all-round lights prescribed by Rule 27(b) (i) or Rule 28 below the masthead lights, they may be carried above the after masthead light(s) or vertically in between the forward masthead light(s) and after masthead light(s), provided that in the latter case the requirement of Section 3 (c) of this Annex shall be complied with."
+            },
+
+            {
+                titulo: "2(g)",
+
+                texto:
+                    "The sidelights of a power-driven vessel shall be placed at a height above the hull not greater than three quarters of that of the forward masthead light. They shall not be so low as to be interfered with by deck lights."
+            },
+
+            {
+                titulo: "2(h)",
+
+                texto:
+                    "The sidelights, if in a combined lantern and carried on a power-driven vessel of less than 20 metres in length, shall be placed not less than 1 metre below the masthead light."
+            },
+
+            {
+                titulo: "2(i)",
+
+                texto:
+                    "When the Rules prescribe two or three lights to be carried in a vertical line, they shall be spaced as follows:"
+            },
+
+            {
+                titulo: "2(i)(i)",
+
+                texto:
+                    "on a vessel of 20 metres in length or more such lights shall be spaced not less than 2 metres apart, and the lowest of these lights shall, except where a towing light is required, be placed at a height of not less than 4 m above the hull;"
+            },
+
+            {
+                titulo: "2(i)(ii)",
+
+                texto:
+                    "on a vessel of less than 20 metres in length such lights shall be spaced not less than 1 metre apart and the lowest of these lights shall, except where a towing light is required, be placed at a height of not less than 2 metres above the gunwale."
+            },
+
+            {
+                titulo: "2(i)(iii)",
+
+                texto:
+                    "when three lights are carried they shall be equally spaced."
+            },
+
+            {
+                titulo: "2(j)",
+
+                texto:
+                    "The lower of the two all-round lights prescribed for a vessel when engaged in fishing shall be at a height above the sidelights not less than twice the distance between the two vertical lights."
+            },
+
+            {
+                titulo: "2(k)",
+
+                texto:
+                    "The forward anchor light prescribed in Rule 30(a)(i), when two are carried, shall not be less than 4.5 metres above the after one. On a vessel of 50 metres or more in length this forward anchor light shall be placed at a height of not less than 6 metres above the hull."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Altura mínima da luz de mastro de vante",
+
+                texto:
+                    "Para embarcações de propulsão mecânica de 20 metros ou mais, a altura mínima exigida pela Seção 2(a)(i) depende da boca da embarcação.",
+
+                itens: [
+
+                    "Boca igual ou inferior a 6 metros: altura mínima de 6 metros.",
+
+                    "Boca superior a 6 metros e inferior a 12 metros: altura mínima igual à boca.",
+
+                    "Boca igual ou superior a 12 metros: não é exigida, por essa disposição, altura superior a 12 metros.",
+
+                    "Expressão matemática didática: Hmin = min(12, max(6, B)), com as dimensões expressas em metros."
+
+                ]
+            },
+
+            {
+                titulo: "Limite de 12 metros",
+
+                texto:
+                    "O valor de 12 metros não representa uma altura máxima permitida. Representa o limite superior da altura mínima exigida pela Seção 2(a)(i). Outras prescrições aplicáveis deverão ser consideradas."
+            },
+
+            {
+                titulo: "Separação vertical entre luzes de mastro",
+
+                texto:
+                    "Quando duas luzes de mastro forem utilizadas nas condições da Seção 2(a), a luz de ré deverá estar verticalmente pelo menos 4,5 metros acima da luz de vante."
+            },
+
+            {
+                titulo: "Influência do trim",
+
+                texto:
+                    "A Seção 2(b) estabelece um requisito adicional de reconhecimento visual. Em todas as condições normais de trim, a luz de mastro de ré deverá ser vista acima e separada da de vante por um observador ao nível do mar, situado a 1.000 metros da roda de proa."
+            },
+
+            {
+                titulo: "Requisitos cumulativos",
+
+                texto:
+                    "A separação vertical mínima de 4,5 metros não substitui a verificação da condição de visibilidade prevista na Seção 2(b)."
+            },
+
+            {
+                titulo: "Embarcações de comprimento inferior a 20 metros",
+
+                texto:
+                    "A Seção 2(c) estabelece altura mínima de 2,5 metros acima da gunwale para embarcações de propulsão mecânica de 12 a menos de 20 metros. Para embarcações inferiores a 12 metros, a Seção 2(d) admite altura inferior, observadas as condições adicionais de separação das luzes."
+            },
+
+            {
+                titulo: "Luzes de reboque e empurra",
+
+                texto:
+                    "Quando as duas ou três luzes de mastro forem instaladas no mastro de ré, a referência de separação de 4,5 metros será a luz de mastro de ré mais baixa em relação à luz de mastro de vante."
+            },
+
+            {
+                titulo: "Exceções para luzes RAM e CBD",
+
+                texto:
+                    "Quando impraticável instalar abaixo das luzes de mastro as luzes circulares das Regras 27(b)(i) ou 28, a Seção 2(f)(ii) permite configurações alternativas. A instalação entre as luzes de mastro exige também o cumprimento da Seção 3(c)."
+            },
+
+            {
+                titulo: "Altura máxima relativa das luzes de bordo",
+
+                texto:
+                    "A altura das luzes de bordo acima do casco não deverá exceder 75% da altura da luz de mastro de vante acima do casco. Expressão matemática didática: Hbordo <= 0.75 x Hmastro."
+            },
+
+            {
+                titulo: "Lanterna combinada",
+
+                texto:
+                    "Quando as luzes de bordo estiverem reunidas em uma lanterna combinada em embarcação de propulsão mecânica inferior a 20 metros, deverá existir uma separação vertical mínima de 1 metro abaixo da luz de mastro."
+            },
+
+            {
+                titulo: "Luzes dispostas verticalmente",
+
+                itens: [
+
+                    "Comprimento igual ou superior a 20 metros: separação mínima de 2 metros.",
+
+                    "Comprimento inferior a 20 metros: separação mínima de 1 metro.",
+
+                    "Quando forem utilizadas três luzes, os espaçamentos deverão ser iguais.",
+
+                    "A exceção referente à luz de reboque diz respeito à altura mínima da luz inferior, não à separação entre as luzes."
+
+                ]
+            },
+
+            {
+                titulo: "Luzes das embarcações engajadas na pesca",
+
+                texto:
+                    "A distância vertical entre as luzes de bordo e a luz circular inferior de pesca deverá ser pelo menos o dobro da separação entre as duas luzes circulares. Expressão didática: Hpesca - Hbordo >= 2d."
+            },
+
+            {
+                titulo: "Luzes de fundeio",
+
+                texto:
+                    "Quando forem utilizadas duas luzes de fundeio, a luz de vante deverá estar pelo menos 4,5 metros acima da luz de ré. Em embarcações de 50 metros ou mais, a luz de vante deverá também estar pelo menos 6 metros acima do casco."
+            },
+
+            {
+                titulo: "Particularidades da publicação",
+
+                texto:
+                    "Foram preservadas as grafias meters, metres e mastheadlights, assim como as referências e a pontuação presentes no texto inglês da publicação fornecida."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "20 metres or more",
+                texto:
+                    "Limite inclusivo para aplicação da Seção 2(a)."
+            },
+
+            {
+                titulo: "Breadth",
+                texto:
+                    "A altura mínima da luz de mastro de vante depende da boca, e não do comprimento da embarcação."
+            },
+
+            {
+                titulo: "12 metres",
+                texto:
+                    "Não confundir o limite superior da altura mínima exigida com uma altura máxima permitida."
+            },
+
+            {
+                titulo: "4.5 metres",
+                texto:
+                    "Separação vertical mínima das luzes de mastro nas condições da Seção 2(a)(ii) e das duas luzes de fundeio da Seção 2(k)."
+            },
+
+            {
+                titulo: "1,000 meters from the stem",
+                texto:
+                    "Distância de observação medida a partir da roda de proa, com observador ao nível do mar."
+            },
+
+            {
+                titulo: "All normal conditions of trim",
+                texto:
+                    "A verificação visual não está limitada à condição de trim zero."
+            },
+
+            {
+                titulo: "Three quarters",
+                texto:
+                    "Altura das luzes de bordo não superior a 75% da altura da luz de mastro de vante."
+            },
+
+            {
+                titulo: "2 metres apart",
+                texto:
+                    "Separação mínima das luzes em linha vertical para embarcações de 20 metros ou mais."
+            },
+
+            {
+                titulo: "1 metre apart",
+                texto:
+                    "Separação mínima das luzes em linha vertical para embarcações inferiores a 20 metros."
+            },
+
+            {
+                titulo: "Equally spaced",
+                texto:
+                    "Três luzes dispostas verticalmente deverão possuir espaçamentos iguais."
+            },
+
+            {
+                titulo: "Twice the distance",
+                texto:
+                    "A luz circular inferior de pesca deverá estar acima das luzes de bordo por uma distância não inferior ao dobro da separação entre as duas luzes circulares."
+            },
+
+            {
+                titulo: "50 metres or more",
+                texto:
+                    "Limite inclusivo para a altura mínima de 6 metros acima do casco da luz de fundeio de vante."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Vertical positioning",
+                pt: "Posicionamento vertical",
+                significado:
+                    "Localização das luzes em relação aos referenciais verticais regulamentares."
+            },
+
+            {
+                en: "Vertical spacing",
+                pt: "Espaçamento vertical",
+                significado:
+                    "Separação vertical entre luzes."
+            },
+
+            {
+                en: "Breadth",
+                pt: "Boca",
+                significado:
+                    "Dimensão transversal da embarcação utilizada na Seção 2(a)(i)."
+            },
+
+            {
+                en: "Forward masthead light",
+                pt: "Luz de mastro de vante",
+                significado:
+                    "Luz de mastro situada na posição de vante."
+            },
+
+            {
+                en: "After masthead light",
+                pt: "Luz de mastro de ré",
+                significado:
+                    "Luz de mastro situada na posição de ré."
+            },
+
+            {
+                en: "Trim",
+                pt: "Trim ou compasso",
+                significado:
+                    "Condição de inclinação longitudinal da embarcação."
+            },
+
+            {
+                en: "Stem",
+                pt: "Roda de proa",
+                significado:
+                    "Referência longitudinal utilizada na Seção 2(b)."
+            },
+
+            {
+                en: "Sea level",
+                pt: "Nível do mar",
+                significado:
+                    "Referencial da posição do observador na Seção 2(b)."
+            },
+
+            {
+                en: "Combined lantern",
+                pt: "Lanterna combinada",
+                significado:
+                    "Lanterna na qual as luzes de bordo são reunidas."
+            },
+
+            {
+                en: "Aftermast",
+                pt: "Mastro de ré",
+                significado:
+                    "Mastro no qual poderão ser instaladas as luzes de mastro de reboque ou empurra."
+            },
+
+            {
+                en: "Deck lights",
+                pt: "Luzes do convés",
+                significado:
+                    "Luzes que não deverão interferir com a identificação das luzes de bordo."
+            },
+
+            {
+                en: "Forward anchor light",
+                pt: "Luz de fundeio de vante",
+                significado:
+                    "Luz de fundeio prescrita na Regra 30(a)(i)."
+            },
+
+            {
+                en: "Equally spaced",
+                pt: "Igualmente espaçadas",
+                significado:
+                    "Condição de igualdade das separações entre três luzes dispostas verticalmente."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Boca de 5 metros",
+
+                texto:
+                    "Uma embarcação de propulsão mecânica de 25 metros de comprimento e 5 metros de boca deverá possuir a luz de mastro de vante a uma altura mínima de 6 metros acima do casco, conforme a Seção 2(a)(i)."
+            },
+
+            {
+                titulo: "Situação 2 — Boca de 9 metros",
+
+                texto:
+                    "Para uma embarcação abrangida pela Seção 2(a), com boca de 9 metros, a altura mínima da luz de mastro de vante será de 9 metros acima do casco."
+            },
+
+            {
+                titulo: "Situação 3 — Boca de 32 metros",
+
+                texto:
+                    "A Seção 2(a)(i) não exige que a luz de mastro de vante esteja a 32 metros acima do casco. O limite superior da altura mínima exigida por essa disposição é de 12 metros."
+            },
+
+            {
+                titulo: "Situação 4 — Duas luzes de mastro",
+
+                texto:
+                    "Se a luz de mastro de vante estiver a 12 metros acima de um plano de referência comum, a luz de ré deverá estar pelo menos a 16,5 metros acima desse mesmo plano, observando-se também a condição de visibilidade da Seção 2(b)."
+            },
+
+            {
+                titulo: "Situação 5 — Luzes de bordo",
+
+                texto:
+                    "Se a altura da luz de mastro de vante acima do casco for de 12 metros, a altura das luzes de bordo acima do casco não poderá exceder 9 metros, conforme a Seção 2(g)."
+            },
+
+            {
+                titulo: "Situação 6 — Embarcação de 15 metros",
+
+                texto:
+                    "A luz de mastro deverá estar a pelo menos 2,5 metros acima da gunwale. Caso as luzes de bordo estejam reunidas em uma lanterna combinada, deverá ser observada também a separação mínima de 1 metro abaixo da luz de mastro."
+            },
+
+            {
+                titulo: "Situação 7 — Três luzes verticais de uma embarcação RAM",
+
+                texto:
+                    "Em uma embarcação RAM de 80 metros, as três luzes circulares vermelha, branca e vermelha deverão possuir espaçamentos iguais, não inferiores a 2 metros. A luz inferior deverá estar pelo menos 4 metros acima do casco, ressalvada a exceção normativa referente à luz de reboque."
+            },
+
+            {
+                titulo: "Situação 8 — Embarcação engajada na pesca",
+
+                texto:
+                    "Se as duas luzes circulares de pesca estiverem separadas verticalmente por 2 metros, a luz circular inferior deverá estar pelo menos 4 metros acima das luzes de bordo."
+            },
+
+            {
+                titulo: "Situação 9 — Navio fundeado",
+
+                texto:
+                    "Um navio de 180 metros deverá possuir a luz de fundeio de vante pelo menos 6 metros acima do casco e pelo menos 4,5 metros acima da luz de fundeio de ré."
+            },
+
+            {
+                titulo: "Situação 10 — Luzes RAM entre os mastros",
+
+                texto:
+                    "Caso as luzes circulares da Regra 27(b)(i) sejam instaladas verticalmente entre as luzes de mastro nas condições da Seção 2(f)(ii), deverá ser observado também o afastamento transversal estabelecido pela Seção 3(c) do Anexo I."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex I — Section 2, paragraphs (a) to (k). Referências cruzadas: Rules 21, 23, 24, 26, 27, 28, 30 and 38; Annex I, Sections 1 and 3(c). Conteúdo programático PSCPP: 39.1.6."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 15
+//
+// ANNEX I
+//
+// SECTION 1 — DEFINITION
+// SECTION 2 — VERTICAL POSITIONING AND SPACING
+//
+// PRÓXIMO BLOCO:
+//
+// SECTION 3 — HORIZONTAL POSITIONING AND SPACING
+// SECTION 4 — DIRECTION-INDICATING LIGHTS
+// SECTION 5 — SCREENS FOR SIDELIGHTS
+// SECTION 6 — SHAPES
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
+
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 16 — ANNEX I
+//
+// SECTION 3 — HORIZONTAL POSITIONING AND SPACING
+// SECTION 4 — DIRECTION-INDICATING LIGHTS
+// SECTION 5 — SCREENS FOR SIDELIGHTS
+// SECTION 6 — SHAPES
+//
+// Referência: COLREG — Consolidated Edition 2018
+// Conteúdo programático: 39.1.6
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // ANEXO I — SEÇÃO 3
+    // =================================================
+
+    {
+
+        id: "anexo-1-secao-3",
+
+        numero: 41,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo I — Seção 3 — Posicionamento horizontal e espaçamento das luzes",
+
+        tituloEn:
+            "Annex I — Section 3 — Horizontal positioning and spacing of lights",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "3(a)",
+
+                texto:
+                    "Quando duas luzes de mastro forem prescritas para uma embarcação de propulsão mecânica, a distância horizontal entre elas não deverá ser inferior à metade do comprimento da embarcação, mas não precisará ser superior a 100 m. A luz de vante deverá ser posicionada a uma distância da roda de proa não superior a um quarto do comprimento da embarcação."
+            },
+
+            {
+                titulo: "3(b)",
+
+                texto:
+                    "Em uma embarcação de propulsão mecânica de comprimento igual ou superior a 20 m, as luzes de bordo não deverão ser posicionadas à vante das luzes de mastro de vante. Elas deverão ser posicionadas no costado ou próximo a ele."
+            },
+
+            {
+                texto:
+                    "(Consultar IACS UI COLREG3)"
+            },
+
+            {
+                titulo: "3(c)",
+
+                texto:
+                    "Quando as luzes prescritas na Regra 27(b)(i) ou na Regra 28 forem posicionadas verticalmente entre a luz ou as luzes de mastro de vante e a luz ou as luzes de mastro de ré, essas luzes circulares deverão ser posicionadas a uma distância horizontal não inferior a 2 m da linha de centro longitudinal da embarcação, na direção transversal."
+            },
+
+            {
+                titulo: "3(d)",
+
+                texto:
+                    "Quando apenas uma luz de mastro for prescrita para uma embarcação de propulsão mecânica, essa luz deverá ser exibida à vante da meia-nau; exceto que uma embarcação de comprimento inferior a 20 m não precisará exibir essa luz à vante da meia-nau, mas deverá exibi-la tão à vante quanto for praticável."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo: "3(a)",
+
+                texto:
+                    "When two masthead lights are prescribed for a power-driven vessel, the horizontal distance between them shall not be less than one half of the length of the vessel but need not be more than 100 m. The forward light shall be placed not more than one quarter of the length of the vessel from the stem."
+            },
+
+            {
+                titulo: "3(b)",
+
+                texto:
+                    "On a power-driven vessel of 20 m or more in length the sidelights shall not be placed in front of the forward masthead lights. They shall be placed at or near the side of the vessel."
+            },
+
+            {
+                texto:
+                    "(Refer to IACS UI COLREG3)"
+            },
+
+            {
+                titulo: "3(c)",
+
+                texto:
+                    "When the lights prescribed in Rule 27(b)(i) or Rule 28 are placed vertically between the forward masthead light(s) and the after masthead light(s) these all-round lights shall be placed at a horizontal distance of not less than 2 m from the fore and after centreline of the vessel in the athwartship direction."
+            },
+
+            {
+                titulo: "3(d)",
+
+                texto:
+                    "When only one masthead light is prescribed for a power driven vessel, this light shall be exhibited forward of amidships; except that a vessel of less than 20 m in length need not exhibit this light forward of amidships but shall exhibit it as far forward as is practicable."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Separação horizontal mínima",
+
+                texto:
+                    "Quando duas luzes de mastro forem prescritas, a separação horizontal mínima exigida corresponde à metade do comprimento da embarcação, limitada a uma exigência de 100 metros.",
+
+                itens: [
+
+                    "Expressão didática: Dmin = min(L/2, 100 m).",
+
+                    "L representa o comprimento da embarcação.",
+
+                    "Dmin representa a separação horizontal mínima exigida."
+
+                ]
+            },
+
+            {
+                titulo: "Limite de 100 metros",
+
+                texto:
+                    "A expressão need not be more than 100 m não estabelece uma distância máxima permitida. Estabelece o limite superior da distância mínima exigida por essa disposição."
+            },
+
+            {
+                titulo: "Posição longitudinal da luz de vante",
+
+                texto:
+                    "A distância entre a roda de proa e a luz de mastro de vante não deverá exceder um quarto do comprimento da embarcação. Expressão didática: Xmax = L/4."
+            },
+
+            {
+                titulo: "Posicionamento das luzes de bordo",
+
+                texto:
+                    "Em embarcações de propulsão mecânica de 20 metros ou mais, as luzes de bordo não deverão estar à vante das luzes de mastro de vante e deverão estar instaladas no costado ou próximo a ele."
+            },
+
+            {
+                titulo: "MSC.1/Circ.1260 — Unified Interpretations of COLREG 1972, as amended",
+
+                texto:
+                    "Annex I, section 3(b) - Horizontal positioning and spacing of lights"
+            },
+
+            {
+                titulo: "Interpretação unificada — texto original",
+
+                texto:
+                    "The term “near the side” is interpreted as being a distance of not more than 10% of the breadth of the vessel inboard from the side, up to a maximum of 1 metre. Where the application of above requirement is impractical (e.g., small ships with superstructure of reduced width) exemption may be given on the basis of the Flag Authority acceptance."
+            },
+
+            {
+                titulo: "Interpretação unificada — tradução técnica não oficial",
+
+                texto:
+                    "A expressão 'próximo ao costado' é interpretada como uma distância para dentro do costado não superior a 10% da boca da embarcação, até um máximo de 1 metro. Quando a aplicação do requisito acima for impraticável, por exemplo, em pequenos navios com superestrutura de largura reduzida, poderá ser concedida isenção com base na aceitação da Autoridade do Estado de Bandeira."
+            },
+
+            {
+                titulo: "Afastamento transversal das luzes RAM e CBD",
+
+                texto:
+                    "Quando as luzes circulares das Regras 27(b)(i) ou 28 forem instaladas verticalmente entre as luzes de mastro, deverão apresentar afastamento transversal mínimo de 2 metros em relação à linha de centro longitudinal."
+            },
+
+            {
+                titulo: "Uma única luz de mastro",
+
+                texto:
+                    "Quando apenas uma luz de mastro for prescrita, a posição geral exigida é à vante da meia-nau. Para embarcações inferiores a 20 metros, admite-se a instalação tão à vante quanto praticável."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "One half of the length",
+
+                texto:
+                    "Metade do comprimento da embarcação: separação horizontal mínima entre as duas luzes de mastro, observada a limitação da exigência a 100 metros."
+            },
+
+            {
+                titulo: "One quarter of the length",
+
+                texto:
+                    "Um quarto do comprimento da embarcação: distância máxima entre a roda de proa e a luz de mastro de vante."
+            },
+
+            {
+                titulo: "Athwartship direction",
+
+                texto:
+                    "O afastamento de 2 metros da Seção 3(c) é transversal, e não longitudinal."
+            },
+
+            {
+                titulo: "Near the side",
+
+                texto:
+                    "A interpretação unificada estabelece até 10% da boca, limitado a 1 metro para dentro do costado."
+            },
+
+            {
+                titulo: "Limite de 20 metros",
+
+                texto:
+                    "Uma embarcação de exatamente 20 metros não está abrangida pela exceção dimensional da Seção 3(d)."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Horizontal spacing",
+                pt: "Espaçamento horizontal",
+                significado:
+                    "Separação horizontal entre as luzes."
+            },
+
+            {
+                en: "Stem",
+                pt: "Roda de proa",
+                significado:
+                    "Referência longitudinal para a posição da luz de mastro de vante."
+            },
+
+            {
+                en: "Fore and after centreline",
+                pt: "Linha de centro longitudinal",
+                significado:
+                    "Linha longitudinal de referência para o afastamento transversal das luzes."
+            },
+
+            {
+                en: "Athwartship",
+                pt: "Transversalmente",
+                significado:
+                    "Direção perpendicular ao eixo longitudinal da embarcação."
+            },
+
+            {
+                en: "Amidships",
+                pt: "Meia-nau",
+                significado:
+                    "Região correspondente à parte média longitudinal da embarcação."
+            },
+
+            {
+                en: "Inboard",
+                pt: "Para dentro do costado",
+                significado:
+                    "Direção do costado para o interior da embarcação."
+            },
+
+            {
+                en: "Flag Authority",
+                pt: "Autoridade do Estado de Bandeira",
+                significado:
+                    "Autoridade cuja aceitação é mencionada na interpretação unificada da Seção 3(b)."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Navio de 160 metros",
+
+                texto:
+                    "A separação horizontal mínima exigida entre as duas luzes de mastro será de 80 metros. A luz de vante deverá estar a uma distância da roda de proa não superior a 40 metros."
+            },
+
+            {
+                titulo: "Navio de 300 metros",
+
+                texto:
+                    "Embora metade do comprimento corresponda a 150 metros, a Seção 3(a) não exige separação superior a 100 metros. A distância máxima da luz de vante à roda de proa será de 75 metros."
+            },
+
+            {
+                titulo: "Luzes de bordo — boca de 8 metros",
+
+                texto:
+                    "Conforme a interpretação unificada da Seção 3(b), o afastamento para dentro do costado não deverá exceder 0,8 metro, ressalvada a possibilidade de isenção prevista nessa interpretação."
+            },
+
+            {
+                titulo: "Luzes de bordo — boca de 32 metros",
+
+                texto:
+                    "Dez por cento da boca correspondem a 3,2 metros. Entretanto, o limite máximo estabelecido pela interpretação unificada é de 1 metro."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex I, Section 3(a) to (d). MSC.1/Circ.1260 — Unified Interpretations of COLREG 1972, as amended, conforme reproduzida na publicação fornecida. Conteúdo programático PSCPP: 39.1.6."
+
+    },
+
+
+    // =================================================
+    // ANEXO I — SEÇÃO 4
+    // =================================================
+
+    {
+
+        id: "anexo-1-secao-4",
+
+        numero: 42,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo I — Seção 4 — Detalhes da localização das luzes indicadoras de direção para embarcações de pesca, dragas e embarcações engajadas em operações submarinas",
+
+        tituloEn:
+            "Annex I — Section 4 — Details of location of direction-indicating lights for fishing vessels, dredgers and vessels engaged in underwater operations",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "4(a)",
+
+                texto:
+                    "A luz indicadora da direção dos aparelhos de pesca que se estendem para fora de uma embarcação engajada na pesca, conforme prescrita na Regra 26(c)(ii), deverá ser posicionada a uma distância horizontal não inferior a 2 metros e não superior a 6 metros das duas luzes circulares vermelha e branca. Essa luz deverá ser posicionada não mais alta que a luz circular branca prescrita na Regra 26(c)(i) e não mais baixa que as luzes de bordo."
+            },
+
+            {
+                titulo: "4(b)",
+
+                texto:
+                    "As luzes e marcas de uma embarcação engajada em dragagem ou operações submarinas, destinadas a indicar o bordo obstruído e/ou o bordo pelo qual é seguro passar, conforme prescritas na Regra 27(d)(i) e (ii), deverão ser posicionadas à máxima distância horizontal praticável, mas em nenhum caso inferior a 2 metros, das luzes ou marcas prescritas na Regra 27(b)(i) e (ii). Em nenhum caso a mais elevada dessas luzes ou marcas deverá estar a uma altura superior à mais baixa das três luzes ou marcas prescritas na Regra 27(b)(i) e (ii)."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo: "4(a)",
+
+                texto:
+                    "The light indicating the direction of the outlying gear from a vessel engaged in fishing as prescribed in Rule 26(c)(ii) shall be placed at a horizontal distance of not less than 2 metres and not more than 6 metres away from the two all-round red and white lights. This light shall be placed not higher than the all-round white light prescribed in Rule 26(c)(i) and not lower than the sidelights."
+            },
+
+            {
+                titulo: "4(b)",
+
+                texto:
+                    "The lights and shapes on a vessel engaged in dredging or underwater operations to indicate the obstructed side and/or the side on which it is safe to pass, as prescribed in Rule 27(d)(i) and (ii), shall be placed at the maximum practical horizontal distance, but in no case less than 2 metres, from the lights or shapes prescribed in Rule 27(b)(i) and (ii). In no case shall the upper of these lights or shapes be at a greater height than the lower of the three lights or shapes prescribed in Rule 27(b)(i) and (ii)."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Luz indicadora dos aparelhos de pesca",
+
+                texto:
+                    "A Seção 4(a) complementa a Regra 26(c)(ii), relativa à indicação da direção dos aparelhos de pesca que se estendem horizontalmente por mais de 150 metros a partir da embarcação.",
+
+                itens: [
+
+                    "Afastamento horizontal mínimo: 2 metros.",
+
+                    "Afastamento horizontal máximo: 6 metros.",
+
+                    "Altura máxima: nível da luz circular branca de pesca.",
+
+                    "Altura mínima: nível das luzes de bordo."
+
+                ]
+            },
+
+            {
+                titulo: "Distinção entre extensão do aparelho e posição da luz",
+
+                texto:
+                    "Os 150 metros da Regra 26(c)(ii) referem-se à extensão horizontal do aparelho de pesca. Os valores de 2 a 6 metros da Seção 4(a) referem-se ao posicionamento horizontal da luz indicadora em relação às duas luzes circulares."
+            },
+
+            {
+                titulo: "Dragagem e operações submarinas",
+
+                texto:
+                    "A Regra 27(d) estabelece as luzes e marcas indicadoras dos bordos obstruído e seguro. A Seção 4(b) estabelece sua posição relativa às três luzes ou marcas de identificação da condição RAM."
+            },
+
+            {
+                titulo: "Afastamento horizontal",
+
+                texto:
+                    "As luzes e marcas indicadoras dos bordos deverão estar à máxima distância horizontal praticável das luzes ou marcas RAM, respeitando o mínimo absoluto de 2 metros."
+            },
+
+            {
+                titulo: "Limitação vertical",
+
+                texto:
+                    "A mais elevada das luzes ou marcas indicadoras dos bordos não poderá estar acima da mais baixa das três luzes ou marcas RAM."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Fishing — 2 to 6 metres",
+
+                texto:
+                    "A Seção 4(a) estabelece simultaneamente um limite horizontal mínimo e um máximo."
+            },
+
+            {
+                titulo: "Dredging — maximum practical distance",
+
+                texto:
+                    "A Seção 4(b) exige a máxima distância horizontal praticável, nunca inferior a 2 metros. Não estabelece o limite máximo de 6 metros da Seção 4(a)."
+            },
+
+            {
+                titulo: "Lights and shapes",
+
+                texto:
+                    "A Seção 4(b) aplica-se tanto às luzes quanto às marcas."
+            },
+
+            {
+                titulo: "Upper versus lower",
+
+                texto:
+                    "A mais elevada das luzes ou marcas indicadoras dos bordos não poderá ultrapassar a altura da mais baixa das três luzes ou marcas RAM."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Direction-indicating light",
+                pt: "Luz indicadora de direção",
+                significado:
+                    "Luz utilizada para indicar a direção dos aparelhos de pesca."
+            },
+
+            {
+                en: "Outlying gear",
+                pt: "Aparelhos de pesca que se estendem para fora da embarcação",
+                significado:
+                    "Aparelhos cuja direção deverá ser indicada nas condições da Regra 26(c)(ii)."
+            },
+
+            {
+                en: "Dredger",
+                pt: "Draga",
+                significado:
+                    "Embarcação empregada em operações de dragagem."
+            },
+
+            {
+                en: "Underwater operations",
+                pt: "Operações submarinas",
+                significado:
+                    "Operações contempladas pela Regra 27(d)."
+            },
+
+            {
+                en: "Obstructed side",
+                pt: "Bordo obstruído",
+                significado:
+                    "Bordo indicado pelas luzes ou marcas prescritas na Regra 27(d)(i)."
+            },
+
+            {
+                en: "Side on which it is safe to pass",
+                pt: "Bordo pelo qual é seguro passar",
+                significado:
+                    "Bordo indicado pelas luzes ou marcas prescritas na Regra 27(d)(ii)."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Aparelhos de pesca estendidos por 200 metros",
+
+                texto:
+                    "Uma embarcação abrangida pela Regra 26(c)(ii) deverá exibir a luz circular branca indicadora da direção dos aparelhos durante o período em que forem exigidas as luzes. Essa luz deverá estar horizontalmente afastada entre 2 e 6 metros das luzes circulares vermelha e branca, respeitando os limites verticais da Seção 4(a)."
+            },
+
+            {
+                titulo: "Draga com bordo obstruído",
+
+                texto:
+                    "A instalação das duas luzes circulares vermelhas indicadoras do bordo obstruído deverá respeitar o afastamento horizontal mínimo de 2 metros das luzes RAM. A luz vermelha superior desse par não poderá estar acima da luz vermelha inferior do conjunto RAM."
+            },
+
+            {
+                titulo: "Operação submarina — marcas diurnas",
+
+                texto:
+                    "A mesma limitação relativa de posição aplica-se às marcas indicadoras dos bordos, e não apenas às luzes exibidas durante a noite."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex I, Section 4(a) and (b). Referências cruzadas: Rules 26(c)(i), 26(c)(ii), 27(b)(i), 27(b)(ii), 27(d)(i) and 27(d)(ii). Conteúdo programático PSCPP: 39.1.6."
+
+    },
+
+
+    // =================================================
+    // ANEXO I — SEÇÃO 5
+    // =================================================
+
+    {
+
+        id: "anexo-1-secao-5",
+
+        numero: 43,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo I — Seção 5 — Anteparos das luzes de bordo",
+
+        tituloEn:
+            "Annex I — Section 5 — Screens for sidelights",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "As luzes de bordo das embarcações de comprimento igual ou superior a 20 metros deverão ser equipadas com anteparos internos pintados de preto fosco e que satisfaçam os requisitos da Seção 9 deste Anexo. Nas embarcações de comprimento inferior a 20 metros, as luzes de bordo, se necessário para satisfazer os requisitos da Seção 9 deste Anexo, deverão ser equipadas com anteparos internos de cor preta fosca. Com uma lanterna combinada, utilizando um único filamento vertical e uma divisão muito estreita entre as seções verde e vermelha, não será necessário instalar anteparos externos."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "The sidelights of vessels of 20 metres or more in length shall be fitted with inboard screens painted matt black, and meeting the requirements of Section 9 of this Annex. On vessels of less than 20metres in length the sidelights, if necessary to meet the requirements of Section 9 of this Annex, shall be fitted with inboard matt black screens. With a combined lantern, using a single vertical filament and a very narrow division between the green and red sections, external screens need not be fitted."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Função dos anteparos",
+
+                texto:
+                    "Os anteparos contribuem para delimitar os setores horizontais de visibilidade das luzes de bordo, reduzindo a emissão luminosa em direções indevidas."
+            },
+
+            {
+                titulo: "Embarcações de 20 metros ou mais",
+
+                texto:
+                    "A instalação de anteparos internos pintados de preto fosco constitui requisito expresso, devendo ser satisfeitas as prescrições da Seção 9."
+            },
+
+            {
+                titulo: "Embarcações inferiores a 20 metros",
+
+                texto:
+                    "A instalação dos anteparos internos é exigida quando necessária para satisfazer os requisitos da Seção 9."
+            },
+
+            {
+                titulo: "Lanterna combinada",
+
+                texto:
+                    "A dispensa de anteparos externos está associada à configuração expressamente descrita na Seção 5: lanterna combinada, único filamento vertical e divisão muito estreita entre as seções verde e vermelha."
+            },
+
+            {
+                titulo: "Relação com a Regra 21(b)",
+
+                texto:
+                    "Cada luz de bordo possui arco de visibilidade de 112,5 graus. A Seção 5 estabelece requisitos de instalação relacionados à delimitação dos setores luminosos, complementados pela Seção 9."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Matt black",
+
+                texto:
+                    "A especificação é preto fosco, e não simplesmente preto."
+            },
+
+            {
+                titulo: "Inboard screens versus external screens",
+
+                texto:
+                    "A disposição distingue anteparos internos de anteparos externos. A dispensa prevista para determinada lanterna combinada refere-se expressamente aos anteparos externos."
+            },
+
+            {
+                titulo: "If necessary",
+
+                texto:
+                    "A condição de necessidade para atender à Seção 9 aplica-se à exigência de anteparos internos em embarcações inferiores a 20 metros."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Screen",
+                pt: "Anteparo",
+                significado:
+                    "Elemento utilizado para delimitar a emissão luminosa."
+            },
+
+            {
+                en: "Inboard screen",
+                pt: "Anteparo interno",
+                significado:
+                    "Anteparo situado no lado interno da luz de bordo."
+            },
+
+            {
+                en: "Matt black",
+                pt: "Preto fosco",
+                significado:
+                    "Acabamento expressamente especificado pela Seção 5."
+            },
+
+            {
+                en: "Combined lantern",
+                pt: "Lanterna combinada",
+                significado:
+                    "Lanterna que reúne as seções verde e vermelha das luzes de bordo."
+            },
+
+            {
+                en: "Single vertical filament",
+                pt: "Único filamento vertical",
+                significado:
+                    "Característica construtiva mencionada na hipótese de dispensa dos anteparos externos."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Embarcação de exatamente 20 metros",
+
+                texto:
+                    "Está abrangida pela exigência de anteparos internos pintados de preto fosco, conforme a primeira frase da Seção 5."
+            },
+
+            {
+                titulo: "Embarcação de 15 metros",
+
+                texto:
+                    "Os anteparos internos serão exigidos se necessários ao atendimento das prescrições da Seção 9."
+            },
+
+            {
+                titulo: "Verificação dos setores luminosos",
+
+                texto:
+                    "A avaliação da conformidade não deverá considerar somente a presença física dos anteparos. Deverá considerar também os requisitos de distribuição luminosa da Seção 9."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex I, Section 5. Referências cruzadas: Rule 21(b) and Annex I, Section 9. Conteúdo programático PSCPP: 39.1.6."
+
+    },
+
+
+    // =================================================
+    // ANEXO I — SEÇÃO 6
+    // =================================================
+
+    {
+
+        id: "anexo-1-secao-6",
+
+        numero: 44,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo I — Seção 6 — Marcas",
+
+        tituloEn:
+            "Annex I — Section 6 — Shapes",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "6(a)",
+
+                texto:
+                    "As marcas deverão ser pretas e possuir as seguintes dimensões:"
+            },
+
+            {
+                titulo: "6(a)(i)",
+
+                texto:
+                    "Uma esfera deverá possuir diâmetro não inferior a 0,6 metro;"
+            },
+
+            {
+                titulo: "6(a)(ii)",
+
+                texto:
+                    "Um cone deverá possuir diâmetro da base não inferior a 0,6 metro e altura igual ao seu diâmetro;"
+            },
+
+            {
+                titulo: "6(a)(iii)",
+
+                texto:
+                    "Um cilindro deverá possuir diâmetro de pelo menos 0,6 metro e altura igual ao dobro de seu diâmetro;"
+            },
+
+            {
+                titulo: "6(a)(iv)",
+
+                texto:
+                    "Uma marca em forma de losango deverá consistir em dois cones, conforme definidos em (ii) acima, possuindo uma base comum."
+            },
+
+            {
+                titulo: "6(b)",
+
+                texto:
+                    "A distância vertical entre as marcas deverá ser de pelo menos 1,5 metro."
+            },
+
+            {
+                titulo: "6(c)",
+
+                texto:
+                    "Em uma embarcação de comprimento inferior a 20 metros, poderão ser utilizadas marcas de dimensões menores, porém proporcionais ao tamanho da embarcação, e a distância entre elas poderá ser correspondentemente reduzida."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo: "6(a)",
+
+                texto:
+                    "Shapes shall be black and of the following sizes:"
+            },
+
+            {
+                titulo: "6(a)(i)",
+
+                texto:
+                    "a ball shall have a diameter of not less than 0.6 metre;"
+            },
+
+            {
+                titulo: "6(a)(ii)",
+
+                texto:
+                    "a cone shall have a base diameter of not less than 0.6 metre and a height equal to its diameter;"
+            },
+
+            {
+                titulo: "6(a)(iii)",
+
+                texto:
+                    "a cylinder shall have a diameter of at least 0.6 metre and a height of twice its diameter;"
+            },
+
+            {
+                titulo: "6(a)(iv)",
+
+                texto:
+                    "a diamond shape shall consist of two cones as defined in (ii) above having a common base."
+            },
+
+            {
+                titulo: "6(b)",
+
+                texto:
+                    "The vertical distance between shapes shall be at least 1.5 metres."
+            },
+
+            {
+                titulo: "6(c)",
+
+                texto:
+                    "In a vessel of less than 20 metres in length shapes of lesser dimensions but commensurate with the size of the vessel may be used and the distance apart may be correspondingly reduced."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Cor regulamentar",
+
+                texto:
+                    "Todas as marcas abrangidas pela Seção 6 deverão ser pretas."
+            },
+
+            {
+                titulo: "Esfera — Ball",
+
+                texto:
+                    "Diâmetro mínimo de 0,6 metro, ressalvada a possibilidade de redução dimensional prevista na Seção 6(c)."
+            },
+
+            {
+                titulo: "Cone — Cone",
+
+                texto:
+                    "Diâmetro mínimo da base de 0,6 metro. A altura deverá ser igual ao diâmetro da base.",
+
+                itens: [
+
+                    "D >= 0,6 m.",
+
+                    "H = D."
+
+                ]
+            },
+
+            {
+                titulo: "Cilindro — Cylinder",
+
+                texto:
+                    "Diâmetro mínimo de 0,6 metro. A altura deverá corresponder ao dobro do diâmetro.",
+
+                itens: [
+
+                    "D >= 0,6 m.",
+
+                    "H = 2D.",
+
+                    "Para o diâmetro mínimo de 0,6 metro, a altura correspondente será de 1,2 metro."
+
+                ]
+            },
+
+            {
+                titulo: "Losango — Diamond",
+
+                texto:
+                    "A marca em forma de losango é constituída por dois cones com base comum, conforme as dimensões estabelecidas na Seção 6(a)(ii).",
+
+                itens: [
+
+                    "Diâmetro mínimo da base comum: 0,6 metro.",
+
+                    "Altura de cada cone: igual ao diâmetro da base.",
+
+                    "Altura total correspondente ao diâmetro mínimo: 1,2 metro."
+
+                ]
+            },
+
+            {
+                titulo: "Separação vertical",
+
+                texto:
+                    "A distância vertical entre as marcas deverá ser de pelo menos 1,5 metro, observada a possibilidade de redução prevista na Seção 6(c)."
+            },
+
+            {
+                titulo: "Embarcações inferiores a 20 metros",
+
+                texto:
+                    "A Seção 6(c) permite marcas de dimensões menores, desde que proporcionais ao tamanho da embarcação, bem como a correspondente redução da distância entre elas. Não estabelece um novo valor mínimo numérico."
+            },
+
+            {
+                titulo: "Relação com as regras de luzes e marcas",
+
+                itens: [
+
+                    "Regra 24: marca em forma de losango nas condições de reboque previstas na Regra.",
+
+                    "Regra 25(e): cone com vértice para baixo.",
+
+                    "Regra 26: marcas das embarcações engajadas na pesca.",
+
+                    "Regra 27: marcas NUC, RAM e indicadoras dos bordos em operações de dragagem ou submarinas.",
+
+                    "Regra 28: cilindro para embarcação restrita devido ao seu calado.",
+
+                    "Regra 30: marcas de embarcações fundeadas ou encalhadas."
+
+                ]
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Cone versus cylinder",
+
+                texto:
+                    "No cone, a altura é igual ao diâmetro da base. No cilindro, a altura é igual ao dobro do diâmetro."
+            },
+
+            {
+                titulo: "Diamond shape",
+
+                texto:
+                    "O losango regulamentar consiste em dois cones unidos por uma base comum."
+            },
+
+            {
+                titulo: "1.5 metres",
+
+                texto:
+                    "A separação vertical geral das marcas é de 1,5 metro. Não confundir com os espaçamentos verticais das luzes da Seção 2(i)."
+            },
+
+            {
+                titulo: "Less than 20 metres",
+
+                texto:
+                    "A possibilidade de redução dimensional da Seção 6(c) não abrange embarcações de exatamente 20 metros."
+            },
+
+            {
+                titulo: "Commensurate with the size",
+
+                texto:
+                    "As dimensões reduzidas deverão ser proporcionais ao tamanho da embarcação. A Regra não fornece um fator numérico fixo de redução."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Shape",
+                pt: "Marca",
+                significado:
+                    "Sinal visual de forma geométrica empregado nas condições previstas pelo COLREG."
+            },
+
+            {
+                en: "Ball",
+                pt: "Esfera",
+                significado:
+                    "Marca de formato esférico."
+            },
+
+            {
+                en: "Cone",
+                pt: "Cone",
+                significado:
+                    "Marca cuja altura regulamentar é igual ao diâmetro da base."
+            },
+
+            {
+                en: "Cylinder",
+                pt: "Cilindro",
+                significado:
+                    "Marca cuja altura regulamentar é igual ao dobro do diâmetro."
+            },
+
+            {
+                en: "Diamond shape",
+                pt: "Marca em forma de losango",
+                significado:
+                    "Marca constituída por dois cones com base comum."
+            },
+
+            {
+                en: "Common base",
+                pt: "Base comum",
+                significado:
+                    "Base compartilhada pelos dois cones que constituem a marca em forma de losango."
+            },
+
+            {
+                en: "Apex",
+                pt: "Vértice",
+                significado:
+                    "Extremidade pontiaguda de um cone."
+            },
+
+            {
+                en: "Commensurate",
+                pt: "Proporcional ou compatível",
+                significado:
+                    "Relação dimensional exigida para as marcas reduzidas admitidas pela Seção 6(c)."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Cone com base de 0,8 metro",
+
+                texto:
+                    "A altura deverá ser de 0,8 metro, mantendo a igualdade entre a altura e o diâmetro da base."
+            },
+
+            {
+                titulo: "Cilindro com diâmetro de 0,8 metro",
+
+                texto:
+                    "A altura deverá ser de 1,6 metro, conforme a relação H = 2D."
+            },
+
+            {
+                titulo: "Losango com base comum de 0,6 metro",
+
+                texto:
+                    "Cada cone deverá possuir altura de 0,6 metro. A altura total da marca será de 1,2 metro."
+            },
+
+            {
+                titulo: "Embarcação NUC de 80 metros",
+
+                texto:
+                    "As duas esferas prescritas na Regra 27(a)(ii) deverão possuir diâmetro não inferior a 0,6 metro e distância vertical entre as marcas não inferior a 1,5 metro."
+            },
+
+            {
+                titulo: "Embarcação de 18 metros",
+
+                texto:
+                    "Poderão ser utilizadas marcas de dimensões inferiores às estabelecidas na Seção 6(a), desde que proporcionais ao tamanho da embarcação. A distância entre as marcas poderá ser correspondentemente reduzida."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex I, Section 6(a)(i) to (iv), (b) and (c). Referências cruzadas: Rules 24, 25, 26, 27, 28 and 30. Conteúdo programático PSCPP: 39.1.6."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 16
+//
+// ANNEX I
+//
+// SECTION 3 — HORIZONTAL POSITIONING AND SPACING
+// SECTION 4 — DIRECTION-INDICATING LIGHTS
+// SECTION 5 — SCREENS FOR SIDELIGHTS
+// SECTION 6 — SHAPES
+//
+// PRÓXIMO BLOCO:
+//
+// SECTION 7 — COLOUR SPECIFICATION OF LIGHTS
+// SECTION 8 — INTENSITY OF LIGHTS
+// SECTION 9 — HORIZONTAL SECTORS
+// SECTION 10 — VERTICAL SECTORS
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
