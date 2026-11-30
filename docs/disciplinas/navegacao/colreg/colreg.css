@@ -1,1 +1,2726 @@
 
+/* =====================================================
+   BRIDGE TRAINER PSCPP
+
+   RIPEAM INTERACTIVE TRAINER
+
+   COLREG.CSS — VERSÃO 2.0
+
+   Identidade visual exclusiva do módulo COLREG.
+
+   Compatibilidade:
+   - Padrão 1
+   - CSS global
+   - Sistema de progresso
+   - Pomodoro
+   - Biblioteca normativa
+   - Central de treinamento
+
+   Escopo: Partes 1 e 2
+===================================================== */
+
+
+/* =====================================================
+   01 — VARIÁVEIS VISUAIS
+===================================================== */
+
+.colreg-page {
+
+    --cr-bg: #eaf2f6;
+
+    --cr-surface: #ffffff;
+
+    --cr-surface-soft: #f4f8fb;
+
+    --cr-navy: #0c2638;
+
+    --cr-primary: #14566f;
+
+    --cr-primary-hover: #0d4055;
+
+    --cr-primary-light: #e4f0f6;
+
+    --cr-text: #193746;
+
+    --cr-muted: #526b79;
+
+    --cr-gold: #96751e;
+
+    --cr-border: #d4e2e9;
+
+    --cr-success: #18794e;
+
+    --cr-danger: #b42332;
+
+    --cr-radius: 18px;
+
+    --cr-radius-small: 10px;
+
+    --cr-shadow:
+        0 6px 22px rgba(15, 48, 67, 0.07);
+
+    background: var(--cr-bg);
+
+    color: var(--cr-text);
+
+    line-height: 1.65;
+
+    margin: 0;
+
+}
+
+
+/* =====================================================
+   02 — NORMALIZAÇÃO LOCAL
+===================================================== */
+
+.colreg-page,
+.colreg-page *,
+.colreg-page *::before,
+.colreg-page *::after {
+
+    box-sizing: border-box;
+
+}
+
+
+.colreg-page [hidden] {
+
+    display: none !important;
+
+}
+
+
+.colreg-page .colreg-main {
+
+    width: 100%;
+
+    max-width: 1440px;
+
+    margin: 0 auto;
+
+    padding: 24px;
+
+    min-width: 0;
+
+}
+
+
+.colreg-page .colreg-main > section {
+
+    margin: 0 0 28px;
+
+    scroll-margin-top: 90px;
+
+    min-width: 0;
+
+}
+
+
+.colreg-page .colreg-main h2,
+.colreg-page .colreg-main h3,
+.colreg-page .colreg-main h4 {
+
+    color: var(--cr-navy);
+
+    line-height: 1.35;
+
+}
+
+
+.colreg-page .colreg-main p {
+
+    overflow-wrap: break-word;
+
+}
+
+
+.colreg-page button,
+.colreg-page input,
+.colreg-page select {
+
+    font: inherit;
+
+}
+
+
+.colreg-page button {
+
+    cursor: pointer;
+
+}
+
+
+.colreg-page button:disabled {
+
+    cursor: not-allowed;
+
+}
+
+
+.colreg-page a:focus-visible,
+.colreg-page button:focus-visible,
+.colreg-page input:focus-visible,
+.colreg-page select:focus-visible,
+.colreg-page summary:focus-visible {
+
+    outline: 3px solid #38a5d0;
+
+    outline-offset: 4px;
+
+}
+
+
+/* =====================================================
+   03 — CABEÇALHO E NAVEGAÇÃO
+===================================================== */
+
+.colreg-page .colreg-topo {
+
+    background:
+        linear-gradient(
+            135deg,
+            #091b2b,
+            #16475d
+        );
+
+    color: #ffffff;
+
+}
+
+
+.colreg-page .colreg-topo h1 {
+
+    color: #ffffff;
+
+}
+
+
+.colreg-page .colreg-topo p {
+
+    color: #c4dce8;
+
+}
+
+
+.colreg-page .colreg-navbar {
+
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    padding: 14px 20px;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid var(--cr-border);
+
+}
+
+
+.colreg-page .colreg-navbar a,
+.colreg-page .colreg-navbar button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 44px;
+
+    padding: 10px 16px;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 10px;
+
+    background: var(--cr-surface-soft);
+
+    color: var(--cr-primary);
+
+    font-size: 0.88rem;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+
+}
+
+
+.colreg-page .colreg-navbar a:hover,
+.colreg-page .colreg-navbar button:hover {
+
+    background: var(--cr-primary);
+
+    color: #ffffff;
+
+}
+
+
+/* =====================================================
+   04 — CAIXAS PRINCIPAIS
+===================================================== */
+
+.colreg-page .colreg-panel,
+.colreg-page .colreg-module-section {
+
+    display: block;
+
+    width: 100%;
+
+    min-width: 0;
+
+    padding: 28px;
+
+    background: var(--cr-surface);
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: var(--cr-radius);
+
+    box-shadow: var(--cr-shadow);
+
+}
+
+
+.colreg-page .colreg-module-section {
+
+    border-left: 5px solid var(--cr-primary);
+
+}
+
+
+.colreg-page .colreg-section-header {
+
+    display: block;
+
+    margin-bottom: 24px;
+
+}
+
+
+.colreg-page .colreg-section-tag {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: var(--cr-primary);
+
+    font-size: 0.72rem;
+
+    font-weight: 800;
+
+    letter-spacing: 1.6px;
+
+}
+
+
+.colreg-page .colreg-section-header h2 {
+
+    margin: 0 0 12px;
+
+    font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+
+    font-weight: 750;
+
+    color: var(--cr-navy);
+
+}
+
+
+.colreg-page .colreg-section-header p {
+
+    margin: 0;
+
+    color: var(--cr-muted);
+
+    line-height: 1.7;
+
+}
+
+
+/* =====================================================
+   05 — BOTÕES PADRONIZADOS
+===================================================== */
+
+.colreg-page .colreg-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    min-height: 46px;
+
+    padding: 12px 20px;
+
+    margin: 0;
+
+    border: 1px solid var(--cr-primary);
+
+    border-radius: var(--cr-radius-small);
+
+    background: var(--cr-primary);
+
+    color: #ffffff;
+
+    font-size: 0.9rem;
+
+    font-weight: 700;
+
+    line-height: 1.4;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    white-space: normal;
+
+    box-shadow:
+        0 3px 8px rgba(20, 86, 111, 0.12);
+
+    transition:
+        background 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+
+}
+
+
+.colreg-page .colreg-button:hover:not(:disabled) {
+
+    background: var(--cr-primary-hover);
+
+    color: #ffffff;
+
+    transform: translateY(-1px);
+
+}
+
+
+.colreg-page .colreg-button:active:not(:disabled) {
+
+    transform: translateY(0);
+
+}
+
+
+.colreg-page .colreg-button-secondary {
+
+    background: var(--cr-primary-light);
+
+    color: var(--cr-primary);
+
+    border-color: #c6dce7;
+
+    box-shadow: none;
+
+}
+
+
+.colreg-page .colreg-button-secondary:hover:not(:disabled) {
+
+    background: var(--cr-primary);
+
+    color: #ffffff;
+
+}
+
+
+.colreg-page .colreg-button:disabled {
+
+    background: #e8eef2;
+
+    border-color: #d8e1e7;
+
+    color: #788a95;
+
+    box-shadow: none;
+
+    transform: none;
+
+}
+
+
+/* =====================================================
+   06 — PAINEL PRINCIPAL RIPEAM
+===================================================== */
+
+.colreg-page .colreg-hero {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1.15fr);
+
+    align-items: center;
+
+    gap: 28px;
+
+    padding: 32px;
+
+    border: 1px solid #29495d;
+
+    border-radius: 22px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #091725,
+            #102e42
+        );
+
+    color: #ffffff;
+
+    box-shadow:
+        0 12px 30px rgba(9, 27, 43, 0.16);
+
+}
+
+
+.colreg-page .colreg-hero-identidade {
+
+    min-width: 0;
+
+}
+
+
+.colreg-page .colreg-hero-tag {
+
+    display: inline-block;
+
+    margin-bottom: 14px;
+
+    padding: 7px 12px;
+
+    border: 1px solid #426477;
+
+    border-radius: 7px;
+
+    background: #17394e;
+
+    color: #9ddbf6;
+
+    font-size: 0.7rem;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+.colreg-page .colreg-hero .colreg-hero-titulo {
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: clamp(2.6rem, 6vw, 4.5rem);
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+    line-height: 1.1;
+
+}
+
+
+.colreg-page .colreg-hero-subtitulo {
+
+    margin: 8px 0 20px;
+
+    color: #e5bd61;
+
+    font-size: clamp(0.9rem, 2vw, 1.2rem);
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+}
+
+
+.colreg-page .colreg-hero-ingles {
+
+    margin: 0 0 16px;
+
+    color: #b8d8e9;
+
+    font-size: 0.95rem;
+
+}
+
+
+.colreg-page .colreg-hero-descricao {
+
+    margin-bottom: 24px;
+
+    color: #e0edf4;
+
+    line-height: 1.8;
+
+}
+
+
+.colreg-page .colreg-hero .colreg-button {
+
+    background: #e5bd61;
+
+    border-color: #e5bd61;
+
+    color: #102738;
+
+}
+
+
+.colreg-page .colreg-hero .colreg-button:hover {
+
+    background: #f3d58d;
+
+    color: #102738;
+
+}
+
+
+.colreg-page .colreg-hero-visual {
+
+    display: block;
+
+    width: 100%;
+
+    min-width: 0;
+
+    padding: 8px;
+
+    border: 1px solid #36576b;
+
+    border-radius: 18px;
+
+    background: #081725;
+
+}
+
+
+.colreg-page .colreg-hero-svg {
+
+    display: block;
+
+    width: 100%;
+
+    max-width: 100%;
+
+    height: auto;
+
+    border-radius: 12px;
+
+}
+
+
+.colreg-page .colreg-hero-rodape {
+
+    grid-column: 1 / -1;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #355367;
+
+}
+
+
+.colreg-page .colreg-hero-rodape span {
+
+    padding: 6px 12px;
+
+    background: #17384c;
+
+    border: 1px solid #36576b;
+
+    border-radius: 6px;
+
+    color: #c7e0ee;
+
+    font-size: 0.7rem;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* =====================================================
+   07 — PROGRESSO DA AULA
+===================================================== */
+
+.colreg-page .colreg-progress-widget {
+
+    display: block;
+
+    padding: 22px;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 14px;
+
+    background: var(--cr-surface-soft);
+
+}
+
+
+.colreg-page .colreg-progress-widget
+.barra-progresso {
+
+    width: 100%;
+
+    height: 14px;
+
+    overflow: hidden;
+
+    background: #dce7ed;
+
+    border-radius: 20px;
+
+}
+
+
+.colreg-page .colreg-progress-widget
+.progresso {
+
+    height: 100%;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #14566f,
+            #279cba
+        );
+
+    transition: width 0.4s ease;
+
+}
+
+
+.colreg-page #texto-progresso-aula {
+
+    margin: 12px 0 20px;
+
+    color: var(--cr-primary);
+
+    font-weight: 700;
+
+}
+
+
+/* =====================================================
+   08 — IDENTIFICAÇÃO DA AULA
+===================================================== */
+
+.colreg-page .colreg-identificacao {
+
+    display: grid;
+
+    gap: 10px;
+
+}
+
+
+.colreg-page .colreg-identificacao p {
+
+    margin: 0;
+
+    padding: 14px 18px;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 10px;
+
+    background: var(--cr-surface-soft);
+
+}
+
+
+.colreg-page .colreg-identificacao strong {
+
+    color: var(--cr-primary);
+
+}
+
+
+/* =====================================================
+   09 — POMODORO
+
+   Preserva o funcionamento do Padrão 1.
+===================================================== */
+
+.colreg-page .pomodoro-widget {
+
+    margin: 0;
+
+    min-width: 0;
+
+}
+
+
+.colreg-page .pomodoro-controles {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+}
+
+
+.colreg-page .pomodoro-controles button {
+
+    min-height: 44px;
+
+    border-radius: 10px;
+
+}
+
+
+.colreg-page .pomodoro-informacoes {
+
+    min-width: 0;
+
+}
+
+
+/* =====================================================
+   10 — CENTRAL DE TREINAMENTO
+
+   GRADE RESPONSIVA DE MÓDULOS
+===================================================== */
+
+.colreg-page .colreg-module-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    align-items: stretch;
+
+    gap: 20px;
+
+    width: 100%;
+
+    min-width: 0;
+
+}
+
+
+/* =====================================================
+   11 — CARTÕES DOS MÓDULOS
+
+   Sobrescreve a apresentação global de widget
+   quando aplicada aos links da Central.
+===================================================== */
+
+.colreg-page .colreg-module-grid
+a.colreg-module-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    position: relative;
+
+    float: none;
+
+    align-items: stretch;
+
+    justify-content: flex-start;
+
+    gap: 10px;
+
+    width: 100%;
+
+    min-width: 0;
+
+    max-width: none;
+
+    height: auto;
+
+    min-height: 280px;
+
+    margin: 0;
+
+    padding: 22px;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 16px;
+
+    background: #f8fbfd;
+
+    color: var(--cr-text);
+
+    text-decoration: none;
+
+    box-shadow:
+        0 4px 14px rgba(15, 48, 67, 0.05);
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+
+}
+
+
+.colreg-page .colreg-module-card * {
+
+    text-decoration: none;
+
+}
+
+
+.colreg-page .colreg-module-grid
+a.colreg-module-card:hover {
+
+    transform: translateY(-4px);
+
+    border-color: #73a5ba;
+
+    box-shadow:
+        0 10px 24px rgba(15, 48, 67, 0.12);
+
+}
+
+
+.colreg-page .colreg-module-top {
+
+    display: flex;
+
+    flex-direction: row-reverse;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 8px;
+
+}
+
+
+.colreg-page .colreg-module-number {
+
+    color: var(--cr-gold);
+
+    font-size: 1rem;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+}
+
+
+.colreg-page .colreg-module-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 56px;
+
+    height: 56px;
+
+    border: 1px solid #cfe2eb;
+
+    border-radius: 14px;
+
+    background: var(--cr-primary-light);
+
+    font-size: 1.7rem;
+
+}
+
+
+.colreg-page .colreg-module-card h3 {
+
+    margin: 0;
+
+    color: var(--cr-navy);
+
+    font-size: 1.15rem;
+
+    font-weight: 750;
+
+    line-height: 1.4;
+
+}
+
+
+.colreg-page .colreg-module-card p {
+
+    margin: 0;
+
+    color: var(--cr-muted);
+
+    font-size: 0.9rem;
+
+    line-height: 1.65;
+
+}
+
+
+.colreg-page .colreg-module-card
+.colreg-module-english {
+
+    color: var(--cr-primary);
+
+    font-size: 0.78rem;
+
+    font-weight: 600;
+
+}
+
+
+.colreg-page .colreg-module-action {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 46px;
+
+    width: 100%;
+
+    margin-top: auto;
+
+    padding: 12px 10px;
+
+    border-radius: 10px;
+
+    background: var(--cr-primary);
+
+    color: #ffffff;
+
+    font-size: 0.85rem;
+
+    font-weight: 700;
+
+    line-height: 1.4;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    transition: background 0.2s ease;
+
+}
+
+
+.colreg-page .colreg-module-card:hover
+.colreg-module-action {
+
+    background: var(--cr-primary-hover);
+
+}
+
+
+/* =====================================================
+   12 — CONTEÚDO PROGRAMÁTICO
+===================================================== */
+
+.colreg-page .colreg-edital {
+
+    padding: 20px;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 14px;
+
+    background: var(--cr-surface-soft);
+
+}
+
+
+.colreg-page .colreg-edital-grupo {
+
+    margin: 16px 0;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 12px;
+
+    background: #ffffff;
+
+    overflow: hidden;
+
+}
+
+
+.colreg-page .colreg-edital-grupo summary {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 12px;
+
+    padding: 18px;
+
+    background: #e5eff5;
+
+    color: var(--cr-navy);
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    list-style: none;
+
+}
+
+
+.colreg-page .colreg-edital-grupo
+summary::-webkit-details-marker {
+
+    display: none;
+
+}
+
+
+.colreg-page .colreg-edital-grupo
+summary::after {
+
+    content: "+";
+
+    flex-shrink: 0;
+
+    color: var(--cr-primary);
+
+    font-size: 1.4rem;
+
+    font-weight: 700;
+
+}
+
+
+.colreg-page .colreg-edital-grupo[open]
+summary::after {
+
+    content: "−";
+
+}
+
+
+.colreg-page .colreg-edital-grupo[open]
+summary {
+
+    border-bottom: 1px solid var(--cr-border);
+
+}
+
+
+.colreg-page .colreg-edital-lista {
+
+    margin: 0;
+
+    padding: 14px 20px;
+
+    list-style: none;
+
+}
+
+
+.colreg-page .colreg-edital-lista > li {
+
+    margin: 0 0 10px;
+
+    padding: 12px;
+
+    border-bottom: 1px solid #e4edf2;
+
+}
+
+
+.colreg-page .colreg-edital-lista > li:last-child {
+
+    border-bottom: 0;
+
+}
+
+
+.colreg-page .colreg-edital-lista a {
+
+    color: var(--cr-primary);
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+}
+
+
+.colreg-page .colreg-edital-lista a:hover {
+
+    text-decoration: underline;
+
+}
+
+
+.colreg-page .colreg-edital-lista ul {
+
+    padding-left: 22px;
+
+    margin-top: 10px;
+
+    color: var(--cr-muted);
+
+}
+
+
+.colreg-page .colreg-edital-grupo > .destaque {
+
+    margin: 16px;
+
+}
+
+
+/* =====================================================
+   13 — OBJETIVOS DE APRENDIZAGEM
+===================================================== */
+
+.colreg-page .colreg-objectives-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 16px;
+
+}
+
+
+.colreg-page .colreg-objective-card {
+
+    display: block;
+
+    min-width: 0;
+
+    margin: 0;
+
+    padding: 22px;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 14px;
+
+    background: var(--cr-surface-soft);
+
+    box-shadow: none;
+
+}
+
+
+.colreg-page .colreg-objective-number {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 38px;
+
+    height: 38px;
+
+    margin-bottom: 12px;
+
+    border-radius: 10px;
+
+    background: var(--cr-primary);
+
+    color: #ffffff;
+
+    font-size: 0.85rem;
+
+    font-weight: 800;
+
+}
+
+
+.colreg-page .colreg-objective-card h3 {
+
+    margin: 0 0 10px;
+
+    font-size: 1.05rem;
+
+}
+
+
+.colreg-page .colreg-objective-card p {
+
+    margin: 0;
+
+    color: var(--cr-muted);
+
+    font-size: 0.9rem;
+
+}
+
+
+/* =====================================================
+   14 — REFERÊNCIAS BIBLIOGRÁFICAS
+===================================================== */
+
+.colreg-page .colreg-reference-card {
+
+    display: block;
+
+    margin: 0 0 20px;
+
+    padding: 24px;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 16px;
+
+    background: var(--cr-surface-soft);
+
+    box-shadow: none;
+
+}
+
+
+.colreg-page .colreg-reference-card:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+.colreg-page .colreg-reference-header {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 12px;
+
+    margin-bottom: 16px;
+
+}
+
+
+.colreg-page .colreg-reference-type {
+
+    padding: 7px 12px;
+
+    border-radius: 7px;
+
+    background: var(--cr-primary-light);
+
+    color: var(--cr-primary);
+
+    font-size: 0.72rem;
+
+    font-weight: 800;
+
+    letter-spacing: 0.8px;
+
+}
+
+
+.colreg-page .colreg-reference-edition {
+
+    padding: 6px 12px;
+
+    border-radius: 7px;
+
+    background: #f1e9d2;
+
+    color: #725716;
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+
+}
+
+
+.colreg-page .colreg-reference-parts {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 12px;
+
+    margin: 22px 0;
+
+}
+
+
+.colreg-page .colreg-reference-parts > div {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 6px;
+
+    padding: 16px;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 10px;
+
+    background: #ffffff;
+
+}
+
+
+.colreg-page .colreg-reference-parts strong {
+
+    color: var(--cr-primary);
+
+    font-size: 1.05rem;
+
+}
+
+
+.colreg-page .colreg-reference-parts span {
+
+    color: var(--cr-text);
+
+    font-size: 0.85rem;
+
+}
+
+
+.colreg-page .colreg-reference-parts small {
+
+    color: var(--cr-muted);
+
+}
+
+
+/* =====================================================
+   15 — BIBLIOTECA NORMATIVA
+
+   ESTRUTURA PRINCIPAL
+===================================================== */
+
+.colreg-page .colreg-library {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    width: 100%;
+
+    min-width: 0;
+
+}
+
+
+.colreg-page .colreg-library-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    padding: 26px;
+
+    border: 1px solid #31556b;
+
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0c2638,
+            #174a62
+        );
+
+    color: #ffffff;
+
+}
+
+
+.colreg-page .colreg-instrument-label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: var(--cr-primary);
+
+    font-size: 0.72rem;
+
+    font-weight: 800;
+
+    letter-spacing: 1.4px;
+
+}
+
+
+.colreg-page .colreg-library-header
+.colreg-instrument-label {
+
+    color: #a9d8ef;
+
+}
+
+
+.colreg-page .colreg-library-header h3 {
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: 1.7rem;
+
+}
+
+
+.colreg-page .colreg-library-header p {
+
+    margin: 6px 0 0;
+
+    color: #c3dce9;
+
+}
+
+
+.colreg-page .colreg-library-counter {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 150px;
+
+    padding: 16px;
+
+    border: 1px solid #52788d;
+
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.07);
+
+}
+
+
+.colreg-page .colreg-library-counter strong {
+
+    color: #f1ca72;
+
+    font-size: 2.4rem;
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+}
+
+
+.colreg-page .colreg-library-counter span {
+
+    color: #e0edf5;
+
+    font-size: 0.78rem;
+
+}
+
+
+/* =====================================================
+   16 — PAINEL DE PESQUISA
+===================================================== */
+
+.colreg-page .colreg-search-panel {
+
+    display: block;
+
+    width: 100%;
+
+    min-width: 0;
+
+    margin: 0;
+
+    padding: 22px;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 14px;
+
+    background: var(--cr-surface-soft);
+
+    box-shadow: none;
+
+}
+
+
+.colreg-page .colreg-search-panel label {
+
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: var(--cr-navy);
+
+    font-size: 0.9rem;
+
+    font-weight: 700;
+
+}
+
+
+.colreg-page .colreg-search-field {
+
+    display: flex;
+
+    align-items: stretch;
+
+    gap: 10px;
+
+}
+
+
+.colreg-page #colreg-rule-search {
+
+    display: block;
+
+    flex: 1;
+
+    width: 100%;
+
+    min-width: 0;
+
+    min-height: 48px;
+
+    padding: 12px 16px;
+
+    border: 1px solid #b9ceda;
+
+    border-radius: 10px;
+
+    background: #ffffff;
+
+    color: var(--cr-text);
+
+    font-size: 0.95rem;
+
+    appearance: none;
+
+    -webkit-appearance: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+
+}
+
+
+.colreg-page #colreg-rule-search::placeholder {
+
+    color: #718794;
+
+}
+
+
+.colreg-page #colreg-rule-search:focus {
+
+    border-color: #2586ad;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 134, 173, 0.13);
+
+    outline: none;
+
+}
+
+
+.colreg-page .colreg-search-status {
+
+    margin: 8px 0;
+
+    color: var(--cr-muted);
+
+    font-size: 0.82rem;
+
+}
+
+
+.colreg-page .colreg-search-status:empty {
+
+    display: none;
+
+}
+
+
+/* =====================================================
+   17 — FILTROS NORMATIVOS
+===================================================== */
+
+.colreg-page .colreg-rule-filters {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-top: 18px;
+
+}
+
+
+.colreg-page .colreg-filter-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 42px;
+
+    margin: 0;
+
+    padding: 9px 15px;
+
+    border: 1px solid #c8dbe5;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: var(--cr-primary);
+
+    font-size: 0.82rem;
+
+    font-weight: 650;
+
+    line-height: 1.4;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+
+}
+
+
+.colreg-page .colreg-filter-button:hover {
+
+    background: var(--cr-primary-light);
+
+    border-color: #86b0c4;
+
+}
+
+
+.colreg-page .colreg-filter-button[aria-pressed="true"],
+.colreg-page .colreg-filter-button.active,
+.colreg-page .colreg-filter-button.ativo {
+
+    background: var(--cr-primary);
+
+    border-color: var(--cr-primary);
+
+    color: #ffffff;
+
+}
+
+
+/* =====================================================
+   18 — ORGANIZAÇÃO DA BIBLIOTECA
+===================================================== */
+
+.colreg-page .colreg-library-layout {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(220px, 0.8fr)
+        minmax(0, 2fr);
+
+    align-items: start;
+
+    gap: 18px;
+
+    width: 100%;
+
+    min-width: 0;
+
+}
+
+
+/* =====================================================
+   19 — ÍNDICE NORMATIVO
+===================================================== */
+
+.colreg-page .colreg-rule-sidebar {
+
+    display: block;
+
+    width: 100%;
+
+    min-width: 0;
+
+    margin: 0;
+
+    padding: 18px;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 14px;
+
+    background: var(--cr-surface-soft);
+
+    box-shadow: none;
+
+}
+
+
+.colreg-page .colreg-rule-sidebar-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    padding-bottom: 14px;
+
+    border-bottom: 1px solid var(--cr-border);
+
+}
+
+
+.colreg-page .colreg-rule-sidebar-header h4 {
+
+    margin: 0;
+
+    font-size: 1rem;
+
+}
+
+
+.colreg-page #colreg-rule-count {
+
+    min-width: 32px;
+
+    padding: 4px 8px;
+
+    border-radius: 7px;
+
+    background: var(--cr-primary-light);
+
+    color: var(--cr-primary);
+
+    font-size: 0.8rem;
+
+    font-weight: 700;
+
+    text-align: center;
+
+}
+
+
+.colreg-page .colreg-rule-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    max-height: 720px;
+
+    overflow-y: auto;
+
+    padding: 14px 2px 4px;
+
+    scrollbar-width: thin;
+
+    scrollbar-color: #8cabbc #e6eef3;
+
+}
+
+
+.colreg-page .colreg-rule-list button,
+.colreg-page .colreg-rule-list a {
+
+    display: block;
+
+    width: 100%;
+
+    margin: 0;
+
+    padding: 12px;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    color: var(--cr-text);
+
+    font-size: 0.85rem;
+
+    text-align: left;
+
+    text-decoration: none;
+
+}
+
+
+.colreg-page .colreg-rule-list button:hover,
+.colreg-page .colreg-rule-list a:hover {
+
+    background: var(--cr-primary-light);
+
+}
+
+
+.colreg-page .colreg-rule-list .active,
+.colreg-page .colreg-rule-list .ativo,
+.colreg-page .colreg-rule-list
+[aria-selected="true"],
+.colreg-page .colreg-rule-list
+[aria-current="true"] {
+
+    background: var(--cr-primary);
+
+    border-color: var(--cr-primary);
+
+    color: #ffffff;
+
+}
+
+
+.colreg-page .colreg-empty-state {
+
+    margin: 0;
+
+    padding: 16px;
+
+    border: 1px dashed #b7ccd8;
+
+    border-radius: 10px;
+
+    color: var(--cr-muted);
+
+    font-size: 0.85rem;
+
+    line-height: 1.7;
+
+}
+
+
+/* =====================================================
+   20 — PAINEL DE LEITURA
+===================================================== */
+
+.colreg-page .colreg-rule-viewer {
+
+    display: block;
+
+    width: 100%;
+
+    min-width: 0;
+
+    margin: 0;
+
+    padding: 24px;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 14px;
+
+    background: #ffffff;
+
+    box-shadow: none;
+
+}
+
+
+.colreg-page .colreg-rule-viewer-header {
+
+    padding-bottom: 18px;
+
+    border-bottom: 1px solid var(--cr-border);
+
+}
+
+
+.colreg-page #colreg-rule-title {
+
+    margin: 0 0 8px;
+
+    color: var(--cr-navy);
+
+    font-size: 1.4rem;
+
+}
+
+
+.colreg-page #colreg-rule-title-en {
+
+    margin: 0;
+
+    color: var(--cr-muted);
+
+    font-size: 0.9rem;
+
+}
+
+
+/* =====================================================
+   21 — SELETOR DE IDIOMA
+===================================================== */
+
+.colreg-page .colreg-rule-language {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 5px;
+
+    margin: 20px 0;
+
+    padding: 5px;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 12px;
+
+    background: #edf3f7;
+
+}
+
+
+.colreg-page .colreg-language-button {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 0;
+
+    min-height: 42px;
+
+    margin: 0;
+
+    padding: 9px 6px;
+
+    border: 1px solid transparent;
+
+    border-radius: 8px;
+
+    background: transparent;
+
+    color: var(--cr-primary);
+
+    font-size: 0.85rem;
+
+    font-weight: 700;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+
+}
+
+
+.colreg-page .colreg-language-button:hover {
+
+    background: #dbe9f1;
+
+}
+
+
+.colreg-page .colreg-language-button
+[aria-pressed="true"] {
+
+    color: inherit;
+
+}
+
+
+.colreg-page .colreg-language-button[aria-pressed="true"],
+.colreg-page .colreg-language-button.active,
+.colreg-page .colreg-language-button.ativo {
+
+    background: var(--cr-primary);
+
+    color: #ffffff;
+
+    box-shadow:
+        0 2px 6px rgba(15, 48, 67, 0.12);
+
+}
+
+
+/* =====================================================
+   22 — CONTEÚDO NORMATIVO
+===================================================== */
+
+.colreg-page .colreg-rule-content {
+
+    min-width: 0;
+
+    padding: 20px;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 12px;
+
+    background: #ffffff;
+
+    color: var(--cr-text);
+
+    line-height: 1.85;
+
+    overflow-wrap: break-word;
+
+}
+
+
+.colreg-page .colreg-rule-content p {
+
+    margin: 0 0 14px;
+
+}
+
+
+.colreg-page .colreg-rule-content p:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+.colreg-page .colreg-rule-content li {
+
+    margin-bottom: 10px;
+
+}
+
+
+.colreg-page .colreg-library-welcome {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 230px;
+
+    gap: 12px;
+
+    padding: 20px 8px;
+
+    text-align: center;
+
+}
+
+
+.colreg-page .colreg-library-welcome-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 72px;
+
+    height: 72px;
+
+    border-radius: 20px;
+
+    background: var(--cr-primary-light);
+
+    color: var(--cr-primary);
+
+    font-size: 2rem;
+
+}
+
+
+.colreg-page .colreg-library-welcome h4 {
+
+    margin: 0;
+
+    color: var(--cr-navy);
+
+    font-size: 1.1rem;
+
+}
+
+
+.colreg-page .colreg-library-welcome p {
+
+    max-width: 480px;
+
+    margin: 0;
+
+    color: var(--cr-muted);
+
+    font-size: 0.9rem;
+
+}
+
+
+/* =====================================================
+   23 — PAINÉIS COMPLEMENTARES DAS REGRAS
+===================================================== */
+
+.colreg-page .colreg-rule-analysis,
+.colreg-page .colreg-rule-application,
+.colreg-page .colreg-rule-related,
+.colreg-page .colreg-rule-reference {
+
+    margin-top: 18px;
+
+    padding: 20px;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 12px;
+
+    background: var(--cr-surface-soft);
+
+}
+
+
+.colreg-page .colreg-rule-analysis {
+
+    border-left: 4px solid var(--cr-primary);
+
+}
+
+
+.colreg-page .colreg-rule-application {
+
+    border-left: 4px solid var(--cr-success);
+
+}
+
+
+.colreg-page .colreg-rule-reference {
+
+    background: #f4f1e9;
+
+    border-color: #e2d8bd;
+
+    border-left: 4px solid var(--cr-gold);
+
+}
+
+
+.colreg-page .colreg-rule-analysis h4,
+.colreg-page .colreg-rule-application h4,
+.colreg-page .colreg-rule-related h4,
+.colreg-page .colreg-rule-reference h4 {
+
+    margin: 0 0 12px;
+
+    font-size: 1rem;
+
+}
+
+
+.colreg-page .colreg-rule-viewer
+.atencao-pratico,
+
+.colreg-page .colreg-rule-viewer
+.termos-tecnicos {
+
+    margin-top: 18px;
+
+    border-radius: 12px;
+
+}
+
+
+.colreg-page #colreg-rule-related-links {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+}
+
+
+.colreg-page #colreg-rule-related-links a {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    min-height: 42px;
+
+    padding: 10px 14px;
+
+    border: 1px solid #c6dce7;
+
+    border-radius: 8px;
+
+    background: var(--cr-primary-light);
+
+    color: var(--cr-primary);
+
+    font-size: 0.85rem;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+}
+
+
+/* =====================================================
+   24 — FIGURAS NORMATIVAS
+===================================================== */
+
+.colreg-page .colreg-rule-figure {
+
+    width: 100%;
+
+    min-width: 0;
+
+    margin: 18px 0;
+
+    padding: 14px;
+
+    border: 1px solid var(--cr-border);
+
+    border-radius: 12px;
+
+    background: var(--cr-surface-soft);
+
+}
+
+
+.colreg-page .colreg-rule-figure svg,
+.colreg-page .colreg-rule-figure img {
+
+    display: block;
+
+    max-width: 100%;
+
+    height: auto;
+
+    margin: 0 auto;
+
+}
+
+
+/* =====================================================
+   25 — NAVEGAÇÃO ENTRE REGRAS
+===================================================== */
+
+.colreg-page .colreg-rule-navigation {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 24px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid var(--cr-border);
+
+}
+
+
+.colreg-page #colreg-rule-position {
+
+    color: var(--cr-muted);
+
+    font-size: 0.85rem;
+
+    font-weight: 700;
+
+    text-align: center;
+
+}
+
+
+/* =====================================================
+   26 — NOTA NORMATIVA
+===================================================== */
+
+.colreg-page .colreg-library-note {
+
+    margin: 0;
+
+    padding: 20px;
+
+    border: 1px solid #cfe1eb;
+
+    border-left: 4px solid var(--cr-primary);
+
+    border-radius: 12px;
+
+    background: #eaf4fa;
+
+    color: var(--cr-text);
+
+    font-size: 0.9rem;
+
+    line-height: 1.75;
+
+}
+
+
+.colreg-page .colreg-library-note p {
+
+    margin: 0;
+
+}
+
+
+/* =====================================================
+   27 — RODAPÉ DOS MÓDULOS
+===================================================== */
+
+.colreg-page .colreg-module-footer {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    margin-top: 24px;
+
+    padding-top: 18px;
+
+    border-top: 1px solid var(--cr-border);
+
+}
+
+
+/* =====================================================
+   28 — RESPONSIVIDADE
+
+   TABLETS E TELAS INTERMEDIÁRIAS
+===================================================== */
+
+@media (max-width: 1100px) {
+
+    .colreg-page .colreg-module-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+    .colreg-page .colreg-hero {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .colreg-page .colreg-hero-visual {
+
+        max-width: 800px;
+
+        margin: 0 auto;
+
+    }
+
+    .colreg-page .colreg-reference-parts {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+@media (max-width: 850px) {
+
+    .colreg-page .colreg-main {
+
+        padding: 18px;
+
+    }
+
+    .colreg-page .colreg-library-layout {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .colreg-page .colreg-rule-list {
+
+        max-height: 360px;
+
+    }
+
+    .colreg-page .colreg-panel,
+    .colreg-page .colreg-module-section {
+
+        padding: 22px;
+
+    }
+
+}
+
+
+/* =====================================================
+   29 — RESPONSIVIDADE
+
+   SMARTPHONES
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .colreg-page .colreg-main {
+
+        padding: 12px;
+
+    }
+
+    .colreg-page .colreg-main > section {
+
+        margin-bottom: 18px;
+
+    }
+
+    .colreg-page .colreg-panel,
+    .colreg-page .colreg-module-section {
+
+        padding: 16px;
+
+        border-radius: 14px;
+
+    }
+
+    .colreg-page .colreg-hero {
+
+        padding: 20px;
+
+        gap: 20px;
+
+    }
+
+    .colreg-page .colreg-navbar {
+
+        gap: 6px;
+
+        padding: 10px;
+
+    }
+
+    .colreg-page .colreg-navbar a,
+    .colreg-page .colreg-navbar button {
+
+        padding: 9px 12px;
+
+        font-size: 0.78rem;
+
+    }
+
+    .colreg-page .colreg-module-grid,
+    .colreg-page .colreg-objectives-grid,
+    .colreg-page .colreg-reference-parts {
+
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+
+    }
+
+    .colreg-page .colreg-module-grid
+    a.colreg-module-card {
+
+        min-height: 240px;
+
+        padding: 18px;
+
+    }
+
+    .colreg-page .colreg-library-header {
+
+        padding: 20px;
+
+    }
+
+    .colreg-page .colreg-library-counter {
+
+        width: 100%;
+
+    }
+
+    .colreg-page .colreg-search-panel,
+    .colreg-page .colreg-rule-viewer,
+    .colreg-page .colreg-rule-sidebar,
+    .colreg-page .colreg-reference-card,
+    .colreg-page .colreg-edital {
+
+        padding: 16px;
+
+    }
+
+    .colreg-page .colreg-search-field {
+
+        flex-wrap: wrap;
+
+    }
+
+    .colreg-page #colreg-rule-search {
+
+        flex-basis: 100%;
+
+    }
+
+    .colreg-page #colreg-rule-search-clear {
+
+        width: 100%;
+
+    }
+
+    .colreg-page .colreg-rule-filters {
+
+        gap: 6px;
+
+    }
+
+    .colreg-page .colreg-filter-button {
+
+        flex-grow: 1;
+
+        padding: 9px 12px;
+
+    }
+
+    .colreg-page .colreg-rule-content {
+
+        padding: 14px;
+
+    }
+
+    .colreg-page .colreg-rule-navigation
+    .colreg-button {
+
+        padding: 10px 12px;
+
+        font-size: 0.78rem;
+
+    }
+
+    .colreg-page .colreg-library-welcome {
+
+        min-height: 210px;
+
+    }
+
+}
+
+
+/* =====================================================
+   30 — ACESSIBILIDADE
+
+   RESPEITO À PREFERÊNCIA DE MOVIMENTO REDUZIDO
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .colreg-page *,
+    .colreg-page *::before,
+    .colreg-page *::after {
+
+        animation-duration: 0.01ms !important;
+
+        transition-duration: 0.01ms !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+}
+
+
+/* =====================================================
+   FIM DO ARQUIVO
+
+   COLREG.CSS — VERSÃO 2.0
+
+   BRIDGE TRAINER PSCPP
+   RIPEAM INTERACTIVE TRAINER
+
+   PARTES 1 E 2
+===================================================== */
+
