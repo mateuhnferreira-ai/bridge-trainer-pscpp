@@ -6492,3 +6492,1579 @@ if (
 // INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
 // =====================================================
 
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+//
+// RIPEAM INTERACTIVE TRAINER
+//
+// PART B — STEERING AND SAILING RULES
+//
+// SECTION II — CONDUCT OF VESSELS
+// IN SIGHT OF ONE ANOTHER
+//
+// BLOCO 4 — REGRAS 11, 12 E 13
+//
+// Referência:
+// IMO — COLREG 1972
+// Consolidated Edition 2018
+//
+// Texto inglês: transcrição do PDF fornecido.
+// Texto português: tradução técnica não oficial.
+// =====================================================
+
+
+window.COLREG_REGRAS.push(
+
+
+    // =================================================
+    // REGRA 11 — APLICAÇÃO
+    // RULE 11 — APPLICATION
+    // =================================================
+
+    {
+
+        id: "regra-11",
+
+        numero: 11,
+
+        parte: "B",
+
+        tituloPt: "Regra 11 — Aplicação",
+
+        tituloEn: "Rule 11 — Application",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial",
+
+                texto:
+                    "As regras desta Seção aplicam-se às embarcações à vista umas das outras."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "Rules in this Section apply to vessels in sight of one another."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Campo de aplicação",
+
+                texto:
+                    "A Regra 11 estabelece o campo de aplicação das Regras 11 a 18, integrantes da Seção II da Parte B do COLREG."
+            },
+
+            {
+                titulo: "Relação com a Regra 3(k)",
+
+                texto:
+                    "A expressão in sight of one another deve ser interpretada conforme a definição estabelecida na Regra 3(k), que utiliza como critério a possibilidade de observação visual de uma embarcação pela outra."
+            },
+
+            {
+                titulo: "Detecção exclusivamente eletrônica",
+
+                texto:
+                    "A detecção de outra embarcação exclusivamente por radar ou AIS não caracteriza, por si só, a condição de embarcações à vista umas das outras."
+            },
+
+            {
+                titulo: "Observação noturna",
+
+                texto:
+                    "A condição de embarcações à vista umas das outras não se restringe ao período diurno. A observação visual das luzes de navegação pode permitir a identificação da presença e do aspecto de outra embarcação durante a noite."
+            },
+
+            {
+                titulo: "Visibilidade restrita",
+
+                texto:
+                    "A existência de visibilidade restrita em determinada região não significa necessariamente que todas as embarcações naquela região estejam fora do visual umas das outras. A condição deve ser avaliada em relação às embarcações envolvidas."
+            },
+
+            {
+                titulo: "Relação entre as Seções I, II e III",
+
+                itens: [
+
+                    "Seção I: aplicável em qualquer condição de visibilidade.",
+
+                    "Seção II: aplicável às embarcações à vista umas das outras.",
+
+                    "Seção III: aplicável às embarcações que não estejam à vista umas das outras quando navegando dentro ou próximo de uma área de visibilidade restrita."
+
+                ]
+            },
+
+            {
+                titulo: "Aplicação conjunta",
+
+                texto:
+                    "Quando duas embarcações estão à vista umas das outras, as disposições aplicáveis da Seção II não eliminam as obrigações estabelecidas pelas regras da Seção I."
+
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "In sight of one another",
+
+                texto:
+                    "O critério normativo é visual. A simples detecção por equipamentos eletrônicos não satisfaz a definição da Regra 3(k)."
+            },
+
+            {
+                titulo: "Boa visibilidade",
+
+                texto:
+                    "A Regra 11 não utiliza a expressão good visibility. O critério estabelecido é a condição de as embarcações estarem à vista umas das outras."
+            },
+
+            {
+                titulo: "Visibilidade restrita e contato visual",
+
+                texto:
+                    "Não se deve aplicar automaticamente a Regra 19 apenas porque existe nevoeiro ou outra condição de visibilidade restrita. É necessário verificar seu campo específico de aplicação."
+            },
+
+            {
+                titulo: "Período noturno",
+
+                texto:
+                    "A navegação noturna não impede a aplicação das regras da Seção II quando as embarcações podem ser observadas visualmente."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "In sight of one another",
+
+                pt: "À vista umas das outras",
+
+                significado:
+                    "Condição de observação visual definida na Regra 3(k)."
+            },
+
+            {
+                en: "Visual observation",
+
+                pt: "Observação visual",
+
+                significado:
+                    "Observação de outra embarcação por meio da visão."
+            },
+
+            {
+                en: "Restricted visibility",
+
+                pt: "Visibilidade restrita",
+
+                significado:
+                    "Condição de visibilidade definida na Regra 3(l)."
+            },
+
+            {
+                en: "Conduct of vessels",
+
+                pt: "Condução de embarcações",
+
+                significado:
+                    "Comportamento das embarcações em conformidade com as regras de governo e navegação."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Detecção exclusivamente por radar",
+
+                texto:
+                    "Duas embarcações navegam em uma área de nevoeiro e detectam-se exclusivamente por radar, sem possibilidade de observação visual."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A condição prevista na Regra 11 não está satisfeita. Devem ser observadas as disposições aplicáveis da Seção I e da Regra 19."
+            },
+
+            {
+                titulo: "Situação 2 — Contato visual durante a noite",
+
+                texto:
+                    "Duas embarcações observam visualmente suas respectivas luzes de navegação durante uma aproximação noturna."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A navegação noturna não impede a aplicação da Seção II. A situação deverá ser analisada conforme as regras aplicáveis às embarcações à vista umas das outras."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Visibilidade restrita e radar",
+
+                href: "#colreg-radar"
+            },
+
+            {
+                titulo: "Luzes e marcas",
+
+                href: "#colreg-luzes-marcas"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part B — Section II, Rule 11. Referências cruzadas: Rules 3(k), 3(l), 4 and 19. Conteúdo programático PSCPP: 39.1.2.2."
+
+    },
+
+
+    // =================================================
+    // REGRA 12 — EMBARCAÇÕES A VELA
+    // RULE 12 — SAILING VESSELS
+    // =================================================
+
+    {
+
+        id: "regra-12",
+
+        numero: 12,
+
+        parte: "B",
+
+        tituloPt: "Regra 12 — Embarcações a vela",
+
+        tituloEn: "Rule 12 — Sailing Vessels",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // Tradução técnica não oficial
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Quando duas embarcações a vela estiverem se aproximando uma da outra, de modo a envolver risco de abalroamento, uma delas deverá manter-se fora do caminho da outra, conforme a seguir:",
+
+                itens: [
+
+                    "(i) quando cada uma tiver o vento por um bordo diferente, a embarcação que tiver o vento por bombordo deverá manter-se fora do caminho da outra;",
+
+                    "(ii) quando ambas tiverem o vento pelo mesmo bordo, a embarcação que estiver a barlavento deverá manter-se fora do caminho da embarcação que estiver a sotavento;",
+
+                    "(iii) se uma embarcação com o vento por bombordo avistar uma embarcação a barlavento e não puder determinar com certeza se a outra embarcação tem o vento por bombordo ou por boreste, deverá manter-se fora do caminho da outra."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Para os fins desta Regra, deverá ser considerado como bordo de barlavento o bordo oposto àquele em que a vela grande estiver sendo envergada ou, no caso de uma embarcação com aparelho de velas redondas, o bordo oposto àquele em que estiver sendo envergada a maior vela de proa a popa."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "When two sailing vessels are approaching one another, so as to involve risk of collision, one of them shall keep out of the way of the other as follows;",
+
+                itens: [
+
+                    "(i) when each has the wind on a different side, the vessel which has the wind on the port side shall keep out of the way of the other;",
+
+                    "(ii) when both have the wind on the same side, the vessel which is to windward shall keep out of the way of the vessel which is to leeward;",
+
+                    "(iii) if a vessel with the wind on the port side sees a vessel to windward and cannot determine with certainty whether the other vessel has the wind on the port or on the starboard side, she shall keep out of the way of the other."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "For the purposes of this Rule the windward side shall be deemed to be the side opposite to that on which the mainsail is carried or, in the case of a square-rigged vessel, the side opposite to that on which the largest fore-and-aft sail is carried."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Condições de aplicação",
+
+                texto:
+                    "A Regra 12 disciplina situações de aproximação entre duas embarcações a vela que envolvam risco de abalroamento, observando-se o campo de aplicação da Seção II e a precedência da Regra 13 nas situações de ultrapassagem."
+            },
+
+            {
+                titulo: "Definição de sailing vessel",
+
+                texto:
+                    "A categoria embarcação a vela deve ser interpretada conforme a Regra 3(c). A existência de maquinaria propulsora instalada não exclui essa classificação, desde que a maquinaria não esteja sendo utilizada."
+            },
+
+            {
+                titulo: "Embarcação utilizando vela e propulsão mecânica",
+
+                texto:
+                    "Uma embarcação que navega utilizando simultaneamente suas velas e sua maquinaria propulsora não se enquadra na definição de sailing vessel para os fins desta regra."
+            },
+
+            {
+                titulo: "Regra 12(a)(i) — Ventos por bordos diferentes",
+
+                texto:
+                    "Quando as duas embarcações recebem o vento por bordos diferentes, a embarcação que recebe o vento por bombordo deverá manter-se fora do caminho da outra."
+            },
+
+            {
+                titulo: "Port tack",
+
+                texto:
+                    "Expressão da terminologia náutica utilizada para indicar a condição de uma embarcação a vela que recebe o vento pelo bordo de bombordo."
+            },
+
+            {
+                titulo: "Starboard tack",
+
+                texto:
+                    "Expressão utilizada para indicar a condição de uma embarcação a vela que recebe o vento pelo bordo de boreste."
+            },
+
+            {
+                titulo: "Regra 12(a)(ii) — Ventos pelo mesmo bordo",
+
+                texto:
+                    "Quando ambas as embarcações recebem o vento pelo mesmo bordo, a embarcação situada a barlavento deverá manter-se fora do caminho da embarcação situada a sotavento."
+            },
+
+            {
+                titulo: "Windward vessel",
+
+                texto:
+                    "A embarcação a barlavento encontra-se, em relação à outra, no lado de onde provém o vento."
+            },
+
+            {
+                titulo: "Leeward vessel",
+
+                texto:
+                    "A embarcação a sotavento encontra-se, em relação à outra, no lado para onde o vento sopra."
+            },
+
+            {
+                titulo: "Regra 12(a)(iii) — Incerteza",
+
+                texto:
+                    "A regra estabelece uma obrigação específica para a embarcação que recebe o vento por bombordo e observa outra embarcação a barlavento, sem conseguir determinar com certeza por qual bordo a outra recebe o vento."
+            },
+
+            {
+                titulo: "Condições cumulativas da Regra 12(a)(iii)",
+
+                itens: [
+
+                    "A própria embarcação recebe o vento por bombordo.",
+
+                    "A outra embarcação encontra-se a barlavento.",
+
+                    "Não é possível determinar com certeza se a outra recebe o vento por bombordo ou boreste."
+
+                ]
+            },
+
+            {
+                titulo: "Consequência normativa da incerteza",
+
+                texto:
+                    "Quando satisfeitas as condições da Regra 12(a)(iii), a embarcação deverá manter-se fora do caminho da outra."
+            },
+
+            {
+                titulo: "Regra 12(b) — Determinação do bordo de barlavento",
+
+                texto:
+                    "Para os fins específicos desta regra, considera-se como bordo de barlavento aquele oposto ao bordo em que a vela grande estiver sendo envergada."
+            },
+
+            {
+                titulo: "Mainsail",
+
+                texto:
+                    "A vela grande constitui a referência expressamente estabelecida para a determinação normativa do bordo de barlavento, ressalvada a disposição relativa às embarcações com aparelho de velas redondas."
+            },
+
+            {
+                titulo: "Square-rigged vessel",
+
+                texto:
+                    "No caso de uma embarcação com aparelho de velas redondas, a referência será o bordo oposto àquele em que estiver sendo envergada a maior vela de proa a popa."
+            },
+
+            {
+                titulo: "Windward side e windward vessel",
+
+                texto:
+                    "É importante distinguir o bordo de barlavento de uma embarcação, determinado para os fins da Regra 12(b), da posição relativa de uma embarcação a barlavento de outra, utilizada na Regra 12(a)(ii)."
+            },
+
+            {
+                titulo: "Relação com a Regra 13",
+
+                texto:
+                    "Uma situação de ultrapassagem entre embarcações a vela deve observar a Regra 13, que estabelece sua aplicação independentemente das demais disposições das Seções I e II da Parte B."
+            },
+
+            {
+                titulo: "Relação com as Regras 16 e 17",
+
+                texto:
+                    "A embarcação obrigada a manter-se fora do caminho deverá observar as disposições aplicáveis à sua ação. A outra embarcação permanece sujeita às obrigações normativas correspondentes à situação de encontro."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Duas embarcações a vela",
+
+                texto:
+                    "A Regra 12 estabelece disposições para encontros entre duas sailing vessels, e não genericamente entre qualquer embarcação a vela e qualquer outra categoria."
+            },
+
+            {
+                titulo: "Risk of collision",
+
+                texto:
+                    "A existência de risco de abalroamento está expressamente presente na condição inicial da Regra 12(a)."
+            },
+
+            {
+                titulo: "Bordos diferentes",
+
+                texto:
+                    "A embarcação com vento por bombordo deverá manter-se fora do caminho da outra."
+            },
+
+            {
+                titulo: "Mesmo bordo",
+
+                texto:
+                    "A embarcação a barlavento deverá manter-se fora do caminho da embarcação a sotavento."
+            },
+
+            {
+                titulo: "Dúvida quanto ao bordo do vento",
+
+                texto:
+                    "A Regra 12(a)(iii) não estabelece uma obrigação genérica para qualquer embarcação a vela em dúvida. Devem ser preservadas as condições específicas do dispositivo."
+            },
+
+            {
+                titulo: "Cannot determine with certainty",
+
+                texto:
+                    "A impossibilidade de determinar com certeza o bordo pelo qual a outra embarcação recebe o vento constitui uma das condições expressas da Regra 12(a)(iii)."
+            },
+
+            {
+                titulo: "Bordo oposto",
+
+                texto:
+                    "Na Regra 12(b), o bordo de barlavento é considerado aquele oposto ao bordo em que a vela de referência estiver sendo envergada."
+            },
+
+            {
+                titulo: "Largest fore-and-aft sail",
+
+                texto:
+                    "Para uma square-rigged vessel, a referência normativa é a maior vela de proa a popa, e não simplesmente a maior vela existente a bordo."
+            },
+
+            {
+                titulo: "Propulsão mecânica",
+
+                texto:
+                    "Uma embarcação utilizando sua maquinaria propulsora não deverá ser classificada automaticamente como sailing vessel apenas porque também utiliza velas."
+            },
+
+            {
+                titulo: "Ultrapassagem",
+
+                texto:
+                    "A Regra 12 não elimina a obrigação da embarcação que ultrapassa estabelecida pela Regra 13."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Sailing vessel",
+
+                pt: "Embarcação a vela",
+
+                significado:
+                    "Categoria normativa definida na Regra 3(c)."
+            },
+
+            {
+                en: "Port side",
+
+                pt: "Bombordo",
+
+                significado:
+                    "Lado esquerdo da embarcação quando observado em direção à proa."
+            },
+
+            {
+                en: "Starboard side",
+
+                pt: "Boreste",
+
+                significado:
+                    "Lado direito da embarcação quando observado em direção à proa."
+            },
+
+            {
+                en: "Port tack",
+
+                pt: "Amuras a bombordo",
+
+                significado:
+                    "Condição de navegação a vela com o vento pelo bordo de bombordo."
+            },
+
+            {
+                en: "Starboard tack",
+
+                pt: "Amuras a boreste",
+
+                significado:
+                    "Condição de navegação a vela com o vento pelo bordo de boreste."
+            },
+
+            {
+                en: "Windward",
+
+                pt: "Barlavento",
+
+                significado:
+                    "Lado ou direção de onde provém o vento."
+            },
+
+            {
+                en: "Leeward",
+
+                pt: "Sotavento",
+
+                significado:
+                    "Lado ou direção para onde o vento sopra."
+            },
+
+            {
+                en: "Windward side",
+
+                pt: "Bordo de barlavento",
+
+                significado:
+                    "Bordo determinado, para os fins da Regra 12, conforme sua alínea (b)."
+            },
+
+            {
+                en: "Mainsail",
+
+                pt: "Vela grande",
+
+                significado:
+                    "Vela utilizada como referência normativa na primeira condição da Regra 12(b)."
+            },
+
+            {
+                en: "Square-rigged vessel",
+
+                pt: "Embarcação com aparelho de velas redondas",
+
+                significado:
+                    "Embarcação dotada de aparelho vélico caracterizado pelo emprego de velas armadas transversalmente."
+            },
+
+            {
+                en: "Fore-and-aft sail",
+
+                pt: "Vela de proa a popa",
+
+                significado:
+                    "Vela armada predominantemente no sentido longitudinal da embarcação."
+            },
+
+            {
+                en: "Keep out of the way",
+
+                pt: "Manter-se fora do caminho",
+
+                significado:
+                    "Obrigação de manobra estabelecida pelas regras aplicáveis à situação de encontro."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Bordos diferentes",
+
+                texto:
+                    "Duas embarcações a vela aproximam-se com risco de abalroamento. A embarcação A recebe o vento por bombordo e a embarcação B recebe o vento por boreste."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A embarcação A deverá manter-se fora do caminho da embarcação B, conforme a Regra 12(a)(i)."
+            },
+
+            {
+                titulo: "Situação 2 — Mesmo bordo",
+
+                texto:
+                    "Duas embarcações a vela recebem o vento pelo mesmo bordo. A embarcação A encontra-se a barlavento da embarcação B e existe risco de abalroamento."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A embarcação A deverá manter-se fora do caminho da embarcação B, conforme a Regra 12(a)(ii)."
+            },
+
+            {
+                titulo: "Situação 3 — Incerteza quanto ao bordo",
+
+                texto:
+                    "Uma embarcação a vela recebe o vento por bombordo e observa outra embarcação a barlavento. Não consegue determinar com certeza por qual bordo a outra recebe o vento."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A primeira embarcação deverá manter-se fora do caminho da outra, conforme a Regra 12(a)(iii)."
+            },
+
+            {
+                titulo: "Situação 4 — Vela grande por bombordo",
+
+                texto:
+                    "Uma embarcação a vela apresenta sua vela grande envergada pelo bordo de bombordo."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "Para os fins da Regra 12(b), considera-se boreste como o bordo de barlavento."
+            },
+
+            {
+                titulo: "Situação 5 — Ultrapassagem entre veleiros",
+
+                texto:
+                    "Uma embarcação a vela situada a sotavento alcança outra embarcação a vela em uma situação que satisfaz os critérios de ultrapassagem da Regra 13."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A embarcação que ultrapassa deverá manter-se fora do caminho da embarcação ultrapassada, independentemente das disposições relativas ao vento estabelecidas pela Regra 12."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Luzes e marcas",
+
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+
+                href: "#colreg-treinamento"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part B — Section II, Rule 12, paragraphs (a)(i), (a)(ii), (a)(iii) and (b). Referências cruzadas: Rules 3(c), 11, 13, 16 and 17. Conteúdo programático PSCPP: 39.1.2.2."
+
+    },
+
+
+    // =================================================
+    // REGRA 13 — ULTRAPASSAGEM
+    // RULE 13 — OVERTAKING
+    // =================================================
+
+    {
+
+        id: "regra-13",
+
+        numero: 13,
+
+        parte: "B",
+
+        tituloPt: "Regra 13 — Ultrapassagem",
+
+        tituloEn: "Rule 13 — Overtaking",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // Tradução técnica não oficial
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Não obstante qualquer disposição contida nas Regras das Seções I e II da Parte B, qualquer embarcação que esteja ultrapassando qualquer outra deverá manter-se fora do caminho da embarcação que está sendo ultrapassada."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Uma embarcação deverá ser considerada como estando em ultrapassagem quando estiver alcançando outra embarcação vindo de uma direção superior a 22,5 graus por ante-a-ré do través desta, isto é, em uma posição tal em relação à embarcação que está ultrapassando que, durante a noite, seria capaz de avistar somente a luz de alcançado daquela embarcação, mas nenhuma de suas luzes de bordos."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Quando uma embarcação estiver em qualquer dúvida quanto a estar ultrapassando outra, deverá presumir que este é o caso e agir de acordo."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "Qualquer alteração subsequente da marcação entre as duas embarcações não tornará a embarcação que ultrapassa uma embarcação que cruza, no sentido destas Regras, nem a dispensará da obrigação de manter-se afastada da embarcação ultrapassada até que tenha finalmente passado e esteja safa."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Notwithstanding anything contained in the Rules of Part B, Sections I and II any vessel overtaking any other shall keep out of the way of the vessel being overtaken."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "A vessel shall be deemed to be overtaking when coming up with another vessel from a direction more than 22.5 degrees abaft her beam, that is, in such a position with reference to the vessel she is overtaking, that at night she would be able to see only the sternlight of that vessel but neither of her sidelights."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "When a vessel is in any doubt as to whether she is overtaking another, she shall assume that this is the case and act accordingly."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "Any subsequent alteration of the bearing between the two vessels shall not make the overtaking vessel a crossing vessel within the meaning of these Rules or relieve her of the duty of keeping clear of the overtaken vessel until she is finally past and clear."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Regra 13(a) — Precedência normativa",
+
+                texto:
+                    "A expressão Notwithstanding anything contained estabelece a precedência da obrigação da embarcação que ultrapassa em relação às demais disposições das Seções I e II da Parte B."
+            },
+
+            {
+                titulo: "Any vessel overtaking any other",
+
+                texto:
+                    "A obrigação é estabelecida para qualquer embarcação que esteja ultrapassando qualquer outra, não sendo limitada às embarcações de propulsão mecânica."
+            },
+
+            {
+                titulo: "Campo de aplicação da Seção II",
+
+                texto:
+                    "A Regra 13 integra a Seção II da Parte B. Seu campo de aplicação deve ser interpretado em conjunto com a Regra 11."
+            },
+
+            {
+                titulo: "Obrigação da embarcação que ultrapassa",
+
+                texto:
+                    "A embarcação que ultrapassa deverá manter-se fora do caminho da embarcação que está sendo ultrapassada."
+            },
+
+            {
+                titulo: "Regra 13(b) — Caracterização geométrica",
+
+                texto:
+                    "A condição de ultrapassagem é caracterizada quando uma embarcação está alcançando outra vindo de uma direção superior a 22,5 graus por ante-a-ré do través da embarcação alcançada."
+            },
+
+            {
+                titulo: "Referência angular",
+
+                texto:
+                    "O ângulo deverá ser avaliado em relação ao través da embarcação que está sendo alcançada, e não ao través da embarcação que pretende ultrapassar."
+            },
+
+            {
+                titulo: "Coming up with",
+
+                texto:
+                    "A posição angular deve ser interpretada em conjunto com a condição de estar alcançando outra embarcação. A simples presença de uma embarcação no setor de popa de outra não caracteriza isoladamente uma ultrapassagem."
+            },
+
+            {
+                titulo: "More than 22.5 degrees",
+
+                texto:
+                    "A expressão more than estabelece uma condição estritamente superior a 22,5 graus por ante-a-ré do través."
+            },
+
+            {
+                titulo: "Conversão para marcações relativas",
+
+                texto:
+                    "Adotando-se uma convenção de marcação relativa de 000 a 360 graus, medida no sentido horário a partir da proa da embarcação alcançada, o setor angular de ultrapassagem pode ser representado geometricamente pelos seguintes limites:",
+
+                itens: [
+
+                    "Través de boreste: 090 graus.",
+
+                    "Limite por boreste: 090 + 22,5 = 112,5 graus.",
+
+                    "Popa: 180 graus.",
+
+                    "Limite por bombordo: 270 - 22,5 = 247,5 graus.",
+
+                    "Través de bombordo: 270 graus."
+
+                ]
+            },
+
+            {
+                titulo: "Setor angular de ultrapassagem",
+
+                texto:
+                    "Nessa convenção geométrica, o setor correspondente à condição angular da Regra 13(b) situa-se entre as marcações relativas de 112,5 e 247,5 graus, excluídos os limites exatos, devendo estar presente também a condição de aproximação por alcance."
+            },
+
+            {
+                titulo: "Amplitude do setor",
+
+                texto:
+                    "A diferença entre os limites angulares é de 135 graus. Essa amplitude corresponde ao arco de visibilidade da luz de alcançado estabelecido pela Regra 21(c)."
+            },
+
+            {
+                titulo: "Relação com as luzes de navegação",
+
+                texto:
+                    "A Regra 13(b) descreve a posição relativa da embarcação que ultrapassa por meio da condição visual noturna de poder observar a luz de alcançado, mas nenhuma das luzes de bordos da embarcação ultrapassada."
+            },
+
+            {
+                titulo: "Condição geométrica durante o dia",
+
+                texto:
+                    "A referência às luzes de navegação constitui uma descrição da posição relativa. A caracterização da ultrapassagem não está limitada ao período noturno."
+            },
+
+            {
+                titulo: "Regra 13(c) — Existência de dúvida",
+
+                texto:
+                    "Quando existir qualquer dúvida quanto a estar ultrapassando outra embarcação, a embarcação deverá presumir que está em ultrapassagem e agir de acordo."
+            },
+
+            {
+                titulo: "Relação entre as Regras 7(a) e 13(c)",
+
+                itens: [
+
+                    "Regra 7(a): na existência de dúvida quanto ao risco de abalroamento, o risco deverá ser considerado existente.",
+
+                    "Regra 13(c): na existência de dúvida quanto à ultrapassagem, a embarcação deverá presumir que está ultrapassando e agir de acordo."
+
+                ]
+            },
+
+            {
+                titulo: "Regra 13(d) — Alteração subsequente da marcação",
+
+                texto:
+                    "Uma alteração posterior da marcação entre as embarcações não transforma a situação de ultrapassagem em uma situação de rumos cruzados para os fins das regras."
+            },
+
+            {
+                titulo: "Permanência da obrigação",
+
+                texto:
+                    "A embarcação que ultrapassa permanece obrigada a manter-se afastada da embarcação ultrapassada até que tenha finalmente passado e esteja safa."
+            },
+
+            {
+                titulo: "Finally past and clear",
+
+                texto:
+                    "A obrigação não termina simplesmente quando as proas ficam alinhadas, quando a embarcação que ultrapassa chega ao través da outra ou quando passa a ocupar uma posição angular diferente daquela inicialmente observada."
+            },
+
+            {
+                titulo: "Bordo da ultrapassagem",
+
+                texto:
+                    "A Regra 13 não estabelece um bordo obrigatório universal para a realização da ultrapassagem. A escolha deve considerar as circunstâncias, as demais regras aplicáveis e a segurança da manobra."
+            },
+
+            {
+                titulo: "Ultrapassagem em canais estreitos",
+
+                texto:
+                    "Quando a ultrapassagem em um canal estreito ou fairway depender da ação da embarcação a ser ultrapassada para permitir uma passagem segura, deverão ser observadas as disposições específicas da Regra 9(e)."
+            },
+
+            {
+                titulo: "Concordância e responsabilidade",
+
+                texto:
+                    "A concordância da embarcação ultrapassada, conforme o procedimento da Regra 9(e)(i), não dispensa a embarcação que ultrapassa de sua obrigação estabelecida pela Regra 13."
+            },
+
+            {
+                titulo: "Ultrapassagem em um TSS",
+
+                texto:
+                    "A utilização de uma via de tráfego de um esquema de separação não elimina as obrigações da embarcação que ultrapassa. A Regra 10(a) preserva as obrigações estabelecidas pelas demais regras."
+            },
+
+            {
+                titulo: "Interação hidrodinâmica",
+
+                texto:
+                    "Como aplicação complementar dos conhecimentos de Manobrabilidade, a ultrapassagem em águas restritas pode produzir forças laterais e momentos de guinada entre os cascos, devendo a segurança da passagem considerar essas condições."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Notwithstanding",
+
+                texto:
+                    "A expressão estabelece a precedência da obrigação da embarcação que ultrapassa perante as demais disposições das Seções I e II da Parte B."
+            },
+
+            {
+                titulo: "Any vessel",
+
+                texto:
+                    "A obrigação não se limita às embarcações de propulsão mecânica."
+            },
+
+            {
+                titulo: "22,5 graus por ante-a-ré do través",
+
+                texto:
+                    "O limite angular não é medido a partir da popa. A referência expressa é o través da embarcação ultrapassada."
+            },
+
+            {
+                titulo: "More than",
+
+                texto:
+                    "A redação original utiliza more than 22.5 degrees, e não 22.5 degrees or more."
+            },
+
+            {
+                titulo: "135 graus",
+
+                texto:
+                    "O setor angular correspondente à ultrapassagem possui amplitude geométrica de 135 graus, equivalente ao arco nominal da luz de alcançado."
+            },
+
+            {
+                titulo: "Coming up with",
+
+                texto:
+                    "Não omita a condição de estar alcançando outra embarcação ao interpretar a Regra 13(b)."
+            },
+
+            {
+                titulo: "Sternlight",
+
+                texto:
+                    "A referência visual expressamente utilizada é a luz de alcançado da embarcação ultrapassada."
+            },
+
+            {
+                titulo: "Neither of her sidelights",
+
+                texto:
+                    "A descrição normativa estabelece que nenhuma das luzes de bordos da embarcação ultrapassada seria visível naquela posição."
+            },
+
+            {
+                titulo: "Any doubt",
+
+                texto:
+                    "Qualquer dúvida quanto à existência de uma situação de ultrapassagem determina que a embarcação presuma estar ultrapassando e aja de acordo."
+            },
+
+            {
+                titulo: "Alteração subsequente da marcação",
+
+                texto:
+                    "A alteração posterior da marcação não transforma a embarcação que ultrapassa em uma crossing vessel para os fins das regras."
+            },
+
+            {
+                titulo: "Finally past and clear",
+
+                texto:
+                    "A obrigação permanece até que a embarcação que ultrapassa tenha finalmente passado e esteja safa."
+            },
+
+            {
+                titulo: "Bordo obrigatório",
+
+                texto:
+                    "A Regra 13 não determina que toda ultrapassagem seja realizada obrigatoriamente por bombordo ou por boreste."
+            },
+
+            {
+                titulo: "Regra 9(e)(ii)",
+
+                texto:
+                    "O procedimento de concordância para ultrapassagem em canais estreitos não dispensa a embarcação que ultrapassa da obrigação prevista na Regra 13."
+            },
+
+            {
+                titulo: "Categorias de embarcações",
+
+                texto:
+                    "Uma embarcação a vela que ultrapassa uma embarcação de propulsão mecânica continua sujeita à obrigação estabelecida pela Regra 13."
+            },
+
+            {
+                titulo: "Visibilidade",
+
+                texto:
+                    "A Regra 13 pertence à Seção II. Não se deve classificar automaticamente um encontro exclusivamente radar em visibilidade restrita como uma situação regida pela Regra 13."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Overtaking",
+
+                pt: "Ultrapassagem",
+
+                significado:
+                    "Situação de alcance entre embarcações caracterizada conforme a Regra 13."
+            },
+
+            {
+                en: "Overtaking vessel",
+
+                pt: "Embarcação que ultrapassa",
+
+                significado:
+                    "Embarcação obrigada a manter-se fora do caminho da embarcação ultrapassada."
+            },
+
+            {
+                en: "Overtaken vessel",
+
+                pt: "Embarcação ultrapassada",
+
+                significado:
+                    "Embarcação que está sendo alcançada e ultrapassada por outra."
+            },
+
+            {
+                en: "Coming up with",
+
+                pt: "Alcançando",
+
+                significado:
+                    "Condição de aproximação de uma embarcação em relação a outra durante uma situação de alcance."
+            },
+
+            {
+                en: "Beam",
+
+                pt: "Través",
+
+                significado:
+                    "Direção transversal à linha longitudinal da embarcação."
+            },
+
+            {
+                en: "Abaft the beam",
+
+                pt: "Por ante-a-ré do través",
+
+                significado:
+                    "Direção situada entre o través e a região de popa da embarcação."
+            },
+
+            {
+                en: "Sternlight",
+
+                pt: "Luz de alcançado",
+
+                significado:
+                    "Luz branca definida na Regra 21(c), com arco nominal de visibilidade de 135 graus."
+            },
+
+            {
+                en: "Sidelights",
+
+                pt: "Luzes de bordos",
+
+                significado:
+                    "Luzes de navegação de boreste e bombordo definidas na Regra 21(b)."
+            },
+
+            {
+                en: "Crossing vessel",
+
+                pt: "Embarcação que cruza",
+
+                significado:
+                    "Embarcação envolvida em uma situação de cruzamento, conforme as regras aplicáveis."
+            },
+
+            {
+                en: "Subsequent alteration of bearing",
+
+                pt: "Alteração subsequente da marcação",
+
+                significado:
+                    "Mudança posterior da direção observada entre as embarcações."
+            },
+
+            {
+                en: "Keeping clear",
+
+                pt: "Manter-se afastado",
+
+                significado:
+                    "Obrigação de manter-se livre da outra embarcação conforme a situação normativa."
+            },
+
+            {
+                en: "Finally past and clear",
+
+                pt: "Finalmente passada e safa",
+
+                significado:
+                    "Condição de conclusão segura da passagem em relação à embarcação ultrapassada."
+            },
+
+            {
+                en: "Notwithstanding",
+
+                pt: "Não obstante",
+
+                significado:
+                    "Expressão que estabelece a aplicação de uma disposição apesar de outras disposições mencionadas."
+            },
+
+            {
+                en: "Give-way vessel",
+
+                pt: "Embarcação obrigada a manobrar",
+
+                significado:
+                    "Embarcação sujeita à obrigação de manter-se fora do caminho de outra."
+            },
+
+            {
+                en: "Stand-on vessel",
+
+                pt: "Embarcação que deve manter rumo e velocidade",
+
+                significado:
+                    "Embarcação sujeita às disposições aplicáveis da Regra 17."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Alcance pelo setor de popa",
+
+                texto:
+                    "Uma embarcação A aproxima-se de uma embarcação B a partir de uma marcação relativa de 160 graus, medida em relação à proa da embarcação B."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A posição angular encontra-se no setor correspondente à Regra 13(b). Estando A alcançando B e satisfeitas as condições de aplicação da Seção II, A deverá manter-se fora do caminho de B."
+            },
+
+            {
+                titulo: "Situação 2 — Limite angular",
+
+                texto:
+                    "Uma embarcação aproxima-se de outra a partir de uma direção situada exatamente 22,5 graus por ante-a-ré do través."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "O limite exato não satisfaz isoladamente a expressão more than 22.5 degrees. Entretanto, caso exista dúvida quanto à situação de ultrapassagem, deverá ser observada a Regra 13(c)."
+            },
+
+            {
+                titulo: "Situação 3 — Alteração posterior da marcação",
+
+                texto:
+                    "Durante uma ultrapassagem, a embarcação que ultrapassa modifica seu rumo e passa a ocupar uma posição relativa próxima ao través da embarcação ultrapassada."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A alteração subsequente da marcação não transforma a situação em rumos cruzados. A obrigação estabelecida pela Regra 13 permanece."
+            },
+
+            {
+                titulo: "Situação 4 — Ultrapassagem entre categorias diferentes",
+
+                texto:
+                    "Uma embarcação a vela alcança uma embarcação de propulsão mecânica em condições que caracterizam uma ultrapassagem."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A embarcação a vela deverá manter-se fora do caminho da embarcação ultrapassada, conforme a Regra 13(a)."
+            },
+
+            {
+                titulo: "Situação 5 — Observação noturna",
+
+                texto:
+                    "Uma embarcação alcança outra durante a noite, ocupando uma posição em que pode observar a luz de alcançado, mas nenhuma das luzes de bordos da embarcação alcançada."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A situação corresponde à descrição geométrica e visual estabelecida pela Regra 13(b)."
+            },
+
+            {
+                titulo: "Situação 6 — Ultrapassagem em canal estreito",
+
+                texto:
+                    "Uma embarcação pretende ultrapassar outra em um canal estreito e necessita da cooperação da embarcação a ser ultrapassada para permitir uma passagem segura."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "Deverá ser observado o procedimento previsto na Regra 9(e), sem prejuízo da obrigação estabelecida pela Regra 13."
+            },
+
+            {
+                titulo: "Situação 7 — Retorno prematuro à trajetória",
+
+                texto:
+                    "Uma embarcação que ultrapassa outra pretende retornar à trajetória inicial imediatamente após posicionar sua proa adiante da proa da embarcação ultrapassada."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A posição da proa, isoladamente, não demonstra que a embarcação tenha finalmente passado e esteja safa. A obrigação da Regra 13(d) permanece até a conclusão segura da ultrapassagem."
+            },
+
+            {
+                titulo: "Situação 8 — Ultrapassagem em águas restritas",
+
+                texto:
+                    "Dois navios encontram-se próximos durante uma ultrapassagem em um canal, sujeitos à possibilidade de interação hidrodinâmica entre os cascos."
+            },
+
+            {
+                titulo: "Avaliação operacional",
+
+                texto:
+                    "A avaliação da passagem segura deve considerar a manobrabilidade, o espaço disponível, a interação hidrodinâmica e as obrigações normativas aplicáveis. A Regra 13 não estabelece uma distância lateral numérica universal para a ultrapassagem."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Canais estreitos",
+
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Luzes e marcas",
+
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Sinais sonoros",
+
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Separação de tráfego",
+
+                href: "#colreg-tss"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+
+                href: "#colreg-treinamento"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part B — Section II, Rule 13, paragraphs (a), (b), (c) and (d). Referências cruzadas: Rules 7(a), 8(d), 9(e), 10(a), 11, 16, 17, 21(b), 21(c) and 34(c). Conteúdo programático PSCPP: 39.1.2.2."
+
+    }
+
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 4 — PARTE B
+//
+// SECTION II
+//
+// RULE 11 — APPLICATION
+// RULE 12 — SAILING VESSELS
+// RULE 13 — OVERTAKING
+//
+// PRÓXIMO BLOCO:
+//
+// RULE 14 — HEAD-ON SITUATION
+// RULE 15 — CROSSING SITUATION
+// RULE 16 — ACTION BY GIVE-WAY VESSEL
+// RULE 17 — ACTION BY STAND-ON VESSEL
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
