@@ -8068,3 +8068,2117 @@ if (
 //
 // INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
 // =====================================================
+
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+//
+// RIPEAM INTERACTIVE TRAINER
+//
+// PART B — STEERING AND SAILING RULES
+//
+// SECTION II — CONDUCT OF VESSELS
+// IN SIGHT OF ONE ANOTHER
+//
+// BLOCO 5 — REGRAS 14, 15, 16 E 17
+//
+// Referência:
+// IMO — COLREG 1972
+// Consolidated Edition 2018
+//
+// Texto inglês: transcrição do PDF fornecido.
+// Texto português: tradução técnica não oficial.
+// =====================================================
+
+
+window.COLREG_REGRAS.push(
+
+
+    // =================================================
+    // REGRA 14 — RUMOS DIRETAMENTE OPOSTOS
+    // RULE 14 — HEAD-ON SITUATION
+    // =================================================
+
+    {
+
+        id: "regra-14",
+
+        numero: 14,
+
+        parte: "B",
+
+        tituloPt: "Regra 14 — Situação de rumos diretamente opostos",
+
+        tituloEn: "Rule 14 — Head-on Situation",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Quando duas embarcações de propulsão mecânica estiverem se encontrando em rumos recíprocos ou quase recíprocos, de modo a envolver risco de abalroamento, cada uma deverá alterar seu rumo para boreste, de modo que cada uma passe pelo bombordo da outra."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Tal situação deverá ser considerada existente quando uma embarcação avistar a outra pela proa ou quase pela proa e, durante a noite, puder avistar as luzes de mastro da outra alinhadas ou quase alinhadas e/ou ambas as luzes de bordos e, durante o dia, observar o aspecto correspondente da outra embarcação."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Quando uma embarcação estiver em qualquer dúvida quanto à existência de tal situação, deverá presumir que ela existe e agir de acordo."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // COLREG — Consolidated Edition 2018
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "When two power-driven vessels are meeting on reciprocal or nearly reciprocal courses so as to involve risk of collision each shall alter her course to starboard so that each shall pass on the port side of the other."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Such a situation shall be deemed to exist when a vessel sees the other ahead or nearly ahead and by night she could see the masthead lights of the other in a line or nearly in a line and/or both sidelights and by day she observes the corresponding aspect of the other vessel."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "When a vessel is in any doubt as to whether such a situation exists she shall assume that it does exist and act accordingly."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Regra 14(a) — Condições de aplicação",
+
+                texto:
+                    "A Regra 14 estabelece o comportamento das embarcações de propulsão mecânica que se encontram em rumos recíprocos ou quase recíprocos, envolvendo risco de abalroamento.",
+
+                itens: [
+
+                    "As duas embarcações são de propulsão mecânica.",
+
+                    "As embarcações estão à vista uma da outra, conforme a Regra 11.",
+
+                    "Os rumos são recíprocos ou quase recíprocos.",
+
+                    "A situação envolve risco de abalroamento."
+
+                ]
+            },
+
+            {
+                titulo: "Reciprocal courses",
+
+                texto:
+                    "Rumos recíprocos são rumos que apresentam uma diferença angular de 180 graus."
+            },
+
+            {
+                titulo: "Nearly reciprocal courses",
+
+                texto:
+                    "A regra não limita sua aplicação aos rumos exatamente recíprocos. Também contempla rumos quase recíprocos, sem estabelecer um limite angular numérico para essa condição."
+            },
+
+            {
+                titulo: "Obrigação bilateral",
+
+                texto:
+                    "A expressão each shall estabelece uma obrigação para cada uma das duas embarcações. Ambas deverão alterar seus rumos para boreste."
+            },
+
+            {
+                titulo: "Resultado pretendido pela manobra",
+
+                texto:
+                    "A alteração de rumo para boreste deverá permitir que cada embarcação passe pelo bombordo da outra."
+            },
+
+            {
+                titulo: "Port-to-port passing",
+
+                texto:
+                    "Expressão da terminologia marítima utilizada para representar uma passagem em que as embarcações apresentam seus bordos de bombordo uma para a outra."
+            },
+
+            {
+                titulo: "Ausência de uma stand-on vessel",
+
+                texto:
+                    "Na situação típica regida pela Regra 14, nenhuma das duas embarcações é designada para simplesmente manter rumo e velocidade. Ambas possuem obrigação expressa de alterar o rumo para boreste."
+            },
+
+            {
+                titulo: "Regra 14(b) — Reconhecimento da situação",
+
+                texto:
+                    "A alínea (b) estabelece os critérios visuais para reconhecer uma situação de rumos diretamente opostos."
+            },
+
+            {
+                titulo: "Ahead or nearly ahead",
+
+                texto:
+                    "A outra embarcação deverá ser observada pela proa ou quase pela proa."
+            },
+
+            {
+                titulo: "Reconhecimento durante a noite",
+
+                texto:
+                    "O dispositivo utiliza a configuração visual das luzes de mastro e das luzes de bordos como referência para o reconhecimento da situação.",
+
+                itens: [
+
+                    "Luzes de mastro alinhadas ou quase alinhadas.",
+
+                    "E/ou ambas as luzes de bordos."
+
+                ]
+            },
+
+            {
+                titulo: "Masthead lights in a line",
+
+                texto:
+                    "Em uma embarcação que exibe duas luzes de mastro, a observação pela proa pode produzir um alinhamento aparente dessas luzes no plano vertical."
+            },
+
+            {
+                titulo: "Both sidelights",
+
+                texto:
+                    "A observação simultânea das luzes de bombordo e boreste constitui uma das referências visuais expressamente mencionadas na Regra 14(b)."
+            },
+
+            {
+                titulo: "Importância da expressão and/or",
+
+                texto:
+                    "A redação normativa não exige necessariamente a observação simultânea de duas luzes de mastro alinhadas e de ambas as luzes de bordos. Deve-se preservar a expressão and/or."
+            },
+
+            {
+                titulo: "Reconhecimento durante o dia",
+
+                texto:
+                    "Durante o dia, a identificação é realizada mediante a observação do aspecto correspondente da outra embarcação."
+            },
+
+            {
+                titulo: "Aspect",
+
+                texto:
+                    "O aspecto representa a orientação aparente da embarcação observada em relação ao observador. Sua avaliação auxilia na identificação da situação de encontro."
+            },
+
+            {
+                titulo: "Regra 14(c) — Existência de dúvida",
+
+                texto:
+                    "Quando uma embarcação estiver em qualquer dúvida quanto à existência de uma situação de rumos diretamente opostos, deverá presumir que essa situação existe e agir de acordo."
+            },
+
+            {
+                titulo: "Relação com a Regra 7",
+
+                texto:
+                    "A identificação de uma situação de rumos diretamente opostos não elimina a necessidade de avaliar o risco de abalroamento mediante todos os meios disponíveis e apropriados às circunstâncias."
+            },
+
+            {
+                titulo: "Relação com a Regra 8",
+
+                texto:
+                    "A execução da alteração de rumo deverá observar as disposições aplicáveis da Regra 8, incluindo a necessidade de uma ação positiva, realizada com antecedência suficiente e em conformidade com a boa prática marinheira."
+            },
+
+            {
+                titulo: "Relação com a Regra 34(a)",
+
+                texto:
+                    "Quando estiverem satisfeitas as condições de aplicação da Regra 34(a), uma embarcação de propulsão mecânica em movimento que altere seu rumo para boreste deverá indicar essa manobra mediante um apito curto."
+            },
+
+            {
+                titulo: "Limites da interpretação angular",
+
+                texto:
+                    "A Regra 14 não estabelece uma diferença angular máxima entre os rumos para caracterizar uma situação quase recíproca, nem determina um valor fixo para a alteração de rumo."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Two power-driven vessels",
+
+                texto:
+                    "A Regra 14(a) refere-se expressamente a duas embarcações de propulsão mecânica."
+            },
+
+            {
+                titulo: "Reciprocal OR nearly reciprocal",
+
+                texto:
+                    "A regra contempla tanto rumos recíprocos quanto rumos quase recíprocos."
+            },
+
+            {
+                titulo: "Risk of collision",
+
+                texto:
+                    "O risco de abalroamento integra expressamente as condições da Regra 14(a)."
+            },
+
+            {
+                titulo: "Each shall",
+
+                texto:
+                    "Cada uma das embarcações deverá alterar seu rumo. A obrigação não é atribuída exclusivamente a uma delas."
+            },
+
+            {
+                titulo: "Starboard",
+
+                texto:
+                    "A alteração de rumo prescrita é para boreste."
+            },
+
+            {
+                titulo: "Port side",
+
+                texto:
+                    "O resultado pretendido é a passagem de cada embarcação pelo bombordo da outra."
+            },
+
+            {
+                titulo: "And/or",
+
+                texto:
+                    "Preserve a expressão and/or na interpretação das referências visuais noturnas da Regra 14(b)."
+            },
+
+            {
+                titulo: "Nearly in a line",
+
+                texto:
+                    "As luzes de mastro não precisam estar perfeitamente alinhadas para satisfazer essa descrição normativa."
+            },
+
+            {
+                titulo: "Any doubt",
+
+                texto:
+                    "Qualquer dúvida quanto à existência da situação determina que a embarcação presuma sua existência e aja de acordo."
+            },
+
+            {
+                titulo: "Ângulo de alteração",
+
+                texto:
+                    "A Regra 14 não estabelece uma alteração obrigatória de 10, 15, 20 ou qualquer outro número fixo de graus."
+            },
+
+            {
+                titulo: "Visibilidade restrita",
+
+                texto:
+                    "A Regra 14 integra a Seção II. Uma aproximação detectada exclusivamente por radar em visibilidade restrita deverá ser avaliada conforme as disposições aplicáveis da Regra 19."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Head-on situation",
+
+                pt: "Situação de rumos diretamente opostos",
+
+                significado:
+                    "Situação de encontro disciplinada pela Regra 14."
+            },
+
+            {
+                en: "Reciprocal courses",
+
+                pt: "Rumos recíprocos",
+
+                significado:
+                    "Rumos separados angularmente por 180 graus."
+            },
+
+            {
+                en: "Nearly reciprocal courses",
+
+                pt: "Rumos quase recíprocos",
+
+                significado:
+                    "Rumos aproximadamente opostos, sem limite angular numérico definido pela Regra 14."
+            },
+
+            {
+                en: "Ahead",
+
+                pt: "Pela proa",
+
+                significado:
+                    "Direção situada adiante da embarcação."
+            },
+
+            {
+                en: "Alter course to starboard",
+
+                pt: "Alterar o rumo para boreste",
+
+                significado:
+                    "Modificar o rumo para o lado de boreste."
+            },
+
+            {
+                en: "Port-to-port passing",
+
+                pt: "Passagem bombordo com bombordo",
+
+                significado:
+                    "Configuração de passagem prevista como resultado da manobra da Regra 14(a)."
+            },
+
+            {
+                en: "Masthead light",
+
+                pt: "Luz de mastro",
+
+                significado:
+                    "Luz de navegação definida pela Regra 21(a)."
+            },
+
+            {
+                en: "Sidelights",
+
+                pt: "Luzes de bordos",
+
+                significado:
+                    "Luzes de boreste e bombordo definidas pela Regra 21(b)."
+            },
+
+            {
+                en: "Aspect",
+
+                pt: "Aspecto",
+
+                significado:
+                    "Orientação aparente da embarcação observada em relação ao observador."
+            },
+
+            {
+                en: "Shall be deemed",
+
+                pt: "Deverá ser considerado",
+
+                significado:
+                    "Expressão que estabelece um critério normativo de reconhecimento."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Rumos recíprocos",
+
+                texto:
+                    "Dois navios de propulsão mecânica, à vista um do outro, navegam respectivamente nos rumos 000 e 180 graus, em uma situação que envolve risco de abalroamento."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "Cada embarcação deverá alterar seu rumo para boreste, de modo que ambas passem bombordo com bombordo."
+            },
+
+            {
+                titulo: "Situação 2 — Rumos quase recíprocos",
+
+                texto:
+                    "Dois navios de propulsão mecânica aproximam-se em rumos quase recíprocos, sendo observados quase pela proa um do outro, com risco de abalroamento."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A ausência de rumos exatamente recíprocos não impede a aplicação da Regra 14."
+            },
+
+            {
+                titulo: "Situação 3 — Reconhecimento noturno",
+
+                texto:
+                    "Um navio observa outro pela proa, apresentando luzes de mastro quase alinhadas e ambas as luzes de bordos."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A configuração visual corresponde à descrição da Regra 14(b). A situação deverá ser avaliada e conduzida conforme as disposições aplicáveis."
+            },
+
+            {
+                titulo: "Situação 4 — Dúvida quanto à classificação",
+
+                texto:
+                    "Uma embarcação não consegue determinar com segurança se a aproximação constitui uma situação de rumos diretamente opostos."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A Regra 14(c) determina presumir a existência da situação e agir de acordo."
+            },
+
+            {
+                titulo: "Situação 5 — Detecção exclusivamente radar",
+
+                texto:
+                    "Dois navios aproximam-se em rumos aproximadamente recíprocos dentro de uma área de nevoeiro, sem contato visual."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A semelhança geométrica com uma situação head-on não autoriza aplicar automaticamente a Regra 14. Deverão ser observadas as disposições aplicáveis da Regra 19."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Luzes e marcas",
+
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Sinais sonoros",
+
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+
+                href: "#colreg-treinamento"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part B — Section II, Rule 14, paragraphs (a), (b) and (c). Referências cruzadas: Rules 7, 8, 11, 19, 21 and 34(a). Conteúdo programático PSCPP: 39.1.2.2."
+
+    },
+
+
+    // =================================================
+    // REGRA 15 — RUMOS CRUZADOS
+    // RULE 15 — CROSSING SITUATION
+    // =================================================
+
+    {
+
+        id: "regra-15",
+
+        numero: 15,
+
+        parte: "B",
+
+        tituloPt: "Regra 15 — Situação de rumos cruzados",
+
+        tituloEn: "Rule 15 — Crossing Situation",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial",
+
+                texto:
+                    "Quando duas embarcações de propulsão mecânica estiverem cruzando seus rumos de modo a envolver risco de abalroamento, a embarcação que tiver a outra por seu próprio boreste deverá manter-se fora do caminho e deverá, se as circunstâncias do caso permitirem, evitar cruzar pela proa da outra embarcação."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the way and shall, if the circumstances of the case admit, avoid crossing ahead of the other vessel."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Condições de aplicação",
+
+                itens: [
+
+                    "Duas embarcações de propulsão mecânica.",
+
+                    "Embarcações à vista uma da outra.",
+
+                    "Situação de rumos cruzados.",
+
+                    "Existência de risco de abalroamento."
+
+                ]
+            },
+
+            {
+                titulo: "Identificação da embarcação obrigada a manobrar",
+
+                texto:
+                    "A embarcação que tiver a outra por seu próprio boreste deverá manter-se fora do caminho."
+            },
+
+            {
+                titulo: "Own starboard side",
+
+                texto:
+                    "O bordo de referência é o boreste da própria embarcação que está avaliando a situação, e não o boreste da embarcação observada."
+            },
+
+            {
+                titulo: "Give-way vessel",
+
+                texto:
+                    "Na situação típica da Regra 15, a embarcação que observa a outra por boreste é aquela obrigada a manter-se fora do caminho."
+            },
+
+            {
+                titulo: "Stand-on vessel",
+
+                texto:
+                    "A outra embarcação estará sujeita às disposições aplicáveis da Regra 17, incluindo a obrigação inicial de manter rumo e velocidade."
+            },
+
+            {
+                titulo: "Avoid crossing ahead",
+
+                texto:
+                    "Além da obrigação de manter-se fora do caminho, a Regra 15 estabelece que a embarcação obrigada a manobrar deverá evitar cruzar pela proa da outra, se as circunstâncias do caso permitirem."
+            },
+
+            {
+                titulo: "Obrigação condicionada",
+
+                texto:
+                    "A expressão if the circumstances of the case admit qualifica a obrigação de evitar cruzar pela proa. Não elimina a obrigação principal de manter-se fora do caminho."
+            },
+
+            {
+                titulo: "Distinção entre obrigação e método de manobra",
+
+                texto:
+                    "A Regra 15 identifica a embarcação obrigada a manobrar e estabelece a condição relativa ao cruzamento pela proa. Não prescreve expressamente uma alteração obrigatória de rumo para determinado bordo."
+            },
+
+            {
+                titulo: "Alteração de rumo para boreste",
+
+                texto:
+                    "Em uma configuração típica de rumos cruzados, uma alteração apropriada de rumo para boreste pode permitir a passagem pela popa da outra embarcação. A adequação dessa ação depende da situação concreta."
+            },
+
+            {
+                titulo: "Alteração de velocidade",
+
+                texto:
+                    "A redução de velocidade pode constituir uma ação adequada quando permitir manter-se suficientemente afastado, observadas as disposições da Regra 8."
+            },
+
+            {
+                titulo: "Combinação de ações",
+
+                texto:
+                    "A manobra poderá envolver alterações de rumo, velocidade ou uma combinação de ambas, conforme as circunstâncias e as demais regras aplicáveis."
+            },
+
+            {
+                titulo: "Relação com a Regra 13",
+
+                texto:
+                    "Uma situação inicialmente caracterizada como ultrapassagem não se transforma em uma situação de rumos cruzados simplesmente pela alteração subsequente da marcação entre as embarcações."
+            },
+
+            {
+                titulo: "Relação com a Regra 14",
+
+                texto:
+                    "A classificação do encontro deverá distinguir uma situação de rumos cruzados de uma situação de rumos diretamente opostos, incluindo os critérios de dúvida previstos na Regra 14(c)."
+            },
+
+            {
+                titulo: "Relação com a Regra 16",
+
+                texto:
+                    "A embarcação obrigada a manter-se fora do caminho deverá, tanto quanto possível, tomar uma ação antecipada e substancial para manter-se bem afastada."
+            },
+
+            {
+                titulo: "Relação com a Regra 17",
+
+                texto:
+                    "A embarcação que inicialmente deverá manter rumo e velocidade não possui autorização para ignorar a evolução do risco de abalroamento."
+            },
+
+            {
+                titulo: "Relação com canais estreitos e TSS",
+
+                texto:
+                    "As obrigações específicas de não impedir a passagem estabelecidas pelas Regras 9 e 10 deverão ser consideradas juntamente com a Regra 8(f) e as demais disposições aplicáveis."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Duas embarcações de propulsão mecânica",
+
+                texto:
+                    "A Regra 15 não disciplina genericamente qualquer cruzamento entre quaisquer categorias de embarcações."
+            },
+
+            {
+                titulo: "Own starboard side",
+
+                texto:
+                    "A embarcação que tem a outra por seu próprio boreste deverá manter-se fora do caminho."
+            },
+
+            {
+                titulo: "Shall keep out of the way",
+
+                texto:
+                    "A obrigação de manter-se fora do caminho é expressamente mandatória."
+            },
+
+            {
+                titulo: "If the circumstances of the case admit",
+
+                texto:
+                    "Essa condição refere-se à obrigação de evitar cruzar pela proa da outra embarcação."
+            },
+
+            {
+                titulo: "Avoid crossing ahead",
+
+                texto:
+                    "O texto não estabelece uma proibição absoluta de cruzar pela proa em todas as circunstâncias."
+            },
+
+            {
+                titulo: "Passagem pela popa",
+
+                texto:
+                    "A regra utiliza a expressão avoid crossing ahead. Não estabelece literalmente que toda manobra deverá consistir em uma passagem pela popa."
+            },
+
+            {
+                titulo: "Alteração obrigatória para boreste",
+
+                texto:
+                    "Diferentemente da Regra 14, a Regra 15 não contém uma determinação expressa de alterar o rumo para boreste."
+            },
+
+            {
+                titulo: "Preferência não é direito absoluto",
+
+                texto:
+                    "A embarcação sujeita à Regra 17 continua obrigada a acompanhar a situação e agir quando as condições normativas exigirem."
+            },
+
+            {
+                titulo: "Rumos cruzados não bastam",
+
+                texto:
+                    "A simples interseção geométrica das trajetórias não demonstra, isoladamente, a existência de risco de abalroamento."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Crossing situation",
+
+                pt: "Situação de rumos cruzados",
+
+                significado:
+                    "Situação de encontro disciplinada pela Regra 15."
+            },
+
+            {
+                en: "Crossing ahead",
+
+                pt: "Cruzar pela proa",
+
+                significado:
+                    "Passar adiante da outra embarcação durante o cruzamento."
+            },
+
+            {
+                en: "Passing astern",
+
+                pt: "Passar pela popa",
+
+                significado:
+                    "Passar por uma posição situada atrás da outra embarcação."
+            },
+
+            {
+                en: "Own starboard side",
+
+                pt: "Seu próprio boreste",
+
+                significado:
+                    "Bordo de boreste da embarcação que está avaliando a situação."
+            },
+
+            {
+                en: "Give-way vessel",
+
+                pt: "Embarcação obrigada a manobrar",
+
+                significado:
+                    "Embarcação obrigada a manter-se fora do caminho da outra."
+            },
+
+            {
+                en: "Stand-on vessel",
+
+                pt: "Embarcação que deve manter rumo e velocidade",
+
+                significado:
+                    "Embarcação sujeita às disposições da Regra 17."
+            },
+
+            {
+                en: "Risk of collision",
+
+                pt: "Risco de abalroamento",
+
+                significado:
+                    "Condição cuja avaliação é disciplinada pela Regra 7."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Alvo por boreste",
+
+                texto:
+                    "O navio A observa o navio B por boreste. Ambos são de propulsão mecânica, encontram-se à vista um do outro e apresentam risco de abalroamento em uma situação de rumos cruzados."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A deverá manter-se fora do caminho de B e, se as circunstâncias permitirem, evitar cruzar pela proa de B."
+            },
+
+            {
+                titulo: "Situação 2 — Alvo por bombordo",
+
+                texto:
+                    "O navio B observa o navio A por bombordo na mesma situação de rumos cruzados."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "B estará sujeito às disposições da Regra 17. Sua obrigação inicial será manter rumo e velocidade."
+            },
+
+            {
+                titulo: "Situação 3 — Redução de velocidade",
+
+                texto:
+                    "A embarcação obrigada a manobrar identifica que uma redução antecipada e suficiente de velocidade permitirá manter-se bem afastada da outra embarcação."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A Regra 15 não exclui essa possibilidade. A adequação da ação deverá ser avaliada conforme as Regras 8 e 16."
+            },
+
+            {
+                titulo: "Situação 4 — Trajetórias que se cruzam",
+
+                texto:
+                    "Dois navios possuem trajetórias geometricamente convergentes, mas os dados disponíveis indicam que passarão em momentos diferentes e suficientemente afastados."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A interseção das trajetórias não é suficiente para caracterizar, isoladamente, a situação prevista pela Regra 15. A avaliação do risco deverá observar a Regra 7."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Separação de tráfego",
+
+                href: "#colreg-tss"
+            },
+
+            {
+                titulo: "Canais estreitos",
+
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+
+                href: "#colreg-treinamento"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part B — Section II, Rule 15. Referências cruzadas: Rules 7, 8, 9, 10, 11, 13, 14, 16 and 17. Conteúdo programático PSCPP: 39.1.2.2."
+
+    },
+
+
+    // =================================================
+    // REGRA 16 — AÇÃO DA EMBARCAÇÃO OBRIGADA
+    // A MANOBRAR
+    //
+    // RULE 16 — ACTION BY GIVE-WAY VESSEL
+    // =================================================
+
+    {
+
+        id: "regra-16",
+
+        numero: 16,
+
+        parte: "B",
+
+        tituloPt: "Regra 16 — Ação da embarcação obrigada a manobrar",
+
+        tituloEn: "Rule 16 — Action by Give-way Vessel",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial",
+
+                texto:
+                    "Toda embarcação que esteja obrigada a manter-se fora do caminho de outra embarcação deverá, tanto quanto possível, tomar uma ação antecipada e substancial para manter-se bem afastada."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clear."
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Every vessel",
+
+                texto:
+                    "A regra aplica-se a toda embarcação que esteja obrigada, pelas disposições aplicáveis, a manter-se fora do caminho de outra."
+            },
+
+            {
+                titulo: "Finalidade da Regra 16",
+
+                texto:
+                    "A Regra 16 estabelece as características da ação da embarcação obrigada a manobrar. Não se limita a identificar qual embarcação deverá executar a manobra."
+            },
+
+            {
+                titulo: "Early action",
+
+                texto:
+                    "A ação deverá ser antecipada, tanto quanto possível, evitando que a situação evolua desnecessariamente para uma condição em que as opções de manobra sejam reduzidas."
+            },
+
+            {
+                titulo: "Substantial action",
+
+                texto:
+                    "A ação deverá ser substancial, tanto quanto possível, e possuir magnitude adequada à finalidade de manter-se bem afastado."
+            },
+
+            {
+                titulo: "Early AND substantial",
+
+                texto:
+                    "O dispositivo reúne duas características da ação: antecedência e magnitude. Uma ação antecipada, porém insuficiente, pode não satisfazer sua finalidade."
+            },
+
+            {
+                titulo: "Keep well clear",
+
+                texto:
+                    "A finalidade expressa não consiste apenas em evitar o contato físico entre as embarcações, mas em manter-se bem afastado."
+            },
+
+            {
+                titulo: "So far as possible",
+
+                texto:
+                    "A expressão tanto quanto possível deve ser preservada na interpretação das características da ação exigida."
+            },
+
+            {
+                titulo: "Relação com a Regra 8(a)",
+
+                texto:
+                    "A ação para evitar o abalroamento deverá observar as disposições aplicáveis da Regra 8(a), incluindo a boa prática marinheira e a realização da ação com antecedência suficiente."
+            },
+
+            {
+                titulo: "Relação com a Regra 8(b)",
+
+                texto:
+                    "As alterações de rumo e/ou velocidade deverão, se as circunstâncias permitirem, possuir magnitude suficiente para serem prontamente percebidas por outra embarcação que observe visualmente ou por radar."
+            },
+
+            {
+                titulo: "Sucessão de pequenas alterações",
+
+                texto:
+                    "A Regra 8(b) determina evitar uma sucessão de pequenas alterações de rumo e/ou velocidade."
+            },
+
+            {
+                titulo: "Relação com a Regra 8(d)",
+
+                texto:
+                    "A eficácia da ação deverá ser cuidadosamente verificada até que a outra embarcação tenha finalmente passado e esteja safa."
+            },
+
+            {
+                titulo: "CPA — Closest Point of Approach",
+
+                texto:
+                    "O CPA pode auxiliar na avaliação da eficácia da manobra, mas a Regra 16 não estabelece um valor numérico universal de distância mínima de passagem."
+            },
+
+            {
+                titulo: "TCPA — Time to Closest Point of Approach",
+
+                texto:
+                    "O TCPA pode auxiliar na avaliação temporal da aproximação, mas a Regra 16 não estabelece um intervalo fixo de tempo para iniciar a manobra."
+            },
+
+            {
+                titulo: "Capacidade de manobra",
+
+                texto:
+                    "Como complemento operacional, a avaliação da antecedência necessária deverá considerar as características de manobrabilidade da embarcação, o espaço disponível e as condições ambientais."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Every vessel",
+
+                texto:
+                    "A redação não restringe a obrigação às embarcações de propulsão mecânica."
+            },
+
+            {
+                titulo: "Early",
+
+                texto:
+                    "A ação deverá ser antecipada."
+            },
+
+            {
+                titulo: "Substantial",
+
+                texto:
+                    "A ação deverá ser substancial."
+            },
+
+            {
+                titulo: "Conjunção AND",
+
+                texto:
+                    "O texto estabelece early and substantial action, e não early or substantial action."
+            },
+
+            {
+                titulo: "So far as possible",
+
+                texto:
+                    "Não omita essa expressão ao reproduzir o texto normativo."
+            },
+
+            {
+                titulo: "Well clear",
+
+                texto:
+                    "A finalidade é manter-se bem afastado, e não simplesmente evitar o contato."
+            },
+
+            {
+                titulo: "CPA mínimo",
+
+                texto:
+                    "A Regra 16 não estabelece um CPA mínimo de 0,5, 1,0 ou 2,0 milhas náuticas."
+            },
+
+            {
+                titulo: "TCPA mínimo",
+
+                texto:
+                    "A Regra 16 não estabelece um TCPA fixo para o início da manobra."
+            },
+
+            {
+                titulo: "Alteração de rumo",
+
+                texto:
+                    "A Regra 16 não estabelece uma magnitude angular universal para a alteração de rumo."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Early action",
+
+                pt: "Ação antecipada",
+
+                significado:
+                    "Ação executada com antecedência adequada à situação."
+            },
+
+            {
+                en: "Substantial action",
+
+                pt: "Ação substancial",
+
+                significado:
+                    "Ação cuja magnitude seja adequada à finalidade de manter-se bem afastado."
+            },
+
+            {
+                en: "Keep well clear",
+
+                pt: "Manter-se bem afastado",
+
+                significado:
+                    "Finalidade expressamente estabelecida pela Regra 16."
+            },
+
+            {
+                en: "So far as possible",
+
+                pt: "Tanto quanto possível",
+
+                significado:
+                    "Expressão que qualifica a execução da ação antecipada e substancial."
+            },
+
+            {
+                en: "Closest Point of Approach — CPA",
+
+                pt: "Distância de máxima aproximação",
+
+                significado:
+                    "Distância prevista entre as embarcações no instante de maior aproximação, consideradas as condições utilizadas no cálculo."
+            },
+
+            {
+                en: "Time to Closest Point of Approach — TCPA",
+
+                pt: "Tempo para a máxima aproximação",
+
+                significado:
+                    "Intervalo de tempo previsto até a condição de máxima aproximação."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Manobra antecipada",
+
+                texto:
+                    "Uma embarcação obrigada a manobrar executa uma alteração suficientemente ampla e antecipada, permitindo estabelecer uma passagem segura."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A ação apresenta características compatíveis com a Regra 16, devendo sua eficácia ser acompanhada conforme a Regra 8(d)."
+            },
+
+            {
+                titulo: "Situação 2 — Pequenas alterações sucessivas",
+
+                texto:
+                    "Uma embarcação obrigada a manobrar realiza sucessivas pequenas alterações de rumo, dificultando a percepção de sua ação pela outra embarcação."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A situação deverá ser analisada à luz da exigência de ação substancial da Regra 16 e da disposição da Regra 8(b) relativa às pequenas alterações sucessivas."
+            },
+
+            {
+                titulo: "Situação 3 — Navio de grande porte",
+
+                texto:
+                    "Um navio com resposta lenta às ações de governo encontra-se obrigado a manobrar em uma situação de aproximação."
+            },
+
+            {
+                titulo: "Avaliação operacional",
+
+                texto:
+                    "A antecedência da ação deverá considerar as características de resposta do navio. O cumprimento da Regra 16 não pode ser avaliado exclusivamente por um valor fixo de distância ou tempo."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+
+                href: "#colreg-treinamento"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part B — Section II, Rule 16. Referências cruzadas: Rules 8, 11, 13, 15, 17 and 18. Conteúdo programático PSCPP: 39.1.2.2."
+
+    },
+
+
+    // =================================================
+    // REGRA 17 — AÇÃO DA EMBARCAÇÃO
+    // QUE TEM PREFERÊNCIA
+    //
+    // RULE 17 — ACTION BY STAND-ON VESSEL
+    // =================================================
+
+    {
+
+        id: "regra-17",
+
+        numero: 17,
+
+        parte: "B",
+
+        tituloPt: "Regra 17 — Ação da embarcação que tem preferência",
+
+        tituloEn: "Rule 17 — Action by Stand-on Vessel",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "(a)",
+
+                itens: [
+
+                    "(i) Quando uma de duas embarcações tiver de manter-se fora do caminho, a outra deverá manter seu rumo e velocidade.",
+
+                    "(ii) Entretanto, esta última embarcação poderá tomar uma ação para evitar o abalroamento exclusivamente por sua própria manobra, tão logo se torne evidente para ela que a embarcação obrigada a manter-se fora do caminho não está tomando a ação apropriada em conformidade com estas Regras."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Quando, por qualquer causa, a embarcação obrigada a manter seu rumo e velocidade encontrar-se tão próxima que o abalroamento não possa ser evitado exclusivamente pela ação da embarcação obrigada a manobrar, ela deverá tomar a ação que melhor auxilie a evitar o abalroamento."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Uma embarcação de propulsão mecânica que tome uma ação em uma situação de rumos cruzados, de acordo com a subalínea (a)(ii) desta Regra, para evitar o abalroamento com outra embarcação de propulsão mecânica, não deverá, se as circunstâncias do caso permitirem, alterar seu rumo para bombordo para uma embarcação situada por seu próprio bombordo."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "Esta Regra não dispensa a embarcação obrigada a manobrar de sua obrigação de manter-se fora do caminho."
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO ORIGINAL — INGLÊS
+        //
+        // Transcrição da edição fornecida.
+        // Preservada a ausência de ponto final
+        // na alínea (d).
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "(a)",
+
+                itens: [
+
+                    "(i) Where one of two vessels is to keep out of the way the other shall keep her course and speed.",
+
+                    "(ii) The latter vessel may however take action to avoid collision by her manoeuvre alone, as soon as it becomes apparent to her that the vessel required to keep out of the way is not taking appropriate action in compliance with these Rules."
+
+                ]
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "When, from any cause, the vessel required to keep her course and speed finds herself so close that collision cannot be avoided by the action of the give-way vessel alone, she shall take such action as will best aid to avoid collision."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "A power-driven vessel which takes action in a crossing situation in accordance with sub-paragraph (a)(ii) of this Rule to avoid collision with another power-driven vessel shall, if the circumstances of the case admit, not alter course to port for a vessel on her own port side."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "This Rule does not relieve the give-way vessel of her obligation to keep out of the way"
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Stand-on vessel",
+
+                texto:
+                    "A expressão identifica a embarcação sujeita às disposições da Regra 17. Sua condição não representa um direito absoluto de prosseguir independentemente da evolução da situação."
+            },
+
+            {
+                titulo: "Regra 17(a)(i) — Obrigação inicial",
+
+                texto:
+                    "Quando uma das duas embarcações estiver obrigada a manter-se fora do caminho, a outra deverá manter seu rumo e velocidade."
+            },
+
+            {
+                titulo: "Shall keep her course and speed",
+
+                texto:
+                    "A redação estabelece uma obrigação, e não uma simples recomendação. O comportamento previsível da stand-on vessel auxilia a give-way vessel na avaliação e execução de sua manobra."
+            },
+
+            {
+                titulo: "Course AND speed",
+
+                texto:
+                    "O dispositivo refere-se à manutenção do rumo e da velocidade. Não estabelece apenas a manutenção do rumo."
+            },
+
+            {
+                titulo: "Manutenção da vigilância",
+
+                texto:
+                    "A obrigação inicial de manter rumo e velocidade não elimina as obrigações de vigilância, avaliação do risco e acompanhamento da evolução da situação."
+            },
+
+            {
+                titulo: "Regra 17(a)(ii) — Ação facultativa",
+
+                texto:
+                    "A stand-on vessel poderá tomar uma ação para evitar o abalroamento exclusivamente por sua própria manobra quando se tornar evidente que a give-way vessel não está tomando a ação apropriada em conformidade com as regras."
+            },
+
+            {
+                titulo: "May",
+
+                texto:
+                    "A palavra may estabelece uma faculdade normativa. Nessa condição, a Regra 17(a)(ii) autoriza a ação da stand-on vessel."
+            },
+
+            {
+                titulo: "As soon as it becomes apparent",
+
+                texto:
+                    "A possibilidade de manobrar surge tão logo se torne evidente que a embarcação obrigada a manter-se fora do caminho não está tomando a ação apropriada."
+            },
+
+            {
+                titulo: "By her manoeuvre alone",
+
+                texto:
+                    "A ação facultativa prevista na Regra 17(a)(ii) destina-se a evitar o abalroamento exclusivamente pela manobra da própria stand-on vessel."
+            },
+
+            {
+                titulo: "Regra 17(b) — Ação obrigatória",
+
+                texto:
+                    "Quando as embarcações estiverem tão próximas que o abalroamento não possa ser evitado exclusivamente pela ação da give-way vessel, a stand-on vessel deverá tomar a ação que melhor auxilie a evitar o abalroamento."
+            },
+
+            {
+                titulo: "From any cause",
+
+                texto:
+                    "A condição da Regra 17(b) pode resultar de qualquer causa. O dispositivo não restringe sua aplicação a uma omissão deliberada da give-way vessel."
+            },
+
+            {
+                titulo: "Collision cannot be avoided",
+
+                texto:
+                    "O critério normativo é a impossibilidade de evitar o abalroamento exclusivamente pela ação da embarcação obrigada a manobrar."
+            },
+
+            {
+                titulo: "Shall take such action",
+
+                texto:
+                    "A Regra 17(b) estabelece uma obrigação de agir. Diferentemente da Regra 17(a)(ii), não se trata apenas de uma faculdade."
+            },
+
+            {
+                titulo: "Best aid to avoid collision",
+
+                texto:
+                    "A ação deverá ser aquela que melhor auxilie a evitar o abalroamento, considerando as circunstâncias concretas."
+            },
+
+            {
+                titulo: "Distinção entre as alíneas (a)(ii) e (b)",
+
+                itens: [
+
+                    "Regra 17(a)(ii): a stand-on vessel poderá agir quando se tornar evidente a ausência de ação apropriada da give-way vessel.",
+
+                    "Regra 17(b): a stand-on vessel deverá agir quando o abalroamento não puder mais ser evitado exclusivamente pela ação da give-way vessel."
+
+                ]
+            },
+
+            {
+                titulo: "Representação didática da evolução da situação",
+
+                texto:
+                    "As disposições podem ser organizadas didaticamente em três condições normativas: manutenção inicial de rumo e velocidade, possibilidade de ação própria e obrigação de agir. Essas condições não correspondem a distâncias ou tempos fixos."
+            },
+
+            {
+                titulo: "Regra 17(c) — Restrição à alteração para bombordo",
+
+                texto:
+                    "A alínea (c) estabelece uma restrição específica à alteração de rumo para bombordo quando a stand-on vessel atua conforme a Regra 17(a)(ii)."
+            },
+
+            {
+                titulo: "Condições da Regra 17(c)",
+
+                itens: [
+
+                    "A embarcação que toma a ação é de propulsão mecânica.",
+
+                    "A outra embarcação também é de propulsão mecânica.",
+
+                    "Existe uma situação de rumos cruzados.",
+
+                    "A ação é tomada conforme a Regra 17(a)(ii).",
+
+                    "A outra embarcação encontra-se por bombordo da própria stand-on vessel."
+
+                ]
+            },
+
+            {
+                titulo: "If the circumstances of the case admit",
+
+                texto:
+                    "Satisfeitas as condições do dispositivo, a embarcação não deverá alterar seu rumo para bombordo se as circunstâncias do caso permitirem."
+            },
+
+            {
+                titulo: "Limitação expressa à Regra 17(a)(ii)",
+
+                texto:
+                    "A Regra 17(c) faz referência expressa à subalínea (a)(ii). Sua restrição não deve ser automaticamente transferida, como uma proibição absoluta, à situação disciplinada pela Regra 17(b)."
+            },
+
+            {
+                titulo: "Fundamento operacional da restrição",
+
+                texto:
+                    "Em uma situação típica de rumos cruzados, uma alteração para bombordo pela stand-on vessel pode aproximá-la da trajetória da embarcação que deveria manter-se fora do caminho, inclusive interferindo em uma possível manobra desta."
+            },
+
+            {
+                titulo: "Regra 17(d) — Permanência da obrigação",
+
+                texto:
+                    "A ação da stand-on vessel não dispensa a give-way vessel de sua obrigação de manter-se fora do caminho."
+            },
+
+            {
+                titulo: "Ausência de transferência automática de obrigações",
+
+                texto:
+                    "A atuação da stand-on vessel conforme as alíneas (a)(ii) ou (b) não transforma automaticamente a give-way vessel em stand-on vessel."
+            },
+
+            {
+                titulo: "Relação com a Regra 34(d)",
+
+                texto:
+                    "Quando embarcações à vista umas das outras estiverem se aproximando e uma delas não compreender as intenções ou ações da outra, ou estiver em dúvida quanto à suficiência de sua ação para evitar o abalroamento, deverão ser observadas as disposições da Regra 34(d)."
+            },
+
+            {
+                titulo: "Sinal de dúvida e ação de manobra",
+
+                texto:
+                    "A emissão de um sinal de dúvida não substitui a ação de manobra quando esta for exigida pelas circunstâncias e pelas regras aplicáveis."
+            },
+
+            {
+                titulo: "Ausência de limites numéricos",
+
+                texto:
+                    "A Regra 17 não estabelece valores fixos de distância, CPA ou TCPA para distinguir as condições previstas nas alíneas (a)(i), (a)(ii) e (b)."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Regra 17(a)(i) — SHALL",
+
+                texto:
+                    "A embarcação deverá manter rumo e velocidade."
+            },
+
+            {
+                titulo: "Regra 17(a)(ii) — MAY",
+
+                texto:
+                    "A embarcação poderá tomar uma ação própria quando se tornar evidente a ausência de ação apropriada da give-way vessel."
+            },
+
+            {
+                titulo: "Regra 17(b) — SHALL",
+
+                texto:
+                    "A embarcação deverá agir quando o abalroamento não puder ser evitado exclusivamente pela ação da give-way vessel."
+            },
+
+            {
+                titulo: "Regra 17(c) — SHALL NOT",
+
+                texto:
+                    "Nas condições específicas estabelecidas pelo dispositivo, a embarcação não deverá alterar seu rumo para bombordo, se as circunstâncias permitirem."
+            },
+
+            {
+                titulo: "Course and speed",
+
+                texto:
+                    "A obrigação inicial envolve a manutenção tanto do rumo quanto da velocidade."
+            },
+
+            {
+                titulo: "As soon as",
+
+                texto:
+                    "A possibilidade de ação própria não exige aguardar até que o abalroamento seja inevitável pela ação isolada da give-way vessel."
+            },
+
+            {
+                titulo: "Manoeuvre alone",
+
+                texto:
+                    "Na Regra 17(a)(ii), a expressão refere-se à manobra da própria stand-on vessel."
+            },
+
+            {
+                titulo: "Give-way vessel alone",
+
+                texto:
+                    "Na Regra 17(b), a expressão refere-se à ação isolada da give-way vessel. Não confunda os sujeitos das duas disposições."
+            },
+
+            {
+                titulo: "From any cause",
+
+                texto:
+                    "A Regra 17(b) não exige que a situação tenha sido causada exclusivamente por negligência da give-way vessel."
+            },
+
+            {
+                titulo: "Best aid",
+
+                texto:
+                    "A ação obrigatória da Regra 17(b) deverá ser aquela que melhor auxilie a evitar o abalroamento."
+            },
+
+            {
+                titulo: "Referência expressa da Regra 17(c)",
+
+                texto:
+                    "A alínea (c) refere-se especificamente à ação tomada conforme a Regra 17(a)(ii)."
+            },
+
+            {
+                titulo: "Duas embarcações de propulsão mecânica",
+
+                texto:
+                    "A restrição da Regra 17(c) está expressamente associada a uma situação de rumos cruzados entre duas embarcações de propulsão mecânica."
+            },
+
+            {
+                titulo: "Own port side",
+
+                texto:
+                    "A embarcação observada encontra-se por bombordo da própria stand-on vessel."
+            },
+
+            {
+                titulo: "Proibição condicionada",
+
+                texto:
+                    "A Regra 17(c) contém a expressão if the circumstances of the case admit."
+            },
+
+            {
+                titulo: "Regra 17(d)",
+
+                texto:
+                    "A atuação da stand-on vessel não dispensa a give-way vessel de sua obrigação."
+            },
+
+            {
+                titulo: "Distâncias e tempos",
+
+                texto:
+                    "Não existem valores numéricos universais na Regra 17 para definir o momento da transição entre a faculdade e a obrigação de agir."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA MARÍTIMA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Stand-on vessel",
+
+                pt: "Embarcação que deve manter rumo e velocidade",
+
+                significado:
+                    "Embarcação sujeita às disposições da Regra 17."
+            },
+
+            {
+                en: "Give-way vessel",
+
+                pt: "Embarcação obrigada a manobrar",
+
+                significado:
+                    "Embarcação obrigada a manter-se fora do caminho da outra."
+            },
+
+            {
+                en: "Keep her course and speed",
+
+                pt: "Manter seu rumo e velocidade",
+
+                significado:
+                    "Obrigação inicial estabelecida pela Regra 17(a)(i)."
+            },
+
+            {
+                en: "Shall",
+
+                pt: "Deverá",
+
+                significado:
+                    "Expressão normativa de obrigação."
+            },
+
+            {
+                en: "May",
+
+                pt: "Poderá",
+
+                significado:
+                    "Expressão normativa de permissão ou faculdade."
+            },
+
+            {
+                en: "Shall not",
+
+                pt: "Não deverá",
+
+                significado:
+                    "Expressão normativa de proibição, observadas as condições e exceções do dispositivo."
+            },
+
+            {
+                en: "Appropriate action",
+
+                pt: "Ação apropriada",
+
+                significado:
+                    "Ação adequada e realizada em conformidade com as regras aplicáveis."
+            },
+
+            {
+                en: "As soon as it becomes apparent",
+
+                pt: "Tão logo se torne evidente",
+
+                significado:
+                    "Condição que determina o surgimento da faculdade prevista na Regra 17(a)(ii)."
+            },
+
+            {
+                en: "By her manoeuvre alone",
+
+                pt: "Exclusivamente por sua própria manobra",
+
+                significado:
+                    "Referência à ação própria da stand-on vessel na Regra 17(a)(ii)."
+            },
+
+            {
+                en: "From any cause",
+
+                pt: "Por qualquer causa",
+
+                significado:
+                    "Expressão que caracteriza a abrangência causal da condição prevista na Regra 17(b)."
+            },
+
+            {
+                en: "Best aid to avoid collision",
+
+                pt: "Melhor auxiliar a evitar o abalroamento",
+
+                significado:
+                    "Finalidade da ação obrigatória estabelecida pela Regra 17(b)."
+            },
+
+            {
+                en: "Alter course to port",
+
+                pt: "Alterar o rumo para bombordo",
+
+                significado:
+                    "Ação sujeita à restrição específica estabelecida pela Regra 17(c)."
+            },
+
+            {
+                en: "Own port side",
+
+                pt: "Seu próprio bombordo",
+
+                significado:
+                    "Bordo de bombordo da própria embarcação."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Comportamento inicial",
+
+                texto:
+                    "Dois navios encontram-se em uma situação de rumos cruzados. A give-way vessel está tomando uma ação apropriada, antecipada e substancial."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A stand-on vessel deverá manter rumo e velocidade conforme a Regra 17(a)(i), acompanhando a evolução da situação."
+            },
+
+            {
+                titulo: "Situação 2 — Ausência de ação apropriada",
+
+                texto:
+                    "A stand-on vessel verifica que se tornou evidente que a give-way vessel não está tomando a ação apropriada em conformidade com as regras."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A stand-on vessel poderá tomar uma ação para evitar o abalroamento exclusivamente por sua própria manobra, conforme a Regra 17(a)(ii)."
+            },
+
+            {
+                titulo: "Situação 3 — Aproximação crítica",
+
+                texto:
+                    "A distância entre as embarcações tornou-se tão reduzida que o abalroamento não pode mais ser evitado exclusivamente pela ação da give-way vessel."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A stand-on vessel deverá tomar a ação que melhor auxilie a evitar o abalroamento, conforme a Regra 17(b)."
+            },
+
+            {
+                titulo: "Situação 4 — Alteração para bombordo",
+
+                texto:
+                    "Em uma situação de rumos cruzados entre dois navios de propulsão mecânica, a stand-on vessel pretende atuar conforme a Regra 17(a)(ii). A give-way vessel encontra-se por seu bombordo."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A Regra 17(c) estabelece que a stand-on vessel não deverá alterar seu rumo para bombordo, se as circunstâncias do caso permitirem."
+            },
+
+            {
+                titulo: "Situação 5 — Ação obrigatória da Regra 17(b)",
+
+                texto:
+                    "Uma stand-on vessel encontra-se em uma situação na qual o abalroamento não pode mais ser evitado exclusivamente pela ação da give-way vessel."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A ação deverá ser aquela que melhor auxilie a evitar o abalroamento. A restrição da Regra 17(c), expressamente associada à subalínea (a)(ii), não deverá ser interpretada como uma proibição absoluta aplicável a toda situação da alínea (b)."
+            },
+
+            {
+                titulo: "Situação 6 — Ambas as embarcações manobrando",
+
+                texto:
+                    "A stand-on vessel inicia uma manobra para evitar o abalroamento em conformidade com a Regra 17."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "A give-way vessel permanece obrigada a manter-se fora do caminho, conforme a Regra 17(d)."
+            },
+
+            {
+                titulo: "Situação 7 — Dúvida quanto à ação da outra embarcação",
+
+                texto:
+                    "Duas embarcações à vista uma da outra estão se aproximando. A stand-on vessel encontra-se em dúvida quanto à suficiência da ação da give-way vessel."
+            },
+
+            {
+                titulo: "Avaliação normativa",
+
+                texto:
+                    "Deverá ser observado o sinal previsto na Regra 34(d), sem prejuízo das ações de manobra exigidas pelas demais disposições aplicáveis."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Sinais sonoros",
+
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+
+                href: "#colreg-treinamento"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part B — Section II, Rule 17, paragraphs (a)(i), (a)(ii), (b), (c) and (d). Referências cruzadas: Rules 5, 7, 8, 11, 15, 16 and 34(d). Conteúdo programático PSCPP: 39.1.2.2."
+
+    }
+
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 5 — PARTE B
+//
+// SECTION II
+//
+// RULE 14 — HEAD-ON SITUATION
+// RULE 15 — CROSSING SITUATION
+// RULE 16 — ACTION BY GIVE-WAY VESSEL
+// RULE 17 — ACTION BY STAND-ON VESSEL
+//
+// PRÓXIMO BLOCO:
+//
+// RULE 18 — RESPONSIBILITIES BETWEEN VESSELS
+//
+// SECTION III
+// CONDUCT OF VESSELS IN RESTRICTED VISIBILITY
+//
+// RULE 19 — CONDUCT OF VESSELS
+// IN RESTRICTED VISIBILITY
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
