@@ -33710,4 +33710,2839 @@ if (
 
 
 
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 25 — NORMAM-202/DPC
+//
+// CAPÍTULO 11 — SEÇÃO II
+//
+// REGRAS DE GOVERNO E DE NAVEGAÇÃO /
+// CONDUÇÃO DE EMBARCAÇÕES EM QUALQUER
+// CONDIÇÃO DE VISIBILIDADE
+//
+// REGRAS ESPECIAIS 4 A 10
+//
+// Conteúdo programático PSCPP: 39.2.1
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // 11.4 — APLICAÇÃO
+    // REGRA ESPECIAL 4
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-4",
+
+        numero: 68,
+
+        parte: "national",
+
+        tituloPt:
+            "11.4 — Aplicação (Regra Especial 4)",
+
+        tituloEn:
+            "Special Rule 4 — Application",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "As regras desta seção se aplicam em qualquer condição de visibilidade."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "The rules in this section apply in any condition of visibility."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Âmbito de aplicação",
+
+                texto:
+                    "A Regra Especial 4 estabelece o âmbito de aplicação da Seção II, compreendendo as Regras Especiais 4 a 10."
+            },
+
+            {
+                titulo: "Correspondência internacional",
+
+                texto:
+                    "A disposição apresenta correspondência com a Regra 4 do RIPEAM 72, integrante da Parte B, Seção I."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Qualquer condição de visibilidade",
+
+                texto:
+                    "A aplicação das regras desta seção não depende de as embarcações estarem no visual uma da outra."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Any condition of visibility",
+                pt: "Qualquer condição de visibilidade",
+                significado:
+                    "Condição de aplicação das disposições da Seção II."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Aplicação em visibilidade restrita",
+
+                texto:
+                    "As disposições desta seção permanecem aplicáveis em condições de visibilidade restrita, juntamente com as demais regras pertinentes à situação."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Visibilidade restrita",
+                href: "#colreg-radar"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção II, artigo 11.4, página 11-2, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.5 — VIGILÂNCIA
+    // REGRA ESPECIAL 5
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-5",
+
+        numero: 69,
+
+        parte: "national",
+
+        tituloPt:
+            "11.5 — Vigilância (Regra Especial 5)",
+
+        tituloEn:
+            "Special Rule 5 — Look-out",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 5 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 5 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "A Regra Especial 5 remete integralmente à Regra 5 do RIPEAM 72, sem estabelecer acréscimos ou alterações em sua redação."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Ausência de alteração nacional",
+
+                texto:
+                    "O conteúdo normativo aplicável à vigilância deverá ser consultado na Regra 5 do RIPEAM 72."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Look-out",
+                pt: "Vigilância",
+                significado:
+                    "Matéria disciplinada pela Regra 5 do RIPEAM 72."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 5 na Parte B da Biblioteca Normativa."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Visibilidade restrita",
+                href: "#colreg-radar"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção II, artigo 11.5, página 11-2, REV.1. Referência cruzada: Regra 5 do RIPEAM 72. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.6 — VELOCIDADE DE SEGURANÇA
+    // REGRA ESPECIAL 6
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-6",
+
+        numero: 70,
+
+        parte: "national",
+
+        tituloPt:
+            "11.6 — Velocidade de segurança (Regra Especial 6)",
+
+        tituloEn:
+            "Special Rule 6 — Safe speed",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 6 do RIPEAM 72, acrescida do seguinte:"
+            },
+
+            {
+                titulo: "a)",
+
+                texto:
+                    "Toda embarcação deverá navegar com velocidade apropriada sempre que cruzar com embarcações pequenas e embarcações empurrando ou rebocando e que devam ser protegidas contra avarias causadas pela ação de maretas ou banzeiros."
+            },
+
+            {
+                titulo: "b)",
+
+                texto:
+                    "Toda embarcação deverá navegar com velocidade apropriada sempre que se aproximar de qualquer embarcação amarrada a um trapiche, cais e similares."
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 6 of COLREG 72, with the following additions:"
+            },
+
+            {
+                titulo: "a)",
+
+                texto:
+                    "Every vessel shall proceed at an appropriate speed whenever passing small vessels and vessels pushing or towing which must be protected against damage caused by vessel-generated waves or wash."
+            },
+
+            {
+                titulo: "b)",
+
+                texto:
+                    "Every vessel shall proceed at an appropriate speed whenever approaching any vessel moored to a pier, quay or similar structure."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Acréscimo à Regra 6",
+
+                texto:
+                    "A disposição nacional preserva a Regra 6 do RIPEAM 72 e acrescenta duas situações específicas nas quais deverá ser adotada velocidade apropriada."
+            },
+
+            {
+                titulo: "Proteção contra maretas e banzeiros",
+
+                texto:
+                    "A alínea a) contempla a proteção contra avarias causadas pelas ondas geradas pelo deslocamento de uma embarcação, conforme a definição do artigo 11.3(j)."
+            },
+
+            {
+                titulo: "Embarcações abrangidas pela alínea a)",
+
+                itens: [
+
+                    "Embarcações pequenas.",
+
+                    "Embarcações empurrando.",
+
+                    "Embarcações rebocando."
+
+                ]
+            },
+
+            {
+                titulo: "Proteção de embarcações amarradas",
+
+                texto:
+                    "A alínea b) estabelece a adoção de velocidade apropriada durante a aproximação de qualquer embarcação amarrada a um trapiche, cais ou estrutura similar."
+            },
+
+            {
+                titulo: "Velocidade apropriada",
+
+                texto:
+                    "O artigo 11.6 não estabelece um limite numérico universal de velocidade. A expressão velocidade apropriada exige avaliação das circunstâncias existentes."
+            },
+
+            {
+                titulo: "Fundamento hidrodinâmico — complemento didático",
+
+                texto:
+                    "A passagem de uma embarcação pode produzir ondas e alterações locais do escoamento capazes de provocar movimentos em outras embarcações. Nas embarcações amarradas, esses movimentos podem aumentar os esforços nas amarras e defensas. Essa explicação física constitui complemento didático e não integra o texto normativo."
+            },
+
+            {
+                titulo: "Relação com a manobrabilidade",
+
+                texto:
+                    "A escolha da velocidade deverá conciliar a manutenção do controle da embarcação com a necessidade de evitar efeitos prejudiciais sobre as demais embarcações. A redução de velocidade não elimina automaticamente todos os efeitos hidrodinâmicos."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Acrescida do seguinte",
+
+                texto:
+                    "A Regra Especial 6 acrescenta disposições à Regra 6 internacional. Não a substitui."
+            },
+
+            {
+                titulo: "Toda embarcação",
+
+                texto:
+                    "Expressão utilizada nas duas alíneas do artigo 11.6."
+            },
+
+            {
+                titulo: "Maretas ou banzeiros",
+
+                texto:
+                    "Conforme o artigo 11.3(j), ambas as expressões significam ondas provocadas pelo deslocamento de uma embarcação."
+            },
+
+            {
+                titulo: "Empurrando ou rebocando",
+
+                texto:
+                    "As duas modalidades são expressamente mencionadas na alínea a)."
+            },
+
+            {
+                titulo: "Qualquer embarcação amarrada",
+
+                texto:
+                    "A alínea b) não restringe sua aplicação a embarcações pequenas."
+            },
+
+            {
+                titulo: "Trapiche, cais e similares",
+
+                texto:
+                    "A disposição não se limita às embarcações atracadas em cais convencionais."
+            },
+
+            {
+                titulo: "Ausência de limite numérico",
+
+                texto:
+                    "O artigo não estabelece uma velocidade fixa em nós."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Safe speed",
+                pt: "Velocidade de segurança",
+                significado:
+                    "Matéria disciplinada pela Regra 6 do RIPEAM e complementada pela Regra Especial 6."
+            },
+
+            {
+                en: "Appropriate speed",
+                pt: "Velocidade apropriada",
+                significado:
+                    "Velocidade exigida nas situações específicas das alíneas a) e b)."
+            },
+
+            {
+                en: "Ship-generated waves",
+                pt: "Ondas geradas pela embarcação",
+                significado:
+                    "Fenômeno denominado banzeiro ou mareta na Regra Especial 3."
+            },
+
+            {
+                en: "Ship wash",
+                pt: "Ondulação gerada pela passagem do navio",
+                significado:
+                    "Termo técnico associado aos efeitos produzidos pela passagem de uma embarcação."
+            },
+
+            {
+                en: "Moored vessel",
+                pt: "Embarcação amarrada",
+                significado:
+                    "Embarcação contemplada pela alínea b) quando amarrada às estruturas indicadas."
+            },
+
+            {
+                en: "Towing",
+                pt: "Reboque",
+                significado:
+                    "Operação expressamente contemplada pela alínea a)."
+            },
+
+            {
+                en: "Pushing",
+                pt: "Empurra",
+                significado:
+                    "Operação expressamente contemplada pela alínea a)."
+            },
+
+            {
+                en: "Pier",
+                pt: "Trapiche ou píer",
+                significado:
+                    "Estrutura de acostagem relacionada à aplicação da alínea b)."
+            },
+
+            {
+                en: "Quay",
+                pt: "Cais",
+                significado:
+                    "Estrutura junto à qual uma embarcação pode permanecer amarrada."
+            },
+
+            {
+                en: "Mooring lines",
+                pt: "Amarras",
+                significado:
+                    "Elementos empregados na amarração da embarcação."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Cruzamento com embarcação pequena",
+
+                texto:
+                    "Um navio navega em um rio e cruza com uma embarcação pequena suscetível a avarias provocadas pelas ondas geradas por sua passagem. Aplica-se a exigência de velocidade apropriada prevista na alínea a)."
+            },
+
+            {
+                titulo: "Situação 2 — Cruzamento com comboio",
+
+                texto:
+                    "Durante o cruzamento com uma embarcação empurrando barcaças que devam ser protegidas contra avarias provocadas por banzeiros, deverá ser observada a disposição da alínea a)."
+            },
+
+            {
+                titulo: "Situação 3 — Embarcação amarrada",
+
+                texto:
+                    "Durante a aproximação de uma embarcação amarrada a um cais, aplica-se a alínea b), independentemente de a embarcação amarrada ser de pequeno ou grande porte."
+            },
+
+            {
+                titulo: "Situação 4 — Velocidade autorizada",
+
+                texto:
+                    "A existência de um limite local de velocidade não significa, por si só, que navegar nesse limite seja apropriado em todas as circunstâncias. A Regra Especial 6 estabelece uma obrigação relacionada à situação efetivamente encontrada."
+            },
+
+            {
+                titulo: "Aplicação operacional do prático",
+
+                texto:
+                    "O planejamento da passagem por embarcações amarradas, pequenas embarcações e operações de reboque ou empurra deverá considerar antecipadamente a velocidade apropriada, os efeitos hidrodinâmicos e a capacidade de controle do navio."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção II, artigo 11.6, alíneas a) e b), página 11-3, REV.1. Referências cruzadas: artigo 11.3(j) e Regra 6 do RIPEAM 72. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.7 — RISCO DE ABALROAMENTO
+    // REGRA ESPECIAL 7
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-7",
+
+        numero: 71,
+
+        parte: "national",
+
+        tituloPt:
+            "11.7 — Risco de abalroamento (Regra Especial 7)",
+
+        tituloEn:
+            "Special Rule 7 — Risk of collision",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece a Regra 7 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established by Rule 7 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "A Regra Especial 7 não estabelece alterações ou acréscimos à Regra 7 do RIPEAM 72."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Regra 7 do RIPEAM",
+
+                texto:
+                    "Os critérios normativos de determinação do risco de abalroamento permanecem aqueles estabelecidos pela regra internacional."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Risk of collision",
+                pt: "Risco de abalroamento",
+                significado:
+                    "Matéria disciplinada pela Regra 7 do RIPEAM 72."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 7 da Parte B da Biblioteca Normativa para o estudo dos critérios de avaliação do risco de abalroamento."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Visibilidade restrita e radar",
+                href: "#colreg-radar"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção II, artigo 11.7, página 11-3, REV.1. Referência cruzada: Regra 7 do RIPEAM 72. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.8 — MANOBRA PARA EVITAR ABALROAMENTO
+    // REGRA ESPECIAL 8
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-8",
+
+        numero: 72,
+
+        parte: "national",
+
+        tituloPt:
+            "11.8 — Manobra para evitar abalroamento (Regra Especial 8)",
+
+        tituloEn:
+            "Special Rule 8 — Action to avoid collision",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelecido na Regra 8 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in Rule 8 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "A Regra Especial 8 remete diretamente à Regra 8 do RIPEAM 72, sem acrescentar disposições nacionais próprias."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Ausência de alteração nacional",
+
+                texto:
+                    "Os requisitos relativos às manobras para evitar abalroamento deverão ser estudados na Regra 8 internacional."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Action to avoid collision",
+                pt: "Manobra para evitar abalroamento",
+                significado:
+                    "Matéria disciplinada pela Regra 8 do RIPEAM 72."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 8 da Parte B da Biblioteca Normativa."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção II, artigo 11.8, página 11-3, REV.1. Referência cruzada: Regra 8 do RIPEAM 72. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.9 — CANAIS ESTREITOS
+    // REGRA ESPECIAL 9
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-9",
+
+        numero: 73,
+
+        parte: "national",
+
+        tituloPt:
+            "11.9 — Canais estreitos (Regra Especial 9)",
+
+        tituloEn:
+            "Special Rule 9 — Narrow channels",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 9 do RIPEAM 72, com a seguinte alteração no inciso (a):"
+            },
+
+            {
+                texto:
+                    "- Uma embarcação com propulsão mecânica que estiver navegando ao longo de um rio com canal estreito, deverá se manter tão próxima quanto seja possível e seguro do limite exterior que estiver a seu boreste."
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 9 of COLREG 72, with the following amendment to paragraph (a):"
+            },
+
+            {
+                texto:
+                    "- A power-driven vessel proceeding along a river with a narrow channel shall keep as near to the outer limit which lies on her starboard side as is practicable and safe."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Alteração normativa",
+
+                texto:
+                    "Diferentemente da Regra Especial 6, que acrescenta disposições, a Regra Especial 9 estabelece expressamente uma alteração no inciso (a) da Regra 9 do RIPEAM 72."
+            },
+
+            {
+                titulo: "Redação internacional — Regra 9(a)",
+
+                texto:
+                    "A vessel proceeding along the course of a narrow channel or fairway shall keep as near to the outer limit of the channel or fairway which lies on her starboard side as is safe and practicable."
+            },
+
+            {
+                titulo: "Embarcação com propulsão mecânica",
+
+                texto:
+                    "A redação nacional identifica expressamente uma embarcação com propulsão mecânica, enquanto a redação internacional utiliza a expressão A vessel."
+            },
+
+            {
+                titulo: "Rio com canal estreito",
+
+                texto:
+                    "A redação nacional refere-se à navegação ao longo de um rio com canal estreito. A redação internacional refere-se a um narrow channel or fairway."
+            },
+
+            {
+                titulo: "Limite exterior a boreste",
+
+                texto:
+                    "A referência normativa é o limite exterior situado a boreste da embarcação. Não corresponde necessariamente à margem física do rio."
+            },
+
+            {
+                titulo: "Possível e seguro",
+
+                texto:
+                    "A aproximação ao limite exterior está condicionada simultaneamente à possibilidade e à segurança. O dispositivo não estabelece uma distância lateral fixa."
+            },
+
+            {
+                titulo: "Boreste e sentido da navegação",
+
+                texto:
+                    "Boreste é uma referência relativa à embarcação. Não deve ser confundido automaticamente com a margem direita do rio, cuja identificação geográfica utiliza outra referência."
+            },
+
+            {
+                titulo: "Demais disposições da Regra 9",
+
+                texto:
+                    "O artigo 11.9 identifica especificamente o inciso (a) como objeto da alteração. Não estabelece alterações expressas nos demais incisos da Regra 9."
+            },
+
+            {
+                titulo: "Fundamento hidrodinâmico — complemento didático",
+
+                texto:
+                    "A proximidade dos limites de um canal pode aumentar a influência das margens sobre o comportamento hidrodinâmico da embarcação. Efeitos de margem, profundidade disponível, squat e capacidade de governo deverão ser considerados na avaliação da segurança. Esses conceitos constituem aplicação técnica complementar, não uma transcrição do artigo 11.9."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Alteração no inciso (a)",
+
+                texto:
+                    "A alteração nacional está expressamente delimitada ao inciso (a)."
+            },
+
+            {
+                titulo: "Propulsão mecânica",
+
+                texto:
+                    "A expressão consta expressamente da redação nacional."
+            },
+
+            {
+                titulo: "Rio com canal estreito",
+
+                texto:
+                    "Preservar essa expressão ao interpretar a literalidade da Regra Especial 9."
+            },
+
+            {
+                titulo: "Limite exterior",
+
+                texto:
+                    "Não confundir limite exterior do canal com margem física do rio."
+            },
+
+            {
+                titulo: "Boreste",
+
+                texto:
+                    "A referência é relativa à embarcação, não à denominação geográfica da margem."
+            },
+
+            {
+                titulo: "Possível e seguro",
+
+                texto:
+                    "A aproximação ao limite exterior não é uma obrigação absoluta e independente das condições de segurança."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Narrow channel",
+                pt: "Canal estreito",
+                significado:
+                    "Canal ao qual se referem as disposições da Regra 9."
+            },
+
+            {
+                en: "Fairway",
+                pt: "Via navegável",
+                significado:
+                    "Expressão utilizada na redação internacional da Regra 9(a)."
+            },
+
+            {
+                en: "Power-driven vessel",
+                pt: "Embarcação com propulsão mecânica",
+                significado:
+                    "Categoria expressamente mencionada pela Regra Especial 9."
+            },
+
+            {
+                en: "Outer limit",
+                pt: "Limite exterior",
+                significado:
+                    "Limite do canal utilizado como referência para o posicionamento da embarcação."
+            },
+
+            {
+                en: "Starboard side",
+                pt: "Boreste",
+                significado:
+                    "Bordo direito da embarcação quando observado no sentido da proa."
+            },
+
+            {
+                en: "Safe and practicable",
+                pt: "Seguro e possível",
+                significado:
+                    "Condições que limitam a aproximação ao limite exterior do canal."
+            },
+
+            {
+                en: "Bank effect",
+                pt: "Efeito de margem",
+                significado:
+                    "Influência hidrodinâmica da proximidade da margem sobre a embarcação."
+            },
+
+            {
+                en: "Squat",
+                pt: "Afundamento dinâmico",
+                significado:
+                    "Alteração dinâmica da imersão e, eventualmente, do trim da embarcação durante seu movimento."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Navegação em um rio",
+
+                texto:
+                    "Uma embarcação com propulsão mecânica navega ao longo de um rio com canal estreito. Deverá manter-se tão próxima quanto seja possível e seguro do limite exterior situado a seu boreste."
+            },
+
+            {
+                titulo: "Situação 2 — Canal afastado da margem",
+
+                texto:
+                    "O limite exterior do canal navegável encontra-se afastado da margem física do rio. A referência estabelecida pelo artigo 11.9 é o limite exterior do canal, e não necessariamente a margem."
+            },
+
+            {
+                titulo: "Situação 3 — Restrição de profundidade",
+
+                texto:
+                    "A aproximação excessiva ao limite exterior pode comprometer a segurança em razão da profundidade disponível. A interpretação da regra deverá preservar a condição expressa de aproximação possível e segura."
+            },
+
+            {
+                titulo: "Situação 4 — Sentidos opostos de navegação",
+
+                texto:
+                    "Duas embarcações navegando em sentidos opostos possuem referências de boreste distintas. Não se deverá interpretar a regra como determinação de utilização da mesma margem geográfica por ambas."
+            },
+
+            {
+                titulo: "Aplicação operacional do prático",
+
+                texto:
+                    "O posicionamento transversal no canal deverá conciliar a observância da regra com as limitações reais de profundidade, largura navegável, efeitos hidrodinâmicos e capacidade de manobra da embarcação."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção II, artigo 11.9, página 11-3, REV.1. Referência cruzada: Regra 9(a) do RIPEAM 72. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.10 — ESQUEMAS DE SEPARAÇÃO DE TRÁFEGO
+    // REGRA ESPECIAL 10
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-10",
+
+        numero: 74,
+
+        parte: "national",
+
+        tituloPt:
+            "11.10 — Esquemas de separação de tráfego (Regra Especial 10)",
+
+        tituloEn:
+            "Special Rule 10 — Traffic separation schemes",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Reservado para o caso em que sejam estabelecidos esquemas de separação de tráfego."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "Reserved for the event that traffic separation schemes are established."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Dispositivo reservado",
+
+                texto:
+                    "O artigo 11.10 encontra-se reservado para o caso em que sejam estabelecidos esquemas de separação de tráfego."
+            },
+
+            {
+                titulo: "Delimitação normativa",
+
+                texto:
+                    "A redação não apresenta procedimentos nacionais específicos de navegação em esquemas de separação de tráfego."
+            },
+
+            {
+                titulo: "Distinção em relação às regras anteriores",
+
+                texto:
+                    "A Regra Especial 10 não utiliza a fórmula de remissão expressa ao RIPEAM encontrada nas Regras Especiais 5, 7 e 8."
+            },
+
+            {
+                titulo: "Relação com o RIPEAM",
+
+                texto:
+                    "O caráter reservado do artigo 11.10 não constitui, por si só, uma declaração de inaplicabilidade da Regra 10 internacional. Sua aplicação deverá observar o âmbito normativo pertinente."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Reservado",
+
+                texto:
+                    "Preservar a redação original. O artigo não estabelece procedimentos específicos nem declara expressamente a revogação da Regra 10 internacional."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Traffic Separation Scheme — TSS",
+                pt: "Esquema de separação de tráfego",
+                significado:
+                    "Sistema de organização do tráfego marítimo relacionado à matéria da Regra Especial 10."
+            },
+
+            {
+                en: "Reserved",
+                pt: "Reservado",
+                significado:
+                    "Condição expressamente indicada no artigo 11.10."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Precisão normativa",
+
+                texto:
+                    "Uma questão que atribua à Regra Especial 10 procedimentos detalhados de ingresso, saída ou cruzamento de vias de tráfego não corresponde à redação do artigo 11.10."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Separação de tráfego",
+                href: "#colreg-tss"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção II, artigo 11.10, página 11-3, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 25
+//
+// NORMAM-202/DPC
+// CAPÍTULO 11
+//
+// SEÇÃO II — COMPLETA
+//
+// REGRAS ESPECIAIS 4 A 10 — COMPLETAS
+//
+// TOTAL: 74 REGISTROS NORMATIVOS
+//
+// PRÓXIMO BLOCO:
+//
+// SEÇÃO III
+// REGRAS DE GOVERNO E DE NAVEGAÇÃO /
+// CONDUÇÃO DE EMBARCAÇÕES NO VISUAL
+// UMA DA OUTRA
+//
+// REGRAS ESPECIAIS 11 A 18
+// =====================================================
+
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 26 — NORMAM-202/DPC
+//
+// CAPÍTULO 11 — SEÇÃO III
+//
+// REGRAS DE GOVERNO E DE NAVEGAÇÃO /
+// CONDUÇÃO DE EMBARCAÇÕES NO VISUAL
+// UMA DA OUTRA
+//
+// REGRAS ESPECIAIS 11 A 18
+//
+// Conteúdo programático PSCPP: 39.2.1
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // 11.11 — APLICAÇÃO
+    // REGRA ESPECIAL 11
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-11",
+
+        numero: 75,
+
+        parte: "national",
+
+        tituloPt:
+            "11.11 — Aplicação (Regra Especial 11)",
+
+        tituloEn:
+            "Special Rule 11 — Application",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "As regras desta seção se aplicam a embarcações no visual uma da outra."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "The rules in this section apply to vessels in sight of one another."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Âmbito de aplicação",
+
+                texto:
+                    "A Regra Especial 11 delimita a aplicação das disposições da Seção III, que compreende as Regras Especiais 11 a 18."
+            },
+
+            {
+                titulo: "Correspondência internacional",
+
+                texto:
+                    "A disposição corresponde à Regra 11 do RIPEAM 72. A definição de embarcações no visual uma da outra encontra-se na Regra 3(k) do regulamento internacional."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "In sight of one another",
+
+                texto:
+                    "A detecção exclusivamente por radar não caracteriza, por si só, embarcações no visual uma da outra."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "In sight of one another",
+                pt: "No visual uma da outra",
+                significado:
+                    "Condição de aplicação das regras desta seção, observada a definição da Regra 3(k) do RIPEAM."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Delimitação normativa",
+
+                texto:
+                    "Antes de aplicar as disposições específicas desta seção, deverá ser verificado se as embarcações estão no visual uma da outra."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Visibilidade restrita",
+                href: "#colreg-radar"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção III, artigo 11.11, página 11-3, REV.1. Referências cruzadas: Regras 3(k) e 11 do RIPEAM 72. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.12 — EMBARCAÇÕES A VELA
+    // REGRA ESPECIAL 12
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-12",
+
+        numero: 76,
+
+        parte: "national",
+
+        tituloPt:
+            "11.12 — Embarcações a vela (Regra Especial 12)",
+
+        tituloEn:
+            "Special Rule 12 — Sailing vessels",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 12 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 12 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.12 não estabelece alterações ou acréscimos nacionais à Regra 12 do RIPEAM 72."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Referência internacional",
+
+                texto:
+                    "Os critérios relativos às situações de encontro entre embarcações a vela deverão ser consultados na Regra 12 do RIPEAM."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Sailing vessel",
+                pt: "Embarcação a vela",
+                significado:
+                    "Categoria de embarcação definida pela Regra 3(c) do RIPEAM 72."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 12 na Parte B da Biblioteca Normativa."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção III, artigo 11.12, página 11-4, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.13 — ULTRAPASSAGEM
+    // REGRA ESPECIAL 13
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-13",
+
+        numero: 77,
+
+        parte: "national",
+
+        tituloPt:
+            "11.13 — Ultrapassagem (Regra Especial 13)",
+
+        tituloEn:
+            "Special Rule 13 — Overtaking",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelecido na Regra 13 do RIPEAM 72, acrescido do seguinte:"
+            },
+
+            {
+                texto:
+                    "- Uma embarcação não deverá cruzar ou ultrapassar outra embarcação sob vãos de pontes, a menos que o canal ofereça uma largura compatível para a passagem simultânea."
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in Rule 13 of COLREG 72, with the following addition:"
+            },
+
+            {
+                texto:
+                    "- A vessel shall not pass or overtake another vessel beneath bridge spans unless the channel provides sufficient width for simultaneous passage."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Natureza do dispositivo",
+
+                texto:
+                    "A Regra Especial 13 acrescenta uma restrição específica à navegação sob vãos de pontes, preservando as disposições da Regra 13 do RIPEAM 72."
+            },
+
+            {
+                titulo: "Cruzamento e ultrapassagem",
+
+                texto:
+                    "Embora o título do artigo seja Ultrapassagem, seu conteúdo normativo abrange expressamente tanto o cruzamento quanto a ultrapassagem de embarcações sob vãos de pontes."
+            },
+
+            {
+                titulo: "Proibição condicionada",
+
+                texto:
+                    "A passagem simultânea não é proibida de maneira absoluta. A própria regra estabelece uma exceção quando o canal oferece largura compatível para a passagem simultânea."
+            },
+
+            {
+                titulo: "Largura do canal",
+
+                texto:
+                    "A referência normativa é a largura compatível do canal. Não basta considerar isoladamente a distância física entre os pilares da ponte."
+            },
+
+            {
+                titulo: "Ausência de valor numérico",
+
+                texto:
+                    "O artigo 11.13 não estabelece uma largura mínima universal, uma distância lateral fixa ou uma relação numérica entre a boca das embarcações e a largura do canal."
+            },
+
+            {
+                titulo: "Manutenção das obrigações da ultrapassagem",
+
+                texto:
+                    "A existência de largura compatível para a passagem simultânea não elimina as demais obrigações estabelecidas pela Regra 13 do RIPEAM 72."
+            },
+
+            {
+                titulo: "Avaliação operacional — complemento didático",
+
+                texto:
+                    "A avaliação da largura disponível deverá considerar as dimensões das embarcações, a configuração dos comboios, a capacidade de governo, a corrente e os efeitos de interação hidrodinâmica. Esses elementos constituem uma interpretação operacional, não requisitos numéricos expressamente estabelecidos no artigo 11.13."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Acrescido do seguinte",
+
+                texto:
+                    "A disposição nacional complementa a Regra 13 internacional."
+            },
+
+            {
+                titulo: "Cruzar OU ultrapassar",
+
+                texto:
+                    "As duas situações estão expressamente abrangidas, apesar de o artigo possuir o título Ultrapassagem."
+            },
+
+            {
+                titulo: "Sob vãos de pontes",
+
+                texto:
+                    "A restrição adicional está associada à passagem sob vãos de pontes."
+            },
+
+            {
+                titulo: "A menos que",
+
+                texto:
+                    "Expressão que introduz a exceção à restrição estabelecida."
+            },
+
+            {
+                titulo: "Largura compatível",
+
+                texto:
+                    "A condição expressa é a existência de largura compatível do canal para a passagem simultânea."
+            },
+
+            {
+                titulo: "Sem valor numérico",
+
+                texto:
+                    "Não atribuir à regra uma largura mínima ou uma distância de segurança que não conste do texto normativo."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Overtaking",
+                pt: "Ultrapassagem",
+                significado:
+                    "Situação disciplinada pela Regra 13 do RIPEAM e complementada pelo artigo 11.13."
+            },
+
+            {
+                en: "Meeting",
+                pt: "Encontro ou cruzamento",
+                significado:
+                    "Passagem entre embarcações, contemplada pela restrição adicional do artigo 11.13."
+            },
+
+            {
+                en: "Bridge span",
+                pt: "Vão de ponte",
+                significado:
+                    "Espaço entre os apoios da estrutura de uma ponte."
+            },
+
+            {
+                en: "Bridge pier",
+                pt: "Pilar de ponte",
+                significado:
+                    "Elemento estrutural que pode limitar o espaço disponível para a navegação."
+            },
+
+            {
+                en: "Simultaneous passage",
+                pt: "Passagem simultânea",
+                significado:
+                    "Passagem de mais de uma embarcação pelo trecho considerado ao mesmo tempo."
+            },
+
+            {
+                en: "Navigable width",
+                pt: "Largura navegável",
+                significado:
+                    "Largura efetivamente disponível para a navegação."
+            },
+
+            {
+                en: "Ship-to-ship interaction",
+                pt: "Interação entre embarcações",
+                significado:
+                    "Interação hidrodinâmica decorrente da proximidade entre embarcações."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Ultrapassagem sob uma ponte",
+
+                texto:
+                    "Uma embarcação pretende ultrapassar outra sob um vão de ponte cujo canal não oferece largura compatível para a passagem simultânea. A ultrapassagem não deverá ser realizada nesse trecho."
+            },
+
+            {
+                titulo: "Situação 2 — Cruzamento sob uma ponte",
+
+                texto:
+                    "Duas embarcações navegando em sentidos opostos aproximam-se de um vão de ponte. A restrição da Regra Especial 13 também se aplica ao cruzamento, e não apenas à ultrapassagem."
+            },
+
+            {
+                titulo: "Situação 3 — Largura compatível",
+
+                texto:
+                    "Quando o canal oferece largura compatível para a passagem simultânea, a restrição específica do artigo 11.13 admite essa passagem. Permanecem aplicáveis as demais disposições pertinentes do RIPEAM."
+            },
+
+            {
+                titulo: "Atenção do prático",
+
+                texto:
+                    "O planejamento da passagem deverá permitir que a avaliação das condições seja realizada antes de as embarcações alcançarem o trecho limitado pela ponte."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção III, artigo 11.13, página 11-4, REV.1. Referência cruzada: Regra 13 do RIPEAM 72. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.14 — SITUAÇÃO DE RODA A RODA
+    // REGRA ESPECIAL 14
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-14",
+
+        numero: 78,
+
+        parte: "national",
+
+        tituloPt:
+            "11.14 — Situação de roda a roda (Regra Especial 14)",
+
+        tituloEn:
+            "Special Rule 14 — Head-on situation",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 14 do RIPEAM 72, com o seguinte acréscimo:"
+            },
+
+            {
+                texto:
+                    "- Na navegação fluvial, em complemento à Regra 14 (a) do RIPEAM 72, quando duas embarcações a propulsão mecânica estiverem se aproximando em rumos diretamente opostos ou quase diretamente opostos, em condições que envolvam risco de abalroamento, cada uma deverá guinar para boreste, de forma que a passagem se dê por bombordo, uma da outra."
+            },
+
+            {
+                texto:
+                    "A embarcação que estiver navegando com a corrente a favor terá preferência de passagem quando cruzar com uma embarcação navegando contra a corrente, desde que combine com antecedência a maneira e o local da passagem e efetue os sinais de manobra apropriados prescritos no Regra 34 do RIPEAM 72."
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 14 of COLREG 72, with the following addition:"
+            },
+
+            {
+                texto:
+                    "- In river navigation, in addition to Rule 14(a) of COLREG 72, when two power-driven vessels are approaching each other on reciprocal or nearly reciprocal courses so as to involve risk of collision, each shall alter her course to starboard so that each shall pass on the port side of the other."
+            },
+
+            {
+                texto:
+                    "A vessel proceeding with the current shall have priority of passage when meeting a vessel proceeding against the current, provided that she agrees in advance on the manner and location of the passage and makes the appropriate manoeuvring signals prescribed in Rule 34 of COLREG 72."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Navegação fluvial",
+
+                texto:
+                    "O acréscimo nacional estabelece disposições específicas para a navegação fluvial, complementando a Regra 14 do RIPEAM 72."
+            },
+
+            {
+                titulo: "Condições da situação de roda a roda",
+
+                texto:
+                    "O primeiro parágrafo do acréscimo apresenta os seguintes elementos:",
+
+                itens: [
+
+                    "Duas embarcações a propulsão mecânica.",
+
+                    "Rumos diretamente opostos ou quase diretamente opostos.",
+
+                    "Condições que envolvam risco de abalroamento."
+
+                ]
+            },
+
+            {
+                titulo: "Manobra estabelecida",
+
+                texto:
+                    "Cada embarcação deverá guinar para boreste, de forma que a passagem se dê por bombordo uma da outra."
+            },
+
+            {
+                titulo: "Preferência de passagem",
+
+                texto:
+                    "A particularidade nacional mais relevante é a preferência de passagem atribuída à embarcação que estiver navegando com a corrente a favor quando cruzar com uma embarcação navegando contra a corrente."
+            },
+
+            {
+                titulo: "Preferência condicionada",
+
+                texto:
+                    "A expressão desde que estabelece condições expressas para a preferência de passagem. A embarcação navegando com a corrente a favor deverá:",
+
+                itens: [
+
+                    "Combinar com antecedência a maneira da passagem.",
+
+                    "Combinar com antecedência o local da passagem.",
+
+                    "Efetuar os sinais de manobra apropriados prescritos na Regra 34 do RIPEAM 72."
+
+                ]
+            },
+
+            {
+                titulo: "Maneira e local da passagem",
+
+                texto:
+                    "A redação exige combinação antecipada tanto da maneira quanto do local da passagem. Não basta comunicar apenas a intenção genérica de cruzar."
+            },
+
+            {
+                titulo: "Sinais de manobra",
+
+                texto:
+                    "A referência expressa é a Regra 34 do RIPEAM 72. A combinação antecipada não dispensa os sinais de manobra apropriados previstos nessa regra."
+            },
+
+            {
+                titulo: "Meio de comunicação",
+
+                texto:
+                    "O artigo 11.14 não estabelece expressamente um equipamento ou canal de comunicação específico para a combinação antecipada. Não se deverá atribuir ao texto uma exigência particular de VHF que nele não esteja prevista."
+            },
+
+            {
+                titulo: "Preferência não absoluta",
+
+                texto:
+                    "A preferência de passagem não constitui autorização para desconsiderar as demais obrigações de prevenção de abalroamento. A Regra Especial 14 deve ser interpretada juntamente com as disposições aplicáveis do RIPEAM."
+            },
+
+            {
+                titulo: "Fundamento físico — complemento didático",
+
+                texto:
+                    "A corrente influencia a relação entre a velocidade da embarcação através da água e sua velocidade em relação ao fundo. Em determinadas condições, uma embarcação navegando com a corrente a favor pode apresentar maior dificuldade para controlar sua aproximação em relação a obstáculos fixos ou a um ponto de encontro."
+            },
+
+            {
+                titulo: "Velocidade através da água e velocidade sobre o fundo",
+
+                texto:
+                    "A velocidade sobre o fundo resulta da composição vetorial da velocidade através da água com a velocidade da corrente. Essa distinção auxilia na compreensão operacional da disposição nacional, mas não constitui uma justificativa expressamente apresentada pelo texto normativo."
+            },
+
+            {
+                titulo: "Capacidade de manobra",
+
+                texto:
+                    "Não se deve concluir que toda embarcação navegando com a corrente a favor possui necessariamente menor capacidade de governo. A resposta do leme depende, entre outros fatores, do escoamento local, da propulsão e das características da embarcação."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Navegação fluvial",
+
+                texto:
+                    "A disposição adicional está expressamente inserida no contexto da navegação fluvial."
+            },
+
+            {
+                titulo: "Rumos diretamente opostos OU quase diretamente opostos",
+
+                texto:
+                    "As duas condições estão contempladas pelo texto normativo."
+            },
+
+            {
+                titulo: "Risco de abalroamento",
+
+                texto:
+                    "Condição expressamente indicada no primeiro parágrafo do acréscimo."
+            },
+
+            {
+                titulo: "Cada uma deverá guinar para boreste",
+
+                texto:
+                    "A manobra de roda a roda permanece expressamente estabelecida."
+            },
+
+            {
+                titulo: "Corrente a favor",
+
+                texto:
+                    "É a embarcação navegando com a corrente a favor que possui a preferência de passagem prevista na disposição nacional, observadas as condições estabelecidas."
+            },
+
+            {
+                titulo: "Desde que",
+
+                texto:
+                    "Expressão fundamental. A preferência está condicionada ao atendimento das exigências expressamente previstas."
+            },
+
+            {
+                titulo: "Maneira E local",
+
+                texto:
+                    "A combinação antecipada deverá abranger ambos os elementos."
+            },
+
+            {
+                titulo: "Regra 34",
+
+                texto:
+                    "A realização dos sinais de manobra apropriados também constitui condição expressa."
+            },
+
+            {
+                titulo: "Preferência de passagem",
+
+                texto:
+                    "Não confundir essa preferência específica com uma dispensa geral das obrigações de prevenção de abalroamento."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Head-on situation",
+                pt: "Situação de roda a roda",
+                significado:
+                    "Situação de aproximação em rumos diretamente opostos ou quase diretamente opostos, conforme as condições normativas."
+            },
+
+            {
+                en: "Reciprocal courses",
+                pt: "Rumos diretamente opostos",
+                significado:
+                    "Rumos separados angularmente por 180 graus."
+            },
+
+            {
+                en: "Nearly reciprocal courses",
+                pt: "Rumos quase diretamente opostos",
+                significado:
+                    "Rumos próximos da condição de oposição direta."
+            },
+
+            {
+                en: "Alter course to starboard",
+                pt: "Guinar para boreste",
+                significado:
+                    "Alterar o rumo para o bordo de boreste."
+            },
+
+            {
+                en: "Port-to-port passage",
+                pt: "Passagem bombordo com bombordo",
+                significado:
+                    "Passagem em que cada embarcação observa a outra pelo seu bordo de bombordo."
+            },
+
+            {
+                en: "With the current",
+                pt: "Com a corrente a favor",
+                significado:
+                    "Navegação no sentido favorável da corrente."
+            },
+
+            {
+                en: "Against the current",
+                pt: "Contra a corrente",
+                significado:
+                    "Navegação em sentido contrário ao da corrente."
+            },
+
+            {
+                en: "Downbound vessel",
+                pt: "Embarcação navegando rio abaixo",
+                significado:
+                    "Embarcação navegando no sentido de jusante. Em condições fluviais usuais, navega com a corrente a favor."
+            },
+
+            {
+                en: "Upbound vessel",
+                pt: "Embarcação navegando rio acima",
+                significado:
+                    "Embarcação navegando no sentido de montante. Em condições fluviais usuais, navega contra a corrente."
+            },
+
+            {
+                en: "Priority of passage",
+                pt: "Preferência de passagem",
+                significado:
+                    "Preferência condicionada estabelecida pelo artigo 11.14."
+            },
+
+            {
+                en: "Manoeuvring signals",
+                pt: "Sinais de manobra",
+                significado:
+                    "Sinais prescritos pela Regra 34 do RIPEAM 72."
+            },
+
+            {
+                en: "Speed through water — STW",
+                pt: "Velocidade através da água",
+                significado:
+                    "Velocidade da embarcação em relação à massa de água."
+            },
+
+            {
+                en: "Speed over ground — SOG",
+                pt: "Velocidade sobre o fundo",
+                significado:
+                    "Velocidade da embarcação em relação ao fundo."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Encontro em navegação fluvial",
+
+                texto:
+                    "Duas embarcações a propulsão mecânica aproximam-se em rumos diretamente opostos, envolvendo risco de abalroamento. A disposição estabelece que cada uma deverá guinar para boreste, passando por bombordo uma da outra."
+            },
+
+            {
+                titulo: "Situação 2 — Corrente a favor",
+
+                texto:
+                    "Uma embarcação navega com a corrente a favor e encontra outra navegando contra a corrente. A primeira terá a preferência de passagem prevista na Regra Especial 14, desde que combine antecipadamente a maneira e o local da passagem e efetue os sinais de manobra apropriados."
+            },
+
+            {
+                titulo: "Situação 3 — Ausência de combinação antecipada",
+
+                texto:
+                    "Uma embarcação navegando com a corrente a favor aproxima-se de outra sem combinar antecipadamente a maneira e o local da passagem. As condições expressas para a preferência de passagem não foram integralmente atendidas."
+            },
+
+            {
+                titulo: "Situação 4 — Comunicação sem sinais de manobra",
+
+                texto:
+                    "As embarcações combinaram antecipadamente a passagem, mas a embarcação navegando com a corrente a favor deixou de efetuar os sinais de manobra apropriados. Uma das condições expressas no artigo 11.14 não foi atendida."
+            },
+
+            {
+                titulo: "Situação 5 — Influência da corrente",
+
+                texto:
+                    "Considere duas embarcações com velocidade através da água de 6 nós, navegando em sentidos opostos em um trecho com corrente uniforme de 2 nós, alinhada com seus rumos. A embarcação com corrente a favor terá velocidade sobre o fundo de 8 nós, enquanto a embarcação contra a corrente terá velocidade sobre o fundo de 4 nós."
+            },
+
+            {
+                titulo: "Atenção do prático",
+
+                texto:
+                    "A preferência deverá ser compreendida juntamente com a necessidade de planejamento antecipado do encontro, avaliação da corrente, disponibilidade de espaço e manutenção das condições de segurança."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção III, artigo 11.14, página 11-4, REV.1. Referências cruzadas: Regras 14(a) e 34 do RIPEAM 72. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.15 — SITUAÇÃO DE RUMOS CRUZADOS
+    // REGRA ESPECIAL 15
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-15",
+
+        numero: 79,
+
+        parte: "national",
+
+        tituloPt:
+            "11.15 — Situação de rumos cruzados (Regra Especial 15)",
+
+        tituloEn:
+            "Special Rule 15 — Crossing situation",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 15 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 15 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "A Regra Especial 15 não estabelece acréscimos ou alterações nacionais à Regra 15 do RIPEAM."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Rumos cruzados",
+
+                texto:
+                    "Não transferir automaticamente a preferência específica estabelecida no artigo 11.14 para toda situação de rumos cruzados."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Crossing situation",
+                pt: "Situação de rumos cruzados",
+                significado:
+                    "Situação disciplinada pela Regra 15 do RIPEAM 72."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 15 da Parte B da Biblioteca Normativa, observadas as demais regras pertinentes à situação."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção III, artigo 11.15, página 11-4, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.16 — AÇÃO DA EMBARCAÇÃO OBRIGADA
+    // A MANOBRAR
+    // REGRA ESPECIAL 16
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-16",
+
+        numero: 80,
+
+        parte: "national",
+
+        tituloPt:
+            "11.16 — Ação da embarcação obrigada a manobrar (Regra Especial 16)",
+
+        tituloEn:
+            "Special Rule 16 — Action by give-way vessel",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece a Regra 16 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established by Rule 16 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.16 remete diretamente à Regra 16 internacional, sem estabelecer disposições nacionais adicionais."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Give-way vessel",
+
+                texto:
+                    "As obrigações da embarcação obrigada a manobrar deverão ser estudadas na Regra 16 do RIPEAM 72."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Give-way vessel",
+                pt: "Embarcação obrigada a manobrar",
+                significado:
+                    "Embarcação à qual é atribuída a obrigação de se manter fora do caminho da outra."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 16 da Parte B da Biblioteca Normativa."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção III, artigo 11.16, página 11-4, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.17 — AÇÃO DA EMBARCAÇÃO QUE TEM
+    // PREFERÊNCIA
+    // REGRA ESPECIAL 17
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-17",
+
+        numero: 81,
+
+        parte: "national",
+
+        tituloPt:
+            "11.17 — Ação da embarcação que tem preferência (Regra Especial 17)",
+
+        tituloEn:
+            "Special Rule 17 — Action by stand-on vessel",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 17 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 17 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "A Regra Especial 17 preserva as disposições da Regra 17 do RIPEAM 72, sem apresentar alterações nacionais próprias."
+            },
+
+            {
+                titulo: "Preferência e responsabilidade",
+
+                texto:
+                    "A condição de embarcação que tem preferência não elimina as obrigações estabelecidas pelo regulamento internacional para a prevenção de abalroamentos."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Stand-on vessel",
+
+                texto:
+                    "A interpretação das ações permitidas e obrigatórias deverá observar integralmente as disposições da Regra 17 internacional."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Stand-on vessel",
+                pt: "Embarcação que tem preferência",
+                significado:
+                    "Embarcação cuja conduta é disciplinada pela Regra 17 do RIPEAM."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 17 da Parte B da Biblioteca Normativa."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção III, artigo 11.17, página 11-4, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.18 — RESPONSABILIDADE ENTRE
+    // EMBARCAÇÕES
+    // REGRA ESPECIAL 18
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-18",
+
+        numero: 82,
+
+        parte: "national",
+
+        tituloPt:
+            "11.18 — Responsabilidade entre embarcações (Regra Especial 18)",
+
+        tituloEn:
+            "Special Rule 18 — Responsibilities between vessels",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelecido na Regra 18 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in Rule 18 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.18 não apresenta alterações expressas na redação da Regra 18 do RIPEAM 72."
+            },
+
+            {
+                titulo: "Relação com as definições nacionais",
+
+                texto:
+                    "A interpretação da responsabilidade entre embarcações na navegação interior deverá considerar também as definições complementares estabelecidas pelo artigo 11.3 da NORMAM-202/DPC."
+            },
+
+            {
+                titulo: "Capacidade de manobra restrita",
+
+                texto:
+                    "A Regra Especial 3(c) acrescenta casos específicos à definição de embarcação com capacidade de manobra restrita, relevantes para a interpretação das categorias de embarcações no âmbito da navegação interior."
+            },
+
+            {
+                titulo: "Interpretação integrada",
+
+                texto:
+                    "As disposições relativas às responsabilidades entre embarcações não deverão ser interpretadas isoladamente das demais regras aplicáveis, incluindo as Regras 9, 10 e 13, expressamente ressalvadas no início da Regra 18 internacional."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Ausência de alteração expressa",
+
+                texto:
+                    "A Regra Especial 18 remete à regra internacional."
+            },
+
+            {
+                titulo: "Definições complementares",
+
+                texto:
+                    "Não esquecer os acréscimos nacionais à definição de embarcação com capacidade de manobra restrita previstos no artigo 11.3(c)."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Responsibilities between vessels",
+                pt: "Responsabilidade entre embarcações",
+                significado:
+                    "Matéria disciplinada pela Regra 18 do RIPEAM 72."
+            },
+
+            {
+                en: "Restricted in her ability to manoeuvre",
+                pt: "Com capacidade de manobra restrita",
+                significado:
+                    "Categoria cuja definição recebe acréscimos específicos no artigo 11.3(c)."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Classificação normativa",
+
+                texto:
+                    "Antes de determinar as responsabilidades entre embarcações na navegação interior, deverão ser consideradas suas categorias normativas, inclusive as definições complementares da Regra Especial 3."
+            },
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar conjuntamente as Regras 3 e 18 do RIPEAM e o artigo 11.3 da NORMAM-202/DPC."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção III, artigo 11.18, página 11-4, REV.1. Referências cruzadas: artigo 11.3 e Regra 18 do RIPEAM 72. Conteúdo programático PSCPP: 39.2.1."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 26
+//
+// NORMAM-202/DPC
+// CAPÍTULO 11
+//
+// SEÇÃO III — COMPLETA
+//
+// REGRAS ESPECIAIS 11 A 18 — COMPLETAS
+//
+// TOTAL: 82 REGISTROS NORMATIVOS
+//
+// PRÓXIMO BLOCO:
+//
+// SEÇÃO IV — CONDUÇÃO DE EMBARCAÇÕES
+// EM VISIBILIDADE RESTRITA
+//
+// 11.19 — REGRA ESPECIAL 19
+// =====================================================
+
+
+
 
