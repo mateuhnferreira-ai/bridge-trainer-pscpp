@@ -36546,3 +36546,3299 @@ if (
 
 
 
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 27 — NORMAM-202/DPC
+//
+// CAPÍTULO 11
+//
+// SEÇÃO IV — VISIBILIDADE RESTRITA
+// SEÇÃO V — LUZES E MARCAS
+//
+// REGRAS ESPECIAIS 19 A 24
+//
+// Conteúdo programático PSCPP: 39.2.1
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // SEÇÃO IV
+    // CONDUÇÃO DE EMBARCAÇÕES EM
+    // VISIBILIDADE RESTRITA
+    // =================================================
+
+
+    // =================================================
+    // 11.19 — REGRA ESPECIAL 19
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-19",
+
+        numero: 83,
+
+        parte: "national",
+
+        tituloPt:
+            "11.19 — Condução de embarcações em visibilidade restrita (Regra Especial 19)",
+
+        tituloEn:
+            "Special Rule 19 — Conduct of vessels in restricted visibility",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 19 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 19 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.19 não estabelece alterações ou acréscimos à Regra 19 do RIPEAM 72."
+            },
+
+            {
+                titulo: "Aplicação integrada",
+
+                texto:
+                    "Permanecem pertinentes as regras aplicáveis em qualquer condição de visibilidade, incluindo os acréscimos nacionais da Regra Especial 6."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Visibilidade restrita",
+
+                texto:
+                    "A aplicação da Regra 19 deverá observar as condições estabelecidas em sua própria redação, especialmente quanto às embarcações que não estejam no visual uma da outra."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Restricted visibility",
+                pt: "Visibilidade restrita",
+                significado:
+                    "Condição definida pela Regra 3(l) do RIPEAM 72."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 19 internacional e o módulo de visibilidade restrita e radar."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Visibilidade restrita e radar",
+                href: "#colreg-radar"
+            },
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção IV, artigo 11.19, página 11-5, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // SEÇÃO V — LUZES E MARCAS
+    // =================================================
+
+
+    // =================================================
+    // 11.20 — APLICAÇÃO
+    // REGRA ESPECIAL 20
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-20",
+
+        numero: 84,
+
+        parte: "national",
+
+        tituloPt:
+            "11.20 — Aplicação (Regra Especial 20)",
+
+        tituloEn:
+            "Special Rule 20 — Application",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece a Regra 20 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established by Rule 20 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "A Regra Especial 20 preserva as disposições da Regra 20 internacional relativas à aplicação das regras de luzes e marcas."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Condições de aplicação",
+
+                texto:
+                    "Os períodos e as condições de exibição das luzes e marcas deverão ser estudados conforme a Regra 20 do RIPEAM 72."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Lights and shapes",
+                pt: "Luzes e marcas",
+                significado:
+                    "Matéria disciplinada pela Parte C do RIPEAM e pela Seção V do Capítulo 11."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 20 na Parte C da Biblioteca Normativa."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção V, artigo 11.20, página 11-5, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.21 — DEFINIÇÕES
+    // REGRA ESPECIAL 21
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-21",
+
+        numero: 85,
+
+        parte: "national",
+
+        tituloPt:
+            "11.21 — Definições (Regra Especial 21)",
+
+        tituloEn:
+            "Special Rule 21 — Definitions",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 21 do RIPEAM 72, substituindo o texto da alínea a) pelo seguinte:"
+            },
+
+            {
+                texto:
+                    '- "Luz de mastro" significa uma luz branca contínua, situada sobre o eixo longitudinal da embarcação, visível em um setor horizontal de 225° desde a proa até 22,5° por ante a ré do través em ambos os bordos da embarcação, exceto em embarcações com comprimento inferior a 12 m onde a luz de mastro será colocada o mais próximo possível do o eixo longitudinal da embarcação.'
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 21 of COLREG 72, replacing the text of paragraph (a) with the following:"
+            },
+
+            {
+                texto:
+                    '- "Masthead light" means a continuous white light situated over the longitudinal axis of the vessel, visible over a horizontal sector of 225° from right ahead to 22.5° abaft the beam on either side of the vessel, except in vessels of less than 12 m in length, where the masthead light shall be placed as close as possible to the longitudinal axis of the vessel.'
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Substituição normativa",
+
+                texto:
+                    "A Regra Especial 21 determina expressamente a substituição do texto da alínea a) da Regra 21 do RIPEAM 72. As demais definições não são expressamente modificadas por este artigo."
+            },
+
+            {
+                titulo: "Características da luz de mastro",
+
+                itens: [
+
+                    "Cor branca.",
+
+                    "Luz contínua.",
+
+                    "Posicionamento sobre o eixo longitudinal da embarcação, observada a exceção prevista.",
+
+                    "Setor horizontal de visibilidade de 225°.",
+
+                    "Visibilidade desde a proa até 22,5° por ante a ré do través em ambos os bordos."
+
+                ]
+            },
+
+            {
+                titulo: "Geometria do setor horizontal",
+
+                texto:
+                    "O través encontra-se a 90° da direção da proa. Acrescentando-se 22,5° por ante a ré do través, obtém-se um setor de 112,5° para cada bordo. A soma dos dois setores corresponde a 225°."
+            },
+
+            {
+                titulo: "Setor complementar",
+
+                texto:
+                    "O setor horizontal complementar ao da luz de mastro corresponde a 135°, obtido pela diferença entre 360° e 225°. Esse valor coincide angularmente com o setor definido para a luz de alcançado na Regra 21(c) do RIPEAM."
+            },
+
+            {
+                titulo: "Embarcações com comprimento inferior a 12 m",
+
+                texto:
+                    "A disposição nacional estabelece que, nessas embarcações, a luz de mastro será colocada o mais próximo possível do eixo longitudinal."
+            },
+
+            {
+                titulo: "Limite dimensional",
+
+                texto:
+                    "A expressão inferior a 12 m exclui as embarcações cujo comprimento seja exatamente igual a 12 m."
+            },
+
+            {
+                titulo: "Comparação com o Anexo I do RIPEAM",
+
+                texto:
+                    "O Anexo I, seção 3(d), do RIPEAM também contempla o posicionamento da luz de mastro ou da luz circular branca em embarcações de propulsão mecânica com comprimento inferior a 12 m. Entretanto, sua redação inclui condições adicionais relacionadas à impossibilidade prática de instalação sobre a linha de centro e ao posicionamento das luzes de bordos."
+            },
+
+            {
+                titulo: "Distinção entre os dispositivos",
+
+                texto:
+                    "A redação da Regra Especial 21 não deverá ser confundida com a redação do Anexo I, seção 3(d). O artigo 11.21 substitui especificamente a definição da luz de mastro da Regra 21(a), sem declarar expressamente a substituição das disposições daquele anexo."
+            },
+
+            {
+                titulo: "Definição versus obrigatoriedade",
+
+                texto:
+                    "A definição de uma luz não determina, isoladamente, todas as situações em que sua exibição é obrigatória. A configuração de luzes aplicável a cada embarcação deverá ser estudada nas regras correspondentes."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Substituindo",
+
+                texto:
+                    "A norma utiliza expressamente a palavra substituindo, e não acrescendo."
+            },
+
+            {
+                titulo: "225°",
+
+                texto:
+                    "Setor horizontal total de visibilidade da luz de mastro."
+            },
+
+            {
+                titulo: "112,5° para cada bordo",
+
+                texto:
+                    "Resultado da soma de 90° até o través com 22,5° por ante a ré do través."
+            },
+
+            {
+                titulo: "22,5° por ante a ré do través",
+
+                texto:
+                    "Não confundir com 22,5° por ante a vante do través."
+            },
+
+            {
+                titulo: "Inferior a 12 m",
+
+                texto:
+                    "A exceção dimensional não inclui uma embarcação de exatamente 12 m."
+            },
+
+            {
+                titulo: "Eixo longitudinal",
+
+                texto:
+                    "A exceção refere-se ao posicionamento da luz de mastro, não à alteração de seu setor horizontal de visibilidade."
+            },
+
+            {
+                titulo: "Luz branca contínua",
+
+                texto:
+                    "Não confundir a luz de mastro com uma luz circular branca de 360°."
+            },
+
+            {
+                titulo: "Redação original",
+
+                texto:
+                    "A expressão 'do o eixo longitudinal' foi preservada conforme consta na publicação fornecida."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Masthead light",
+                pt: "Luz de mastro",
+                significado:
+                    "Luz branca com setor horizontal de visibilidade de 225°."
+            },
+
+            {
+                en: "Longitudinal axis",
+                pt: "Eixo longitudinal",
+                significado:
+                    "Referência longitudinal para o posicionamento da luz."
+            },
+
+            {
+                en: "Centreline",
+                pt: "Linha de centro",
+                significado:
+                    "Linha longitudinal central da embarcação, utilizada como referência de posicionamento."
+            },
+
+            {
+                en: "Unbroken light",
+                pt: "Luz contínua",
+                significado:
+                    "Expressão empregada na definição internacional da luz de mastro."
+            },
+
+            {
+                en: "Arc of the horizon",
+                pt: "Arco do horizonte",
+                significado:
+                    "Setor angular horizontal de visibilidade de uma luz."
+            },
+
+            {
+                en: "Right ahead",
+                pt: "Diretamente pela proa",
+                significado:
+                    "Direção longitudinal correspondente à marcação relativa de 000°."
+            },
+
+            {
+                en: "Abeam",
+                pt: "Pelo través",
+                significado:
+                    "Direção perpendicular ao eixo longitudinal da embarcação."
+            },
+
+            {
+                en: "Abaft the beam",
+                pt: "Por ante a ré do través",
+                significado:
+                    "Direção situada entre o través e a popa."
+            },
+
+            {
+                en: "Sternlight",
+                pt: "Luz de alcançado",
+                significado:
+                    "Luz branca com setor horizontal de 135°, conforme a Regra 21(c)."
+            },
+
+            {
+                en: "All-round light",
+                pt: "Luz circular",
+                significado:
+                    "Luz com setor horizontal de visibilidade de 360°."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Marcação relativa de 090°",
+
+                texto:
+                    "Um observador situado pelo través de boreste encontra-se dentro do setor horizontal nominal de visibilidade da luz de mastro."
+            },
+
+            {
+                titulo: "Situação 2 — Marcação relativa de 110°",
+
+                texto:
+                    "O observador encontra-se 20° por ante a ré do través de boreste, portanto ainda dentro do setor horizontal nominal da luz de mastro."
+            },
+
+            {
+                titulo: "Situação 3 — Marcação relativa de 120°",
+
+                texto:
+                    "O observador encontra-se 30° por ante a ré do través de boreste, portanto fora do setor horizontal nominal de 225° da luz de mastro."
+            },
+
+            {
+                titulo: "Situação 4 — Embarcação de 11 m",
+
+                texto:
+                    "O comprimento encontra-se dentro da condição dimensional de exceção prevista no artigo 11.21."
+            },
+
+            {
+                titulo: "Situação 5 — Embarcação de 12 m",
+
+                texto:
+                    "O comprimento é exatamente igual ao limite estabelecido. A exceção destinada às embarcações com comprimento inferior a 12 m não se aplica."
+            },
+
+            {
+                titulo: "Limites reais de visibilidade",
+
+                texto:
+                    "Os exemplos angulares anteriores representam os setores nominais das luzes. Para o estudo das tolerâncias de intensidade luminosa nos limites desses setores, consultar o Anexo I, seção 9, do RIPEAM."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção V, artigo 11.21, página 11-5, REV.1. Referências cruzadas: RIPEAM 72, Regra 21(a), Regra 21(c), Anexo I, seções 3(d) e 9. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.22 — VISIBILIDADE DAS LUZES
+    // REGRA ESPECIAL 22
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-22",
+
+        numero: 86,
+
+        parte: "national",
+
+        tituloPt:
+            "11.22 — Visibilidade das luzes (Regra Especial 22)",
+
+        tituloEn:
+            "Special Rule 22 — Visibility of lights",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 22 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 22 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.22 não estabelece alterações expressas nos alcances mínimos de visibilidade das luzes previstos na Regra 22 internacional."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Alcance versus setor angular",
+
+                texto:
+                    "A Regra 21 trata das definições das luzes, enquanto a Regra 22 estabelece seus alcances mínimos de visibilidade."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Minimum range of visibility",
+                pt: "Alcance mínimo de visibilidade",
+                significado:
+                    "Alcance luminoso mínimo estabelecido pela Regra 22."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 22 e o Anexo I, seção 8, do RIPEAM 72."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção V, artigo 11.22, página 11-5, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.23 — EMBARCAÇÃO DE PROPULSÃO
+    // MECÂNICA EM MOVIMENTO
+    // REGRA ESPECIAL 23
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-23",
+
+        numero: 87,
+
+        parte: "national",
+
+        tituloPt:
+            "11.23 — Embarcação de propulsão mecânica em movimento (Regra Especial 23)",
+
+        tituloEn:
+            "Special Rule 23 — Power-driven vessels underway",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelecido na Regra 23 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in Rule 23 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.23 não apresenta alterações expressas nas configurações de luzes estabelecidas pela Regra 23 do RIPEAM 72."
+            },
+
+            {
+                titulo: "Interpretação integrada",
+
+                texto:
+                    "O estudo das configurações de luzes deverá considerar também a definição nacional de luz de mastro prevista no artigo 11.21."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Underway",
+
+                texto:
+                    "Não confundir a condição de embarcação em movimento, conforme a definição normativa de underway, com a condição específica de possuir seguimento através da água."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Power-driven vessel",
+                pt: "Embarcação de propulsão mecânica",
+                significado:
+                    "Categoria definida pela Regra 3(b) do RIPEAM."
+            },
+
+            {
+                en: "Underway",
+                pt: "Em movimento",
+                significado:
+                    "Condição de embarcação que não está fundeada, amarrada à terra ou encalhada, conforme a Regra 3(i)."
+            },
+
+            {
+                en: "Making way through the water",
+                pt: "Com seguimento através da água",
+                significado:
+                    "Condição de deslocamento da embarcação em relação à água."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 23 internacional para identificar as configurações de luzes aplicáveis às embarcações de propulsão mecânica."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção V, artigo 11.23, página 11-5, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.24 — REBOQUE E EMPURRA
+    // REGRA ESPECIAL 24
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-24",
+
+        numero: 88,
+
+        parte: "national",
+
+        tituloPt:
+            "11.24 — Reboque e empurra (Regra Especial 24)",
+
+        tituloEn:
+            "Special Rule 24 — Towing and pushing",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece a Regra 24 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established by Rule 24 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.24 não estabelece alterações expressas à Regra 24 internacional."
+            },
+
+            {
+                titulo: "Unidade integrada",
+
+                texto:
+                    "A definição nacional de unidade integrada encontra-se no artigo 11.3(a). A Regra 24(b) do RIPEAM estabelece o tratamento da embarcação empurradora e da embarcação empurrada rigidamente conectadas em uma unidade composta."
+            },
+
+            {
+                titulo: "Comboio",
+
+                texto:
+                    "A definição nacional de comboio, prevista no artigo 11.3(b), caracteriza uma integração não rígida. Essa distinção é relevante para a identificação da configuração de luzes aplicável."
+            },
+
+            {
+                titulo: "Interpretação integrada",
+
+                texto:
+                    "A remissão à Regra 24 não dispensa a consulta às demais disposições nacionais específicas aplicáveis à navegação interior."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Integração rígida",
+
+                texto:
+                    "Não confundir a unidade integrada com o comboio definido pela Regra Especial 3."
+            },
+
+            {
+                titulo: "Configuração operacional",
+
+                texto:
+                    "A identificação das luzes depende da configuração efetiva da operação, não apenas da denominação da embarcação."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Towing",
+                pt: "Reboque",
+                significado:
+                    "Operação disciplinada pela Regra 24 do RIPEAM."
+            },
+
+            {
+                en: "Pushing",
+                pt: "Empurra",
+                significado:
+                    "Operação na qual uma embarcação impulsiona outra."
+            },
+
+            {
+                en: "Composite unit",
+                pt: "Unidade composta",
+                significado:
+                    "Expressão utilizada pela Regra 24(b) para a configuração rigidamente conectada."
+            },
+
+            {
+                en: "Integrated unit",
+                pt: "Unidade integrada",
+                significado:
+                    "Terminologia da definição nacional do artigo 11.3(a)."
+            },
+
+            {
+                en: "Convoy",
+                pt: "Comboio",
+                significado:
+                    "Grupo de embarcações integradas de forma não rígida, conforme a definição nacional."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Classificação da configuração",
+
+                texto:
+                    "Antes de identificar as luzes exigidas, verificar a natureza da operação e se a integração entre as embarcações é rígida ou não rígida."
+            },
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 24 do RIPEAM e as definições complementares do artigo 11.3 da NORMAM-202/DPC."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção V, artigo 11.24, página 11-5, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 27
+//
+// SEÇÃO IV — COMPLETA
+// SEÇÃO V — PARCIAL
+//
+// REGRAS ESPECIAIS 19 A 24 — COMPLETAS
+//
+// TOTAL: 88 REGISTROS NORMATIVOS
+//
+// PRÓXIMO BLOCO:
+//
+// REGRAS ESPECIAIS 25 A 31
+// CONCLUSÃO DA SEÇÃO V — LUZES E MARCAS
+// =====================================================
+
+
+                
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 28 — NORMAM-202/DPC
+//
+// CAPÍTULO 11
+// SEÇÃO V — LUZES E MARCAS
+//
+// REGRAS ESPECIAIS 25 A 31
+//
+// Conteúdo programático PSCPP: 39.2.1
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // 11.25 — EMBARCAÇÕES A VELA EM MOVIMENTO
+    // E EMBARCAÇÕES A REMO
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-25",
+
+        numero: 89,
+
+        parte: "national",
+
+        tituloPt:
+            "11.25 — Embarcações a vela em movimento e embarcações a remo (Regra Especial 25)",
+
+        tituloEn:
+            "Special Rule 25 — Sailing vessels underway and vessels under oars",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 25 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 25 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.25 não estabelece alterações expressas nas disposições relativas às luzes e marcas das embarcações a vela em movimento e das embarcações a remo."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Propulsão simultânea",
+
+                texto:
+                    "Observar especialmente a Regra 25(e) do RIPEAM, relativa à embarcação navegando a vela e também utilizando propulsão mecânica."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Sailing vessel underway",
+                pt: "Embarcação a vela em movimento",
+                significado:
+                    "Embarcação a vela na condição definida pela Regra 3(i) do RIPEAM."
+            },
+
+            {
+                en: "Vessel under oars",
+                pt: "Embarcação a remo",
+                significado:
+                    "Embarcação cuja sinalização é contemplada pela Regra 25(d)(ii)."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 25 na Parte C da Biblioteca Normativa para identificar as configurações de luzes e marcas aplicáveis."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção V, artigo 11.25, página 11-6, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.26 — EMBARCAÇÕES DE PESCA
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-26",
+
+        numero: 90,
+
+        parte: "national",
+
+        tituloPt:
+            "11.26 — Embarcações de pesca (Regra Especial 26)",
+
+        tituloEn:
+            "Special Rule 26 — Fishing vessels",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 26 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 26 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.26 não estabelece alterações expressas à Regra 26 do RIPEAM 72."
+            },
+
+            {
+                titulo: "Disposições complementares",
+
+                texto:
+                    "Os sinais adicionais para embarcações de pesca pescando muito próximas umas das outras são tratados na Seção VIII do Capítulo 11, artigos 11.51 a 11.53."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Condição operacional",
+
+                texto:
+                    "A identificação de uma embarcação como pesqueira não significa, isoladamente, que ela esteja engajada na pesca para os efeitos do RIPEAM."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Vessel engaged in fishing",
+                pt: "Embarcação engajada na pesca",
+                significado:
+                    "Categoria normativa definida pela Regra 3(d) do RIPEAM."
+            },
+
+            {
+                en: "Trawling",
+                pt: "Pesca de arrasto",
+                significado:
+                    "Modalidade de pesca contemplada pela Regra 26(b)."
+            },
+
+            {
+                en: "Fishing other than trawling",
+                pt: "Pesca que não seja de arrasto",
+                significado:
+                    "Modalidade contemplada pela Regra 26(c)."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 26, o Anexo II do RIPEAM e a Seção VIII do Capítulo 11 da NORMAM-202/DPC."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção V, artigo 11.26, página 11-6, REV.1. Referências cruzadas: artigos 11.51 a 11.53 e Regra 26 do RIPEAM 72. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.27 — EMBARCAÇÕES SEM GOVERNO OU
+    // COM CAPACIDADE DE MANOBRA RESTRITA
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-27",
+
+        numero: 91,
+
+        parte: "national",
+
+        tituloPt:
+            "11.27 — Embarcações sem governo ou com capacidade de manobra restrita (Regra Especial 27)",
+
+        tituloEn:
+            "Special Rule 27 — Vessels not under command or restricted in their ability to manoeuvre",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece a Regra 27 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established by Rule 27 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.27 não modifica expressamente as configurações de luzes e marcas estabelecidas pela Regra 27 internacional."
+            },
+
+            {
+                titulo: "Definições nacionais complementares",
+
+                texto:
+                    "A aplicação da Regra Especial 27 deverá considerar os acréscimos à definição de embarcação com capacidade de manobra restrita estabelecidos pelo artigo 11.3(c) da NORMAM-202/DPC."
+            },
+
+            {
+                titulo: "Sinalização de dragagem",
+
+                texto:
+                    "O artigo 11.63 contém disposições específicas relativas às luzes de tripulação de dragagem, que deverão ser estudadas conjuntamente com as demais disposições pertinentes."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Definição versus sinalização",
+
+                texto:
+                    "Embora o artigo 11.27 remeta diretamente ao RIPEAM, a classificação das embarcações na navegação interior também deverá observar as definições complementares nacionais."
+            },
+
+            {
+                titulo: "NUC e RAM",
+
+                texto:
+                    "Não confundir embarcação sem governo com embarcação com capacidade de manobra restrita. São categorias normativas distintas."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Not under command — NUC",
+                pt: "Sem governo",
+                significado:
+                    "Categoria definida pela Regra 3(f) do RIPEAM."
+            },
+
+            {
+                en: "Restricted in her ability to manoeuvre — RAM",
+                pt: "Com capacidade de manobra restrita",
+                significado:
+                    "Categoria definida pela Regra 3(g) do RIPEAM e complementada pelo artigo 11.3(c) da NORMAM-202/DPC."
+            },
+
+            {
+                en: "Dredging",
+                pt: "Dragagem",
+                significado:
+                    "Atividade contemplada pelas disposições da Regra 27 relativas às embarcações com capacidade de manobra restrita."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Classificação na navegação interior",
+
+                texto:
+                    "Identificar inicialmente a categoria normativa da embarcação, considerando as definições nacionais complementares, e posteriormente consultar a configuração de luzes e marcas aplicável."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção V, artigo 11.27, página 11-6, REV.1. Referências cruzadas: artigos 11.3(c) e 11.63; Regra 27 do RIPEAM 72. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.28 — EMBARCAÇÕES DE PROPULSÃO MECÂNICA
+    // RESTRITAS DEVIDO AO SEU CALADO
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-28",
+
+        numero: 92,
+
+        parte: "national",
+
+        tituloPt:
+            "11.28 — Embarcações de propulsão mecânica restritas devido ao seu calado (Regra Especial 28)",
+
+        tituloEn:
+            "Special Rule 28 — Vessels constrained by their draught",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 28 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 28 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "A Regra Especial 28 não estabelece alterações expressas na sinalização das embarcações restritas devido ao seu calado."
+            },
+
+            {
+                titulo: "Condição de restrição",
+
+                texto:
+                    "A classificação da embarcação deverá observar a definição estabelecida pela Regra 3(h) do RIPEAM, considerando a relação entre o calado e a profundidade e largura disponíveis da água navegável."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "May exhibit",
+
+                texto:
+                    "A Regra 28 internacional utiliza uma expressão permissiva para a exibição dos sinais adicionais nela previstos."
+            },
+
+            {
+                titulo: "Calado elevado",
+
+                texto:
+                    "Um calado elevado, isoladamente, não caracteriza necessariamente uma embarcação restrita devido ao seu calado."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Constrained by her draught — CBD",
+                pt: "Restrita devido ao seu calado",
+                significado:
+                    "Categoria normativa definida pela Regra 3(h) do RIPEAM."
+            },
+
+            {
+                en: "Available depth",
+                pt: "Profundidade disponível",
+                significado:
+                    "Um dos elementos considerados na definição normativa."
+            },
+
+            {
+                en: "Available width",
+                pt: "Largura disponível",
+                significado:
+                    "Outro elemento considerado na definição normativa."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar conjuntamente as Regras 3(h), 18(d) e 28 do RIPEAM para compreender a definição, as responsabilidades e a sinalização dessa categoria de embarcação."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção V, artigo 11.28, página 11-6, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.29 — EMBARCAÇÕES DE PRATICAGEM
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-29",
+
+        numero: 93,
+
+        parte: "national",
+
+        tituloPt:
+            "11.29 — Embarcações de praticagem (Regra Especial 29)",
+
+        tituloEn:
+            "Special Rule 29 — Pilot vessels",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece a Regra 29 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established by Rule 29 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.29 preserva as disposições internacionais relativas à sinalização das embarcações de praticagem."
+            },
+
+            {
+                titulo: "Engajada em serviço de praticagem",
+
+                texto:
+                    "A sinalização especial da Regra 29(a) está associada à condição de a embarcação estar engajada em serviço de praticagem."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "White over red",
+
+                texto:
+                    "A configuração de identificação prevista na Regra 29(a)(i) consiste em duas luzes circulares em linha vertical, sendo a superior branca e a inferior vermelha."
+            },
+
+            {
+                titulo: "Fora do serviço de praticagem",
+
+                texto:
+                    "Observar a Regra 29(b), que estabelece a sinalização aplicável quando a embarcação não estiver engajada em serviço de praticagem."
+            },
+
+            {
+                titulo: "Preferência de passagem",
+
+                texto:
+                    "A sinalização de embarcação de praticagem não estabelece, por si só, preferência geral de passagem."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Pilot vessel",
+                pt: "Embarcação de praticagem",
+                significado:
+                    "Embarcação contemplada pela Regra 29 do RIPEAM."
+            },
+
+            {
+                en: "Engaged on pilotage duty",
+                pt: "Engajada em serviço de praticagem",
+                significado:
+                    "Condição operacional de aplicação da Regra 29(a)."
+            },
+
+            {
+                en: "White over red",
+                pt: "Branca sobre vermelha",
+                significado:
+                    "Sequência vertical das luzes circulares de identificação da embarcação engajada em serviço de praticagem."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Reconhecimento noturno",
+
+                texto:
+                    "Identificar as luzes circulares branca sobre vermelha e avaliar as demais luzes exibidas para determinar a condição operacional da embarcação, conforme a Regra 29."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção V, artigo 11.29, página 11-6, REV.1. Referência cruzada: Regra 29 do RIPEAM 72. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.30 — EMBARCAÇÕES FUNDEADAS
+    // OU ENCALHADAS
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-30",
+
+        numero: 94,
+
+        parte: "national",
+
+        tituloPt:
+            "11.30 — Embarcações fundeadas ou encalhadas (Regra Especial 30)",
+
+        tituloEn:
+            "Special Rule 30 — Anchored vessels and vessels aground",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 30 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 30 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.30 não estabelece alterações expressas nas disposições internacionais relativas às luzes e marcas das embarcações fundeadas ou encalhadas."
+            },
+
+            {
+                titulo: "Disposição nacional complementar",
+
+                texto:
+                    "O artigo 11.62 trata especificamente das luzes nas barcaças que se encontrem nas proximidades da costa ou margem. Sua aplicação deverá ser examinada separadamente."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Fundeada versus encalhada",
+
+                texto:
+                    "As duas condições possuem requisitos distintos de sinalização, observadas as exceções dimensionais estabelecidas pela Regra 30."
+            },
+
+            {
+                titulo: "Exceções",
+
+                texto:
+                    "Consultar integralmente as alíneas da Regra 30 antes de determinar a obrigatoriedade de exibição de determinada luz ou marca."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "At anchor",
+                pt: "Fundeada",
+                significado:
+                    "Condição de embarcação fundeada, contemplada pela Regra 30."
+            },
+
+            {
+                en: "Aground",
+                pt: "Encalhada",
+                significado:
+                    "Condição de embarcação encalhada, contemplada pela Regra 30(d)."
+            },
+
+            {
+                en: "Anchor light",
+                pt: "Luz de fundeio",
+                significado:
+                    "Luz empregada na sinalização das embarcações fundeadas."
+            },
+
+            {
+                en: "Barge",
+                pt: "Barcaça",
+                significado:
+                    "Tipo de embarcação contemplado pelas disposições específicas do artigo 11.62."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 30 internacional e, quando pertinente, as disposições nacionais específicas relativas às barcaças."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção V, artigo 11.30, página 11-6, REV.1. Referências cruzadas: artigo 11.62 e Regra 30 do RIPEAM 72. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.31 — HIDROAVIÕES
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-31",
+
+        numero: 95,
+
+        parte: "national",
+
+        tituloPt:
+            "11.31 — Hidroaviões (Regra Especial 31)",
+
+        tituloEn:
+            "Special Rule 31 — Seaplanes",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece a Regra 31 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established by Rule 31 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.31 não estabelece alterações expressas à Regra 31 internacional."
+            },
+
+            {
+                titulo: "Abrangência da regra internacional",
+
+                texto:
+                    "A Regra 31 do RIPEAM contempla tanto os hidroaviões quanto as embarcações WIG nas condições estabelecidas em sua redação."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Título versus conteúdo",
+
+                texto:
+                    "Embora o título do artigo 11.31 mencione apenas hidroaviões, sua redação remete à Regra 31 do RIPEAM, que também contempla embarcações WIG."
+            },
+
+            {
+                titulo: "Impossibilidade prática",
+
+                texto:
+                    "A interpretação das alternativas de sinalização deverá observar as condições expressamente estabelecidas pela Regra 31 internacional."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Seaplane",
+                pt: "Hidroavião",
+                significado:
+                    "Categoria definida pela Regra 3(e) do RIPEAM."
+            },
+
+            {
+                en: "Wing-in-ground craft — WIG craft",
+                pt: "Embarcação de efeito de superfície",
+                significado:
+                    "Categoria definida pela Regra 3(m) do RIPEAM."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar as Regras 3(e), 3(m), 18(e), 18(f) e 31 do RIPEAM para o estudo integrado dessas categorias."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção V, artigo 11.31, página 11-6, REV.1. Referência cruzada: Regra 31 do RIPEAM 72. Conteúdo programático PSCPP: 39.2.1."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 28
+//
+// NORMAM-202/DPC
+// CAPÍTULO 11
+//
+// SEÇÃO V — COMPLETA
+//
+// REGRAS ESPECIAIS 25 A 31 — COMPLETAS
+//
+// TOTAL: 95 REGISTROS NORMATIVOS
+//
+// PRÓXIMO BLOCO:
+//
+// SEÇÃO VI — SINAIS SONOROS E LUMINOSOS
+//
+// ARTIGOS 11.32 A 11.38
+// =====================================================
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 29 — NORMAM-202/DPC
+//
+// CAPÍTULO 11
+// SEÇÃO VI — SINAIS SONOROS E LUMINOSOS
+//
+// ARTIGOS 11.32 A 11.38
+//
+// Conteúdo programático PSCPP: 39.2.1
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // 11.32 — DEFINIÇÕES
+    // REGRA ESPECIAL 32
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-32",
+
+        numero: 96,
+
+        parte: "national",
+
+        tituloPt:
+            "11.32 — Definições (Regra Especial 32)",
+
+        tituloEn:
+            "Special Rule 32 — Definitions",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 32 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 32 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.32 preserva as definições internacionais relativas ao apito e à duração dos sons curtos e prolongados."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Duração dos sinais",
+
+                texto:
+                    "A Regra 32 estabelece aproximadamente um segundo para o som curto e quatro a seis segundos para o som prolongado."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Whistle",
+                pt: "Apito",
+                significado:
+                    "Equipamento de sinalização sonora definido pela Regra 32(a)."
+            },
+
+            {
+                en: "Short blast",
+                pt: "Som curto",
+                significado:
+                    "Som com duração de aproximadamente um segundo."
+            },
+
+            {
+                en: "Prolonged blast",
+                pt: "Som prolongado",
+                significado:
+                    "Som com duração de quatro a seis segundos."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 32 internacional e o laboratório de sinais sonoros."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VI, artigo 11.32, página 11-6, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.33 — EQUIPAMENTOS PARA SINAIS SONOROS
+    // REGRA ESPECIAL 33
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-33",
+
+        numero: 97,
+
+        parte: "national",
+
+        tituloPt:
+            "11.33 — Equipamentos para sinais sonoros (Regra Especial 33)",
+
+        tituloEn:
+            "Special Rule 33 — Equipment for sound signals",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece a Regra 33 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established by Rule 33 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.33 não estabelece alterações expressas nos requisitos de equipamentos para sinais sonoros previstos na Regra 33."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Limites de comprimento",
+
+                itens: [
+
+                    "12 m ou mais: apito.",
+
+                    "20 m ou mais: adicionalmente, sino.",
+
+                    "100 m ou mais: adicionalmente, gongo."
+
+                ]
+            },
+
+            {
+                titulo: "Embarcações menores",
+
+                texto:
+                    "Consultar a Regra 33(b) quanto aos meios de produção de sinais sonoros eficientes nas embarcações de comprimento inferior a 12 m."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Whistle",
+                pt: "Apito",
+                significado:
+                    "Equipamento destinado à produção dos sinais sonoros prescritos."
+            },
+
+            {
+                en: "Bell",
+                pt: "Sino",
+                significado:
+                    "Equipamento de sinalização sonora previsto na Regra 33."
+            },
+
+            {
+                en: "Gong",
+                pt: "Gongo",
+                significado:
+                    "Equipamento adicional exigido pela Regra 33 para embarcações de comprimento igual ou superior a 100 m."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 33 e os detalhes técnicos dos aparelhos de sinalização sonora previstos no Anexo III do RIPEAM."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VI, artigo 11.33, página 11-7, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.34 — SINAIS DE MANOBRA E
+    // SINAIS DE ADVERTÊNCIA
+    // REGRA ESPECIAL 34
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-34",
+
+        numero: 98,
+
+        parte: "national",
+
+        tituloPt:
+            "11.34 — Sinais de manobra e sinais de advertência (Regra Especial 34)",
+
+        tituloEn:
+            "Special Rule 34 — Manoeuvring and warning signals",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 34 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 34 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.34 preserva os sinais de manobra e advertência estabelecidos pelo regulamento internacional."
+            },
+
+            {
+                titulo: "Relação com a Regra Especial 14",
+
+                texto:
+                    "O artigo 11.14 estabelece expressamente a realização dos sinais de manobra apropriados da Regra 34 como uma das condições para a preferência de passagem da embarcação navegando com a corrente a favor."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Preferência na navegação fluvial",
+
+                texto:
+                    "A combinação antecipada da maneira e do local da passagem não dispensa a realização dos sinais de manobra apropriados."
+            },
+
+            {
+                titulo: "Sinal de dúvida",
+
+                texto:
+                    "A Regra 34(d) estabelece pelo menos cinco sons curtos e rápidos, nas condições nela previstas."
+            },
+
+            {
+                titulo: "Propulsão a ré",
+
+                texto:
+                    "Três sons curtos indicam que a embarcação está operando sua propulsão a ré, não necessariamente que já possui seguimento a ré."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Manoeuvring signals",
+                pt: "Sinais de manobra",
+                significado:
+                    "Sinais empregados nas situações de manobra previstas pela Regra 34."
+            },
+
+            {
+                en: "Warning signals",
+                pt: "Sinais de advertência",
+                significado:
+                    "Sinais destinados a advertir outras embarcações nas condições estabelecidas pela regra."
+            },
+
+            {
+                en: "Operating astern propulsion",
+                pt: "Operando propulsão a ré",
+                significado:
+                    "Condição indicada por três sons curtos na Regra 34(a)."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Encontro fluvial",
+
+                texto:
+                    "Estudar conjuntamente a Regra Especial 14 e a Regra 34 do RIPEAM para compreender as condições nacionais de preferência de passagem e os sinais de manobra pertinentes."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Sinais luminosos",
+                href: "#colreg-sinais-luminosos"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VI, artigo 11.34, página 11-7, REV.1. Referência cruzada: artigo 11.14. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.35 — SINAIS SONOROS EM
+    // VISIBILIDADE RESTRITA
+    // REGRA ESPECIAL 35
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-35",
+
+        numero: 99,
+
+        parte: "national",
+
+        tituloPt:
+            "11.35 — Sinais sonoros em visibilidade restrita (Regra Especial 35)",
+
+        tituloEn:
+            "Special Rule 35 — Sound signals in restricted visibility",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece a Regra 35 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established by Rule 35 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.35 não estabelece alterações expressas nos sinais sonoros internacionais empregados em condições de visibilidade restrita."
+            },
+
+            {
+                titulo: "Condição de aplicação",
+
+                texto:
+                    "A Regra 35 aplica-se dentro ou nas proximidades de uma área de visibilidade restrita, durante o dia ou à noite."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Making way through the water",
+
+                texto:
+                    "Distinguir uma embarcação de propulsão mecânica com seguimento através da água de outra que esteja em movimento, porém parada e sem seguimento através da água."
+            },
+
+            {
+                titulo: "Intervalos",
+
+                texto:
+                    "Não generalizar os intervalos entre sinais. A Regra 35 estabelece requisitos distintos conforme a categoria e a condição operacional da embarcação."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Restricted visibility",
+                pt: "Visibilidade restrita",
+                significado:
+                    "Condição definida pela Regra 3(l)."
+            },
+
+            {
+                en: "Making way through the water",
+                pt: "Com seguimento através da água",
+                significado:
+                    "Condição de deslocamento em relação à massa de água."
+            },
+
+            {
+                en: "Stopped and making no way through the water",
+                pt: "Parada e sem seguimento através da água",
+                significado:
+                    "Condição contemplada pela Regra 35(b)."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Navegação interior",
+
+                texto:
+                    "A identificação do sinal sonoro aplicável deverá considerar a categoria normativa da embarcação, sua condição operacional e as definições complementares nacionais pertinentes."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Visibilidade restrita e radar",
+                href: "#colreg-radar"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VI, artigo 11.35, página 11-7, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.36 — SINAIS PARA CHAMAR A ATENÇÃO
+    // REGRA ESPECIAL 36
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-36",
+
+        numero: 100,
+
+        parte: "national",
+
+        tituloPt:
+            "11.36 — Sinais para chamar a atenção (Regra Especial 36)",
+
+        tituloEn:
+            "Special Rule 36 — Signals to attract attention",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 36 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 36 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "A Regra Especial 36 não apresenta alterações expressas às disposições internacionais relativas aos sinais destinados a chamar a atenção de outra embarcação."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Possibilidade de confusão",
+
+                texto:
+                    "Os sinais empregados não deverão ser confundidos com os sinais autorizados pelas demais regras."
+            },
+
+            {
+                titulo: "Auxílios à navegação",
+
+                texto:
+                    "A Regra 36 estabelece que as luzes utilizadas para chamar a atenção não deverão ser confundidas com qualquer auxílio à navegação."
+            },
+
+            {
+                titulo: "Ofuscamento",
+
+                texto:
+                    "O emprego de holofote deverá observar a condição de não prejudicar outra embarcação."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Attract attention",
+                pt: "Chamar a atenção",
+                significado:
+                    "Finalidade dos sinais contemplados pela Regra 36."
+            },
+
+            {
+                en: "Searchlight",
+                pt: "Holofote",
+                significado:
+                    "Equipamento luminoso cujo emprego é contemplado pela Regra 36."
+            },
+
+            {
+                en: "Aid to navigation",
+                pt: "Auxílio à navegação",
+                significado:
+                    "Referência cuja sinalização não deverá ser confundida com os sinais empregados para chamar a atenção."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar integralmente a Regra 36 antes de avaliar a admissibilidade de um sinal destinado a chamar a atenção de outra embarcação."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais luminosos",
+                href: "#colreg-sinais-luminosos"
+            },
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VI, artigo 11.36, página 11-7, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.37 — SINAIS DE PERIGO
+    // REGRA ESPECIAL 37
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-37",
+
+        numero: 101,
+
+        parte: "national",
+
+        tituloPt:
+            "11.37 — Sinais de perigo (Regra Especial 37)",
+
+        tituloEn:
+            "Special Rule 37 — Distress signals",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelecido na Regra 37 do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in Rule 37 of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.37 preserva a remissão internacional aos sinais de perigo previstos no Anexo IV do RIPEAM."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Distress signals",
+
+                texto:
+                    "Não confundir os sinais de perigo com os sinais de advertência da Regra 34 ou os sinais destinados a chamar a atenção da Regra 36."
+            },
+
+            {
+                titulo: "Emprego indevido",
+
+                texto:
+                    "Consultar a seção 2 do Anexo IV do RIPEAM quanto à proibição de utilização dos sinais de perigo para outras finalidades."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Distress signals",
+                pt: "Sinais de perigo",
+                significado:
+                    "Sinais empregados para indicar perigo e necessidade de assistência."
+            },
+
+            {
+                en: "Require assistance",
+                pt: "Necessitar de assistência",
+                significado:
+                    "Condição expressamente contemplada pela Regra 37."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 37 e o Anexo IV do RIPEAM na Biblioteca Normativa."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Sinais luminosos",
+                href: "#colreg-sinais-luminosos"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VI, artigo 11.37, página 11-7, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.38 — ISENÇÕES
+    //
+    // DISPOSIÇÃO NACIONAL PRÓPRIA
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-38",
+
+        numero: 102,
+
+        parte: "national",
+
+        tituloPt:
+            "11.38 — Isenções",
+
+        tituloEn:
+            "11.38 — Exemptions",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "A critério da DPC, isenções poderão ser concedidas para embarcações que, em razão das suas condições operacionais, não tenham possibilidade de cumprimento de algum requisito descrito nas regras deste capítulo."
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "At the discretion of the Directorate of Ports and Coasts (DPC), exemptions may be granted to vessels which, due to their operational conditions, are unable to comply with any requirement described in the rules of this chapter."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Disposição nacional própria",
+
+                texto:
+                    "Diferentemente dos artigos 11.32 a 11.37, o artigo 11.38 não se limita a remeter ao RIPEAM 72. Ele estabelece uma disposição nacional específica relativa à concessão de isenções."
+            },
+
+            {
+                titulo: "Autoridade competente",
+
+                texto:
+                    "O dispositivo atribui expressamente à DPC — Diretoria de Portos e Costas — o critério para a concessão das isenções."
+            },
+
+            {
+                titulo: "Condições estabelecidas",
+
+                texto:
+                    "A redação do artigo apresenta os seguintes elementos fundamentais:",
+
+                itens: [
+
+                    "A concessão ocorre a critério da DPC.",
+
+                    "As isenções poderão ser concedidas.",
+
+                    "A impossibilidade de cumprimento deverá decorrer das condições operacionais da embarcação.",
+
+                    "O requisito considerado deverá estar descrito nas regras deste capítulo."
+
+                ]
+            },
+
+            {
+                titulo: "Natureza permissiva",
+
+                texto:
+                    "A expressão poderão ser concedidas indica possibilidade de concessão, e não uma obrigação automática de conceder a isenção."
+            },
+
+            {
+                titulo: "Impossibilidade de cumprimento",
+
+                texto:
+                    "O dispositivo refere-se à impossibilidade de cumprimento de algum requisito em razão das condições operacionais da embarcação. A simples conveniência operacional não é apresentada no texto como condição suficiente."
+            },
+
+            {
+                titulo: "Âmbito da disposição",
+
+                texto:
+                    "A expressão deste capítulo delimita o alcance do dispositivo às regras do Capítulo 11 da NORMAM-202/DPC."
+            },
+
+            {
+                titulo: "Comparação com a Regra 38 do RIPEAM",
+
+                texto:
+                    "A Regra 38 internacional estabelece isenções relacionadas a determinadas embarcações e requisitos técnicos, considerando, entre outros elementos, a data de construção e a conformidade com o regulamento de 1960."
+            },
+
+            {
+                titulo: "Distinção normativa",
+
+                texto:
+                    "O artigo 11.38 nacional fundamenta a possibilidade de concessão nas condições operacionais da embarcação e no critério da DPC. Não reproduz os critérios temporais e técnicos enumerados pela Regra 38 internacional."
+            },
+
+            {
+                titulo: "Limites da interpretação",
+
+                texto:
+                    "O artigo não especifica procedimento administrativo, documentação necessária, prazo de validade ou duração da isenção. Esses elementos não deverão ser presumidos a partir deste dispositivo isoladamente."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "A critério da DPC",
+
+                texto:
+                    "Identificar corretamente a autoridade expressamente mencionada pelo artigo."
+            },
+
+            {
+                titulo: "Poderão ser concedidas",
+
+                texto:
+                    "Não substituir a expressão normativa por deverão ser concedidas."
+            },
+
+            {
+                titulo: "Condições operacionais",
+
+                texto:
+                    "A impossibilidade de cumprimento deverá decorrer das condições operacionais da embarcação."
+            },
+
+            {
+                titulo: "Não tenham possibilidade",
+
+                texto:
+                    "A norma emprega uma condição de impossibilidade de cumprimento, e não apenas de dificuldade ou inconveniência."
+            },
+
+            {
+                titulo: "Algum requisito",
+
+                texto:
+                    "O dispositivo não estabelece uma dispensa automática e integral de todas as regras do capítulo."
+            },
+
+            {
+                titulo: "Deste capítulo",
+
+                texto:
+                    "Não ampliar automaticamente o alcance da disposição para todos os capítulos da NORMAM-202 ou para outras publicações."
+            },
+
+            {
+                titulo: "Regra 38 internacional",
+
+                texto:
+                    "Não confundir os critérios nacionais do artigo 11.38 com as isenções estabelecidas pela Parte E do RIPEAM 72."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Exemption",
+                pt: "Isenção",
+                significado:
+                    "Dispensa de determinado requisito normativo, observadas as condições aplicáveis."
+            },
+
+            {
+                en: "At the discretion of",
+                pt: "A critério de",
+                significado:
+                    "Expressão que indica a atribuição de avaliação à autoridade mencionada."
+            },
+
+            {
+                en: "May be granted",
+                pt: "Poderá ser concedida",
+                significado:
+                    "Expressão permissiva que não estabelece concessão automática."
+            },
+
+            {
+                en: "Operational conditions",
+                pt: "Condições operacionais",
+                significado:
+                    "Condições da operação da embarcação consideradas pelo dispositivo nacional."
+            },
+
+            {
+                en: "Compliance",
+                pt: "Cumprimento ou conformidade",
+                significado:
+                    "Atendimento aos requisitos normativos aplicáveis."
+            },
+
+            {
+                en: "Requirement",
+                pt: "Requisito",
+                significado:
+                    "Exigência estabelecida pelas disposições normativas."
+            },
+
+            {
+                en: "Directorate of Ports and Coasts",
+                pt: "Diretoria de Portos e Costas — DPC",
+                significado:
+                    "Autoridade expressamente mencionada no artigo 11.38."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Impossibilidade operacional",
+
+                texto:
+                    "Uma embarcação apresenta condições operacionais que impossibilitam o cumprimento de determinado requisito do Capítulo 11. O artigo 11.38 admite a possibilidade de concessão de isenção, a critério da DPC."
+            },
+
+            {
+                titulo: "Situação 2 — Concessão automática",
+
+                texto:
+                    "A constatação de impossibilidade operacional não significa que a embarcação esteja automaticamente isenta do requisito. A redação atribui à DPC o critério para a concessão."
+            },
+
+            {
+                titulo: "Situação 3 — Requisito de outro capítulo",
+
+                texto:
+                    "O artigo 11.38 não constitui, isoladamente, fundamento para estender a possibilidade de isenção a requisitos pertencentes a outros capítulos da publicação."
+            },
+
+            {
+                titulo: "Atenção do prático",
+
+                texto:
+                    "Ao avaliar uma configuração de sinalização diferente da normalmente prescrita, não presumir a existência de isenção apenas em razão das características operacionais da embarcação."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VI, artigo 11.38, página 11-7, REV.1. Referência comparativa: RIPEAM 72, Parte E, Regra 38. Conteúdo programático PSCPP: 39.2.1."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 29
+//
+// NORMAM-202/DPC
+// CAPÍTULO 11
+//
+// SEÇÃO VI — COMPLETA
+//
+// ARTIGOS 11.32 A 11.38 — COMPLETOS
+//
+// TOTAL: 102 REGISTROS NORMATIVOS
+//
+// PRÓXIMO BLOCO:
+//
+// SEÇÃO VII — POSICIONAMENTO E
+// DETALHES TÉCNICOS DE LUZES E MARCAS
+//
+// 11.39 — POSICIONAMENTO E
+// ESPAÇAMENTO VERTICAL DAS LUZES
+// =====================================================
+
+
