@@ -4,7 +4,7 @@
 //
 // RIPEAM INTERACTIVE TRAINER
 //
-// COLREG-APP.JS — VERSÃO 1.0
+// COLREG-APP.JS — VERSÃO 2.0
 //
 // Controlador central da biblioteca normativa.
 //
@@ -12,6 +12,11 @@
 // Aula: colreg
 //
 // Compatibilidade com o Padrão 1.
+//
+// Base normativa dinâmica:
+// - COLREG — Partes A a F
+// - COLREG — Anexos I a IV
+// - NORMAM-202/DPC — Capítulo 11
 //
 // Não modifica os sistemas globais de:
 // - Progresso
@@ -27,7 +32,56 @@
 
 
     // =================================================
-    // 01 — ESTADO INTERNO DA APLICAÇÃO
+    // 01 — CONFIGURAÇÕES
+    // =================================================
+
+    const VERSAO = "2.0";
+
+    const CHAVE_IDIOMA =
+        "bridgeTrainerPSCPP_colreg_idioma";
+
+
+    const FILTROS_VALIDOS = [
+
+        "all",
+
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+
+        "annexes",
+
+        "national"
+
+    ];
+
+
+    const ORDEM_PARTES = {
+
+        A: 1,
+
+        B: 2,
+
+        C: 3,
+
+        D: 4,
+
+        E: 5,
+
+        F: 6,
+
+        annexes: 7,
+
+        national: 8
+
+    };
+
+
+    // =================================================
+    // 02 — ESTADO INTERNO DA APLICAÇÃO
     // =================================================
 
     const estado = {
@@ -49,8 +103,13 @@
     };
 
 
+    const indicePorId = new Map();
+
+    const indicePesquisa = new Map();
+
+
     // =================================================
-    // 02 — REFERÊNCIAS DA INTERFACE
+    // 03 — REFERÊNCIAS DA INTERFACE
     // =================================================
 
     const elementos = {};
@@ -138,7 +197,7 @@
 
 
     // =================================================
-    // 03 — NORMALIZAÇÃO DE TEXTO
+    // 04 — NORMALIZAÇÃO DE TEXTO
     // =================================================
 
     function normalizar(valor) {
@@ -152,6 +211,44 @@
             .toLowerCase()
 
             .trim();
+
+    }
+
+
+    function normalizarParte(parte) {
+
+        const valor = normalizar(parte);
+
+
+        if (/^[a-f]$/.test(valor)) {
+
+            return valor.toUpperCase();
+
+        }
+
+
+        if (valor === "annexes") {
+
+            return "annexes";
+
+        }
+
+
+        if (valor === "national") {
+
+            return "national";
+
+        }
+
+
+        if (valor === "all") {
+
+            return "all";
+
+        }
+
+
+        return valor;
 
     }
 
@@ -193,7 +290,7 @@
 
 
     // =================================================
-    // 04 — FUNÇÕES AUXILIARES
+    // 05 — FUNÇÕES AUXILIARES
     // =================================================
 
     function definirTexto(elemento, texto) {
@@ -236,7 +333,7 @@
 
         if (Array.isArray(valor)) {
 
-            return valor.length > 0;
+            return valor.some(possuiConteudo);
 
         }
 
@@ -248,16 +345,544 @@
         }
 
 
+        if (valor && typeof valor === "object") {
+
+            return Object.values(valor)
+
+                .some(possuiConteudo);
+
+        }
+
+
         return Boolean(valor);
 
     }
 
 
+    function copiarDados(dados) {
+
+        return JSON.parse(
+            JSON.stringify(dados)
+        );
+
+    }
+
+
     // =================================================
-    // 05 — RECEBIMENTO DOS DADOS NORMATIVOS
+    // 06 — PERSISTÊNCIA DO IDIOMA
     //
-    // O arquivo regras.js fornecerá os dados
-    // por meio de window.COLREG_REGRAS.
+    // Chave independente do sistema de progresso.
+    // =================================================
+
+    function recuperarIdioma() {
+
+        try {
+
+            const idioma =
+                localStorage.getItem(CHAVE_IDIOMA);
+
+
+            if (["pt", "en", "both"].includes(idioma)) {
+
+                return idioma;
+
+            }
+
+        } catch (erro) {
+
+            console.warn(
+
+                "COLREG: não foi possível recuperar o idioma.",
+
+                erro
+
+            );
+
+        }
+
+
+        return "pt";
+
+    }
+
+
+    function salvarIdioma(idioma) {
+
+        try {
+
+            localStorage.setItem(
+
+                CHAVE_IDIOMA,
+
+                idioma
+
+            );
+
+        } catch (erro) {
+
+            console.warn(
+
+                "COLREG: não foi possível salvar o idioma.",
+
+                erro
+
+            );
+
+        }
+
+    }
+
+
+    // =================================================
+    // 07 — IDENTIFICAÇÃO NORMATIVA
+    //
+    // Distingue a numeração normativa
+    // da propriedade interna numero.
+    // =================================================
+
+    function obterNumeroRegra(regra) {
+
+        const parte =
+            normalizarParte(regra.parte);
+
+
+        if (!/^[A-F]$/.test(parte)) {
+
+            return null;
+
+        }
+
+
+        const titulo =
+
+            `${regra.tituloPt ?? ""} ${regra.tituloEn ?? ""}`;
+
+
+        const correspondencia = titulo.match(
+
+            /\b(?:regra|rule)\s*(\d+)\b/i
+
+        );
+
+
+        if (correspondencia) {
+
+            return Number(correspondencia[1]);
+
+        }
+
+
+        const numero =
+            Number(regra.numero);
+
+
+        return Number.isInteger(numero) && numero > 0
+
+            ? numero
+
+            : null;
+
+    }
+
+
+    function obterNumeroArtigo(regra) {
+
+        if (normalizarParte(regra.parte) !== "national") {
+
+            return null;
+
+        }
+
+
+        const titulo =
+
+            `${regra.tituloPt ?? ""} ${regra.tituloEn ?? ""}`;
+
+
+        const artigoTitulo = titulo.match(
+
+            /\b11\.(\d{1,2})\b/
+
+        );
+
+
+        if (artigoTitulo) {
+
+            return Number(artigoTitulo[1]);
+
+        }
+
+
+        const artigoId = String(regra.id).match(
+
+            /artigo-11-(\d{1,2})$/i
+
+        );
+
+
+        if (artigoId) {
+
+            return Number(artigoId[1]);
+
+        }
+
+
+        const regraEspecial = String(regra.id).match(
+
+            /regra-especial-(\d{1,2})$/i
+
+        );
+
+
+        if (regraEspecial) {
+
+            return Number(regraEspecial[1]);
+
+        }
+
+
+        return null;
+
+    }
+
+
+    function obterNumeroAnexo(regra) {
+
+        if (normalizarParte(regra.parte) !== "annexes") {
+
+            return null;
+
+        }
+
+
+        const texto = [
+
+            regra.tituloPt,
+
+            regra.tituloEn,
+
+            regra.id
+
+        ].join(" ");
+
+
+        const correspondencia = texto.match(
+
+            /\b(?:anexo|annex)[\s_-]+(IV|III|II|I|[1-4])\b/i
+
+        );
+
+
+        if (!correspondencia) {
+
+            return null;
+
+        }
+
+
+        const numeros = {
+
+            I: 1,
+
+            II: 2,
+
+            III: 3,
+
+            IV: 4,
+
+            "1": 1,
+
+            "2": 2,
+
+            "3": 3,
+
+            "4": 4
+
+        };
+
+
+        return numeros[
+            correspondencia[1].toUpperCase()
+        ] ?? null;
+
+    }
+
+
+    // =================================================
+    // 08 — ORDENAÇÃO NORMATIVA
+    //
+    // Partes A a F
+    // Anexos I a IV
+    // NORMAM-202/DPC
+    //
+    // Não modifica os registros originais.
+    // =================================================
+
+    function ordenarRegras(regras) {
+
+        return [...regras].sort((a, b) => {
+
+            const parteA =
+                normalizarParte(a.parte);
+
+
+            const parteB =
+                normalizarParte(b.parte);
+
+
+            const ordemA =
+                ORDEM_PARTES[parteA] ?? 99;
+
+
+            const ordemB =
+                ORDEM_PARTES[parteB] ?? 99;
+
+
+            if (ordemA !== ordemB) {
+
+                return ordemA - ordemB;
+
+            }
+
+
+            if (parteA === "national") {
+
+                const artigoA =
+                    obterNumeroArtigo(a);
+
+
+                const artigoB =
+                    obterNumeroArtigo(b);
+
+
+                if (
+
+                    artigoA !== null &&
+
+                    artigoB !== null &&
+
+                    artigoA !== artigoB
+
+                ) {
+
+                    return artigoA - artigoB;
+
+                }
+
+            }
+
+
+            if (parteA === "annexes") {
+
+                const anexoA =
+                    obterNumeroAnexo(a);
+
+
+                const anexoB =
+                    obterNumeroAnexo(b);
+
+
+                if (
+
+                    anexoA !== null &&
+
+                    anexoB !== null &&
+
+                    anexoA !== anexoB
+
+                ) {
+
+                    return anexoA - anexoB;
+
+                }
+
+            }
+
+
+            if (/^[A-F]$/.test(parteA)) {
+
+                const regraA =
+                    obterNumeroRegra(a);
+
+
+                const regraB =
+                    obterNumeroRegra(b);
+
+
+                if (
+
+                    regraA !== null &&
+
+                    regraB !== null &&
+
+                    regraA !== regraB
+
+                ) {
+
+                    return regraA - regraB;
+
+                }
+
+            }
+
+
+            const numeroA =
+                Number(a.numero);
+
+
+            const numeroB =
+                Number(b.numero);
+
+
+            if (
+
+                Number.isFinite(numeroA) &&
+
+                Number.isFinite(numeroB)
+
+            ) {
+
+                return numeroA - numeroB;
+
+            }
+
+
+            return 0;
+
+        });
+
+    }
+
+
+    // =================================================
+    // 09 — INDEXAÇÃO DA BASE NORMATIVA
+    //
+    // A pesquisa textual é preparada apenas
+    // quando a base normativa é carregada.
+    // =================================================
+
+    function construirIndices() {
+
+        indicePorId.clear();
+
+        indicePesquisa.clear();
+
+
+        estado.regras.forEach(regra => {
+
+            indicePorId.set(
+
+                regra.id,
+
+                regra
+
+            );
+
+
+            const numeroRegra =
+                obterNumeroRegra(regra);
+
+
+            const numeroArtigo =
+                obterNumeroArtigo(regra);
+
+
+            const numeroAnexo =
+                obterNumeroAnexo(regra);
+
+
+            const termosAdicionais = [];
+
+
+            if (numeroRegra !== null) {
+
+                termosAdicionais.push(
+
+                    `regra ${numeroRegra}`,
+
+                    `rule ${numeroRegra}`
+
+                );
+
+            }
+
+
+            if (numeroArtigo !== null) {
+
+                termosAdicionais.push(
+
+                    `artigo 11.${numeroArtigo}`,
+
+                    `article 11.${numeroArtigo}`,
+
+                    `normam 202`,
+
+                    `normam-202`,
+
+                    `navegacao interior`
+
+                );
+
+            }
+
+
+            if (numeroAnexo !== null) {
+
+                const romanos = [
+
+                    "",
+
+                    "I",
+
+                    "II",
+
+                    "III",
+
+                    "IV"
+
+                ];
+
+
+                termosAdicionais.push(
+
+                    `anexo ${numeroAnexo}`,
+
+                    `annex ${numeroAnexo}`,
+
+                    `anexo ${romanos[numeroAnexo]}`,
+
+                    `annex ${romanos[numeroAnexo]}`
+
+                );
+
+            }
+
+
+            indicePesquisa.set(
+
+                regra.id,
+
+                normalizar(
+
+                    [
+
+                        textoPesquisavel(regra),
+
+                        ...termosAdicionais
+
+                    ].join(" ")
+
+                )
+
+            );
+
+        });
+
+    }
+
+
+    // =================================================
+    // 10 — RECEBIMENTO DOS DADOS NORMATIVOS
     // =================================================
 
     function carregarRegras(dados) {
@@ -265,7 +890,9 @@
         if (!Array.isArray(dados)) {
 
             console.warn(
+
                 "COLREG: base normativa inválida."
+
             );
 
             return false;
@@ -276,13 +903,15 @@
         const identificadores = new Set();
 
 
-        estado.regras = dados.filter(regra => {
+        const registrosValidos = dados.filter(regra => {
 
             if (
 
                 !regra ||
 
-                !regra.id ||
+                typeof regra.id !== "string" ||
+
+                !regra.id.trim() ||
 
                 !regra.parte ||
 
@@ -293,8 +922,11 @@
             ) {
 
                 console.warn(
+
                     "COLREG: registro incompleto.",
+
                     regra
+
                 );
 
                 return false;
@@ -305,8 +937,11 @@
             if (identificadores.has(regra.id)) {
 
                 console.warn(
+
                     "COLREG: identificador duplicado.",
+
                     regra.id
+
                 );
 
                 return false;
@@ -316,9 +951,42 @@
 
             identificadores.add(regra.id);
 
+
+            const parte =
+                normalizarParte(regra.parte);
+
+
+            if (
+
+                !FILTROS_VALIDOS.includes(parte) ||
+
+                parte === "all"
+
+            ) {
+
+                console.warn(
+
+                    "COLREG: categoria normativa não reconhecida.",
+
+                    regra.id,
+
+                    regra.parte
+
+                );
+
+            }
+
+
             return true;
 
         });
+
+
+        estado.regras =
+            ordenarRegras(registrosValidos);
+
+
+        construirIndices();
 
 
         if (estado.inicializado) {
@@ -334,7 +1002,145 @@
 
 
     // =================================================
-    // 06 — PESQUISA E FILTRAGEM
+    // 11 — ESTATÍSTICAS DINÂMICAS
+    // =================================================
+
+    function obterEstatisticas() {
+
+        const partes = {
+
+            A: 0,
+
+            B: 0,
+
+            C: 0,
+
+            D: 0,
+
+            E: 0,
+
+            F: 0,
+
+            annexes: 0,
+
+            national: 0
+
+        };
+
+
+        const anexos = {
+
+            I: 0,
+
+            II: 0,
+
+            III: 0,
+
+            IV: 0
+
+        };
+
+
+        const romanos = [
+
+            "",
+
+            "I",
+
+            "II",
+
+            "III",
+
+            "IV"
+
+        ];
+
+
+        let outros = 0;
+
+
+        estado.regras.forEach(regra => {
+
+            const parte =
+                normalizarParte(regra.parte);
+
+
+            if (
+
+                Object.prototype.hasOwnProperty.call(
+
+                    partes,
+
+                    parte
+
+                )
+
+            ) {
+
+                partes[parte]++;
+
+            } else {
+
+                outros++;
+
+            }
+
+
+            if (parte === "annexes") {
+
+                const numero =
+                    obterNumeroAnexo(regra);
+
+
+                if (numero !== null) {
+
+                    anexos[romanos[numero]]++;
+
+                }
+
+            }
+
+        });
+
+
+        const regrasInternacionais =
+
+            partes.A +
+
+            partes.B +
+
+            partes.C +
+
+            partes.D +
+
+            partes.E +
+
+            partes.F;
+
+
+        return {
+
+            total: estado.regras.length,
+
+            regrasInternacionais,
+
+            registrosAnexos: partes.annexes,
+
+            registrosNacionais: partes.national,
+
+            outros,
+
+            partes,
+
+            anexos
+
+        };
+
+    }
+
+
+    // =================================================
+    // 12 — PESQUISA E FILTRAGEM
     // =================================================
 
     function correspondeAoFiltro(regra) {
@@ -346,9 +1152,9 @@
         }
 
 
-        return normalizar(regra.parte) ===
+        return normalizarParte(regra.parte) ===
 
-            normalizar(estado.filtro);
+            estado.filtro;
 
     }
 
@@ -366,37 +1172,173 @@
         }
 
 
-        // Pesquisa direta por número da regra.
+        // =============================================
+        // PESQUISA POR IDENTIFICADOR PERMANENTE
+        // =============================================
 
-        const numeroPesquisado =
-            consulta.match(
-                /^(?:(?:regra|rule)\s*)?(\d+)$/
-            );
+        if (normalizar(regra.id) === consulta) {
 
-
-        if (numeroPesquisado) {
-
-            return (
-
-                regra.numero !== undefined &&
-
-                regra.numero !== null &&
-
-                Number(regra.numero) ===
-                Number(numeroPesquisado[1])
-
-            );
+            return true;
 
         }
 
 
-        // Pesquisa textual em todos os campos.
+        // =============================================
+        // PESQUISA POR ARTIGO DA NORMAM
+        //
+        // Exemplos:
+        // 11.54
+        // artigo 11.54
+        // article 11.54
+        // =============================================
 
-        const texto = normalizar(
+        const artigoPesquisado = consulta.match(
 
-            textoPesquisavel(regra)
+            /^(?:(?:artigo|article|art\.?)\s*)?11\.(\d{1,2})$/
 
         );
+
+
+        if (artigoPesquisado) {
+
+            return obterNumeroArtigo(regra) ===
+
+                Number(artigoPesquisado[1]);
+
+        }
+
+
+        // =============================================
+        // PESQUISA POR REGRA ESPECIAL NACIONAL
+        // =============================================
+
+        const regraEspecial = consulta.match(
+
+            /^(?:regra especial|special rule)\s*(\d+)$/
+
+        );
+
+
+        if (regraEspecial) {
+
+            const numero =
+                Number(regraEspecial[1]);
+
+
+            return normalizarParte(regra.parte) ===
+
+                "national" &&
+
+                normalizar(regra.id).endsWith(
+
+                    `regra-especial-${numero}`
+
+                );
+
+        }
+
+
+        // =============================================
+        // PESQUISA POR REGRA INTERNACIONAL
+        //
+        // Exemplos:
+        // 19
+        // regra 19
+        // rule 19
+        // =============================================
+
+        const regraPesquisada = consulta.match(
+
+            /^(?:(?:regra|rule)\s*)?(\d+)$/
+
+        );
+
+
+        if (regraPesquisada) {
+
+            const numero =
+                Number(regraPesquisada[1]);
+
+
+            const apenasNumero =
+                /^\d+$/.test(consulta);
+
+
+            if (
+
+                apenasNumero &&
+
+                estado.filtro === "national"
+
+            ) {
+
+                return obterNumeroArtigo(regra) ===
+
+                    numero;
+
+            }
+
+
+            return obterNumeroRegra(regra) ===
+
+                numero;
+
+        }
+
+
+        // =============================================
+        // PESQUISA POR ANEXO
+        //
+        // Exemplos:
+        // Anexo I
+        // Annex III
+        // Anexo 4
+        // =============================================
+
+        const anexoPesquisado = consulta.match(
+
+            /^(?:anexo|annex)\s+(iv|iii|ii|i|[1-4])$/
+
+        );
+
+
+        if (anexoPesquisado) {
+
+            const numeros = {
+
+                i: 1,
+
+                ii: 2,
+
+                iii: 3,
+
+                iv: 4,
+
+                "1": 1,
+
+                "2": 2,
+
+                "3": 3,
+
+                "4": 4
+
+            };
+
+
+            return obterNumeroAnexo(regra) ===
+
+                numeros[anexoPesquisado[1]];
+
+        }
+
+
+        // =============================================
+        // PESQUISA TEXTUAL BILÍNGUE
+        // =============================================
+
+        const texto =
+
+            indicePesquisa.get(regra.id) ?? "";
 
 
         const palavras =
@@ -444,7 +1386,9 @@
         } else if (estado.resultados.length > 0) {
 
             exibirRegra(
+
                 estado.resultados[0].id
+
             );
 
         } else {
@@ -457,28 +1401,41 @@
 
 
     // =================================================
-    // 07 — CONTADORES DA BIBLIOTECA
+    // 13 — CONTADORES DA BIBLIOTECA
     // =================================================
 
     function atualizarContadores() {
 
-        definirTexto(
-
-            elementos.contador,
-
-            estado.resultados.length
-
-        );
+        const total =
+            estado.regras.length;
 
 
         const quantidade =
             estado.resultados.length;
 
 
+        definirTexto(
+
+            elementos.total,
+
+            total
+
+        );
+
+
+        definirTexto(
+
+            elementos.contador,
+
+            quantidade
+
+        );
+
+
         let mensagem = "";
 
 
-        if (estado.regras.length === 0) {
+        if (total === 0) {
 
             mensagem =
                 "Base normativa aguardando alimentação.";
@@ -491,12 +1448,12 @@
         } else if (quantidade === 1) {
 
             mensagem =
-                "1 conteúdo encontrado.";
+                `1 conteúdo encontrado de ${total}.`;
 
         } else {
 
             mensagem =
-                `${quantidade} conteúdos encontrados.`;
+                `${quantidade} conteúdos encontrados de ${total}.`;
 
         }
 
@@ -513,7 +1470,102 @@
 
 
     // =================================================
-    // 08 — GERAÇÃO AUTOMÁTICA DO ÍNDICE
+    // 14 — IDENTIFICAÇÃO DAS PARTES
+    // =================================================
+
+    const nomesPartes = {
+
+        A: {
+
+            pt: "PARTE A — GENERALIDADES",
+
+            en: "PART A — GENERAL"
+
+        },
+
+        B: {
+
+            pt: "PARTE B — REGRAS DE GOVERNO E NAVEGAÇÃO",
+
+            en: "PART B — STEERING AND SAILING RULES"
+
+        },
+
+        C: {
+
+            pt: "PARTE C — LUZES E MARCAS",
+
+            en: "PART C — LIGHTS AND SHAPES"
+
+        },
+
+        D: {
+
+            pt: "PARTE D — SINAIS SONOROS E LUMINOSOS",
+
+            en: "PART D — SOUND AND LIGHT SIGNALS"
+
+        },
+
+        E: {
+
+            pt: "PARTE E — ISENÇÕES",
+
+            en: "PART E — EXEMPTIONS"
+
+        },
+
+        F: {
+
+            pt: "PARTE F — VERIFICAÇÃO DE CONFORMIDADE",
+
+            en: "PART F — VERIFICATION OF COMPLIANCE"
+
+        },
+
+        annexes: {
+
+            pt: "RIPEAM — ANEXOS",
+
+            en: "COLREG — ANNEXES"
+
+        },
+
+        national: {
+
+            pt: "NORMAM-202/DPC — CAPÍTULO 11",
+
+            en: "NORMAM-202/DPC — CHAPTER 11"
+
+        }
+
+    };
+
+
+    function obterNomeParte(regra) {
+
+        const parte =
+            normalizarParte(regra.parte);
+
+
+        const idioma =
+
+            estado.idioma === "en"
+
+                ? "en"
+
+                : "pt";
+
+
+        return nomesPartes[parte]?.[idioma] ??
+
+            regra.parte;
+
+    }
+
+
+    // =================================================
+    // 15 — GERAÇÃO AUTOMÁTICA DO ÍNDICE
     // =================================================
 
     function renderizarIndice() {
@@ -530,22 +1582,24 @@
 
         if (estado.resultados.length === 0) {
 
-            const mensagem = criarElemento(
+            elementos.lista.appendChild(
 
-                "p",
+                criarElemento(
 
-                "colreg-empty-state",
+                    "p",
 
-                estado.regras.length === 0
+                    "colreg-empty-state",
 
-                    ? "A base normativa ainda não foi disponibilizada."
+                    estado.regras.length === 0
 
-                    : "Nenhuma regra corresponde à pesquisa."
+                        ? "A base normativa ainda não foi disponibilizada."
+
+                        : "Nenhum registro corresponde à pesquisa."
+
+                )
 
             );
 
-
-            elementos.lista.appendChild(mensagem);
 
             return;
 
@@ -560,8 +1614,11 @@
 
             const botao =
                 criarElemento(
+
                     "button",
+
                     "colreg-rule-item"
+
                 );
 
 
@@ -638,36 +1695,43 @@
 
 
     // =================================================
-    // 09 — IDENTIFICAÇÃO DAS PARTES
-    // =================================================
-
-    const nomesPartes = {
-
-        A: "PART A — GENERAL",
-
-        B: "PART B — STEERING AND SAILING RULES",
-
-        C: "PART C — LIGHTS AND SHAPES",
-
-        D: "PART D — SOUND AND LIGHT SIGNALS",
-
-        E: "PART E — EXEMPTIONS",
-
-        F: "PART F — VERIFICATION OF COMPLIANCE",
-
-        annexes: "COLREG — ANNEXES",
-
-        national: "REGRAS ESPECIAIS NACIONAIS"
-
-    };
-
-
-    // =================================================
-    // 10 — RENDERIZAÇÃO DE CONTEÚDO
+    // 16 — RENDERIZAÇÃO DOS BLOCOS DE CONTEÚDO
     //
-    // O conteúdo normativo será estruturado
-    // em blocos de texto, sem HTML executável.
+    // Sem HTML executável proveniente dos registros.
     // =================================================
+
+    function renderizarItem(item) {
+
+        const elemento =
+            document.createElement("li");
+
+
+        if (typeof item === "string") {
+
+            elemento.textContent = item;
+
+            return elemento;
+
+        }
+
+
+        if (item && typeof item === "object") {
+
+            renderizarBlocos(elemento, item);
+
+            return elemento;
+
+        }
+
+
+        elemento.textContent =
+            String(item ?? "");
+
+
+        return elemento;
+
+    }
+
 
     function renderizarBlocos(destino, dados) {
 
@@ -722,9 +1786,13 @@
                 destino.appendChild(
 
                     criarElemento(
+
                         "h4",
+
                         "",
+
                         bloco.titulo
+
                     )
 
                 );
@@ -737,9 +1805,13 @@
                 destino.appendChild(
 
                     criarElemento(
+
                         "p",
+
                         "",
+
                         bloco.texto
+
                     )
 
                 );
@@ -747,7 +1819,13 @@
             }
 
 
-            if (Array.isArray(bloco.itens)) {
+            if (
+
+                Array.isArray(bloco.itens) &&
+
+                bloco.itens.length > 0
+
+            ) {
 
                 const lista =
                     document.createElement("ul");
@@ -757,11 +1835,7 @@
 
                     lista.appendChild(
 
-                        criarElemento(
-                            "li",
-                            "",
-                            item
-                        )
+                        renderizarItem(item)
 
                     );
 
@@ -778,7 +1852,7 @@
 
 
     // =================================================
-    // 11 — APRESENTAÇÃO BILÍNGUE
+    // 17 — APRESENTAÇÃO BILÍNGUE
     // =================================================
 
     function renderizarConteudoNormativo(regra) {
@@ -809,7 +1883,12 @@
 
 
             painel.lang =
-                idioma === "pt" ? "pt-BR" : "en";
+
+                idioma === "pt"
+
+                    ? "pt-BR"
+
+                    : "en";
 
 
             const conteudo =
@@ -890,7 +1969,7 @@
 
 
     // =================================================
-    // 12 — PAINÉIS COMPLEMENTARES
+    // 18 — PAINÉIS COMPLEMENTARES
     // =================================================
 
     function atualizarPainel(
@@ -920,7 +1999,7 @@
 
 
     // =================================================
-    // 13 — TERMINOLOGIA MARÍTIMA
+    // 19 — TERMINOLOGIA MARÍTIMA
     // =================================================
 
     function renderizarTermos(termos) {
@@ -961,6 +2040,13 @@
 
         termos.forEach(termo => {
 
+            if (!termo || typeof termo !== "object") {
+
+                return;
+
+            }
+
+
             const nome = [
 
                 termo.en,
@@ -1000,12 +2086,9 @@
 
 
     // =================================================
-    // 14 — FIGURAS DIDÁTICAS
+    // 20 — FIGURAS DIDÁTICAS
     //
-    // Aceita imagens locais SVG.
-    //
-    // Não carrega código HTML ou JavaScript
-    // proveniente da base normativa.
+    // Somente imagens SVG locais.
     // =================================================
 
     function renderizarFigura(figura) {
@@ -1029,19 +2112,24 @@
         }
 
 
-        // Somente caminhos locais de arquivos SVG.
-
-        const caminho = String(figura.src);
+        const caminho =
+            String(figura.src);
 
 
         if (
 
-            !/^(?:\.\/)?[\w/-]+\.svg$/i.test(caminho)
+            !/^(?:\.\/)?[\w-]+(?:\/[\w-]+)*\.svg$/i
+
+                .test(caminho)
 
         ) {
 
             console.warn(
-                "COLREG: caminho de figura inválido."
+
+                "COLREG: caminho de figura inválido.",
+
+                caminho
+
             );
 
             return;
@@ -1053,13 +2141,45 @@
             document.createElement("img");
 
 
-        imagem.src = caminho;
-
         imagem.alt =
             figura.alt ?? "Figura normativa";
 
 
         imagem.loading = "lazy";
+
+
+        imagem.addEventListener(
+
+            "error",
+
+            () => {
+
+                if (imagem.parentElement !== elementos.figura) {
+
+                    return;
+
+                }
+
+
+                elementos.figura.hidden = true;
+
+
+                console.warn(
+
+                    "COLREG: figura não localizada.",
+
+                    caminho
+
+                );
+
+            },
+
+            { once: true }
+
+        );
+
+
+        imagem.src = caminho;
 
 
         elementos.figura.appendChild(imagem);
@@ -1090,7 +2210,7 @@
 
 
     // =================================================
-    // 15 — SIMULADORES RELACIONADOS
+    // 21 — SIMULADORES RELACIONADOS
     // =================================================
 
     function renderizarRelacionados(dados) {
@@ -1141,7 +2261,9 @@
             if (
 
                 !/^#colreg-[a-z0-9-]+$/i.test(
+
                     item.href
+
                 )
 
             ) {
@@ -1150,9 +2272,6 @@
 
             }
 
-
-            // Somente exibe links para módulos
-            // que já existem no index.html.
 
             const destino =
 
@@ -1203,7 +2322,7 @@
 
 
     // =================================================
-    // 16 — REFERÊNCIA NORMATIVA
+    // 22 — REFERÊNCIA NORMATIVA
     // =================================================
 
     function renderizarReferencia(referencia) {
@@ -1232,19 +2351,26 @@
 
 
     // =================================================
-    // 17 — EXIBIÇÃO DA REGRA SELECIONADA
+    // 23 — EXIBIÇÃO DA REGRA SELECIONADA
     // =================================================
 
     function exibirRegra(id) {
 
-        const regra = estado.resultados.find(
-
-            item => item.id === id
-
-        );
+        const regra =
+            indicePorId.get(id);
 
 
-        if (!regra) {
+        if (
+
+            !regra ||
+
+            !estado.resultados.some(
+
+                item => item.id === id
+
+            )
+
+        ) {
 
             return false;
 
@@ -1258,7 +2384,7 @@
 
             elementos.parte,
 
-            nomesPartes[regra.parte] ?? regra.parte
+            obterNomeParte(regra)
 
         );
 
@@ -1349,7 +2475,7 @@
 
 
     // =================================================
-    // 18 — DESTAQUE DA REGRA ATUAL
+    // 24 — DESTAQUE DA REGRA ATUAL
     // =================================================
 
     function atualizarSelecaoIndice() {
@@ -1397,7 +2523,7 @@
 
 
     // =================================================
-    // 19 — NAVEGAÇÃO ENTRE REGRAS
+    // 25 — NAVEGAÇÃO ENTRE REGISTROS
     // =================================================
 
     function atualizarNavegacao() {
@@ -1458,6 +2584,13 @@
             );
 
 
+        if (indice < 0) {
+
+            return;
+
+        }
+
+
         const destino =
             estado.resultados[indice + direcao];
 
@@ -1472,7 +2605,7 @@
 
 
     // =================================================
-    // 20 — LIMPEZA DO VISUALIZADOR
+    // 26 — LIMPEZA DO VISUALIZADOR
     // =================================================
 
     function limparVisualizador() {
@@ -1484,7 +2617,7 @@
 
             elementos.parte,
 
-            "COLREG"
+            "COLREG / RIPEAM"
 
         );
 
@@ -1610,19 +2743,20 @@
 
 
     // =================================================
-    // 21 — ALTERAÇÃO DOS FILTROS
+    // 27 — ALTERAÇÃO DOS FILTROS
     // =================================================
 
-    function selecionarFiltro(filtro) {
+    function atualizarBotoesFiltros() {
 
-        estado.filtro = filtro;
-
-
-        elementos.filtros.forEach(botao => {
+        elementos.filtros?.forEach(botao => {
 
             const ativo =
 
-                botao.dataset.colregFilter === filtro;
+                normalizarParte(
+
+                    botao.dataset.colregFilter
+
+                ) === estado.filtro;
 
 
             botao.setAttribute(
@@ -1635,21 +2769,69 @@
 
         });
 
+    }
+
+
+    function selecionarFiltro(filtro) {
+
+        const valor =
+            normalizarParte(filtro);
+
+
+        if (!FILTROS_VALIDOS.includes(valor)) {
+
+            return false;
+
+        }
+
+
+        estado.filtro = valor;
+
+
+        atualizarBotoesFiltros();
+
 
         aplicarFiltros();
+
+
+        return true;
 
     }
 
 
     // =================================================
-    // 22 — ALTERAÇÃO DO IDIOMA
+    // 28 — ALTERAÇÃO DO IDIOMA
     // =================================================
+
+    function atualizarBotoesIdiomas() {
+
+        elementos.idiomas?.forEach(botao => {
+
+            const ativo =
+
+                botao.dataset.colregLanguage ===
+
+                estado.idioma;
+
+
+            botao.setAttribute(
+
+                "aria-pressed",
+
+                String(ativo)
+
+            );
+
+        });
+
+    }
+
 
     function selecionarIdioma(idioma) {
 
         if (!["pt", "en", "both"].includes(idioma)) {
 
-            return;
+            return false;
 
         }
 
@@ -1657,22 +2839,10 @@
         estado.idioma = idioma;
 
 
-        elementos.idiomas.forEach(botao => {
-
-            const ativo =
-
-                botao.dataset.colregLanguage === idioma;
+        salvarIdioma(idioma);
 
 
-            botao.setAttribute(
-
-                "aria-pressed",
-
-                String(ativo)
-
-            );
-
-        });
+        atualizarBotoesIdiomas();
 
 
         renderizarIndice();
@@ -1684,11 +2854,14 @@
 
         }
 
+
+        return true;
+
     }
 
 
     // =================================================
-    // 23 — REGISTRO DOS EVENTOS
+    // 29 — REGISTRO DOS EVENTOS
     // =================================================
 
     function registrarEventos() {
@@ -1701,6 +2874,7 @@
 
                 estado.pesquisa =
                     evento.target.value;
+
 
                 aplicarFiltros();
 
@@ -1785,7 +2959,319 @@
 
 
     // =================================================
-    // 24 — INICIALIZAÇÃO
+    // 30 — CONSULTA POR IDENTIFICADOR PERMANENTE
+    //
+    // Permite que futuros módulos selecionem
+    // registros específicos da biblioteca.
+    // =================================================
+
+    function selecionarRegra(id) {
+
+        if (!estado.inicializado) {
+
+            return false;
+
+        }
+
+
+        if (!indicePorId.has(id)) {
+
+            return false;
+
+        }
+
+
+        estado.pesquisa = "";
+
+
+        if (elementos.pesquisa) {
+
+            elementos.pesquisa.value = "";
+
+        }
+
+
+        estado.regraAtual = id;
+
+
+        selecionarFiltro("all");
+
+
+        return estado.regraAtual === id;
+
+    }
+
+
+    // =================================================
+    // 31 — CONSULTA À BASE NORMATIVA
+    //
+    // Funções destinadas aos futuros simuladores.
+    //
+    // Retornam cópias dos registros para impedir
+    // alterações acidentais na base original.
+    // =================================================
+
+    function obterRegra(id) {
+
+        const regra =
+            indicePorId.get(id);
+
+
+        return regra
+
+            ? copiarDados(regra)
+
+            : null;
+
+    }
+
+
+    function obterRegraPorNumero(numero) {
+
+        const valor =
+            Number(numero);
+
+
+        if (!Number.isInteger(valor)) {
+
+            return null;
+
+        }
+
+
+        const regra =
+            estado.regras.find(item =>
+
+                obterNumeroRegra(item) === valor
+
+            );
+
+
+        return regra
+
+            ? copiarDados(regra)
+
+            : null;
+
+    }
+
+
+    function obterArtigoNacional(numero) {
+
+        const texto =
+            String(numero ?? "").trim();
+
+
+        const correspondencia = texto.match(
+
+            /^(?:11\.)?(\d{1,2})$/
+
+        );
+
+
+        if (!correspondencia) {
+
+            return null;
+
+        }
+
+
+        const valor =
+            Number(correspondencia[1]);
+
+
+        const regra =
+            estado.regras.find(item =>
+
+                obterNumeroArtigo(item) === valor
+
+            );
+
+
+        return regra
+
+            ? copiarDados(regra)
+
+            : null;
+
+    }
+
+
+    function obterRegrasPorParte(parte) {
+
+        const valor =
+            normalizarParte(parte);
+
+
+        if (valor === "all") {
+
+            return copiarDados(estado.regras);
+
+        }
+
+
+        return copiarDados(
+
+            estado.regras.filter(regra =>
+
+                normalizarParte(regra.parte) === valor
+
+            )
+
+        );
+
+    }
+
+
+    function obterAnexo(numero) {
+
+        const valor =
+            normalizar(numero);
+
+
+        const numeros = {
+
+            i: 1,
+
+            ii: 2,
+
+            iii: 3,
+
+            iv: 4,
+
+            "1": 1,
+
+            "2": 2,
+
+            "3": 3,
+
+            "4": 4
+
+        };
+
+
+        const numeroAnexo =
+            numeros[valor];
+
+
+        if (!numeroAnexo) {
+
+            return [];
+
+        }
+
+
+        return copiarDados(
+
+            estado.regras.filter(regra =>
+
+                obterNumeroAnexo(regra) === numeroAnexo
+
+            )
+
+        );
+
+    }
+
+
+    // =================================================
+    // 32 — DIAGNÓSTICO DA BIBLIOTECA
+    //
+    // Não altera os registros.
+    // Permite verificar a integridade estrutural.
+    // =================================================
+
+    function diagnosticarBiblioteca() {
+
+        const estatisticas =
+            obterEstatisticas();
+
+
+        const registrosSemPortugues = [];
+
+        const registrosSemIngles = [];
+
+        const registrosSemReferencia = [];
+
+        const artigosNaoIdentificados = [];
+
+        const anexosNaoIdentificados = [];
+
+
+        estado.regras.forEach(regra => {
+
+            if (!possuiConteudo(regra.conteudoPt)) {
+
+                registrosSemPortugues.push(regra.id);
+
+            }
+
+
+            if (!possuiConteudo(regra.conteudoEn)) {
+
+                registrosSemIngles.push(regra.id);
+
+            }
+
+
+            if (!possuiConteudo(regra.referencia)) {
+
+                registrosSemReferencia.push(regra.id);
+
+            }
+
+
+            if (
+
+                normalizarParte(regra.parte) === "national" &&
+
+                obterNumeroArtigo(regra) === null
+
+            ) {
+
+                artigosNaoIdentificados.push(regra.id);
+
+            }
+
+
+            if (
+
+                normalizarParte(regra.parte) === "annexes" &&
+
+                obterNumeroAnexo(regra) === null
+
+            ) {
+
+                anexosNaoIdentificados.push(regra.id);
+
+            }
+
+        });
+
+
+        return {
+
+            versao: VERSAO,
+
+            ...estatisticas,
+
+            registrosSemPortugues,
+
+            registrosSemIngles,
+
+            registrosSemReferencia,
+
+            artigosNaoIdentificados,
+
+            anexosNaoIdentificados
+
+        };
+
+    }
+
+
+    // =================================================
+    // 33 — INICIALIZAÇÃO
     // =================================================
 
     function inicializar() {
@@ -1799,11 +3285,11 @@
 
         if (
 
-            document.body.dataset.disciplina !==
+            document.body?.dataset.disciplina !==
 
                 "navegacao" ||
 
-            document.body.dataset.aula !==
+            document.body?.dataset.aula !==
 
                 "colreg"
 
@@ -1830,6 +3316,15 @@
         }
 
 
+        estado.idioma =
+            recuperarIdioma();
+
+
+        atualizarBotoesIdiomas();
+
+        atualizarBotoesFiltros();
+
+
         registrarEventos();
 
 
@@ -1839,6 +3334,10 @@
         if (Array.isArray(window.COLREG_REGRAS)) {
 
             carregarRegras(window.COLREG_REGRAS);
+
+        } else if (estado.regras.length > 0) {
+
+            aplicarFiltros();
 
         } else {
 
@@ -1853,9 +3352,11 @@
 
             {
 
+                versao: VERSAO,
+
                 regrasCarregadas: estado.regras.length,
 
-                versao: "1.0"
+                estatisticas: obterEstatisticas()
 
             }
 
@@ -1865,16 +3366,36 @@
 
 
     // =================================================
-    // 25 — INTERFACE PÚBLICA
+    // 34 — INTERFACE PÚBLICA
     //
     // Comunicação com os futuros módulos.
+    // Preserva a API da versão 1.0.
     // =================================================
 
     window.COLREG_APP = Object.freeze({
 
+        versao: VERSAO,
+
         carregarRegras,
 
-        selecionarRegra(id) {
+        selecionarRegra,
+
+        obterRegra,
+
+        obterRegraPorNumero,
+
+        obterArtigoNacional,
+
+        obterRegrasPorParte,
+
+        obterAnexo,
+
+        obterEstatisticas,
+
+        diagnosticarBiblioteca,
+
+
+        selecionarFiltro(filtro) {
 
             if (!estado.inicializado) {
 
@@ -1883,34 +3404,21 @@
             }
 
 
-            const regra = estado.regras.find(
+            return selecionarFiltro(filtro);
 
-                item => item.id === id
-
-            );
+        },
 
 
-            if (!regra) {
+        selecionarIdioma(idioma) {
+
+            if (!estado.inicializado) {
 
                 return false;
 
             }
 
 
-            estado.pesquisa = "";
-
-
-            if (elementos.pesquisa) {
-
-                elementos.pesquisa.value = "";
-
-            }
-
-
-            selecionarFiltro("all");
-
-
-            return exibirRegra(id);
+            return selecionarIdioma(idioma);
 
         },
 
@@ -1918,6 +3426,8 @@
         obterEstado() {
 
             return {
+
+                versao: VERSAO,
 
                 inicializado: estado.inicializado,
 
@@ -1929,7 +3439,9 @@
 
                 filtro: estado.filtro,
 
-                idioma: estado.idioma
+                idioma: estado.idioma,
+
+                pesquisa: estado.pesquisa
 
             };
 
@@ -1939,7 +3451,7 @@
 
 
     // =================================================
-    // 26 — INICIALIZAÇÃO AUTOMÁTICA
+    // 35 — INICIALIZAÇÃO AUTOMÁTICA
     // =================================================
 
     if (document.readyState === "loading") {
@@ -1967,9 +3479,8 @@
 // =====================================================
 // FIM DO ARQUIVO
 //
-// COLREG-APP.JS — VERSÃO 1.0
+// COLREG-APP.JS — VERSÃO 2.0
 //
 // BRIDGE TRAINER PSCPP
 // RIPEAM INTERACTIVE TRAINER
 // =====================================================
-
