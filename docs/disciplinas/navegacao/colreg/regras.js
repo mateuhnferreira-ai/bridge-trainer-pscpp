@@ -26031,3 +26031,3798 @@ if (
 //
 // INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
 // =====================================================
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 17 — ANNEX I
+//
+// SECTION 7 — COLOUR SPECIFICATION OF LIGHTS
+// SECTION 8 — INTENSITY OF LIGHTS
+// SECTION 9 — HORIZONTAL SECTORS
+// SECTION 10 — VERTICAL SECTORS
+//
+// Referência: COLREG — Consolidated Edition 2018
+// Conteúdo programático: 39.1.6
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // ANEXO I — SEÇÃO 7
+    // ESPECIFICAÇÕES CROMÁTICAS DAS LUZES
+    // =================================================
+
+    {
+
+        id: "anexo-1-secao-7",
+
+        numero: 45,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo I — Seção 7 — Especificações de cor das luzes",
+
+        tituloEn:
+            "Annex I — Section 7 — Colour specification of lights",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "A cromaticidade de todas as luzes de navegação deverá estar em conformidade com os seguintes padrões, situados dentro dos limites da área do diagrama especificada para cada cor pela Comissão Internacional de Iluminação (CIE)."
+            },
+
+            {
+                texto:
+                    "Os limites da área correspondente a cada cor são fornecidos pela indicação das coordenadas dos vértices, conforme segue:"
+            },
+
+            {
+                titulo: "(i) Branca",
+
+                itens: [
+
+                    "x: 0.525 | 0.525 | 0.452 | 0.310 | 0.310 | 0.443",
+
+                    "y: 0.382 | 0.440 | 0.440 | 0.348 | 0.283 | 0.382"
+
+                ]
+            },
+
+            {
+                titulo: "(ii) Verde",
+
+                itens: [
+
+                    "x: 0.028 | 0.009 | 0.300 | 0.203",
+
+                    "y: 0.385 | 0.723 | 0.511 | 0.356"
+
+                ]
+            },
+
+            {
+                titulo: "(iii) Vermelha",
+
+                itens: [
+
+                    "x: 0.680 | 0.660 | 0.735 | 0.721",
+
+                    "y: 0.320 | 0.320 | 0.265 | 0.259"
+
+                ]
+            },
+
+            {
+                titulo: "(iv) Amarela",
+
+                itens: [
+
+                    "x: 0.612 | 0.618 | 0.575 | 0.575",
+
+                    "y: 0.382 | 0.382 | 0.425 | 0.406"
+
+                ]
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "The chromaticity of all navigation lights shall conform to the following standards, which lie within the boundaries of the area of the diagram specified for each colour by the International Commission on Illumination (CIE)."
+            },
+
+            {
+                texto:
+                    "The boundaries of the area for each colour are given by indicating the corner co-ordinates, which are as follows;"
+            },
+
+            {
+                titulo: "(i) White",
+
+                itens: [
+
+                    "x 0.525 0.525 0.452 0.310 0.310 0.443",
+
+                    "y 0.382 0.440 0.440 0.348 0.283 0.382"
+
+                ]
+            },
+
+            {
+                titulo: "(ii) Green",
+
+                itens: [
+
+                    "x 0.028 0.009 0.300 0.203",
+
+                    "y 0.385 0.723 0.511 0.356"
+
+                ]
+            },
+
+            {
+                titulo: "(iii) Red",
+
+                itens: [
+
+                    "x 0.680 0.660 0.735 0.721",
+
+                    "y 0.320 0.320 0.265 0.259"
+
+                ]
+            },
+
+            {
+                titulo: "(iv) Yellow",
+
+                itens: [
+
+                    "x 0.612 0.618 0.575 0.575",
+
+                    "y 0.382 0.382 0.425 0.406"
+
+                ]
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Cromaticidade",
+
+                texto:
+                    "A Seção 7 estabelece padrões objetivos para as cores das luzes de navegação, utilizando coordenadas cromáticas definidas pela International Commission on Illumination."
+            },
+
+            {
+                titulo: "Diagrama cromático CIE",
+
+                texto:
+                    "Cada par de coordenadas x e y representa um vértice da região cromática admitida para determinada cor. Os vértices delimitam a região dentro da qual deverá estar situada a cromaticidade da luz."
+            },
+
+            {
+                titulo: "Regiões cromáticas regulamentares",
+
+                itens: [
+
+                    "White: região delimitada por seis vértices.",
+
+                    "Green: região delimitada por quatro vértices.",
+
+                    "Red: região delimitada por quatro vértices.",
+
+                    "Yellow: região delimitada por quatro vértices."
+
+                ]
+            },
+
+            {
+                titulo: "Cromaticidade e intensidade luminosa",
+
+                texto:
+                    "A cromaticidade, tratada na Seção 7, e a intensidade luminosa, tratada na Seção 8, constituem requisitos distintos. A conformidade com um deles não implica automaticamente conformidade com o outro."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "International Commission on Illumination",
+
+                texto:
+                    "A instituição mencionada expressamente pelo COLREG é a CIE."
+            },
+
+            {
+                titulo: "Corner co-ordinates",
+
+                texto:
+                    "As coordenadas fornecidas delimitam regiões cromáticas admissíveis, e não uma única tonalidade obrigatória para cada cor."
+            },
+
+            {
+                titulo: "Cores regulamentares",
+
+                texto:
+                    "A Seção 7 apresenta especificações para as cores branca, verde, vermelha e amarela."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Chromaticity",
+                pt: "Cromaticidade",
+                significado:
+                    "Característica cromática da luz, representada pelas coordenadas do diagrama CIE."
+            },
+
+            {
+                en: "Colour specification",
+                pt: "Especificação de cor",
+                significado:
+                    "Conjunto de requisitos que delimitam as características cromáticas admissíveis."
+            },
+
+            {
+                en: "Corner co-ordinates",
+                pt: "Coordenadas dos vértices",
+                significado:
+                    "Pares de coordenadas que delimitam a região cromática regulamentar."
+            },
+
+            {
+                en: "International Commission on Illumination",
+                pt: "Comissão Internacional de Iluminação",
+                significado:
+                    "Instituição identificada pela sigla CIE."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Substituição de uma lanterna de navegação",
+
+                texto:
+                    "A identificação visual de uma luz como vermelha, verde, branca ou amarela não constitui, isoladamente, comprovação de sua conformidade cromática. A avaliação técnica deverá considerar as regiões estabelecidas pela Seção 7."
+            },
+
+            {
+                titulo: "Laboratório visual do RIPEAM",
+
+                texto:
+                    "As cores apresentadas em simuladores digitais possuem finalidade didática. A reprodução em uma tela não constitui certificação de conformidade com as especificações cromáticas do COLREG."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex I, Section 7(i) to (iv). Conteúdo programático PSCPP: 39.1.6."
+
+    },
+
+
+    // =================================================
+    // ANEXO I — SEÇÃO 8
+    // INTENSIDADE DAS LUZES
+    // =================================================
+
+    {
+
+        id: "anexo-1-secao-8",
+
+        numero: 46,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo I — Seção 8 — Intensidade das luzes",
+
+        tituloEn:
+            "Annex I — Section 8 — Intensity of lights",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "8(a)",
+
+                texto:
+                    "A intensidade luminosa mínima das luzes deverá ser calculada utilizando a fórmula:"
+            },
+
+            {
+                texto:
+                    "I = 3.43 × 10⁶ × T × D² × K⁻ᴰ"
+            },
+
+            {
+                itens: [
+
+                    "I é a intensidade luminosa em candelas nas condições de serviço;",
+
+                    "T é o fator limiar de 2 × 10⁻⁷ lux;",
+
+                    "D é o alcance de visibilidade (alcance luminoso) da luz em milhas náuticas;",
+
+                    "K é a transmissividade atmosférica."
+
+                ]
+            },
+
+            {
+                texto:
+                    "Para as luzes prescritas, o valor de K deverá ser 0,8, correspondente a uma visibilidade meteorológica de aproximadamente 13 milhas náuticas."
+            },
+
+            {
+                titulo: "8(b)",
+
+                texto:
+                    "Uma seleção de valores derivados da fórmula é apresentada na tabela seguinte:"
+            },
+
+            {
+                titulo:
+                    "Alcance de visibilidade em milhas náuticas (D) — Intensidade luminosa em candelas (I), para K = 0,8",
+
+                itens: [
+
+                    "1 milha náutica — 0,9 cd",
+
+                    "2 milhas náuticas — 4,3 cd",
+
+                    "3 milhas náuticas — 12 cd",
+
+                    "4 milhas náuticas — 27 cd",
+
+                    "5 milhas náuticas — 52 cd",
+
+                    "6 milhas náuticas — 94 cd"
+
+                ]
+            },
+
+            {
+                titulo: "NOTA",
+
+                texto:
+                    "A intensidade luminosa máxima das luzes de navegação deveria ser limitada para evitar ofuscamento excessivo."
+            },
+
+            {
+                texto:
+                    "Isso não deverá ser obtido por meio de um controle variável da intensidade luminosa."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo: "8(a)",
+
+                texto:
+                    "The minimum luminous intensity of lights shall be calculated by using the formula:"
+            },
+
+            {
+                texto:
+                    "I = 3.43 × 10⁶ × T × D² × K⁻ᴰ"
+            },
+
+            {
+                texto:
+                    "where I is luminous intensity in candelas under service conditions,"
+            },
+
+            {
+                texto:
+                    "T is threshold factor 2×10⁻⁷ lux,"
+            },
+
+            {
+                texto:
+                    "D is range of visibility (luminous range) of the light in nautical miles,"
+            },
+
+            {
+                texto:
+                    "K is atmospheric transmissivity."
+            },
+
+            {
+                texto:
+                    "For prescribed lights the value of K shall be 0.8, corresponding to a meteorological visibility of approximately 13 nautical miles."
+            },
+
+            {
+                titulo: "8(b)",
+
+                texto:
+                    "A selection of figures derived from the formula is given in the following table:"
+            },
+
+            {
+                titulo:
+                    "Range of visibility (luminous range) of light in nautical miles — D"
+            },
+
+            {
+                titulo:
+                    "Luminous intensity of light in candelas for K = 0.8 — I",
+
+                itens: [
+
+                    "1 — 0.9",
+
+                    "2 — 4.3",
+
+                    "3 — 12",
+
+                    "4 — 27",
+
+                    "5 — 52",
+
+                    "6 — 94"
+
+                ]
+            },
+
+            {
+                texto:
+                    "NOTE: The maximum luminous intensity of navigation lights should be limited to avoid undue glare."
+            },
+
+            {
+                texto:
+                    "This shall not be achieved by a variable control of the luminous intensity."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Luminous intensity",
+
+                texto:
+                    "A intensidade luminosa representa a intensidade da emissão luminosa em determinada direção. Sua unidade é a candela (cd)."
+            },
+
+            {
+                titulo: "Threshold factor",
+
+                texto:
+                    "O fator limiar T representa o nível de iluminância adotado na fórmula regulamentar. Seu valor é 2 × 10⁻⁷ lux."
+            },
+
+            {
+                titulo: "Atmospheric transmissivity",
+
+                texto:
+                    "A transmissividade atmosférica representa a transmissão da luz através da atmosfera. Na fórmula regulamentar, o valor adotado para as luzes prescritas é K = 0,8."
+            },
+
+            {
+                titulo: "Visibilidade meteorológica de referência",
+
+                texto:
+                    "O valor K = 0,8 corresponde, segundo a Seção 8(a), a uma visibilidade meteorológica de aproximadamente 13 milhas náuticas."
+            },
+
+            {
+                titulo: "Simplificação matemática da fórmula",
+
+                texto:
+                    "Substituindo os valores regulamentares de T e K, obtém-se a expressão didática: I = 0.686 × D² × 0.8⁻ᴰ."
+            },
+
+            {
+                titulo: "Influência da distância",
+
+                texto:
+                    "A intensidade luminosa necessária cresce de maneira não linear com o alcance luminoso. A fórmula contém simultaneamente um termo quadrático, D², e um termo exponencial associado à transmissividade atmosférica."
+            },
+
+            {
+                titulo: "Atenuação atmosférica",
+
+                texto:
+                    "O termo K⁻ᴰ representa a compensação da atenuação luminosa associada à propagação através da atmosfera. Quanto menor a transmissividade, maior será a intensidade necessária para obter determinado alcance luminoso."
+            },
+
+            {
+                titulo: "Luminous range versus geographical range",
+
+                texto:
+                    "O alcance luminoso está associado à intensidade da luz e à transmissão atmosférica. O alcance geográfico está relacionado à geometria da Terra e às alturas da luz e do observador. São conceitos distintos."
+            },
+
+            {
+                titulo: "Relação com a Regra 22",
+
+                texto:
+                    "A Regra 22 estabelece os alcances mínimos das luzes conforme o comprimento da embarcação e o tipo de luz. A Seção 8 estabelece a intensidade luminosa correspondente."
+            },
+
+            {
+                titulo: "Undue glare",
+
+                texto:
+                    "A nota da Seção 8(b) estabelece que a intensidade luminosa máxima deveria ser limitada para evitar ofuscamento excessivo. Essa limitação não deverá ser obtida mediante controle variável da intensidade luminosa."
+            },
+
+            {
+                titulo: "Valores tabelados",
+
+                texto:
+                    "Os valores apresentados na tabela normativa são valores derivados da fórmula. Os resultados calculados diretamente podem apresentar pequenas diferenças decorrentes dos arredondamentos."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Candela versus lux",
+
+                texto:
+                    "I é expressa em candelas. T é expresso em lux. Não confundir intensidade luminosa com iluminância."
+            },
+
+            {
+                titulo: "Nautical miles",
+
+                texto:
+                    "A variável D deverá ser expressa em milhas náuticas na fórmula apresentada."
+            },
+
+            {
+                titulo: "K = 0.8",
+
+                texto:
+                    "Valor regulamentar da transmissividade atmosférica para as luzes prescritas."
+            },
+
+            {
+                titulo: "Approximately 13 nautical miles",
+
+                texto:
+                    "O valor de 13 milhas náuticas corresponde à visibilidade meteorológica associada a K = 0,8. Não corresponde ao alcance obrigatório de todas as luzes."
+            },
+
+            {
+                titulo: "Negative exponent",
+
+                texto:
+                    "O expoente do termo K é -D, e não D."
+            },
+
+            {
+                titulo: "Minimum luminous intensity",
+
+                texto:
+                    "A fórmula estabelece a intensidade luminosa mínima necessária para determinado alcance."
+            },
+
+            {
+                titulo: "Should versus shall",
+
+                texto:
+                    "A nota utiliza should para a limitação da intensidade máxima e shall not para a proibição de obtê-la por controle variável da intensidade luminosa."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Luminous intensity",
+                pt: "Intensidade luminosa",
+                significado:
+                    "Grandeza representada por I e expressa em candelas."
+            },
+
+            {
+                en: "Candela",
+                pt: "Candela",
+                significado:
+                    "Unidade de intensidade luminosa."
+            },
+
+            {
+                en: "Lux",
+                pt: "Lux",
+                significado:
+                    "Unidade de iluminância utilizada para expressar o fator limiar T."
+            },
+
+            {
+                en: "Threshold factor",
+                pt: "Fator limiar",
+                significado:
+                    "Grandeza representada por T na fórmula regulamentar."
+            },
+
+            {
+                en: "Luminous range",
+                pt: "Alcance luminoso",
+                significado:
+                    "Alcance associado à intensidade luminosa e à transmissão atmosférica."
+            },
+
+            {
+                en: "Atmospheric transmissivity",
+                pt: "Transmissividade atmosférica",
+                significado:
+                    "Grandeza representada por K na fórmula."
+            },
+
+            {
+                en: "Meteorological visibility",
+                pt: "Visibilidade meteorológica",
+                significado:
+                    "Condição de visibilidade atmosférica associada ao valor regulamentar de K."
+            },
+
+            {
+                en: "Undue glare",
+                pt: "Ofuscamento excessivo",
+                significado:
+                    "Efeito visual que a limitação da intensidade máxima procura evitar."
+            },
+
+            {
+                en: "Service conditions",
+                pt: "Condições de serviço",
+                significado:
+                    "Condições nas quais a intensidade luminosa é considerada pela Seção 8(a)."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Luz de mastro com alcance de 6 milhas",
+
+                texto:
+                    "Para o alcance luminoso de 6 milhas náuticas, a tabela da Seção 8(b) estabelece intensidade luminosa de 94 candelas, considerando K = 0,8."
+            },
+
+            {
+                titulo: "Luz de bordo com alcance de 3 milhas",
+
+                texto:
+                    "Para o alcance luminoso de 3 milhas náuticas, a tabela estabelece intensidade luminosa de 12 candelas."
+            },
+
+            {
+                titulo: "Comparação entre alcances de 3 e 6 milhas",
+
+                texto:
+                    "Dobrar o alcance luminoso de 3 para 6 milhas não significa dobrar a intensidade luminosa. Os valores tabelados passam de 12 para 94 candelas, correspondendo a aproximadamente 7,83 vezes a intensidade inicial."
+            },
+
+            {
+                titulo: "Visibilidade meteorológica reduzida",
+
+                texto:
+                    "Uma luz que satisfaça a intensidade regulamentar correspondente a determinado alcance poderá apresentar alcance luminoso efetivo inferior em condições atmosféricas desfavoráveis."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Visibilidade restrita",
+                href: "#colreg-radar"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex I, Section 8(a) and (b), including Note. Referência cruzada: Rule 22. Conteúdo programático PSCPP: 39.1.6."
+
+    },
+
+
+    // =================================================
+    // ANEXO I — SEÇÃO 9
+    // SETORES HORIZONTAIS
+    // =================================================
+
+    {
+
+        id: "anexo-1-secao-9",
+
+        numero: 47,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo I — Seção 9 — Setores horizontais",
+
+        tituloEn:
+            "Annex I — Section 9 — Horizontal sectors",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "9(a)(i)",
+
+                texto:
+                    "Na direção de vante, as luzes de bordo, conforme instaladas na embarcação, deverão apresentar as intensidades mínimas exigidas. As intensidades deverão diminuir até atingir o corte prático entre 1 grau e 3 graus fora dos setores prescritos."
+            },
+
+            {
+                titulo: "9(a)(ii)",
+
+                texto:
+                    "Para as luzes de alcançado e de mastro, e a 22,5 graus por ante-a-ré do través para as luzes de bordo, as intensidades mínimas exigidas deverão ser mantidas ao longo do arco do horizonte até 5 graus para dentro dos limites dos setores prescritos na Regra 21. A partir de 5 graus para dentro dos setores prescritos, a intensidade poderá diminuir em 50 por cento até os limites prescritos; deverá diminuir progressivamente até atingir o corte prático a não mais de 5 graus fora dos setores prescritos."
+            },
+
+            {
+                titulo: "9(b)(i)",
+
+                texto:
+                    "As luzes circulares deverão ser posicionadas de modo a não serem obscurecidas por mastros, mastaréus ou estruturas em setores angulares superiores a 6 graus, exceto as luzes de fundeio prescritas na Regra 30, que não precisarão ser posicionadas a uma altura impraticável acima do casco."
+            },
+
+            {
+                titulo: "9(b)(ii)",
+
+                texto:
+                    "Se for impraticável cumprir a alínea (b)(i) desta seção mediante a exibição de apenas uma luz circular, deverão ser utilizadas duas luzes circulares, adequadamente posicionadas ou dotadas de anteparos, de modo que pareçam, tanto quanto praticável, uma única luz à distância de uma milha."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo: "9(a)(i)",
+
+                texto:
+                    "In the forward direction, sidelights as fitted on the vessel shall show the minimum required intensities. The intensities must decrease to reach practical cut-off between 1 degree and 3 degrees outside the prescribed sectors."
+            },
+
+            {
+                titulo: "9(a)(ii)",
+
+                texto:
+                    "For sternlights and masthead lights and at 22.5 degrees abaft the beam for sidelights, the minimum required intensities shall be maintained over the arc of the horizon up to 5 degrees within the limits of the sectors prescribed in Rule 21. From 5 degrees within the prescribed sectors the intensity may decrease by 50 percent up to the prescribed limits; it shall decrease steadily to reach practical cut-off at not more than 5 degrees outside the prescribed sectors."
+            },
+
+            {
+                titulo: "9(b)(i)",
+
+                texto:
+                    "All-round lights shall be so located as not to be obscured by masts, topmasts or structures within angular sectors of more than 6 degrees, except anchor lights prescribed in Rule 30, which need not be placed at an impracticable height above the hull."
+            },
+
+            {
+                titulo: "9(b)(ii)",
+
+                texto:
+                    "If it is impracticable to comply with paragraph (b)(i) of this section by exhibiting only one all-round light, two all-round lights shall be used suitably positioned or screened so that they appear, as far as practicable, as one light at a distance of one mile."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Practical cut-off",
+
+                texto:
+                    "O corte prático representa a extinção prática da emissão luminosa na direção considerada. A Seção 9 estabelece requisitos para a transição da intensidade luminosa nas proximidades dos limites angulares regulamentares."
+            },
+
+            {
+                titulo: "Limite de vante das luzes de bordo",
+
+                texto:
+                    "Na direção de vante, as luzes de bordo deverão apresentar a intensidade mínima exigida. O corte prático deverá ocorrer entre 1 e 3 graus fora dos setores prescritos."
+            },
+
+            {
+                titulo: "Demais limites angulares",
+
+                texto:
+                    "A Seção 9(a)(ii) aplica-se às luzes de mastro, às luzes de alcançado e ao limite situado a 22,5 graus por ante-a-ré do través das luzes de bordo.",
+
+                itens: [
+
+                    "Até 5 graus para dentro do limite: manutenção da intensidade mínima exigida.",
+
+                    "Nos últimos 5 graus dentro do setor: admite-se redução de até 50 por cento em direção ao limite prescrito.",
+
+                    "Fora do setor: redução progressiva até o corte prático.",
+
+                    "Corte prático: a não mais de 5 graus fora do setor."
+
+                ]
+            },
+
+            {
+                titulo: "Setor nominal versus transição luminosa",
+
+                texto:
+                    "Os setores nominais permanecem aqueles estabelecidos pela Regra 21. A Seção 9 não redefine esses setores, mas estabelece requisitos de distribuição e redução da intensidade luminosa nas proximidades de seus limites."
+            },
+
+            {
+                titulo: "Luzes circulares e obstruções",
+
+                texto:
+                    "Mastros, mastaréus e outras estruturas poderão produzir setores de sombra. A Seção 9(b)(i) estabelece que as luzes circulares deverão ser instaladas de modo a não apresentar setores obscurecidos superiores a 6 graus, observada a exceção relativa às luzes de fundeio."
+            },
+
+            {
+                titulo: "Utilização de duas luzes circulares",
+
+                texto:
+                    "Quando impraticável atender à Seção 9(b)(i) com uma única luz circular, deverão ser utilizadas duas luzes adequadamente posicionadas ou dotadas de anteparos, de modo que pareçam, tanto quanto praticável, uma única luz à distância de uma milha."
+            },
+
+            // =========================================
+            // INTERPRETAÇÃO UNIFICADA
+            // =========================================
+
+            {
+                titulo:
+                    "MSC.1/Circ.1260/Rev.1 — UNIFIED INTERPRETATIONS OF COLREG 1972, AS AMENDED",
+
+                texto:
+                    "Annex I, section 9(b) - Horizontal sectors"
+            },
+
+            {
+                titulo: "Interpretação unificada — texto original",
+
+                texto:
+                    "1 In order to comply with the one (1) mile requirement in 9(b)(ii), the screening of each all-round light shall be as follows:"
+            },
+
+            {
+                texto:
+                    "θ2 ≤ 360 - θ1"
+            },
+
+            {
+                texto: "where",
+
+                itens: [
+
+                    "θ1 : Screened angle of one all-round light",
+
+                    "θ2 : Screened angle of the other all-round light"
+
+                ]
+            },
+
+            {
+                texto:
+                    "2 Screenings details and the arrangement of obstacles are to be considered when carrying out the drawing approval process."
+            },
+
+            {
+                titulo: "Interpretação unificada — tradução técnica não oficial",
+
+                texto:
+                    "1 Para atender ao requisito de uma (1) milha da Seção 9(b)(ii), o obscurecimento de cada luz circular deverá ser conforme segue:"
+            },
+
+            {
+                texto:
+                    "θ2 ≤ 360 - θ1",
+
+                itens: [
+
+                    "θ1: ângulo obscurecido de uma das luzes circulares.",
+
+                    "θ2: ângulo obscurecido da outra luz circular."
+
+                ]
+            },
+
+            {
+                texto:
+                    "2 Os detalhes dos anteparos e a disposição dos obstáculos deverão ser considerados durante o processo de aprovação dos desenhos."
+            },
+
+            {
+                titulo: "Significado da interpretação unificada",
+
+                texto:
+                    "A soma dos ângulos obscurecidos das duas luzes não deverá exceder 360 graus. A verificação dessa desigualdade não substitui a análise da disposição angular dos obstáculos, dos anteparos e do requisito de aparência de uma única luz à distância de uma milha."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Between 1 degree and 3 degrees",
+
+                texto:
+                    "Faixa de corte prático aplicável à direção de vante das luzes de bordo."
+            },
+
+            {
+                titulo: "5 degrees within",
+
+                texto:
+                    "Limite interno a partir do qual a intensidade poderá diminuir nas condições da Seção 9(a)(ii)."
+            },
+
+            {
+                titulo: "50 percent",
+
+                texto:
+                    "Redução admitida da intensidade até o limite do setor nas condições da Seção 9(a)(ii)."
+            },
+
+            {
+                titulo: "Not more than 5 degrees outside",
+
+                texto:
+                    "Limite externo para o corte prático nas condições da Seção 9(a)(ii)."
+            },
+
+            {
+                titulo: "More than 6 degrees",
+
+                texto:
+                    "Limite relativo aos setores angulares obscurecidos das luzes circulares, observada a exceção referente às luzes de fundeio."
+            },
+
+            {
+                titulo: "One mile",
+
+                texto:
+                    "Distância na qual as duas luzes circulares deverão parecer, tanto quanto praticável, uma única luz."
+            },
+
+            {
+                titulo: "MSC.1/Circ.1260/Rev.1",
+
+                texto:
+                    "A interpretação unificada reproduzida na publicação utiliza a relação θ2 ≤ 360 - θ1."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Horizontal sector",
+                pt: "Setor horizontal",
+                significado:
+                    "Região angular de emissão luminosa no plano horizontal."
+            },
+
+            {
+                en: "Practical cut-off",
+                pt: "Corte prático",
+                significado:
+                    "Extinção prática da emissão luminosa em determinada direção."
+            },
+
+            {
+                en: "Abaft the beam",
+                pt: "Por ante-a-ré do través",
+                significado:
+                    "Direção situada para ré da linha transversal da embarcação."
+            },
+
+            {
+                en: "Arc of the horizon",
+                pt: "Arco do horizonte",
+                significado:
+                    "Extensão angular horizontal considerada na distribuição luminosa."
+            },
+
+            {
+                en: "Obscured",
+                pt: "Obscurecido",
+                significado:
+                    "Condição na qual a emissão luminosa é obstruída."
+            },
+
+            {
+                en: "Topmast",
+                pt: "Mastaréu",
+                significado:
+                    "Estrutura elevada de um mastro que poderá produzir obstrução luminosa."
+            },
+
+            {
+                en: "Screened angle",
+                pt: "Ângulo obscurecido",
+                significado:
+                    "Extensão angular da região de emissão bloqueada por anteparos ou obstáculos."
+            },
+
+            {
+                en: "Drawing approval process",
+                pt: "Processo de aprovação dos desenhos",
+                significado:
+                    "Processo no qual deverão ser considerados os detalhes dos anteparos e a disposição dos obstáculos."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Luz de bordo — limite de vante",
+
+                texto:
+                    "Uma luz de bordo deverá apresentar a intensidade mínima exigida na direção de vante. O corte prático deverá ocorrer entre 1 e 3 graus para fora do setor nominal."
+            },
+
+            {
+                titulo: "Luz de mastro — limite angular",
+
+                texto:
+                    "A luz de mastro possui setor nominal de 225 graus. Em cada extremidade do setor, a distribuição da intensidade deverá satisfazer as condições da Seção 9(a)(ii), incluindo o corte prático a não mais de 5 graus fora do setor."
+            },
+
+            {
+                titulo: "Obstrução de uma luz circular",
+
+                texto:
+                    "Se uma estrutura produzir um setor obscurecido de 8 graus em uma luz circular que não esteja abrangida pela exceção relativa às luzes de fundeio, a instalação não atenderá ao limite da Seção 9(b)(i)."
+            },
+
+            {
+                titulo: "Duas luzes circulares",
+
+                texto:
+                    "Se o ângulo obscurecido de uma das luzes for de 140 graus, a desigualdade da interpretação unificada estabelecerá θ2 ≤ 220 graus. A conformidade completa dependerá também da disposição dos obstáculos e dos demais requisitos da Seção 9(b)."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex I, Section 9(a)(i), (a)(ii), (b)(i) and (b)(ii). MSC.1/Circ.1260/Rev.1 — Unified Interpretations of COLREG 1972, as amended, conforme reproduzida na publicação fornecida. Conteúdo programático PSCPP: 39.1.6."
+
+    },
+
+
+    // =================================================
+    // ANEXO I — SEÇÃO 10
+    // SETORES VERTICAIS
+    // =================================================
+
+    {
+
+        id: "anexo-1-secao-10",
+
+        numero: 48,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo I — Seção 10 — Setores verticais",
+
+        tituloEn:
+            "Annex I — Section 10 — Vertical sectors",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "10(a)",
+
+                texto:
+                    "Os setores verticais das luzes elétricas, conforme instaladas, com exceção das luzes das embarcações à vela em movimento, deverão assegurar que:"
+            },
+
+            {
+                titulo: "10(a)(i)",
+
+                texto:
+                    "Pelo menos a intensidade mínima exigida seja mantida em todos os ângulos desde 5 graus acima até 5 graus abaixo da horizontal;"
+            },
+
+            {
+                titulo: "10(a)(ii)",
+
+                texto:
+                    "Pelo menos 60 por cento da intensidade mínima exigida seja mantida desde 7,5 graus acima até 7,5 graus abaixo da horizontal."
+            },
+
+            {
+                titulo: "10(b)",
+
+                texto:
+                    "No caso de embarcações à vela em movimento, os setores verticais das luzes elétricas, conforme instaladas, deverão assegurar que:"
+            },
+
+            {
+                titulo: "10(b)(i)",
+
+                texto:
+                    "Pelo menos a intensidade mínima exigida seja mantida em todos os ângulos desde 5 graus acima até 5 graus abaixo da horizontal;"
+            },
+
+            {
+                titulo: "10(b)(ii)",
+
+                texto:
+                    "Pelo menos 50 por cento da intensidade mínima exigida seja mantida desde 25 graus acima até 25 graus abaixo da horizontal."
+            },
+
+            {
+                titulo: "10(c)",
+
+                texto:
+                    "No caso de luzes que não sejam elétricas, essas especificações deverão ser atendidas tão aproximadamente quanto possível."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo: "10(a)",
+
+                texto:
+                    "The vertical sectors of electric lights as fitted, with the exception of lights on sailing vessels underway shall ensure that:"
+            },
+
+            {
+                titulo: "10(a)(i)",
+
+                texto:
+                    "at least the required minimum intensity is maintained at all angles from 5 degrees above to 5 degrees below the horizontal;"
+            },
+
+            {
+                titulo: "10(a)(ii)",
+
+                texto:
+                    "at least 60 per cent of the required minimum intensity is maintained from 7.5 degrees above to 7.5 degrees below the horizontal."
+            },
+
+            {
+                titulo: "10(b)",
+
+                texto:
+                    "In the case of sailing vessels underway the vertical sectors of electric lights as fitted shall ensure that:"
+            },
+
+            {
+                titulo: "10(b)(i)",
+
+                texto:
+                    "at least the required minimum intensity is maintained at all angles from 5 degrees above to 5 degrees below the horizontal;"
+            },
+
+            {
+                titulo: "10(b)(ii)",
+
+                texto:
+                    "at least 50 per cent of the required minimum intensity is maintained from 25 degrees above to 25 degrees below the horizontal."
+            },
+
+            {
+                titulo: "10(c)",
+
+                texto:
+                    "In the case of lights other than electric these specifications shall be met as closely as possible."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Distribuição vertical da intensidade luminosa",
+
+                texto:
+                    "A Seção 10 estabelece requisitos mínimos de intensidade luminosa em função do ângulo vertical de observação, medido acima ou abaixo da horizontal."
+            },
+
+            {
+                titulo: "Regra geral — luzes elétricas",
+
+                itens: [
+
+                    "De -5 graus a +5 graus: pelo menos 100 por cento da intensidade mínima exigida.",
+
+                    "De -7,5 graus a +7,5 graus: pelo menos 60 por cento da intensidade mínima exigida.",
+
+                    "A região central de -5 graus a +5 graus permanece sujeita ao requisito mais rigoroso de 100 por cento."
+
+                ]
+            },
+
+            {
+                titulo: "Embarcações à vela em movimento",
+
+                itens: [
+
+                    "De -5 graus a +5 graus: pelo menos 100 por cento da intensidade mínima exigida.",
+
+                    "De -25 graus a +25 graus: pelo menos 50 por cento da intensidade mínima exigida.",
+
+                    "A região central de -5 graus a +5 graus permanece sujeita ao requisito de 100 por cento."
+
+                ]
+            },
+
+            {
+                titulo: "Fundamento físico — interpretação didática",
+
+                texto:
+                    "A distribuição vertical mais ampla prevista para embarcações à vela é compatível com as inclinações transversais que essas embarcações podem apresentar durante a navegação sob vela. Essa explicação constitui interpretação física, e não texto expresso da Seção 10."
+            },
+
+            {
+                titulo: "Intensidade mínima relativa",
+
+                texto:
+                    "Os percentuais de 60 e 50 por cento são calculados em relação à intensidade mínima exigida, e não necessariamente em relação à intensidade máxima efetivamente emitida pela lanterna."
+            },
+
+            {
+                titulo: "Ausência de limite de corte vertical",
+
+                texto:
+                    "A Seção 10 estabelece requisitos mínimos de intensidade dentro das faixas angulares indicadas. Não estabelece que a intensidade deverá ser nula imediatamente fora dessas faixas."
+            },
+
+            {
+                titulo: "Luzes não elétricas",
+
+                texto:
+                    "As luzes não elétricas deverão satisfazer essas especificações tão aproximadamente quanto possível, conforme a Seção 10(c)."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "5 degrees above and below",
+
+                texto:
+                    "Faixa comum às luzes elétricas abrangidas pelas Seções 10(a) e 10(b), com manutenção de pelo menos 100 por cento da intensidade mínima exigida."
+            },
+
+            {
+                titulo: "7.5 degrees — 60 per cent",
+
+                texto:
+                    "Requisito geral das luzes elétricas, excetuadas as luzes das embarcações à vela em movimento."
+            },
+
+            {
+                titulo: "25 degrees — 50 per cent",
+
+                texto:
+                    "Requisito específico das luzes elétricas das embarcações à vela em movimento."
+            },
+
+            {
+                titulo: "Sailing vessels underway",
+
+                texto:
+                    "A condição expressamente indicada pela Seção 10(b) é a de embarcação à vela em movimento."
+            },
+
+            {
+                titulo: "At least",
+
+                texto:
+                    "Os percentuais representam valores mínimos exigidos, não valores máximos ou intensidades obrigatoriamente exatas."
+            },
+
+            {
+                titulo: "As closely as possible",
+
+                texto:
+                    "Expressão utilizada para o atendimento das especificações pelas luzes não elétricas."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Vertical sector",
+                pt: "Setor vertical",
+                significado:
+                    "Faixa angular vertical na qual são estabelecidos requisitos de intensidade luminosa."
+            },
+
+            {
+                en: "Electric light",
+                pt: "Luz elétrica",
+                significado:
+                    "Luz abrangida pelos requisitos específicos das Seções 10(a) e 10(b)."
+            },
+
+            {
+                en: "Required minimum intensity",
+                pt: "Intensidade mínima exigida",
+                significado:
+                    "Valor de referência utilizado para determinar os percentuais mínimos da distribuição luminosa."
+            },
+
+            {
+                en: "Above the horizontal",
+                pt: "Acima da horizontal",
+                significado:
+                    "Direção angular vertical positiva em relação ao plano horizontal de referência."
+            },
+
+            {
+                en: "Below the horizontal",
+                pt: "Abaixo da horizontal",
+                significado:
+                    "Direção angular vertical negativa em relação ao plano horizontal de referência."
+            },
+
+            {
+                en: "Heel",
+                pt: "Banda ou inclinação transversal",
+                significado:
+                    "Inclinação transversal da embarcação, relevante para a interpretação física da distribuição vertical das luzes."
+            },
+
+            {
+                en: "Sailing vessel underway",
+                pt: "Embarcação à vela em movimento",
+                significado:
+                    "Condição operacional expressamente abrangida pela Seção 10(b)."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Luz elétrica de intensidade mínima de 94 candelas",
+
+                texto:
+                    "Nas condições gerais da Seção 10(a), a luz deverá apresentar pelo menos 94 candelas entre -5 e +5 graus. Na faixa de -7,5 a +7,5 graus, deverá apresentar pelo menos 56,4 candelas, preservando o requisito de 94 candelas na região central."
+            },
+
+            {
+                titulo: "Embarcação à vela — luz de 12 candelas",
+
+                texto:
+                    "Nas condições da Seção 10(b), a luz deverá apresentar pelo menos 12 candelas entre -5 e +5 graus e pelo menos 6 candelas entre -25 e +25 graus, preservando a intensidade mínima integral na região central."
+            },
+
+            {
+                titulo: "Observação a 20 graus da horizontal",
+
+                texto:
+                    "Para uma luz elétrica de embarcação à vela em movimento, esse ângulo está dentro da faixa de 25 graus prevista na Seção 10(b)(ii). Portanto, deverá ser mantido pelo menos 50 por cento da intensidade mínima exigida."
+            },
+
+            {
+                titulo: "Observação a 10 graus da horizontal",
+
+                texto:
+                    "Nas condições gerais da Seção 10(a), esse ângulo está fora das faixas angulares expressamente especificadas. Isso não significa que a luz deverá estar apagada ou que sua intensidade será necessariamente nula."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex I, Section 10(a)(i), (a)(ii), (b)(i), (b)(ii) and (c). Referências cruzadas: Rule 22 and Annex I, Section 8. Conteúdo programático PSCPP: 39.1.6."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 17
+//
+// ANNEX I
+//
+// SECTION 7 — COLOUR SPECIFICATION OF LIGHTS
+// SECTION 8 — INTENSITY OF LIGHTS
+// SECTION 9 — HORIZONTAL SECTORS
+// SECTION 10 — VERTICAL SECTORS
+//
+// PRÓXIMO BLOCO:
+//
+// SECTION 11 — INTENSITY OF NON-ELECTRIC LIGHTS
+// SECTION 12 — MANOEUVRING LIGHT
+// SECTION 13 — HIGH SPEED CRAFT
+// SECTION 14 — APPROVAL
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 18 — ANNEX I
+//
+// SECTION 11 — INTENSITY OF NON-ELECTRIC LIGHTS
+// SECTION 12 — MANOEUVRING LIGHT
+// SECTION 13 — HIGH SPEED CRAFT
+// SECTION 14 — APPROVAL
+//
+// Referência: COLREG — Consolidated Edition 2018
+// Conteúdo programático: 39.1.6
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // ANEXO I — SEÇÃO 11
+    // INTENSIDADE DAS LUZES NÃO ELÉTRICAS
+    // =================================================
+
+    {
+
+        id: "anexo-1-secao-11",
+
+        numero: 49,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo I — Seção 11 — Intensidade das luzes não elétricas",
+
+        tituloEn:
+            "Annex I — Section 11 — Intensity of non-electric lights",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "As luzes não elétricas deverão, tanto quanto praticável, satisfazer as intensidades mínimas especificadas na tabela apresentada na Seção 8 deste Anexo."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "Non-electric lights shall so far as practicable comply with the minimum intensities, as specified in the Table given in Section 8 of this Annex."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Aplicabilidade da Seção 8",
+
+                texto:
+                    "As intensidades luminosas mínimas estabelecidas na tabela da Seção 8 constituem também a referência normativa para as luzes não elétricas, tanto quanto praticável."
+            },
+
+            {
+                titulo: "So far as practicable",
+
+                texto:
+                    "A expressão tanto quanto praticável reconhece as limitações associadas às características das fontes luminosas não elétricas. Não representa uma dispensa irrestrita dos requisitos de intensidade."
+            },
+
+            {
+                titulo: "Valores de referência",
+
+                itens: [
+
+                    "1 milha náutica — 0,9 candela.",
+
+                    "2 milhas náuticas — 4,3 candelas.",
+
+                    "3 milhas náuticas — 12 candelas.",
+
+                    "4 milhas náuticas — 27 candelas.",
+
+                    "5 milhas náuticas — 52 candelas.",
+
+                    "6 milhas náuticas — 94 candelas."
+
+                ]
+            },
+
+            {
+                titulo: "Relação com a Seção 10(c)",
+
+                texto:
+                    "A Seção 10(c) estabelece requisitos relativos aos setores verticais das luzes não elétricas. A Seção 11 trata especificamente de suas intensidades luminosas mínimas."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Minimum intensities",
+
+                texto:
+                    "A referência expressa da Seção 11 são as intensidades mínimas da tabela da Seção 8."
+            },
+
+            {
+                titulo: "So far as practicable",
+
+                texto:
+                    "Preservar essa expressão em questões de precisão normativa. A Seção 11 não estabelece uma dispensa automática para luzes não elétricas."
+            },
+
+            {
+                titulo: "Seção 10(c) versus Seção 11",
+
+                texto:
+                    "A primeira trata dos setores verticais; a segunda, da intensidade luminosa."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Non-electric lights",
+                pt: "Luzes não elétricas",
+                significado:
+                    "Luzes cuja fonte luminosa não depende de alimentação elétrica."
+            },
+
+            {
+                en: "Minimum intensities",
+                pt: "Intensidades mínimas",
+                significado:
+                    "Valores mínimos de intensidade luminosa estabelecidos na tabela da Seção 8."
+            },
+
+            {
+                en: "So far as practicable",
+                pt: "Tanto quanto praticável",
+                significado:
+                    "Expressão normativa que condiciona o atendimento do requisito à sua viabilidade prática."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Avaliação de uma luz não elétrica",
+
+                texto:
+                    "Para uma luz cujo alcance regulamentar seja de 2 milhas náuticas, a intensidade de referência será de 4,3 candelas. A Seção 11 exige o atendimento desse valor tanto quanto praticável."
+            },
+
+            {
+                titulo: "Verificação de conformidade",
+
+                texto:
+                    "A utilização de uma fonte luminosa não elétrica não elimina a necessidade de considerar os requisitos aplicáveis de intensidade, cor e distribuição luminosa."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex I, Section 11. Referências cruzadas: Annex I, Sections 8 and 10(c). Conteúdo programático PSCPP: 39.1.6."
+
+    },
+
+
+    // =================================================
+    // ANEXO I — SEÇÃO 12
+    // LUZ DE MANOBRA
+    // =================================================
+
+    {
+
+        id: "anexo-1-secao-12",
+
+        numero: 50,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo I — Seção 12 — Luz de manobra",
+
+        tituloEn:
+            "Annex I — Section 12 — Manoeuvring light",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "Não obstante as disposições da alínea 2(f) deste Anexo, a luz de manobra descrita na Regra 34(b) deverá ser posicionada no mesmo plano vertical longitudinal que a luz ou as luzes de mastro e, quando praticável, a uma altura mínima de 2 metros verticalmente acima da luz de mastro de vante, desde que seja instalada a não menos de 2 metros verticalmente acima ou abaixo da luz de mastro de ré."
+            },
+
+            {
+                texto:
+                    "Em uma embarcação que possua apenas uma luz de mastro, a luz de manobra, se instalada, deverá ser posicionada onde possa ser mais bem vista, a uma distância vertical não inferior a 2 metros da luz de mastro."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "Notwithstanding the provisions of paragraph 2 (f) of this Annex the manoeuvring light described in Rule 34(b) shall be placed in the same fore and aft vertical plane as the masthead light or lights and, where practicable, at a minimum height of 2 metres vertically above the forward masthead light, provided that it shall be carried not less than 2 meters vertically above or below the after masthead light. On a vessel where only one masthead light is carried the manoeuvring light, if fitted, shall be carried where it can best be seen, not less than 2 metres vertically apart from the masthead light."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Relação com a Regra 34(b)",
+
+                texto:
+                    "A Regra 34(b) estabelece a possibilidade de suplementar os sinais sonoros de manobra mediante sinais luminosos. A Seção 12 estabelece os requisitos de posicionamento da luz utilizada para essa finalidade."
+            },
+
+            {
+                titulo: "Plano vertical longitudinal",
+
+                texto:
+                    "A luz de manobra deverá estar no mesmo plano vertical longitudinal que a luz ou as luzes de mastro."
+            },
+
+            {
+                titulo: "Embarcação com duas luzes de mastro",
+
+                itens: [
+
+                    "A luz de manobra deverá estar, quando praticável, pelo menos 2 metros verticalmente acima da luz de mastro de vante.",
+
+                    "A separação vertical em relação à luz de mastro de ré deverá ser de pelo menos 2 metros.",
+
+                    "Em relação à luz de mastro de ré, a luz de manobra poderá estar acima ou abaixo."
+
+                ]
+            },
+
+            {
+                titulo: "Embarcação com uma única luz de mastro",
+
+                texto:
+                    "Se instalada, a luz de manobra deverá ser posicionada onde possa ser mais bem vista, mantendo uma separação vertical mínima de 2 metros em relação à luz de mastro."
+            },
+
+            {
+                titulo: "Notwithstanding paragraph 2(f)",
+
+                texto:
+                    "A expressão notwithstanding indica que o posicionamento específico da luz de manobra deverá observar as disposições da Seção 12, não obstante o disposto na Seção 2(f)."
+            },
+
+            {
+                titulo: "Características da luz de manobra",
+
+                texto:
+                    "Conforme a Regra 34(b)(iii), a luz utilizada para esses sinais, se instalada, deverá ser uma luz circular branca, visível a uma distância mínima de 5 milhas e em conformidade com o Anexo I."
+            },
+
+            {
+                titulo: "Distinção entre sinal e instalação",
+
+                texto:
+                    "A Regra 34(b) disciplina a utilização dos sinais luminosos de manobra. A Seção 12 disciplina o posicionamento físico da respectiva luz."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Same fore and aft vertical plane",
+
+                texto:
+                    "O plano de instalação é vertical e longitudinal, e não transversal."
+            },
+
+            {
+                titulo: "Where practicable",
+
+                texto:
+                    "Essa condição está associada ao posicionamento de pelo menos 2 metros acima da luz de mastro de vante."
+            },
+
+            {
+                titulo: "Above or below",
+
+                texto:
+                    "Em relação à luz de mastro de ré, admite-se o posicionamento acima ou abaixo, respeitando a separação vertical mínima de 2 metros."
+            },
+
+            {
+                titulo: "If fitted",
+
+                texto:
+                    "A Seção 12 não transforma a instalação facultativa da luz de manobra em obrigação geral."
+            },
+
+            {
+                titulo: "Separação vertical",
+
+                texto:
+                    "Os afastamentos de 2 metros previstos nesta seção são verticais, e não horizontais."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Manoeuvring light",
+                pt: "Luz de manobra",
+                significado:
+                    "Luz utilizada para emitir os sinais luminosos de manobra previstos na Regra 34(b)."
+            },
+
+            {
+                en: "Fore and aft vertical plane",
+                pt: "Plano vertical longitudinal",
+                significado:
+                    "Plano vertical orientado na direção longitudinal da embarcação."
+            },
+
+            {
+                en: "Forward masthead light",
+                pt: "Luz de mastro de vante",
+                significado:
+                    "Luz de mastro situada mais à vante."
+            },
+
+            {
+                en: "After masthead light",
+                pt: "Luz de mastro de ré",
+                significado:
+                    "Luz de mastro situada mais à ré."
+            },
+
+            {
+                en: "Vertically apart",
+                pt: "Verticalmente afastadas",
+                significado:
+                    "Separação medida na direção vertical."
+            },
+
+            {
+                en: "Notwithstanding",
+                pt: "Não obstante",
+                significado:
+                    "Expressão utilizada para estabelecer a aplicação de uma disposição apesar de outra disposição mencionada."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Navio com duas luzes de mastro",
+
+                texto:
+                    "Considere a luz de mastro de vante instalada a 15 metros e a luz de mastro de ré a 22 metros, utilizando o mesmo plano horizontal de referência. Uma luz de manobra instalada a 18 metros apresentará separação vertical de 3 metros acima da luz de vante e 4 metros abaixo da luz de ré, atendendo aos afastamentos analisados."
+            },
+
+            {
+                titulo: "Posicionamento inadequado",
+
+                texto:
+                    "Nas mesmas condições, uma luz de manobra instalada a 21 metros estará apenas 1 metro abaixo da luz de mastro de ré, não atendendo à separação mínima exigida pela Seção 12."
+            },
+
+            {
+                titulo: "Embarcação com uma única luz de mastro",
+
+                texto:
+                    "Se a luz de mastro estiver instalada a 8 metros de altura, a luz de manobra, quando instalada, deverá manter separação vertical de pelo menos 2 metros e estar posicionada onde possa ser mais bem vista."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Sinais luminosos",
+                href: "#colreg-sinais-luminosos"
+            },
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex I, Section 12. Referências cruzadas: Rule 34(b) and Annex I, Section 2(f). Conteúdo programático PSCPP: 39.1.6."
+
+    },
+
+
+    // =================================================
+    // ANEXO I — SEÇÃO 13
+    // HIGH SPEED CRAFT
+    // =================================================
+
+    {
+
+        id: "anexo-1-secao-13",
+
+        numero: 51,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo I — Seção 13 — Embarcações de alta velocidade",
+
+        tituloEn:
+            "Annex I — Section 13 — High Speed Craft",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "(Esta seção entrará em vigor em 29 de novembro de 2003 pela Resolução A.910(22))"
+            },
+
+            {
+                texto:
+                    "* Consultar o Código Internacional de Segurança para Embarcações de Alta Velocidade, 1994, e o Código Internacional de Segurança para Embarcações de Alta Velocidade, 2000."
+            },
+
+            {
+                titulo: "13(a)",
+
+                texto:
+                    "A luz de mastro de uma embarcação de alta velocidade poderá ser posicionada a uma altura, relacionada à boca da embarcação, inferior à prescrita na alínea 2(a)(i) deste Anexo, desde que o ângulo da base dos triângulos isósceles formados pelas luzes de bordo e pela luz de mastro, quando vistos em elevação de extremidade, não seja inferior a 27 graus."
+            },
+
+            {
+                titulo: "13(b)",
+
+                texto:
+                    "Em embarcações de alta velocidade de comprimento igual ou superior a 50 metros, a separação vertical de 4,5 metros entre a luz do mastro de vante e a luz do mastro principal, exigida pela alínea 2(a)(ii) deste Anexo, poderá ser modificada, desde que essa distância não seja inferior ao valor determinado pela seguinte fórmula:"
+            },
+
+            {
+                texto:
+                    "y = [(a + 17ψ) × C] / 1000 + 2"
+            },
+
+            {
+                titulo: "Onde:",
+
+                itens: [
+
+                    "y é a altura da luz do mastro principal acima da luz do mastro de vante, em metros;",
+
+                    "a é a altura da luz do mastro de vante acima da superfície da água, na condição de serviço, em metros;",
+
+                    "Ψ é o trim na condição de serviço, em graus;",
+
+                    "C é a separação horizontal das luzes de mastro, em metros."
+
+                ]
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "(This section shall enter into force on 29 November 2003 by Resolution A.910(22))"
+            },
+
+            {
+                texto:
+                    "* Refer to the International Code of Safety for High-Speed Craft, 1994 and the International Code of Safety for High-Speed Craft, 2000."
+            },
+
+            {
+                titulo: "13(a)",
+
+                texto:
+                    "The masthead light of high-speed craft may be placed at a height related to the breadth of the craft lower than that prescribed in paragraph 2(a)(i) of this annex, provided that the base angle of the isosceles triangles formed by the sidelights and masthead light, when seen in end elevation, is not less than 27 degrees."
+            },
+
+            {
+                titulo: "13(b)",
+
+                texto:
+                    "On high-speed craft of 50 metres or more in length, the vertical separation between foremast and mainmast light of 4.5 metres required by paragraph 2(a)(ii) of this annex may be modified provided that such distance shall not be less than the value determined by the following formula:"
+            },
+
+            {
+                texto:
+                    "y = [(a + 17ψ)C] / 1000 + 2"
+            },
+
+            {
+                titulo: "where:",
+
+                itens: [
+
+                    "y is the height of the mainmast light above the fore mast light in metres;",
+
+                    "a is the height of the foremast light above the water surface in service condition in metres;",
+
+                    "Ψ is the trim in service condition in degrees;",
+
+                    "C is the horizontal separation of masthead lights in metres."
+
+                ]
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "High Speed Craft — HSC",
+
+                texto:
+                    "A Seção 13 estabelece disposições específicas para o posicionamento das luzes de mastro de embarcações de alta velocidade."
+            },
+
+            {
+                titulo: "Referências aos códigos internacionais",
+
+                texto:
+                    "A nota da Seção 13 remete expressamente ao International Code of Safety for High-Speed Craft, 1994, e ao International Code of Safety for High-Speed Craft, 2000."
+            },
+
+            {
+                titulo: "Seção 13(a) — altura da luz de mastro",
+
+                texto:
+                    "A altura da luz de mastro relacionada à boca da embarcação poderá ser inferior àquela prescrita na Seção 2(a)(i), desde que seja atendida a condição geométrica relativa ao ângulo da base dos triângulos isósceles."
+            },
+
+            {
+                titulo: "Ângulo mínimo de 27 graus",
+
+                texto:
+                    "Quando o conjunto formado pelas luzes de bordo e pela luz de mastro for observado em elevação de extremidade, o ângulo da base dos triângulos isósceles não deverá ser inferior a 27 graus."
+            },
+
+            {
+                titulo: "Interpretação geométrica",
+
+                texto:
+                    "Em uma configuração simétrica idealizada, com as luzes de bordo na mesma altura e a luz de mastro sobre o ponto médio entre elas, a altura relativa da luz de mastro poderá ser relacionada à separação horizontal das luzes de bordo por uma expressão trigonométrica.",
+
+                itens: [
+
+                    "S = separação horizontal entre as luzes de bordo.",
+
+                    "h = altura da luz de mastro acima do nível das luzes de bordo.",
+
+                    "α = ângulo da base do triângulo isósceles.",
+
+                    "tan(α) = h / (S/2).",
+
+                    "Para α = 27 graus: hmin = (S/2) × tan(27 graus).",
+
+                    "Aproximadamente: hmin = 0,2548 × S."
+
+                ]
+            },
+
+            {
+                titulo: "Limitação da expressão geométrica",
+
+                texto:
+                    "A expressão trigonométrica anterior constitui uma dedução didática para a configuração simétrica idealizada. Não substitui o texto da Seção 13(a) nem estabelece uma fórmula normativa adicional."
+            },
+
+            {
+                titulo: "Seção 13(b) — separação vertical",
+
+                texto:
+                    "Para embarcações de alta velocidade de 50 metros ou mais, a separação vertical geral de 4,5 metros prevista na Seção 2(a)(ii) poderá ser modificada, desde que seja respeitado o valor mínimo determinado pela fórmula da Seção 13(b)."
+            },
+
+            {
+                titulo: "Fórmula regulamentar",
+
+                texto:
+                    "y = [(a + 17ψ)C] / 1000 + 2"
+            },
+
+            {
+                titulo: "Significado da variável y",
+
+                texto:
+                    "Representa a altura da luz do mastro principal acima da luz do mastro de vante. A separação vertical modificada não poderá ser inferior ao valor calculado."
+            },
+
+            {
+                titulo: "Significado da variável a",
+
+                texto:
+                    "Representa a altura da luz do mastro de vante acima da superfície da água na condição de serviço, expressa em metros."
+            },
+
+            {
+                titulo: "Significado da variável Ψ",
+
+                texto:
+                    "Representa o trim na condição de serviço, expresso em graus. A fórmula exige a utilização dessa grandeza angular, e não diretamente a diferença entre os calados de vante e de ré expressa em metros."
+            },
+
+            {
+                titulo: "Significado da variável C",
+
+                texto:
+                    "Representa a separação horizontal entre as luzes de mastro, expressa em metros."
+            },
+
+            {
+                titulo: "Influência da separação horizontal",
+
+                texto:
+                    "Mantidos os demais parâmetros e sendo positivo o termo a + 17ψ, o aumento da separação horizontal C aumenta o valor de y determinado pela fórmula."
+            },
+
+            {
+                titulo: "Influência do trim",
+
+                texto:
+                    "Mantidos os demais parâmetros, o aumento do valor numérico de ψ aumenta o valor calculado de y. A Seção 13 não apresenta, nesse dispositivo, uma convenção detalhada de sinais para o trim."
+            },
+
+            {
+                titulo: "Condição de serviço",
+
+                texto:
+                    "As variáveis a e Ψ estão expressamente relacionadas à condição de serviço da embarcação. A fórmula não deve ser aplicada substituindo esses parâmetros por valores de outra condição sem a correspondente avaliação técnica."
+            },
+
+            {
+                titulo: "Valor calculado versus separação geral",
+
+                texto:
+                    "A Seção 13(b) não determina que a separação modificada seja sempre inferior a 4,5 metros. Determina que, quando modificada, ela não seja inferior ao resultado da fórmula."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "27 degrees",
+
+                texto:
+                    "O valor de 27 graus refere-se ao ângulo da base do triângulo isósceles formado pelas luzes, e não ao setor horizontal de visibilidade da luz de mastro."
+            },
+
+            {
+                titulo: "50 metres or more",
+
+                texto:
+                    "A condição dimensional expressa na Seção 13(b) inclui embarcações de exatamente 50 metros."
+            },
+
+            {
+                titulo: "Distinção entre 13(a) e 13(b)",
+
+                texto:
+                    "O limite de comprimento de 50 metros aparece na alínea (b). A alínea (a) não estabelece expressamente esse mesmo limite dimensional."
+            },
+
+            {
+                titulo: "4.5 metres",
+
+                texto:
+                    "Valor geral de separação vertical previsto na Seção 2(a)(ii), cuja modificação é admitida nas condições da Seção 13(b)."
+            },
+
+            {
+                titulo: "Trim in degrees",
+
+                texto:
+                    "O trim utilizado na fórmula é expresso em graus, e não em metros."
+            },
+
+            {
+                titulo: "Horizontal separation",
+
+                texto:
+                    "A variável C representa a separação horizontal das luzes de mastro, enquanto y representa a separação vertical."
+            },
+
+            {
+                titulo: "Not less than",
+
+                texto:
+                    "O resultado da fórmula representa o limite inferior da separação vertical modificada."
+            },
+
+            {
+                titulo: "May be modified",
+
+                texto:
+                    "A modificação constitui uma possibilidade condicionada, e não uma obrigação geral de alterar a separação das luzes."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "High Speed Craft",
+                pt: "Embarcação de alta velocidade",
+                significado:
+                    "Categoria de embarcação abrangida pelas disposições específicas da Seção 13."
+            },
+
+            {
+                en: "Breadth",
+                pt: "Boca",
+                significado:
+                    "Dimensão transversal da embarcação."
+            },
+
+            {
+                en: "Base angle",
+                pt: "Ângulo da base",
+                significado:
+                    "Ângulo formado entre a base e um dos lados do triângulo isósceles."
+            },
+
+            {
+                en: "Isosceles triangle",
+                pt: "Triângulo isósceles",
+                significado:
+                    "Triângulo que possui dois lados de mesmo comprimento."
+            },
+
+            {
+                en: "End elevation",
+                pt: "Elevação de extremidade",
+                significado:
+                    "Vista da embarcação a partir de uma de suas extremidades, permitindo observar a disposição transversal e vertical das luzes."
+            },
+
+            {
+                en: "Foremast light",
+                pt: "Luz do mastro de vante",
+                significado:
+                    "Luz de mastro situada à vante, utilizada como referência na fórmula da Seção 13(b)."
+            },
+
+            {
+                en: "Mainmast light",
+                pt: "Luz do mastro principal",
+                significado:
+                    "Luz cuja altura acima da luz do mastro de vante é representada pela variável y."
+            },
+
+            {
+                en: "Service condition",
+                pt: "Condição de serviço",
+                significado:
+                    "Condição operacional de referência para a altura da luz de vante e o trim."
+            },
+
+            {
+                en: "Trim",
+                pt: "Trim ou compasso",
+                significado:
+                    "Inclinação longitudinal da embarcação, expressa em graus na fórmula da Seção 13(b)."
+            },
+
+            {
+                en: "Vertical separation",
+                pt: "Separação vertical",
+                significado:
+                    "Diferença de altura entre as luzes de mastro."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Exemplo 1 — Geometria da Seção 13(a)",
+
+                texto:
+                    "Considere uma configuração simétrica idealizada na qual as luzes de bordo estejam separadas horizontalmente por 12 metros e instaladas na mesma altura.",
+
+                itens: [
+
+                    "S = 12 m.",
+
+                    "S/2 = 6 m.",
+
+                    "αmin = 27 graus.",
+
+                    "hmin = 6 × tan(27 graus).",
+
+                    "hmin ≈ 3,06 m."
+
+                ]
+            },
+
+            {
+                titulo: "Interpretação do exemplo 1",
+
+                texto:
+                    "Na configuração geométrica considerada, a luz de mastro deverá estar aproximadamente 3,06 metros acima do nível das luzes de bordo para produzir um ângulo da base de 27 graus."
+            },
+
+            {
+                titulo: "Exemplo 2 — Separação vertical sem trim",
+
+                texto:
+                    "Considere uma embarcação de alta velocidade abrangida pela Seção 13(b), com os seguintes parâmetros hipotéticos:",
+
+                itens: [
+
+                    "a = 8 m.",
+
+                    "ψ = 0 grau.",
+
+                    "C = 30 m.",
+
+                    "y = [(8 + 17 × 0) × 30] / 1000 + 2.",
+
+                    "y = 240 / 1000 + 2.",
+
+                    "y = 2,24 m."
+
+                ]
+            },
+
+            {
+                titulo: "Exemplo 3 — Influência do trim",
+
+                texto:
+                    "Mantendo os valores anteriores de altura da luz de vante e separação horizontal, considere ψ = 2 graus.",
+
+                itens: [
+
+                    "a = 8 m.",
+
+                    "ψ = 2 graus.",
+
+                    "C = 30 m.",
+
+                    "y = [(8 + 17 × 2) × 30] / 1000 + 2.",
+
+                    "y = [(8 + 34) × 30] / 1000 + 2.",
+
+                    "y = 1260 / 1000 + 2.",
+
+                    "y = 3,26 m."
+
+                ]
+            },
+
+            {
+                titulo: "Comparação dos resultados",
+
+                texto:
+                    "Nos exemplos hipotéticos anteriores, a alteração do valor numérico do trim de 0 para 2 graus aumentou a separação vertical mínima calculada de 2,24 para 3,26 metros."
+            },
+
+            {
+                titulo: "Exemplo 4 — Resultado superior a 4,5 metros",
+
+                itens: [
+
+                    "a = 10 m.",
+
+                    "ψ = 3 graus.",
+
+                    "C = 50 m.",
+
+                    "y = [(10 + 17 × 3) × 50] / 1000 + 2.",
+
+                    "y = 3050 / 1000 + 2.",
+
+                    "y = 5,05 m."
+
+                ]
+            },
+
+            {
+                titulo: "Interpretação do exemplo 4",
+
+                texto:
+                    "Caso seja adotada a modificação prevista na Seção 13(b) com esses parâmetros hipotéticos, a separação vertical não poderá ser inferior a 5,05 metros. O exemplo demonstra que o resultado da fórmula não é necessariamente inferior a 4,5 metros."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex I, Section 13(a) and (b), including formula and historical note. Referências cruzadas: Annex I, Section 2(a)(i) and (ii); International Code of Safety for High-Speed Craft, 1994 and 2000. Conteúdo programático PSCPP: 39.1.6."
+
+    },
+
+
+    // =================================================
+    // ANEXO I — SEÇÃO 14
+    // APROVAÇÃO
+    // =================================================
+
+    {
+
+        id: "anexo-1-secao-14",
+
+        numero: 52,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo I — Seção 14 — Aprovação",
+
+        tituloEn:
+            "Annex I — Section 14 — Approval",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "A construção das lanternas e das marcas e a instalação das lanternas a bordo da embarcação deverão satisfazer a autoridade competente do Estado cuja bandeira a embarcação tem o direito de arvorar."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "The construction of lanterns and shapes and the installation of lanterns on board the vessel shall be to the satisfaction of the appropriate authority of the State whose flag the vessel is entitled to fly."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Autoridade competente",
+
+                texto:
+                    "A Seção 14 atribui à autoridade competente do Estado cuja bandeira a embarcação tem o direito de arvorar a avaliação de conformidade dos elementos expressamente indicados."
+            },
+
+            {
+                titulo: "Elementos abrangidos",
+
+                itens: [
+
+                    "Construção das lanternas.",
+
+                    "Construção das marcas.",
+
+                    "Instalação das lanternas a bordo da embarcação."
+
+                ]
+            },
+
+            {
+                titulo: "Construção versus instalação",
+
+                texto:
+                    "A disposição distingue a construção das lanternas e marcas da instalação das lanternas a bordo. A conformidade construtiva de uma lanterna não garante, isoladamente, a conformidade de sua instalação."
+            },
+
+            {
+                titulo: "Estado de Bandeira",
+
+                texto:
+                    "O Estado mencionado na Seção 14 é aquele cuja bandeira a embarcação tem o direito de arvorar."
+            },
+
+            {
+                titulo: "Delimitação normativa",
+
+                texto:
+                    "A Seção 14 não especifica procedimentos administrativos, documentos de certificação ou entidades responsáveis por inspeções em cada Estado. Esses aspectos não deverão ser deduzidos como requisitos expressos desta seção."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Appropriate authority",
+
+                texto:
+                    "A aprovação está associada à autoridade competente do Estado cuja bandeira a embarcação tem o direito de arvorar."
+            },
+
+            {
+                titulo: "Construction of lanterns and shapes",
+
+                texto:
+                    "A disposição abrange expressamente a construção tanto das lanternas quanto das marcas."
+            },
+
+            {
+                titulo: "Installation of lanterns",
+
+                texto:
+                    "A redação original menciona especificamente a instalação das lanternas a bordo. Não acrescentar a expressão instalação das marcas como se integrasse literalmente a Seção 14."
+            },
+
+            {
+                titulo: "Flag State versus Port State",
+
+                texto:
+                    "A referência expressa é ao Estado de Bandeira, e não ao Estado do porto."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Approval",
+                pt: "Aprovação",
+                significado:
+                    "Avaliação de conformidade associada à autoridade competente mencionada na Seção 14."
+            },
+
+            {
+                en: "Appropriate authority",
+                pt: "Autoridade competente",
+                significado:
+                    "Autoridade do Estado cuja bandeira a embarcação tem o direito de arvorar."
+            },
+
+            {
+                en: "Construction of lanterns",
+                pt: "Construção das lanternas",
+                significado:
+                    "Características construtivas das lanternas abrangidas pela disposição."
+            },
+
+            {
+                en: "Installation of lanterns",
+                pt: "Instalação das lanternas",
+                significado:
+                    "Disposição e montagem das lanternas a bordo da embarcação."
+            },
+
+            {
+                en: "Flag State",
+                pt: "Estado de Bandeira",
+                significado:
+                    "Estado cuja bandeira a embarcação tem o direito de arvorar."
+            },
+
+            {
+                en: "Entitled to fly",
+                pt: "Tem o direito de arvorar",
+                significado:
+                    "Expressão que identifica a relação jurídica da embarcação com a bandeira do Estado."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Lanterna construída conforme os requisitos técnicos",
+
+                texto:
+                    "Uma lanterna poderá apresentar características construtivas adequadas e, ainda assim, estar instalada em posição incompatível com os requisitos de posicionamento ou distribuição luminosa do Anexo I."
+            },
+
+            {
+                titulo: "Alteração da instalação das luzes",
+
+                texto:
+                    "Uma modificação da posição das lanternas deverá considerar os requisitos aplicáveis do Anexo I e a satisfação da autoridade competente indicada na Seção 14."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex I, Section 14. Conteúdo programático PSCPP: 39.1.6."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 18
+//
+// ANNEX I — COMPLETO
+//
+// SECTION 11 — INTENSITY OF NON-ELECTRIC LIGHTS
+// SECTION 12 — MANOEUVRING LIGHT
+// SECTION 13 — HIGH SPEED CRAFT
+// SECTION 14 — APPROVAL
+//
+// PRÓXIMO BLOCO:
+//
+// ANNEX II
+// ADDITIONAL SIGNALS FOR FISHING VESSELS
+// FISHING IN CLOSE PROXIMITY
+//
+// SECTION 1 — GENERAL
+// SECTION 2 — SIGNALS FOR TRAWLERS
+// SECTION 3 — SIGNALS FOR PURSE SEINERS
+//
+// Conteúdo programático: 39.1.7
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 19 — ANNEX II
+//
+// ADDITIONAL SIGNALS FOR FISHING VESSELS
+// FISHING IN CLOSE PROXIMITY
+//
+// SECTION 1 — GENERAL
+// SECTION 2 — SIGNALS FOR TRAWLERS
+// SECTION 3 — SIGNALS FOR PURSE SEINERS
+//
+// Referência: COLREG — Consolidated Edition 2018
+// Conteúdo programático: 39.1.7
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // ANEXO II — SEÇÃO 1
+    // GENERALIDADES
+    // =================================================
+
+    {
+
+        id: "anexo-2-secao-1",
+
+        numero: 53,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo II — Seção 1 — Generalidades",
+
+        tituloEn:
+            "Annex II — Section 1 — General",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "As luzes aqui mencionadas deverão, quando exibidas em cumprimento da Regra 26(d), ser posicionadas onde possam ser mais bem vistas. Deverão estar separadas por pelo menos 0,9 metro, porém em um nível inferior ao das luzes prescritas na Regra 26(b)(i) e (c)(i). As luzes deverão ser visíveis em todo o horizonte a uma distância de pelo menos 1 milha, porém a uma distância inferior à das luzes prescritas por estas Regras para embarcações de pesca."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "The lights mentioned herein shall, if exhibited in pursuance of Rule 26(d), be placed where they can best be seen. They shall be at least 0.9 metre apart but at a lower level than lights prescribed in Rule 26(b)(i) and (c)(i). The lights shall be visible all round the horizon at a distance of at least 1 mile but at a lesser distance than the lights prescribed by these Rules for fishing vessels."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Finalidade do Anexo II",
+
+                texto:
+                    "O Anexo II estabelece sinais adicionais destinados à identificação das operações realizadas por embarcações de pesca pescando muito próximas umas das outras."
+            },
+
+            {
+                titulo: "Relação com a Regra 26(d)",
+
+                texto:
+                    "A Regra 26(d) estabelece a possibilidade de uma embarcação engajada na pesca, muito próxima de outras embarcações também engajadas na pesca, exibir os sinais adicionais descritos no Anexo II. As condições específicas de obrigatoriedade ou faculdade encontram-se nas seções seguintes do Anexo."
+            },
+
+            {
+                titulo: "Posicionamento das luzes adicionais",
+
+                itens: [
+
+                    "Onde possam ser mais bem vistas.",
+
+                    "Separação mínima de 0,9 metro.",
+
+                    "Em nível inferior ao das luzes prescritas na Regra 26(b)(i) e (c)(i)."
+
+                ]
+            },
+
+            {
+                titulo: "Relação com as luzes principais de pesca",
+
+                texto:
+                    "As luzes adicionais deverão estar abaixo das luzes circulares verde sobre branca, utilizadas na pesca de arrasto, ou vermelha sobre branca, utilizadas na pesca que não seja de arrasto, conforme aplicável."
+            },
+
+            {
+                titulo: "Alcance luminoso",
+
+                texto:
+                    "As luzes adicionais deverão ser visíveis em todo o horizonte, com alcance mínimo de uma milha náutica, porém inferior ao alcance das luzes prescritas pelo regulamento para embarcações de pesca."
+            },
+
+            {
+                titulo: "Identificação operacional",
+
+                texto:
+                    "As luzes principais identificam a condição da embarcação engajada na pesca. As luzes adicionais permitem reconhecer determinadas operações realizadas com seus aparelhos de pesca."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "0.9 metre",
+
+                texto:
+                    "A separação mínima entre as luzes adicionais é de 0,9 metro."
+            },
+
+            {
+                titulo: "At a lower level",
+
+                texto:
+                    "As luzes adicionais deverão estar em nível inferior ao das luzes prescritas na Regra 26(b)(i) e (c)(i)."
+            },
+
+            {
+                titulo: "At least 1 mile",
+
+                texto:
+                    "Uma milha náutica representa o alcance mínimo, e não necessariamente o alcance exato das luzes adicionais."
+            },
+
+            {
+                titulo: "At a lesser distance",
+
+                texto:
+                    "O alcance deverá ser inferior ao das luzes prescritas pelo regulamento para embarcações de pesca."
+            },
+
+            {
+                titulo: "All round the horizon",
+
+                texto:
+                    "As luzes adicionais deverão apresentar visibilidade em todo o horizonte."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Additional signals",
+                pt: "Sinais adicionais",
+                significado:
+                    "Sinais suplementares destinados à identificação das operações de pesca."
+            },
+
+            {
+                en: "Fishing in close proximity",
+                pt: "Pescando muito próximas umas das outras",
+                significado:
+                    "Condição operacional abrangida pelo Anexo II."
+            },
+
+            {
+                en: "In pursuance of",
+                pt: "Em cumprimento de",
+                significado:
+                    "Expressão que estabelece a relação entre o Anexo II e a Regra 26(d)."
+            },
+
+            {
+                en: "All round the horizon",
+                pt: "Em todo o horizonte",
+                significado:
+                    "Visibilidade luminosa em um arco horizontal de 360 graus."
+            },
+
+            {
+                en: "At a lower level",
+                pt: "Em nível inferior",
+                significado:
+                    "Posicionamento abaixo das luzes principais de pesca mencionadas na Seção 1."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Identificação noturna de uma embarcação de pesca",
+
+                texto:
+                    "Ao observar luzes adicionais abaixo das luzes principais de pesca, o navegante deverá considerar a possibilidade de que estejam sendo sinalizadas operações específicas previstas nas Seções 2 e 3 do Anexo II."
+            },
+
+            {
+                titulo: "Alcances luminosos diferentes",
+
+                texto:
+                    "Como as luzes adicionais possuem alcance inferior ao das luzes principais de pesca, é possível identificar inicialmente a condição geral da embarcação sem ainda conseguir distinguir a operação específica realizada com suas redes."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex II, Section 1. Referências cruzadas: Rule 26(b)(i), (c)(i) and (d). Conteúdo programático PSCPP: 39.1.7."
+
+    },
+
+
+    // =================================================
+    // ANEXO II — SEÇÃO 2
+    // SINAIS PARA EMBARCAÇÕES DE PESCA DE ARRASTO
+    // =================================================
+
+    {
+
+        id: "anexo-2-secao-2",
+
+        numero: 54,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo II — Seção 2 — Sinais para embarcações de pesca de arrasto",
+
+        tituloEn:
+            "Annex II — Section 2 — Signals for trawlers",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "2(a)",
+
+                texto:
+                    "Embarcações de comprimento igual ou superior a 20 metros, quando engajadas na pesca de arrasto, utilizando aparelhos de pesca demersais ou pelágicos, deverão exibir:"
+            },
+
+            {
+                titulo: "2(a)(i)",
+
+                texto:
+                    "Quando estiverem lançando suas redes: duas luzes brancas em linha vertical;"
+            },
+
+            {
+                titulo: "2(a)(ii)",
+
+                texto:
+                    "Quando estiverem recolhendo suas redes: uma luz branca sobre uma luz vermelha em linha vertical;"
+            },
+
+            {
+                titulo: "2(a)(iii)",
+
+                texto:
+                    "Quando a rede estiver presa a uma obstrução: duas luzes vermelhas em linha vertical."
+            },
+
+            {
+                titulo: "2(b)",
+
+                texto:
+                    "Cada embarcação de comprimento igual ou superior a 20 metros engajada na pesca de arrasto em parelha deverá exibir:"
+            },
+
+            {
+                titulo: "2(b)(i)",
+
+                texto:
+                    "À noite, um holofote dirigido para vante e na direção da outra embarcação da parelha;"
+            },
+
+            {
+                titulo: "2(b)(ii)",
+
+                texto:
+                    "Quando estiver lançando ou recolhendo suas redes, ou quando suas redes estiverem presas a uma obstrução, as luzes prescritas em 2(a) acima."
+            },
+
+            {
+                titulo: "2(c)",
+
+                texto:
+                    "Uma embarcação de comprimento inferior a 20 metros engajada na pesca de arrasto, utilizando aparelhos de pesca demersais ou pelágicos, ou engajada na pesca de arrasto em parelha, poderá exibir as luzes prescritas nas alíneas (a) ou (b) desta seção, conforme apropriado."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo: "2(a)",
+
+                texto:
+                    "Vessels of 20 m of more in length when engaged in trawling, whether using demersal or pelagic gear shall exhibit:"
+            },
+
+            {
+                titulo: "2(a)(i)",
+
+                texto:
+                    "when shooting their nets : two white lights in a vertical line;"
+            },
+
+            {
+                titulo: "2(a)(ii)",
+
+                texto:
+                    "when hauling their nets : one white light over one red light in a vertical line;"
+            },
+
+            {
+                titulo: "2(a)(iii)",
+
+                texto:
+                    "when the net has come fast upon an obstruction : two red lights in a vertical line."
+            },
+
+            {
+                titulo: "2(b)",
+
+                texto:
+                    "Each vessel of 20 m or more in length engaged in pair trawling shall exhibit :"
+            },
+
+            {
+                titulo: "2(b)(i)",
+
+                texto:
+                    "by night, a searchlight directed forward and in the direction of the other vessel of the pair;"
+            },
+
+            {
+                titulo: "2(b)(ii)",
+
+                texto:
+                    "when shooting or hauling their nets or when their nets have come fast upon an obstruction, the lights prescribed in 2(a) above."
+            },
+
+            {
+                titulo: "2(c)",
+
+                texto:
+                    "A vessel of less than 20 m in length engaged in trawling, whether using demersal or pelagic gear or engaged in pair trawling, may exhibit the lights prescribed in paragraphs (a) or (b) of this section, as appropriate."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Nota editorial sobre o texto original",
+
+                texto:
+                    "O PDF fornecido apresenta a expressão '20 m of more' na Seção 2(a). Essa redação foi preservada na transcrição inglesa. A tradução técnica adota o sentido de 20 metros ou mais, coerente com as alíneas 2(b) e 2(c)."
+            },
+
+            {
+                titulo: "Trawling — pesca de arrasto",
+
+                texto:
+                    "A Seção 2 distingue as operações de lançamento, recolhimento e aprisionamento da rede, atribuindo a cada uma delas uma combinação específica de luzes adicionais."
+            },
+
+            {
+                titulo: "Demersal gear",
+
+                texto:
+                    "Aparelho de pesca empregado em operações demersais, relacionadas ao fundo ou às suas proximidades."
+            },
+
+            {
+                titulo: "Pelagic gear",
+
+                texto:
+                    "Aparelho de pesca empregado na coluna de água. A Seção 2(a) aplica os mesmos sinais adicionais à pesca de arrasto demersal e pelágica."
+            },
+
+            {
+                titulo: "Shooting their nets",
+
+                texto:
+                    "Durante o lançamento das redes, a combinação adicional é formada por duas luzes brancas em linha vertical."
+            },
+
+            {
+                titulo: "Hauling their nets",
+
+                texto:
+                    "Durante o recolhimento das redes, a combinação adicional é formada por uma luz branca sobre uma luz vermelha em linha vertical."
+            },
+
+            {
+                titulo: "Net has come fast upon an obstruction",
+
+                texto:
+                    "Quando a rede estiver presa a uma obstrução, a combinação adicional será formada por duas luzes vermelhas em linha vertical."
+            },
+
+            {
+                titulo: "Pair trawling — arrasto em parelha",
+
+                texto:
+                    "O arrasto em parelha envolve duas embarcações operando conjuntamente. A Seção 2(b) estabelece requisitos específicos para cada embarcação da parelha de comprimento igual ou superior a 20 metros.",
+
+                itens: [
+
+                    "À noite, exibição de holofote dirigido para vante e na direção da outra embarcação da parelha.",
+
+                    "Exibição das luzes adicionais da Seção 2(a), conforme a operação realizada com as redes."
+
+                ]
+            },
+
+            {
+                titulo: "Shall exhibit versus may exhibit",
+
+                texto:
+                    "Nas condições de aplicação do Anexo II, as alíneas 2(a) e 2(b) utilizam shall exhibit para embarcações de 20 metros ou mais. A alínea 2(c) utiliza may exhibit para embarcações de comprimento inferior a 20 metros."
+            },
+
+            {
+                titulo: "Sinais adicionais não substituem as luzes principais",
+
+                texto:
+                    "As combinações previstas no Anexo II deverão ser interpretadas conjuntamente com as luzes principais de pesca previstas na Regra 26."
+            },
+
+            {
+                titulo: "Duas luzes vermelhas — distinção normativa",
+
+                texto:
+                    "Duas luzes vermelhas em linha vertical podem integrar diferentes configurações regulamentares. No Anexo II, indicam uma rede presa a uma obstrução quando exibidas como sinais adicionais de uma embarcação de pesca de arrasto. Na Regra 27(a)(i), duas luzes circulares vermelhas identificam uma embarcação sem governo. A configuração completa deverá ser considerada."
+            },
+
+            {
+                titulo: "Branca sobre vermelha — distinção normativa",
+
+                texto:
+                    "A combinação adicional branca sobre vermelha identifica o recolhimento das redes. A mesma sequência de cores é utilizada pela Regra 29(a)(i) para embarcações em serviço de praticagem. O significado depende do conjunto das luzes, do posicionamento e do contexto operacional."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Shooting — White over White",
+
+                texto:
+                    "Lançamento das redes: branca sobre branca."
+            },
+
+            {
+                titulo: "Hauling — White over Red",
+
+                texto:
+                    "Recolhimento das redes: branca sobre vermelha."
+            },
+
+            {
+                titulo: "Net fast — Red over Red",
+
+                texto:
+                    "Rede presa a uma obstrução: vermelha sobre vermelha."
+            },
+
+            {
+                titulo: "20 metres",
+
+                texto:
+                    "O comprimento de exatamente 20 metros está abrangido pelo requisito obrigatório das alíneas 2(a) e 2(b), nas condições de aplicação do Anexo."
+            },
+
+            {
+                titulo: "Less than 20 metres",
+
+                texto:
+                    "Para embarcações menores que 20 metros, a alínea 2(c) estabelece a possibilidade de exibição dos sinais, conforme apropriado."
+            },
+
+            {
+                titulo: "Each vessel",
+
+                texto:
+                    "O requisito da alínea 2(b) refere-se a cada embarcação da parelha que satisfaça a condição dimensional indicada."
+            },
+
+            {
+                titulo: "By night",
+
+                texto:
+                    "O requisito de utilização do holofote no arrasto em parelha está expressamente associado ao período noturno."
+            },
+
+            {
+                titulo: "Forward and in the direction of the other vessel",
+
+                texto:
+                    "A direção do holofote deverá observar integralmente a redação da alínea 2(b)(i)."
+            },
+
+            {
+                titulo: "Demersal or pelagic gear",
+
+                texto:
+                    "Não existe distinção entre as combinações de luzes adicionais da alínea 2(a) em função do emprego de aparelhos demersais ou pelágicos."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Trawler",
+                pt: "Embarcação de pesca de arrasto",
+                significado:
+                    "Embarcação que realiza operações de pesca mediante arrasto."
+            },
+
+            {
+                en: "Trawling",
+                pt: "Pesca de arrasto",
+                significado:
+                    "Modalidade de pesca que emprega o arrasto de aparelhos de pesca através da água."
+            },
+
+            {
+                en: "Demersal gear",
+                pt: "Aparelho de pesca demersal",
+                significado:
+                    "Aparelho empregado na pesca relacionada ao fundo ou às suas proximidades."
+            },
+
+            {
+                en: "Pelagic gear",
+                pt: "Aparelho de pesca pelágico",
+                significado:
+                    "Aparelho empregado na pesca na coluna de água."
+            },
+
+            {
+                en: "Shooting the nets",
+                pt: "Lançamento das redes",
+                significado:
+                    "Operação identificada por duas luzes brancas adicionais em linha vertical."
+            },
+
+            {
+                en: "Hauling the nets",
+                pt: "Recolhimento das redes",
+                significado:
+                    "Operação identificada por uma luz branca adicional sobre uma vermelha."
+            },
+
+            {
+                en: "Come fast upon an obstruction",
+                pt: "Ficar preso a uma obstrução",
+                significado:
+                    "Condição da rede identificada por duas luzes vermelhas adicionais."
+            },
+
+            {
+                en: "Pair trawling",
+                pt: "Pesca de arrasto em parelha",
+                significado:
+                    "Operação conjunta de pesca de arrasto realizada por duas embarcações."
+            },
+
+            {
+                en: "Searchlight",
+                pt: "Holofote",
+                significado:
+                    "Equipamento luminoso direcional utilizado conforme a Seção 2(b)(i)."
+            },
+
+            {
+                en: "Vertical line",
+                pt: "Linha vertical",
+                significado:
+                    "Disposição das luzes umas acima das outras."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Lançamento das redes",
+
+                texto:
+                    "Uma embarcação de pesca de arrasto de 35 metros, nas condições de aplicação do Anexo II, apresenta as luzes principais verde sobre branca e, abaixo delas, duas luzes brancas adicionais. A configuração identifica a operação de lançamento das redes."
+            },
+
+            {
+                titulo: "Situação 2 — Recolhimento das redes",
+
+                texto:
+                    "Uma embarcação apresenta as luzes principais verde sobre branca e, abaixo delas, uma luz branca sobre uma vermelha. A combinação adicional identifica a operação de recolhimento das redes."
+            },
+
+            {
+                titulo: "Situação 3 — Rede presa",
+
+                texto:
+                    "Uma embarcação de pesca de arrasto apresenta duas luzes vermelhas adicionais abaixo das luzes principais de pesca. Essa configuração identifica uma rede presa a uma obstrução."
+            },
+
+            {
+                titulo: "Situação 4 — Arrasto em parelha",
+
+                texto:
+                    "Duas embarcações de 30 metros realizam arrasto em parelha durante a noite. Cada uma deverá exibir o holofote previsto na Seção 2(b)(i), além dos sinais adicionais correspondentes às operações com as redes."
+            },
+
+            {
+                titulo: "Situação 5 — Embarcação de 18 metros",
+
+                texto:
+                    "Uma embarcação de pesca de arrasto de 18 metros poderá exibir os sinais adicionais previstos na Seção 2(a) ou 2(b), conforme apropriado, nos termos da Seção 2(c)."
+            },
+
+            {
+                titulo: "Atenção operacional do prático",
+
+                texto:
+                    "O reconhecimento dos sinais adicionais auxilia na avaliação das operações de pesca nas proximidades. Entretanto, esses sinais não fornecem isoladamente a posição, a extensão ou a profundidade dos aparelhos de pesca. A avaliação do risco deverá considerar a situação completa e as demais disposições aplicáveis do COLREG."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex II, Section 2(a), (b) and (c). Referências cruzadas: Rules 26, 27 and 29. Conteúdo programático PSCPP: 39.1.7."
+
+    },
+
+
+    // =================================================
+    // ANEXO II — SEÇÃO 3
+    // SINAIS PARA EMBARCAÇÕES DE PESCA DE CERCO
+    // =================================================
+
+    {
+
+        id: "anexo-2-secao-3",
+
+        numero: 55,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo II — Seção 3 — Sinais para embarcações de pesca de cerco",
+
+        tituloEn:
+            "Annex II — Section 3 — Signals for purse seiners",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "Embarcações engajadas na pesca com aparelhos de pesca de cerco poderão exibir duas luzes amarelas em linha vertical. Essas luzes deverão emitir lampejos alternadamente a cada segundo e com igual duração de iluminação e ocultação. Essas luzes poderão ser exibidas somente quando a embarcação estiver com sua manobra dificultada por seus aparelhos de pesca."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "Vessels engaged in fishing with purse seine gear may exhibit two yellow lights in a vertical line. These lights shall flash alternately every second and with equal light and occultation duration. These lights may be exhibited only when the vessel is hampered by its fishing gear."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Purse seine fishing",
+
+                texto:
+                    "A pesca de cerco utiliza uma rede destinada a envolver um conjunto de peixes. A Seção 3 estabelece um sinal adicional específico para embarcações engajadas nessa modalidade de pesca."
+            },
+
+            {
+                titulo: "Características do sinal",
+
+                itens: [
+
+                    "Duas luzes amarelas.",
+
+                    "Disposição em linha vertical.",
+
+                    "Lampejos alternados a cada segundo.",
+
+                    "Igual duração de iluminação e ocultação."
+
+                ]
+            },
+
+            {
+                titulo: "Alternância luminosa",
+
+                texto:
+                    "As duas luzes não deverão emitir seus lampejos simultaneamente. A característica do sinal consiste na alternância entre a luz superior e a inferior."
+            },
+
+            {
+                titulo: "Equal light and occultation duration",
+
+                texto:
+                    "O período de iluminação deverá possuir a mesma duração que o período de ocultação."
+            },
+
+            {
+                titulo: "Interpretação temporal",
+
+                texto:
+                    "Em uma representação didática, a luz superior permanece acesa durante um segundo enquanto a inferior permanece apagada. No segundo seguinte, as condições são invertidas. Cada luz completa um ciclo individual de dois segundos."
+            },
+
+            {
+                titulo: "May exhibit",
+
+                texto:
+                    "A exibição do sinal adicional é facultativa. Entretanto, quando exibido, o sinal deverá apresentar as características luminosas estabelecidas na Seção 3."
+            },
+
+            {
+                titulo: "Only when hampered by its fishing gear",
+
+                texto:
+                    "A possibilidade de exibição está condicionada à situação em que a embarcação esteja com sua manobra dificultada por seus aparelhos de pesca. A simples utilização de uma rede de cerco não autoriza automaticamente a exibição desse sinal em qualquer circunstância."
+            },
+
+            {
+                titulo: "Comprimento da embarcação",
+
+                texto:
+                    "Diferentemente da Seção 2, a Seção 3 não estabelece expressamente um limite dimensional de 20 metros para a exibição desse sinal adicional."
+            },
+
+            {
+                titulo: "Distinção em relação às demais luzes amarelas",
+
+                texto:
+                    "As duas luzes amarelas alternadas do Anexo II não deverão ser confundidas com a luz de reboque definida na Regra 21(d), nem com a luz amarela de lampejos rápidos prevista na Regra 23(b) para embarcações de colchão de ar operando no modo sem deslocamento."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Two yellow lights",
+
+                texto:
+                    "São duas luzes amarelas, e não uma única luz."
+            },
+
+            {
+                titulo: "In a vertical line",
+
+                texto:
+                    "A disposição das luzes é vertical."
+            },
+
+            {
+                titulo: "Flash alternately",
+
+                texto:
+                    "Os lampejos são alternados, e não simultâneos."
+            },
+
+            {
+                titulo: "Every second",
+
+                texto:
+                    "A alternância deverá ocorrer a cada segundo."
+            },
+
+            {
+                titulo: "Equal light and occultation duration",
+
+                texto:
+                    "Os períodos de iluminação e ocultação deverão possuir a mesma duração."
+            },
+
+            {
+                titulo: "May exhibit",
+
+                texto:
+                    "A exibição é facultativa."
+            },
+
+            {
+                titulo: "Only when",
+
+                texto:
+                    "A exibição é permitida somente quando a embarcação estiver com sua manobra dificultada por seus aparelhos de pesca."
+            },
+
+            {
+                titulo: "Ausência de limite dimensional",
+
+                texto:
+                    "A Seção 3 não estabelece o limite de 20 metros previsto na Seção 2."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Purse seiner",
+                pt: "Embarcação de pesca de cerco",
+                significado:
+                    "Embarcação que realiza operações de pesca utilizando redes de cerco."
+            },
+
+            {
+                en: "Purse seine gear",
+                pt: "Aparelho de pesca de cerco",
+                significado:
+                    "Aparelho empregado na modalidade de pesca abrangida pela Seção 3."
+            },
+
+            {
+                en: "Flash alternately",
+                pt: "Emitir lampejos alternadamente",
+                significado:
+                    "Característica temporal em que as luzes superior e inferior se alternam."
+            },
+
+            {
+                en: "Occultation",
+                pt: "Ocultação",
+                significado:
+                    "Período durante o qual a luz permanece apagada."
+            },
+
+            {
+                en: "Equal duration",
+                pt: "Igual duração",
+                significado:
+                    "Condição em que os períodos de iluminação e ocultação possuem a mesma duração."
+            },
+
+            {
+                en: "Hampered by its fishing gear",
+                pt: "Com a manobra dificultada por seus aparelhos de pesca",
+                significado:
+                    "Condição operacional que permite a exibição do sinal adicional previsto na Seção 3."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Identificação noturna",
+
+                texto:
+                    "Uma embarcação engajada na pesca de cerco apresenta duas luzes amarelas em linha vertical, alternando-se a cada segundo. Essa configuração corresponde ao sinal adicional previsto na Seção 3, quando atendida sua condição de aplicação."
+            },
+
+            {
+                titulo: "Sequência temporal do sinal",
+
+                itens: [
+
+                    "Primeiro segundo: luz superior acesa e inferior apagada.",
+
+                    "Segundo segundo: luz superior apagada e inferior acesa.",
+
+                    "Terceiro segundo: repetição da primeira condição.",
+
+                    "Quarto segundo: repetição da segunda condição."
+
+                ]
+            },
+
+            {
+                titulo: "Avaliação de uma instalação incorreta",
+
+                texto:
+                    "Duas luzes amarelas que emitam lampejos simultaneamente não reproduzem a característica de alternância estabelecida pela Seção 3."
+            },
+
+            {
+                titulo: "Atenção operacional do prático",
+
+                texto:
+                    "O reconhecimento desse sinal permite identificar uma embarcação de pesca de cerco cuja manobra esteja dificultada por seus aparelhos de pesca. A configuração não permite determinar isoladamente os limites espaciais da rede, devendo ser considerada juntamente com as demais informações disponíveis."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Sinais luminosos",
+                href: "#colreg-sinais-luminosos"
+            },
+
+            {
+                titulo: "Encontros e manobras",
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex II, Section 3. Referência cruzada: Rule 26(d). Conteúdo programático PSCPP: 39.1.7."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 19
+//
+// ANNEX II — COMPLETO
+//
+// SECTION 1 — GENERAL
+// SECTION 2 — SIGNALS FOR TRAWLERS
+// SECTION 3 — SIGNALS FOR PURSE SEINERS
+//
+// PRÓXIMO BLOCO:
+//
+// ANNEX III
+// TECHNICAL DETAILS OF SOUND SIGNAL APPLIANCES
+//
+// SECTION 1 — WHISTLES
+//
+// Conteúdo programático: 39.1.8
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
+
