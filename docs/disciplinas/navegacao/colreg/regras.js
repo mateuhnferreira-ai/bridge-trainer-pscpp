@@ -39842,3 +39842,3175 @@ if (
 // =====================================================
 
 
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 30 — NORMAM-202/DPC
+//
+// CAPÍTULO 11
+// SEÇÃO VII — POSICIONAMENTO E DETALHES
+// TÉCNICOS DE LUZES E MARCAS
+//
+// ARTIGOS 11.39 E 11.40
+//
+// Conteúdo programático PSCPP: 39.2.1
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // 11.39 — POSICIONAMENTO E ESPAÇAMENTO
+    // VERTICAL DAS LUZES
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-39",
+
+        numero: 103,
+
+        parte: "national",
+
+        tituloPt:
+            "11.39 — Posicionamento e espaçamento vertical das luzes",
+
+        tituloEn:
+            "11.39 — Vertical positioning and spacing of lights",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto no ANEXO I do RIPEAM 72, com as seguintes alterações:"
+            },
+
+            {
+                titulo: "11.39.1. Na alínea a):"
+            },
+
+            {
+                titulo:
+                    "a) O inciso 1) passa a ter o seguinte texto:",
+
+                texto:
+                    "Em uma embarcação de comprimento igual ou superior a 20 m, as luzes de mastros devem ser posicionadas como se segue:",
+
+                itens: [
+
+                    "I) A luz de mastro de vante ou, se houver apenas uma luz de mastro, esta, a uma altura acima do casco não inferior a 5 m, e, caso a boca da embarcação exceda 5 m, a uma altura acima do casco não inferior à boca, não sendo necessário, entretanto, que esta luz seja posicionada a uma altura acima do casco superior a 8 m;",
+
+                    "II) Quando houver duas luzes de mastro, a de ré deverá estar posicionada a uma altura pelo menos 2 m verticalmente mais alta que a de vante."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "b) Inserir o inciso 3) conforme a seguir:",
+
+                texto:
+                    "As embarcações de navegação interior da rede hidroviária do estado do Rio Grande do Sul, de comprimento igual ou superior a 20 m, devem ter posicionadas a luz do mastro de vante a uma altura nunca inferior a 6 m acima do casco superior, não estando obrigadas a posicioná-las acima, ainda que exibam uma única luz ou ainda que tenham boca superior a 6 m. Objetiva esta regra permitir a navegação das embarcações com boca maior de 6 m sob pontes da região."
+            },
+
+            {
+                titulo:
+                    "11.39.2. A alínea e) passa a ter o seguinte texto:",
+
+                texto:
+                    "Uma das duas ou três luzes de mastro prescritas para uma embarcação de propulsão mecânica, quando engajada em reboque ou empurra de outra embarcação, deve ser posicionada no mesmo local da luz do mastro de vante ou da luz do mastro de ré, desde que, se colocada no mastro de ré, a luz inferior do mastro de ré esteja pelo menos 2 m mais elevada do que a luz do mastro de vante."
+            },
+
+            {
+                titulo:
+                    "11.39.3. A alínea i) passa a ter o seguinte texto:",
+
+                texto:
+                    "Quando as regras prescreverem duas ou três luzes posicionadas em linha vertical, seu espaçamento deve ser como segue:",
+
+                itens: [
+
+                    "a) Em embarcações de comprimento igual ou superior a 20 m, o espaçamento destas luzes não deve ser inferior a 1 m, e, exceto quando for necessário uma luz de reboque, à altura acima do casco da luz inferior não deve ser menor que 4 m;",
+
+                    "b) Em embarcações de comprimento inferior a 20 m, o espaçamento destas luzes não deve ser inferior a 1 m, e, exceto quando for necessária uma luz de reboque, a altura acima do nível da borda da luz inferior não deve ser menor que 2 m; e",
+
+                    "c) Quando forem usadas três luzes, o espaçamento entre elas deve ser igual."
+
+                ]
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in ANNEX I of COLREG 72, with the following amendments:"
+            },
+
+            {
+                titulo:
+                    "11.39.1. In paragraph (a):"
+            },
+
+            {
+                titulo:
+                    "a) Subparagraph (1) shall read as follows:",
+
+                texto:
+                    "On a vessel of 20 m or more in length, the masthead lights shall be positioned as follows:",
+
+                itens: [
+
+                    "I) The forward masthead light, or if only one masthead light is carried, then that light, at a height above the hull of not less than 5 m, and, if the breadth of the vessel exceeds 5 m, at a height above the hull not less than such breadth, except that the light need not be placed at a height above the hull greater than 8 m;",
+
+                    "II) When two masthead lights are carried, the after one shall be at least 2 m vertically higher than the forward one."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "b) Insert subparagraph (3) as follows:",
+
+                texto:
+                    "Inland navigation vessels operating on the waterway network of the State of Rio Grande do Sul, of 20 m or more in length, shall have their forward masthead light positioned at a height of not less than 6 m above the upper hull, without being required to position it higher, even if they exhibit only one light or have a breadth exceeding 6 m. The purpose of this rule is to allow vessels with a breadth greater than 6 m to navigate under bridges in the region."
+            },
+
+            {
+                titulo:
+                    "11.39.2. Paragraph (e) shall read as follows:",
+
+                texto:
+                    "One of the two or three masthead lights prescribed for a power-driven vessel when engaged in towing or pushing another vessel shall be positioned at the same location as the forward masthead light or the after masthead light, provided that, if carried on the after mast, the lowest after masthead light is at least 2 m higher than the forward masthead light."
+            },
+
+            {
+                titulo:
+                    "11.39.3. Paragraph (i) shall read as follows:",
+
+                texto:
+                    "When the Rules prescribe two or three lights to be carried in a vertical line, they shall be spaced as follows:",
+
+                itens: [
+
+                    "a) On vessels of 20 m or more in length, such lights shall be spaced not less than 1 m apart and, except where a towing light is required, the lowest of these lights shall be placed at a height above the hull of not less than 4 m;",
+
+                    "b) On vessels of less than 20 m in length, such lights shall be spaced not less than 1 m apart and, except where a towing light is required, the lowest of these lights shall be placed at a height above the gunwale of not less than 2 m; and",
+
+                    "c) When three lights are carried, they shall be equally spaced."
+
+                ]
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo:
+                    "Natureza das alterações nacionais",
+
+                texto:
+                    "O artigo 11.39 modifica especificamente as alíneas a), e) e i) da seção 2 do Anexo I do RIPEAM 72. As demais disposições não são expressamente substituídas por este artigo."
+            },
+
+            {
+                titulo:
+                    "Altura acima do casco — Height above the hull",
+
+                texto:
+                    "A referência vertical deverá ser interpretada em conjunto com a definição estabelecida no artigo 11.3(l). Não corresponde à altura medida a partir da linha de flutuação."
+            },
+
+            {
+                titulo:
+                    "Altura da luz de mastro de vante",
+
+                texto:
+                    "Para embarcações de comprimento igual ou superior a 20 m, o requisito geral nacional pode ser representado pela seguinte expressão didática:",
+
+                itens: [
+
+                    "h mínima = min[8; max(5; B)]",
+
+                    "h = altura acima do casco, em metros.",
+
+                    "B = boca da embarcação, em metros.",
+
+                    "A expressão não se aplica à disposição regional específica do Rio Grande do Sul."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "Interpretação do limite de 8 m",
+
+                texto:
+                    "O valor de 8 m representa o limite superior da altura mínima exigível em função da boca. O dispositivo não estabelece uma proibição geral de instalação da luz acima de 8 m."
+            },
+
+            {
+                titulo:
+                    "Comparação com o RIPEAM",
+
+                itens: [
+
+                    "Altura mínima geral internacional: 6 m.",
+
+                    "Altura mínima geral nacional: 5 m.",
+
+                    "Limite internacional da altura mínima exigível em função da boca: 12 m.",
+
+                    "Limite nacional correspondente: 8 m."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "Diferença vertical entre luzes de mastro",
+
+                texto:
+                    "Quando houver duas luzes de mastro, a luz de ré deverá estar pelo menos 2 m acima da luz de vante. O requisito internacional correspondente estabelece 4,5 m."
+            },
+
+            {
+                titulo:
+                    "Rede hidroviária do Rio Grande do Sul",
+
+                texto:
+                    "A norma estabelece um requisito regional específico para embarcações de navegação interior com comprimento igual ou superior a 20 m.",
+
+                itens: [
+
+                    "Altura mínima da luz de mastro de vante: 6 m acima do casco superior.",
+
+                    "Não há obrigação, por este dispositivo, de elevar a luz acima de 6 m em função de uma boca maior.",
+
+                    "A disposição contempla também a embarcação que exiba uma única luz de mastro.",
+
+                    "A finalidade expressamente declarada é permitir a navegação de embarcações com boca maior de 6 m sob pontes da região."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "Reboque e empurra",
+
+                texto:
+                    "Quando o conjunto de luzes de mastro prescritas para reboque ou empurra estiver localizado no mastro de ré, a referência para a diferença vertical mínima de 2 m é a luz inferior desse conjunto."
+            },
+
+            {
+                titulo:
+                    "Duas ou três luzes em linha vertical",
+
+                texto:
+                    "O espaçamento mínimo nacional entre luzes consecutivas é de 1 m, tanto para embarcações de comprimento igual ou superior a 20 m quanto para embarcações de comprimento inferior a 20 m."
+            },
+
+            {
+                titulo:
+                    "Altura da luz inferior",
+
+                itens: [
+
+                    "L igual ou superior a 20 m: altura mínima de 4 m acima do casco.",
+
+                    "L inferior a 20 m: altura mínima de 2 m acima do nível da borda.",
+
+                    "Observar a exceção expressa para os casos em que for necessária uma luz de reboque."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "Igualdade de espaçamento",
+
+                texto:
+                    "Quando forem usadas três luzes, não basta que cada intervalo seja igual ou superior a 1 m. Os dois intervalos deverão também ser iguais entre si."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "5 — 8 — 2",
+
+                texto:
+                    "Sequência dos valores nacionais relativos à altura mínima geral da luz de mastro, ao limite da altura mínima exigível em função da boca e à diferença vertical mínima entre luzes de mastro."
+            },
+
+            {
+                titulo: "6 — 12 — 4,5",
+
+                texto:
+                    "Valores internacionais correspondentes. Não confundir os requisitos do Anexo I do RIPEAM com as alterações nacionais."
+            },
+
+            {
+                titulo: "Rio Grande do Sul — 6 m",
+
+                texto:
+                    "A disposição regional não reproduz a altura mínima geral nacional de 5 m."
+            },
+
+            {
+                titulo: "Comprimento igual a 20 m",
+
+                texto:
+                    "Uma embarcação de exatamente 20 m pertence ao grupo de comprimento igual ou superior a 20 m."
+            },
+
+            {
+                titulo: "1 m de espaçamento",
+
+                texto:
+                    "O espaçamento vertical mínimo nacional entre duas ou três luzes é de 1 m para ambos os grupos de comprimento."
+            },
+
+            {
+                titulo: "Casco versus borda",
+
+                texto:
+                    "Para a altura da luz inferior do conjunto vertical, a norma utiliza referências distintas conforme o comprimento da embarcação."
+            },
+
+            {
+                titulo: "Limite de 8 m",
+
+                texto:
+                    "Não interpretar o limite da altura mínima exigível como altura máxima absoluta permitida."
+            },
+
+            {
+                titulo: "Luz inferior do conjunto de ré",
+
+                texto:
+                    "Na hipótese prevista no artigo 11.39.2, a diferença vertical de 2 m deverá ser observada em relação à luz inferior do conjunto instalado no mastro de ré."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Vertical positioning",
+                pt: "Posicionamento vertical",
+                significado:
+                    "Localização das luzes em relação às referências verticais da embarcação."
+            },
+
+            {
+                en: "Vertical spacing",
+                pt: "Espaçamento vertical",
+                significado:
+                    "Separação vertical entre luzes."
+            },
+
+            {
+                en: "Forward masthead light",
+                pt: "Luz de mastro de vante",
+                significado:
+                    "Luz de mastro localizada na posição longitudinal de vante."
+            },
+
+            {
+                en: "After masthead light",
+                pt: "Luz de mastro de ré",
+                significado:
+                    "Luz de mastro localizada na posição longitudinal de ré."
+            },
+
+            {
+                en: "Height above the hull",
+                pt: "Altura acima do casco",
+                significado:
+                    "Referência vertical definida normativamente."
+            },
+
+            {
+                en: "Breadth",
+                pt: "Boca",
+                significado:
+                    "Dimensão transversal da embarcação."
+            },
+
+            {
+                en: "Gunwale",
+                pt: "Borda",
+                significado:
+                    "Referência utilizada no requisito de altura da luz inferior para embarcações de comprimento inferior a 20 m."
+            },
+
+            {
+                en: "Towing light",
+                pt: "Luz de reboque",
+                significado:
+                    "Luz amarela com as características angulares definidas pela Regra 21(d) do RIPEAM."
+            },
+
+            {
+                en: "Equally spaced",
+                pt: "Igualmente espaçadas",
+                significado:
+                    "Condição em que os intervalos entre luzes consecutivas possuem a mesma dimensão."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo:
+                    "Exemplo 1 — Embarcação de 30 m com boca de 4,5 m",
+
+                texto:
+                    "Pelo requisito geral nacional do artigo 11.39.1(a)(I), a altura mínima da luz de mastro de vante será de 5 m acima do casco."
+            },
+
+            {
+                titulo:
+                    "Exemplo 2 — Embarcação de 40 m com boca de 7 m",
+
+                texto:
+                    "Como a boca excede 5 m, a altura mínima exigível será de 7 m acima do casco."
+            },
+
+            {
+                titulo:
+                    "Exemplo 3 — Embarcação de 60 m com boca de 12 m",
+
+                texto:
+                    "A altura mínima exigível em função da boca fica limitada a 8 m pelo requisito geral nacional."
+            },
+
+            {
+                titulo:
+                    "Exemplo 4 — Rede hidroviária do Rio Grande do Sul",
+
+                texto:
+                    "Uma embarcação de 40 m com boca de 10 m, abrangida pela disposição regional, deverá possuir a luz de mastro de vante a uma altura não inferior a 6 m acima do casco superior, sem obrigação de elevá-la em função da boca."
+            },
+
+            {
+                titulo:
+                    "Exemplo 5 — Duas luzes de mastro",
+
+                texto:
+                    "Se a luz de mastro de vante estiver posicionada a 7 m acima do casco, a luz de mastro de ré deverá estar pelo menos 2 m verticalmente acima dela, considerando uma referência vertical comum."
+            },
+
+            {
+                titulo:
+                    "Exemplo 6 — Três luzes em linha vertical",
+
+                texto:
+                    "Para uma embarcação de 25 m, sem aplicação da exceção relativa à luz de reboque, uma configuração com alturas de 4 m, 5 m e 6 m acima do casco satisfaz os requisitos de altura mínima e espaçamento do artigo 11.39.3."
+            },
+
+            {
+                titulo:
+                    "Exemplo 7 — Espaçamento desigual",
+
+                texto:
+                    "Uma configuração com alturas de 4 m, 5 m e 7 m apresenta intervalos de 1 m e 2 m. Embora ambos atendam ao espaçamento mínimo, a configuração não satisfaz o requisito de igualdade de espaçamento entre três luzes."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VII, artigo 11.39, páginas 11-7 e 11-8, REV.1. Referência comparativa: RIPEAM 72, Anexo I, seção 2, alíneas (a), (e) e (i). Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.40 — POSICIONAMENTO E ESPAÇAMENTO
+    // HORIZONTAL DAS LUZES
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-40",
+
+        numero: 104,
+
+        parte: "national",
+
+        tituloPt:
+            "11.40 — Posicionamento e espaçamento horizontal das luzes",
+
+        tituloEn:
+            "11.40 — Horizontal positioning and spacing of lights",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto no ANEXO I do RIPEAM 72, com a seguinte alteração:"
+            },
+
+            {
+                titulo:
+                    "A alínea a) passa a ter o seguinte texto:"
+            },
+
+            {
+                texto:
+                    "a) Quando forem prescritas duas luzes de mastro para embarcações de propulsão mecânica, a distância horizontal entre elas não deve ser inferior à metade do comprimento da embarcação, mas não necessita ser superior a 50 m. A luz de mastro de vante não deve ser posicionada a uma distância da roda de proa superior à metade do comprimento da embarcação."
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in ANNEX I of COLREG 72, with the following amendment:"
+            },
+
+            {
+                titulo:
+                    "Paragraph (a) shall read as follows:"
+            },
+
+            {
+                texto:
+                    "a) When two masthead lights are prescribed for power-driven vessels, the horizontal distance between them shall not be less than one half of the length of the vessel, but need not be more than 50 m. The forward masthead light shall not be placed at a distance from the stem greater than one half of the length of the vessel."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo:
+                    "Substituição normativa",
+
+                texto:
+                    "O artigo 11.40 substitui a alínea a) da seção 3 do Anexo I do RIPEAM 72."
+            },
+
+            {
+                titulo:
+                    "Distância horizontal entre luzes de mastro",
+
+                texto:
+                    "A separação horizontal mínima exigível corresponde à metade do comprimento da embarcação, limitada a 50 m."
+            },
+
+            {
+                titulo:
+                    "Representação matemática",
+
+                itens: [
+
+                    "d mínima = min(L/2; 50 m)",
+
+                    "d = distância horizontal entre as luzes de mastro.",
+
+                    "L = comprimento da embarcação."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "Limite de 50 m",
+
+                texto:
+                    "A expressão não necessita ser superior a 50 m limita a separação mínima exigível. Não estabelece uma distância máxima absoluta entre as luzes."
+            },
+
+            {
+                titulo:
+                    "Posicionamento da luz de mastro de vante",
+
+                texto:
+                    "A distância entre a roda de proa e a luz de mastro de vante não poderá ser superior à metade do comprimento da embarcação."
+            },
+
+            {
+                titulo:
+                    "Representação matemática da posição de vante",
+
+                itens: [
+
+                    "x máxima = L/2",
+
+                    "x = distância horizontal da roda de proa à luz de mastro de vante."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "Comparação internacional",
+
+                itens: [
+
+                    "RIPEAM: separação mínima correspondente a L/2, limitada a 100 m.",
+
+                    "NORMAM-202: separação mínima correspondente a L/2, limitada a 50 m.",
+
+                    "RIPEAM: luz de mastro de vante a uma distância da roda de proa não superior a L/4.",
+
+                    "NORMAM-202: luz de mastro de vante a uma distância da roda de proa não superior a L/2."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "Aplicação simultânea",
+
+                texto:
+                    "A instalação deverá atender simultaneamente ao requisito de separação entre as luzes e ao requisito de posicionamento da luz de mastro de vante, além das demais disposições aplicáveis."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "50 m versus 100 m",
+
+                texto:
+                    "O limite nacional da separação horizontal mínima exigível é de 50 m. O limite internacional correspondente é de 100 m."
+            },
+
+            {
+                titulo: "L/2 versus L/4",
+
+                texto:
+                    "A posição máxima da luz de mastro de vante, medida a partir da roda de proa, corresponde a L/2 na NORMAM-202 e a L/4 no RIPEAM."
+            },
+
+            {
+                titulo: "Distância horizontal",
+
+                texto:
+                    "Não confundir o espaçamento horizontal do artigo 11.40 com a diferença vertical mínima de 2 m estabelecida pelo artigo 11.39."
+            },
+
+            {
+                titulo: "Limite da exigência",
+
+                texto:
+                    "Uma separação superior a 50 m não constitui, isoladamente, descumprimento do artigo 11.40."
+            },
+
+            {
+                titulo: "Duas luzes prescritas",
+
+                texto:
+                    "O requisito de espaçamento entre luzes pressupõe a condição expressamente indicada no artigo: duas luzes de mastro prescritas para embarcações de propulsão mecânica."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Horizontal positioning",
+                pt: "Posicionamento horizontal",
+                significado:
+                    "Localização das luzes no plano horizontal da embarcação."
+            },
+
+            {
+                en: "Horizontal spacing",
+                pt: "Espaçamento horizontal",
+                significado:
+                    "Distância horizontal entre luzes."
+            },
+
+            {
+                en: "Stem",
+                pt: "Roda de proa",
+                significado:
+                    "Referência utilizada para determinar a posição longitudinal da luz de mastro de vante."
+            },
+
+            {
+                en: "Length",
+                pt: "Comprimento",
+                significado:
+                    "Dimensão longitudinal utilizada nos requisitos de posicionamento."
+            },
+
+            {
+                en: "Power-driven vessel",
+                pt: "Embarcação de propulsão mecânica",
+                significado:
+                    "Categoria de embarcação expressamente mencionada pelo artigo."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo:
+                    "Exemplo 1 — Embarcação de 60 m",
+
+                itens: [
+
+                    "Separação horizontal mínima exigível: 30 m.",
+
+                    "Distância máxima da luz de mastro de vante à roda de proa: 30 m."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "Exemplo 2 — Embarcação de 100 m",
+
+                itens: [
+
+                    "Separação horizontal mínima exigível: 50 m.",
+
+                    "Distância máxima da luz de mastro de vante à roda de proa: 50 m."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "Exemplo 3 — Embarcação de 150 m",
+
+                itens: [
+
+                    "Metade do comprimento: 75 m.",
+
+                    "Separação horizontal mínima exigível pela NORMAM: 50 m.",
+
+                    "Separação horizontal mínima exigível pelo RIPEAM: 75 m.",
+
+                    "Distância máxima da luz de mastro de vante à roda de proa pela NORMAM: 75 m.",
+
+                    "Distância máxima correspondente pelo RIPEAM: 37,5 m."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "Exemplo 4 — Embarcação de 200 m",
+
+                itens: [
+
+                    "Separação horizontal mínima exigível pela NORMAM: 50 m.",
+
+                    "Separação horizontal mínima exigível pelo RIPEAM: 100 m.",
+
+                    "Distância máxima da luz de mastro de vante à roda de proa pela NORMAM: 100 m.",
+
+                    "Distância máxima correspondente pelo RIPEAM: 50 m."
+
+                ]
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VII, artigo 11.40, páginas 11-8 e 11-9, REV.1. Referência comparativa: RIPEAM 72, Anexo I, seção 3(a). Conteúdo programático PSCPP: 39.2.1."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 30
+//
+// ARTIGOS 11.39 E 11.40 — COMPLETOS
+//
+// TOTAL: 104 REGISTROS NORMATIVOS
+//
+// PRÓXIMO BLOCO:
+//
+// ARTIGOS 11.41 A 11.50
+// CONCLUSÃO DA SEÇÃO VII
+// =====================================================
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 31 — NORMAM-202/DPC
+//
+// CAPÍTULO 11
+// SEÇÃO VII — POSICIONAMENTO E DETALHES
+// TÉCNICOS DE LUZES E MARCAS
+//
+// ARTIGOS 11.41 A 11.50
+//
+// Conteúdo programático PSCPP: 39.2.1
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // 11.41 — DETALHES DE POSICIONAMENTO
+    // DE LUZES INDICADORAS DE DIREÇÃO
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-41",
+
+        numero: 105,
+
+        parte: "national",
+
+        tituloPt:
+            "11.41 — Detalhes de posicionamento de luzes indicadoras de direção para embarcações de pesca, dragas e embarcações engajadas em operações submarinas.",
+
+        tituloEn:
+            "11.41 — Details of location of direction-indicating lights for fishing vessels, dredgers and vessels engaged in underwater operations",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece o ANEXO I do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in ANNEX I of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.41 não estabelece alterações expressas aos requisitos de posicionamento das luzes indicadoras de direção previstos na seção 4 do Anexo I do RIPEAM."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Definições nacionais",
+
+                texto:
+                    "Considerar também as definições complementares do artigo 11.3 da NORMAM-202/DPC."
+            },
+
+            {
+                titulo: "Operações submarinas",
+
+                texto:
+                    "Distinguir as luzes indicadoras do bordo em que existe uma obstrução das luzes indicadoras do bordo pelo qual outra embarcação poderá passar, conforme a Regra 27(d)."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Direction-indicating lights",
+                pt: "Luzes indicadoras de direção",
+                significado:
+                    "Luzes cujo posicionamento é disciplinado pela seção 4 do Anexo I."
+            },
+
+            {
+                en: "Dredger",
+                pt: "Draga",
+                significado:
+                    "Embarcação empregada em operações de dragagem."
+            },
+
+            {
+                en: "Underwater operations",
+                pt: "Operações submarinas",
+                significado:
+                    "Operações contempladas pelas disposições pertinentes da Regra 27."
+            },
+
+            {
+                en: "Outlying gear",
+                pt: "Equipamento de pesca estendido",
+                significado:
+                    "Equipamento de pesca cuja extensão poderá exigir sinalização adicional conforme a Regra 26(c)(ii)."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar as Regras 26 e 27 e a seção 4 do Anexo I na Biblioteca Normativa."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VII, artigo 11.41, página 11-9, REV.1. Referência cruzada: RIPEAM 72, Anexo I, seção 4. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.42 — ANTEPARAS PARA LUZES DE BORDOS
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-42",
+
+        numero: 106,
+
+        parte: "national",
+
+        tituloPt:
+            "11.42 — Anteparas para luzes de bordos",
+
+        tituloEn:
+            "11.42 — Screens for sidelights",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece o ANEXO I do RIPEAM."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in ANNEX I of COLREG."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "Permanecem aplicáveis os requisitos relativos às anteparas das luzes de bordos estabelecidos na seção 5 do Anexo I."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Comprimento da embarcação",
+
+                texto:
+                    "Observar a distinção entre embarcações de comprimento igual ou superior a 20 m e embarcações de comprimento inferior a 20 m."
+            },
+
+            {
+                titulo: "Matt black",
+
+                texto:
+                    "A especificação internacional das anteparas refere-se à cor preta fosca."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Screens for sidelights",
+                pt: "Anteparas para luzes de bordos",
+                significado:
+                    "Anteparas destinadas a contribuir para a delimitação dos setores luminosos."
+            },
+
+            {
+                en: "Matt black",
+                pt: "Preto fosco",
+                significado:
+                    "Característica de acabamento estabelecida na seção 5 do Anexo I."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar as seções 5 e 9 do Anexo I para o estudo integrado das anteparas e dos setores horizontais."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VII, artigo 11.42, página 11-9, REV.1. Referência cruzada: RIPEAM, Anexo I, seção 5. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.43 — MARCAS
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-43",
+
+        numero: 107,
+
+        parte: "national",
+
+        tituloPt:
+            "11.43 — Marcas",
+
+        tituloEn:
+            "11.43 — Shapes",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece o ANEXO I do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in ANNEX I of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.43 não estabelece alterações expressas às características geométricas, dimensões e espaçamentos das marcas previstas na seção 6 do Anexo I."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Características das marcas",
+
+                texto:
+                    "Revisar as dimensões mínimas, as proporções geométricas e o espaçamento vertical das marcas."
+            },
+
+            {
+                titulo: "Embarcações menores",
+
+                texto:
+                    "Consultar a possibilidade de utilização de marcas de dimensões menores em embarcações de comprimento inferior a 20 m, conforme a seção 6(d) do Anexo I."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Ball",
+                pt: "Esfera",
+                significado:
+                    "Marca esférica definida na seção 6 do Anexo I."
+            },
+
+            {
+                en: "Cone",
+                pt: "Cone",
+                significado:
+                    "Marca cônica definida na seção 6 do Anexo I."
+            },
+
+            {
+                en: "Cylinder",
+                pt: "Cilindro",
+                significado:
+                    "Marca cilíndrica definida na seção 6 do Anexo I."
+            },
+
+            {
+                en: "Diamond",
+                pt: "Losango",
+                significado:
+                    "Marca constituída por dois cones unidos pelas bases."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar o Anexo I, seção 6, e as regras que estabelecem a obrigatoriedade de exibição de cada marca."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VII, artigo 11.43, página 11-9, REV.1. Referência cruzada: RIPEAM 72, Anexo I, seção 6. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.44 — ESPECIFICAÇÕES DE CORES PARA LUZES
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-44",
+
+        numero: 108,
+
+        parte: "national",
+
+        tituloPt:
+            "11.44 — Especificações de cores para luzes",
+
+        tituloEn:
+            "11.44 — Colour specification of lights",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece o ANEXO I do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in ANNEX I of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "As especificações cromáticas permanecem aquelas estabelecidas na seção 7 do Anexo I, fundamentadas nas coordenadas de cromaticidade indicadas pela publicação."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Especificação cromática",
+
+                texto:
+                    "Não confundir as características técnicas das cores das luzes com a configuração de cores prescrita para cada categoria de embarcação."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Colour specification",
+                pt: "Especificação de cor",
+                significado:
+                    "Requisito técnico relativo às características cromáticas das luzes."
+            },
+
+            {
+                en: "Chromaticity coordinates",
+                pt: "Coordenadas de cromaticidade",
+                significado:
+                    "Coordenadas utilizadas para delimitar as regiões cromáticas previstas na seção 7 do Anexo I."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar as tabelas de coordenadas de cromaticidade já disponibilizadas na seção 7 do Anexo I da Biblioteca Normativa."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VII, artigo 11.44, página 11-9, REV.1. Referência cruzada: RIPEAM 72, Anexo I, seção 7. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.45 — INTENSIDADE DAS LUZES
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-45",
+
+        numero: 109,
+
+        parte: "national",
+
+        tituloPt:
+            "11.45 — Intensidade das luzes",
+
+        tituloEn:
+            "11.45 — Intensity of lights",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece o ANEXO I do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in ANNEX I of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.45 não modifica expressamente os critérios de intensidade luminosa estabelecidos na seção 8 do Anexo I."
+            },
+
+            {
+                titulo: "Relação com a Regra Especial 22",
+
+                texto:
+                    "O alcance mínimo de visibilidade das luzes e sua intensidade luminosa constituem requisitos relacionados, tratados respectivamente pela Regra 22 e pela seção 8 do Anexo I."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Unidades",
+
+                texto:
+                    "A intensidade luminosa é expressa em candelas, enquanto o alcance luminoso considerado pela seção 8 é expresso em milhas náuticas."
+            },
+
+            {
+                titulo: "Fórmula internacional",
+
+                texto:
+                    "Consultar a expressão original de intensidade luminosa e os valores tabelados na seção 8 do Anexo I."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Luminous intensity",
+                pt: "Intensidade luminosa",
+                significado:
+                    "Grandeza fotométrica expressa em candelas."
+            },
+
+            {
+                en: "Luminous range",
+                pt: "Alcance luminoso",
+                significado:
+                    "Alcance considerado na determinação da intensidade luminosa exigida."
+            },
+
+            {
+                en: "Atmospheric transmissivity",
+                pt: "Transmissividade atmosférica",
+                significado:
+                    "Propriedade considerada no cálculo normativo da intensidade luminosa."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 22 e a seção 8 do Anexo I para revisar a relação entre alcance luminoso e intensidade mínima exigida."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VII, artigo 11.45, página 11-9, REV.1. Referência cruzada: RIPEAM 72, Regra 22 e Anexo I, seção 8. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.46 — SETORES HORIZONTAIS
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-46",
+
+        numero: 110,
+
+        parte: "national",
+
+        tituloPt:
+            "11.46 — Setores horizontais",
+
+        tituloEn:
+            "11.46 — Horizontal sectors",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece o ANEXO I do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in ANNEX I of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "Os requisitos relativos à distribuição horizontal da intensidade luminosa permanecem aqueles estabelecidos na seção 9 do Anexo I."
+            },
+
+            {
+                titulo: "Relação com o artigo 11.21",
+
+                texto:
+                    "A definição nacional de luz de mastro deverá ser estudada conjuntamente com os requisitos técnicos relativos aos setores horizontais."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Setor nominal versus tolerância técnica",
+
+                texto:
+                    "Os setores angulares definidos na Regra 21 não deverão ser confundidos com os requisitos de redução da intensidade luminosa nos limites desses setores."
+            },
+
+            {
+                titulo: "Obstruções",
+
+                texto:
+                    "Consultar as disposições da seção 9 relativas às obstruções dos setores de visibilidade das luzes circulares."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Horizontal sector",
+                pt: "Setor horizontal",
+                significado:
+                    "Setor angular de distribuição da luz no plano horizontal."
+            },
+
+            {
+                en: "Practical cut-off",
+                pt: "Corte prático",
+                significado:
+                    "Limite técnico de redução da intensidade luminosa previsto na seção 9."
+            },
+
+            {
+                en: "Obscured sector",
+                pt: "Setor obscurecido",
+                significado:
+                    "Setor cuja visibilidade é prejudicada pela presença de uma obstrução."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a seção 9 do Anexo I e o artigo 11.21 da NORMAM-202/DPC."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VII, artigo 11.46, página 11-9, REV.1. Referências cruzadas: artigo 11.21 e RIPEAM 72, Anexo I, seção 9. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.47 — SETORES VERTICAIS
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-47",
+
+        numero: 111,
+
+        parte: "national",
+
+        tituloPt:
+            "11.47 — Setores verticais",
+
+        tituloEn:
+            "11.47 — Vertical sectors",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece o ANEXO I do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in ANNEX I of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.47 preserva os requisitos de distribuição vertical da intensidade luminosa estabelecidos na seção 10 do Anexo I."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Embarcações a vela",
+
+                texto:
+                    "A seção 10 estabelece requisitos específicos para as luzes elétricas das embarcações a vela em movimento."
+            },
+
+            {
+                titulo: "Posicionamento versus setor",
+
+                texto:
+                    "Não confundir os requisitos de posicionamento vertical do artigo 11.39 com os requisitos de distribuição angular vertical da intensidade luminosa."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Vertical sector",
+                pt: "Setor vertical",
+                significado:
+                    "Setor angular de distribuição da intensidade luminosa no plano vertical."
+            },
+
+            {
+                en: "Minimum intensity",
+                pt: "Intensidade mínima",
+                significado:
+                    "Intensidade luminosa mínima exigida nas condições estabelecidas pela norma."
+            },
+
+            {
+                en: "Heel",
+                pt: "Inclinação transversal",
+                significado:
+                    "Inclinação da embarcação que pode modificar a orientação espacial de suas luzes."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Revisar os limites angulares e os percentuais de intensidade luminosa apresentados na seção 10 do Anexo I."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VII, artigo 11.47, página 11-9, REV.1. Referência cruzada: RIPEAM 72, Anexo I, seção 10. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.48 — INTENSIDADE DE LUZES NÃO ELÉTRICAS
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-48",
+
+        numero: 112,
+
+        parte: "national",
+
+        tituloPt:
+            "11.48 — Intensidade de luzes não elétricas",
+
+        tituloEn:
+            "11.48 — Intensity of non-electric lights",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece o ANEXO I do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in ANNEX I of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "A intensidade das luzes não elétricas permanece disciplinada pela seção 11 do Anexo I."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "As far as practicable",
+
+                texto:
+                    "Observar a expressão na medida do praticável, utilizada na seção 11 do Anexo I relativamente ao cumprimento das intensidades mínimas."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Non-electric lights",
+                pt: "Luzes não elétricas",
+                significado:
+                    "Luzes cuja intensidade é especificamente contemplada pela seção 11 do Anexo I."
+            },
+
+            {
+                en: "As far as practicable",
+                pt: "Na medida do praticável",
+                significado:
+                    "Expressão normativa que deverá ser interpretada no contexto do requisito correspondente."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar conjuntamente as seções 8 e 11 do Anexo I."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VII, artigo 11.48, página 11-9, REV.1. Referência cruzada: RIPEAM 72, Anexo I, seção 11. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.49 — LUZ DE MANOBRA
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-49",
+
+        numero: 113,
+
+        parte: "national",
+
+        tituloPt:
+            "11.49 — Luz de manobra",
+
+        tituloEn:
+            "11.49 — Manoeuvring light",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece o ANEXO I do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in ANNEX I of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.49 não estabelece alterações expressas à seção 12 do Anexo I, relativa ao posicionamento da luz de manobra."
+            },
+
+            {
+                titulo: "Relação com a Regra 34",
+
+                texto:
+                    "As características dos sinais luminosos de manobra são tratadas pela Regra 34(b), enquanto os requisitos de posicionamento da respectiva luz são estabelecidos na seção 12 do Anexo I."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Sinal versus instalação",
+
+                texto:
+                    "Distinguir os requisitos relativos à duração e aos intervalos dos lampejos daqueles relativos ao posicionamento físico da luz."
+            },
+
+            {
+                titulo: "Alterações nacionais",
+
+                texto:
+                    "O artigo 11.39 altera requisitos específicos de posicionamento vertical das luzes. Entretanto, o artigo 11.49 não estabelece alteração expressa à seção 12 do Anexo I."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Manoeuvring light",
+                pt: "Luz de manobra",
+                significado:
+                    "Luz utilizada para os sinais luminosos previstos na Regra 34(b)."
+            },
+
+            {
+                en: "Flash",
+                pt: "Lampejo",
+                significado:
+                    "Emissão luminosa empregada nos sinais de manobra."
+            },
+
+            {
+                en: "Fore-and-aft centreline",
+                pt: "Linha de centro longitudinal",
+                significado:
+                    "Referência de posicionamento da luz de manobra prevista na seção 12 do Anexo I."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 34(b), a seção 12 do Anexo I e o artigo 11.34 da NORMAM-202/DPC."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais luminosos",
+                href: "#colreg-sinais-luminosos"
+            },
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VII, artigo 11.49, página 11-10, REV.1. Referências cruzadas: artigo 11.34 e RIPEAM 72, Regra 34(b) e Anexo I, seção 12. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.50 — APROVAÇÃO
+    //
+    // DISPOSIÇÃO NACIONAL PRÓPRIA
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-50",
+
+        numero: 114,
+
+        parte: "national",
+
+        tituloPt:
+            "11.50 — Aprovação",
+
+        tituloEn:
+            "11.50 — Approval",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "A construção de luzes e marcas, assim como a instalação dessas luzes a bordo de embarcações, deverá atender a requisitos específicos estabelecidos pelo RIPEAM 72 e pela DPC."
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "The construction of lights and shapes, as well as the installation of such lights on board vessels, shall comply with specific requirements established by COLREG 72 and by the Directorate of Ports and Coasts (DPC)."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Disposição nacional própria",
+
+                texto:
+                    "Diferentemente dos artigos 11.41 a 11.49, o artigo 11.50 apresenta uma redação própria, em vez de simplesmente remeter ao Anexo I do RIPEAM."
+            },
+
+            {
+                titulo: "Objetos abrangidos",
+
+                itens: [
+
+                    "Construção de luzes.",
+
+                    "Construção de marcas.",
+
+                    "Instalação das luzes a bordo de embarcações."
+
+                ]
+            },
+
+            {
+                titulo: "Requisitos internacionais e nacionais",
+
+                texto:
+                    "O dispositivo determina o atendimento aos requisitos específicos estabelecidos pelo RIPEAM 72 e pela DPC."
+            },
+
+            {
+                titulo: "Comparação com o Anexo I",
+
+                texto:
+                    "A seção 14 do Anexo I do RIPEAM estabelece que a construção das luzes e marcas e a instalação das luzes a bordo deverão satisfazer a autoridade competente do Estado cuja bandeira a embarcação está autorizada a arvorar."
+            },
+
+            {
+                titulo: "Integração normativa",
+
+                texto:
+                    "Na navegação interior brasileira, a avaliação dos requisitos de instalação deverá considerar as alterações nacionais expressamente estabelecidas, incluindo aquelas relativas ao posicionamento vertical e horizontal das luzes."
+            },
+
+            {
+                titulo: "Limites do dispositivo",
+
+                texto:
+                    "O artigo 11.50 não especifica procedimentos administrativos de aprovação, documentação exigida, métodos de ensaio ou prazos de validade. Tais elementos não deverão ser presumidos a partir deste artigo isoladamente."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Deverá atender",
+
+                texto:
+                    "A redação estabelece uma obrigação de atendimento aos requisitos específicos aplicáveis."
+            },
+
+            {
+                titulo: "RIPEAM 72 e DPC",
+
+                texto:
+                    "Preservar a conjunção e utilizada no dispositivo. A norma não apresenta os requisitos internacionais e nacionais como alternativas de livre escolha."
+            },
+
+            {
+                titulo: "Construção e instalação",
+
+                texto:
+                    "A construção das luzes e marcas e a instalação das luzes a bordo constituem aspectos distintos expressamente contemplados pelo artigo."
+            },
+
+            {
+                titulo: "Aprovação e isenção",
+
+                texto:
+                    "Não confundir o atendimento aos requisitos do artigo 11.50 com a possibilidade de concessão de isenções prevista no artigo 11.38."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Approval",
+                pt: "Aprovação",
+                significado:
+                    "Matéria disciplinada pela seção 14 do Anexo I e pelo artigo 11.50 da NORMAM-202/DPC."
+            },
+
+            {
+                en: "Construction",
+                pt: "Construção",
+                significado:
+                    "Aspecto relativo às características construtivas das luzes e marcas."
+            },
+
+            {
+                en: "Installation on board",
+                pt: "Instalação a bordo",
+                significado:
+                    "Instalação das luzes na embarcação, observados os requisitos aplicáveis."
+            },
+
+            {
+                en: "Appropriate authority",
+                pt: "Autoridade competente",
+                significado:
+                    "Expressão utilizada na disposição internacional relativa à aprovação."
+            },
+
+            {
+                en: "Specific requirements",
+                pt: "Requisitos específicos",
+                significado:
+                    "Exigências técnicas estabelecidas pelas disposições normativas aplicáveis."
+            },
+
+            {
+                en: "Compliance",
+                pt: "Conformidade",
+                significado:
+                    "Atendimento aos requisitos normativos aplicáveis."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Construção da luz",
+
+                texto:
+                    "A conformidade das características construtivas de uma luz não demonstra, isoladamente, que sua instalação a bordo atende aos requisitos normativos."
+            },
+
+            {
+                titulo: "Situação 2 — Instalação a bordo",
+
+                texto:
+                    "A avaliação da instalação deverá considerar, conforme aplicável, o posicionamento, os espaçamentos, os setores luminosos e as alterações nacionais estabelecidas pela NORMAM-202/DPC."
+            },
+
+            {
+                titulo: "Situação 3 — Requisitos nacionais",
+
+                texto:
+                    "Na avaliação do posicionamento das luzes de uma embarcação de navegação interior, deverão ser consideradas as disposições específicas dos artigos 11.39 e 11.40."
+            },
+
+            {
+                titulo: "Situação 4 — Isenção",
+
+                texto:
+                    "Uma instalação que não atenda a determinado requisito não deverá ser considerada automaticamente isenta. A possibilidade de concessão de isenção é tratada separadamente pelo artigo 11.38."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VII, artigo 11.50, página 11-10, REV.1. Referências cruzadas: artigos 11.38, 11.39 e 11.40; RIPEAM 72, Anexo I, seção 14. Conteúdo programático PSCPP: 39.2.1."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 31
+//
+// NORMAM-202/DPC
+// CAPÍTULO 11
+//
+// SEÇÃO VII — COMPLETA
+//
+// ARTIGOS 11.41 A 11.50 — COMPLETOS
+//
+// TOTAL: 114 REGISTROS NORMATIVOS
+//
+// PRÓXIMO BLOCO:
+//
+// SEÇÃO VIII — SINAIS ADICIONAIS PARA
+// EMBARCAÇÕES DE PESCA PESCANDO MUITO
+// PRÓXIMAS UMA DAS OUTRAS
+//
+// ARTIGOS 11.51 A 11.53
+// =====================================================
+
+
+   
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 32 — NORMAM-202/DPC
+//
+// CAPÍTULO 11
+//
+// SEÇÃO VIII — SINAIS ADICIONAIS PARA
+// EMBARCAÇÕES DE PESCA PESCANDO MUITO
+// PRÓXIMAS UMA DAS OUTRAS
+//
+// ARTIGOS 11.51 A 11.53
+//
+// Conteúdo programático PSCPP: 39.2.1
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // 11.51 — GENERALIDADES
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-51",
+
+        numero: 115,
+
+        parte: "national",
+
+        tituloPt:
+            "11.51 — Generalidades",
+
+        tituloEn:
+            "11.51 — General",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece o ANEXO II do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in ANNEX II of COLREG 72."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.51 não estabelece alterações expressas aos requisitos gerais dos sinais adicionais para embarcações de pesca previstos na seção 1 do Anexo II do RIPEAM."
+            },
+
+            {
+                titulo: "Características técnicas",
+
+                itens: [
+
+                    "As luzes adicionais deverão ser posicionadas onde possam ser mais bem vistas.",
+
+                    "Espaçamento mínimo entre as luzes: 0,9 m.",
+
+                    "Posicionamento abaixo das luzes prescritas pelas Regras 26(b)(i) e 26(c)(i), conforme aplicável.",
+
+                    "Visibilidade em todo o horizonte.",
+
+                    "Alcance mínimo de uma milha náutica, porém inferior ao alcance das luzes prescritas para embarcações de pesca pela Regra 26."
+
+                ]
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "0,9 m versus 1 m",
+
+                texto:
+                    "Não confundir o espaçamento mínimo específico do Anexo II, de 0,9 m, com o espaçamento vertical de 1 m estabelecido pelo artigo 11.39.3 da NORMAM-202/DPC."
+            },
+
+            {
+                titulo: "Sinais adicionais",
+
+                texto:
+                    "Os sinais do Anexo II não substituem as luzes prescritas pela Regra 26."
+            },
+
+            {
+                titulo: "Alcance luminoso",
+
+                texto:
+                    "O alcance deverá ser de pelo menos uma milha náutica, mas inferior ao das luzes principais de pesca indicadas na Regra 26."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Additional signals",
+                pt: "Sinais adicionais",
+                significado:
+                    "Sinais complementares previstos no Anexo II do RIPEAM."
+            },
+
+            {
+                en: "Fishing in close proximity",
+                pt: "Pescando muito próximas umas das outras",
+                significado:
+                    "Condição operacional contemplada pelo Anexo II."
+            },
+
+            {
+                en: "All-round lights",
+                pt: "Luzes circulares",
+                significado:
+                    "Luzes com setor horizontal de visibilidade de 360°."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a seção 1 do Anexo II e a Regra 26 do RIPEAM para identificar os requisitos gerais e as configurações principais de luzes das embarcações de pesca."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VIII, artigo 11.51, página 11-10, REV.1. Referência cruzada: RIPEAM 72, Anexo II, seção 1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.52 — SINAIS PARA EMBARCAÇÕES
+    // DE PESCA DE ARRASTO
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-52",
+
+        numero: 116,
+
+        parte: "national",
+
+        tituloPt:
+            "11.52 — Sinais para embarcações de pesca de arrasto",
+
+        tituloEn:
+            "11.52 — Signals for trawlers",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece o ANEXO II do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in ANNEX II of COLREG 72."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.52 preserva as disposições da seção 2 do Anexo II do RIPEAM relativas às embarcações de pesca de arrasto."
+            },
+
+            {
+                titulo: "Lançamento das redes",
+
+                texto:
+                    "Shooting their nets — duas luzes brancas em linha vertical."
+            },
+
+            {
+                titulo: "Recolhimento das redes",
+
+                texto:
+                    "Hauling their nets — uma luz branca sobre uma luz vermelha, em linha vertical."
+            },
+
+            {
+                titulo: "Rede presa a uma obstrução",
+
+                texto:
+                    "Net fast upon an obstruction — duas luzes vermelhas em linha vertical."
+            },
+
+            {
+                titulo: "Pesca de arrasto em parelha",
+
+                texto:
+                    "Pair trawling — observar também as disposições relativas ao emprego noturno de holofote dirigido para vante e na direção da outra embarcação da parelha."
+            },
+
+            {
+                titulo: "Obrigatoriedade e faculdade",
+
+                texto:
+                    "A seção 2 do Anexo II estabelece requisitos obrigatórios para embarcações de comprimento igual ou superior a 20 m e admite a exibição desses sinais por embarcações de comprimento inferior a 20 m, nas condições previstas."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "White over white",
+
+                texto:
+                    "Duas luzes brancas: lançamento das redes."
+            },
+
+            {
+                titulo: "White over red",
+
+                texto:
+                    "Luz branca sobre vermelha: recolhimento das redes, no contexto dos sinais adicionais de pesca de arrasto."
+            },
+
+            {
+                titulo: "Red over red",
+
+                texto:
+                    "Duas luzes vermelhas: rede presa a uma obstrução, no contexto dos sinais adicionais de pesca de arrasto."
+            },
+
+            {
+                titulo: "Identificação pelo conjunto",
+
+                texto:
+                    "Uma sequência isolada de luzes não é suficiente para determinar a categoria da embarcação. A configuração completa deverá ser considerada."
+            },
+
+            {
+                titulo: "Praticagem versus pesca",
+
+                texto:
+                    "A sequência branca sobre vermelha também é empregada na identificação das embarcações engajadas em serviço de praticagem, conforme a Regra 29."
+            },
+
+            {
+                titulo: "Sem governo versus pesca",
+
+                texto:
+                    "A sequência vermelha sobre vermelha também é empregada na identificação de embarcações sem governo, conforme a Regra 27(a)."
+            },
+
+            {
+                titulo: "Limite de 20 m",
+
+                texto:
+                    "Uma embarcação de exatamente 20 m está incluída no grupo de comprimento igual ou superior a 20 m."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Trawler",
+                pt: "Embarcação de pesca de arrasto",
+                significado:
+                    "Embarcação engajada na modalidade de pesca contemplada pela Regra 26(b)."
+            },
+
+            {
+                en: "Shooting nets",
+                pt: "Lançamento das redes",
+                significado:
+                    "Operação identificada por duas luzes brancas adicionais em linha vertical."
+            },
+
+            {
+                en: "Hauling nets",
+                pt: "Recolhimento das redes",
+                significado:
+                    "Operação identificada por uma luz branca sobre uma vermelha."
+            },
+
+            {
+                en: "Net fast upon an obstruction",
+                pt: "Rede presa a uma obstrução",
+                significado:
+                    "Condição identificada por duas luzes vermelhas adicionais."
+            },
+
+            {
+                en: "Pair trawling",
+                pt: "Pesca de arrasto em parelha",
+                significado:
+                    "Operação de pesca de arrasto realizada em conjunto por duas embarcações."
+            },
+
+            {
+                en: "Searchlight",
+                pt: "Holofote",
+                significado:
+                    "Equipamento luminoso empregado na sinalização noturna da pesca de arrasto em parelha, conforme o Anexo II."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Reconhecimento de luzes",
+
+                texto:
+                    "Ao identificar uma embarcação de pesca de arrasto, considerar inicialmente as luzes principais previstas na Regra 26(b) e, posteriormente, os sinais adicionais previstos no Anexo II."
+            },
+
+            {
+                titulo: "Avaliação da operação de pesca",
+
+                texto:
+                    "Os sinais adicionais permitem distinguir o lançamento das redes, seu recolhimento e a condição de rede presa a uma obstrução."
+            },
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar integralmente a seção 2 do Anexo II na Biblioteca Normativa para verificar as condições de obrigatoriedade e aplicação de cada sinal."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VIII, artigo 11.52, página 11-10, REV.1. Referências cruzadas: RIPEAM 72, Regra 26 e Anexo II, seção 2. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.53 — SINAIS PARA EMBARCAÇÕES
+    // ENGAJADAS NA PESCA COM REDE DE CERCO
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-53",
+
+        numero: 117,
+
+        parte: "national",
+
+        tituloPt:
+            "11.53 — Sinais para embarcações engajadas na pesca com rede de cerco",
+
+        tituloEn:
+            "11.53 — Signals for purse seiners",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece o ANEXO II do RIPEAM 72."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in ANNEX II of COLREG 72."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "O artigo 11.53 preserva as disposições da seção 3 do Anexo II do RIPEAM relativas às embarcações engajadas na pesca com rede de cerco."
+            },
+
+            {
+                titulo: "Configuração luminosa",
+
+                itens: [
+
+                    "Duas luzes amarelas.",
+
+                    "Disposição em linha vertical.",
+
+                    "Lampejos alternados a cada segundo.",
+
+                    "Durações iguais de iluminação e ocultação."
+
+                ]
+            },
+
+            {
+                titulo: "Condição operacional",
+
+                texto:
+                    "Essas luzes somente poderão ser exibidas quando a embarcação estiver com sua manobra dificultada pelo equipamento de pesca."
+            },
+
+            {
+                titulo: "Natureza permissiva",
+
+                texto:
+                    "A seção 3 do Anexo II utiliza a expressão may exhibit, indicando a faculdade de exibição das luzes, observada a condição operacional estabelecida."
+            },
+
+            {
+                titulo: "Alternância luminosa",
+
+                texto:
+                    "A característica do sinal consiste na alternância entre as duas luzes amarelas, e não no lampejo simultâneo de ambas."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Yellow over yellow",
+
+                texto:
+                    "Duas luzes amarelas dispostas verticalmente."
+            },
+
+            {
+                titulo: "Alternately",
+
+                texto:
+                    "Os lampejos deverão ocorrer alternadamente."
+            },
+
+            {
+                titulo: "Every second",
+
+                texto:
+                    "A alternância ocorre a cada segundo."
+            },
+
+            {
+                titulo: "Equal light and occultation duration",
+
+                texto:
+                    "As durações de iluminação e ocultação deverão ser iguais."
+            },
+
+            {
+                titulo: "May exhibit",
+
+                texto:
+                    "Não transformar a faculdade de exibição prevista no Anexo II em obrigação geral."
+            },
+
+            {
+                titulo: "Only when hampered",
+
+                texto:
+                    "A exibição dessas luzes está condicionada à dificuldade de manobra decorrente do equipamento de pesca."
+            },
+
+            {
+                titulo: "Categoria normativa",
+
+                texto:
+                    "A dificuldade de manobra pelo equipamento de pesca, mencionada no Anexo II, não deverá ser automaticamente confundida com a classificação de embarcação com capacidade de manobra restrita da Regra 3(g)."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Purse seiner",
+                pt: "Embarcação de pesca com rede de cerco",
+                significado:
+                    "Embarcação contemplada pela seção 3 do Anexo II."
+            },
+
+            {
+                en: "Purse seine",
+                pt: "Rede de cerco",
+                significado:
+                    "Equipamento de pesca utilizado na modalidade de pesca de cerco."
+            },
+
+            {
+                en: "Flashing alternately",
+                pt: "Lampejando alternadamente",
+                significado:
+                    "Característica temporal de alternância entre as duas luzes."
+            },
+
+            {
+                en: "Occultation",
+                pt: "Ocultação",
+                significado:
+                    "Período durante o qual a luz permanece apagada."
+            },
+
+            {
+                en: "Hampered by fishing gear",
+                pt: "Com a manobra dificultada pelo equipamento de pesca",
+                significado:
+                    "Condição operacional exigida para a exibição dos sinais adicionais da seção 3."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Reconhecimento noturno",
+
+                texto:
+                    "A identificação de duas luzes amarelas em linha vertical, lampejando alternadamente, deverá ser analisada em conjunto com as demais luzes exibidas pela embarcação de pesca."
+            },
+
+            {
+                titulo: "Sequência temporal",
+
+                itens: [
+
+                    "Primeiro segundo: luz superior acesa e inferior apagada.",
+
+                    "Segundo segundo: luz superior apagada e inferior acesa.",
+
+                    "Terceiro segundo: repetição da primeira condição.",
+
+                    "Quarto segundo: repetição da segunda condição."
+
+                ]
+            },
+
+            {
+                titulo: "Referência cruzada",
+
+                texto:
+                    "Consultar a seção 3 do Anexo II e as disposições pertinentes da Regra 26 do RIPEAM."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Sinais luminosos",
+                href: "#colreg-sinais-luminosos"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção VIII, artigo 11.53, página 11-10, REV.1. Referências cruzadas: RIPEAM 72, Regra 26 e Anexo II, seção 3. Conteúdo programático PSCPP: 39.2.1."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 32
+//
+// NORMAM-202/DPC
+// CAPÍTULO 11
+//
+// SEÇÃO VIII — COMPLETA
+//
+// ARTIGOS 11.51 A 11.53 — COMPLETOS
+//
+// TOTAL: 117 REGISTROS NORMATIVOS
+//
+// PRÓXIMO BLOCO:
+//
+// SEÇÃO IX — DETALHES TÉCNICOS DE
+// APARELHOS DE SINALIZAÇÃO SONORA
+//
+// ARTIGOS 11.54 A 11.56
+// =====================================================
+     
+            
