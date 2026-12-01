@@ -29826,3 +29826,3888 @@ if (
 // INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
 // =====================================================
 
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 20 — ANNEX III
+//
+// TECHNICAL DETAILS OF SOUND SIGNAL APPLIANCES
+//
+// SECTION 1 — WHISTLES
+//
+// Referência: COLREG — Consolidated Edition 2018
+// Conteúdo programático: 39.1.8
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    {
+
+        id: "anexo-3-secao-1",
+
+        numero: 56,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo III — Seção 1 — Apitos",
+
+        tituloEn:
+            "Annex III — Section 1 — Whistles",
+
+        // =============================================
+        // TEXTO NORMATIVO EM PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "(As alíneas (a) e (c) entrarão em vigor em 29 de novembro de 2003, conforme alteradas pela Resolução A.910(22))"
+            },
+
+            // =========================================
+            // 1(a) — FREQUÊNCIAS E AUDIBILIDADE
+            // =========================================
+
+            {
+                titulo: "1(a) — Frequências e alcance de audibilidade",
+
+                texto:
+                    "A frequência fundamental do sinal deverá situar-se na faixa de 70 a 700 Hz. O alcance de audibilidade do sinal de um apito deverá ser determinado por aquelas frequências, que poderão incluir a frequência fundamental e/ou uma ou mais frequências superiores, situadas na faixa de 180 a 700 Hz (+/-1%) para uma embarcação de comprimento igual ou superior a 20 metros, ou de 180 a 2100 Hz (+/-1%) para uma embarcação de comprimento inferior a 20 metros, e que proporcionem os níveis de pressão sonora especificados na alínea 1(c) abaixo."
+            },
+
+            // =========================================
+            // 1(b) — FREQUÊNCIA FUNDAMENTAL
+            // =========================================
+
+            {
+                titulo: "1(b) — Limites das frequências fundamentais",
+
+                texto:
+                    "Para assegurar uma ampla variedade de características dos apitos, a frequência fundamental de um apito deverá estar compreendida entre os seguintes limites:",
+
+                itens: [
+
+                    "(i) 70 a 200 Hz, para uma embarcação de comprimento igual ou superior a 200 metros;",
+
+                    "(ii) 130 a 350 Hz, para uma embarcação de comprimento igual ou superior a 75 metros, mas inferior a 200 metros;",
+
+                    "(iii) 250 a 700 Hz, para uma embarcação de comprimento inferior a 75 metros."
+
+                ]
+            },
+
+            // =========================================
+            // 1(c) — INTENSIDADE E AUDIBILIDADE
+            // =========================================
+
+            {
+                titulo: "1(c) — Intensidade do sinal sonoro e alcance de audibilidade",
+
+                texto:
+                    "Um apito instalado em uma embarcação deverá proporcionar, na direção de intensidade máxima do apito e a uma distância de 1 metro dele, um nível de pressão sonora em pelo menos uma banda de um terço de oitava, dentro da faixa de frequências de 180 a 700 Hz (+/-1%) para uma embarcação de comprimento igual ou superior a 20 metros, ou de 180 a 2100 Hz (+/-1%) para uma embarcação de comprimento inferior a 20 metros, não inferior ao valor apropriado indicado na tabela abaixo."
+            },
+
+            {
+                titulo: "Tabela — Nível em banda de 1/3 de oitava a 1 metro, em dB, referido a 2 × 10⁻⁵ N/m², e alcance de audibilidade em milhas náuticas",
+
+                itens: [
+
+                    "Comprimento igual ou superior a 200 m — 143 dB — 2 milhas náuticas.",
+
+                    "Comprimento igual ou superior a 75 m, mas inferior a 200 m — 138 dB — 1,5 milha náutica.",
+
+                    "Comprimento igual ou superior a 20 m, mas inferior a 75 m — 130 dB — 1 milha náutica.",
+
+                    "Comprimento inferior a 20 m — 120 dB* / 115 dB** / 111 dB*** — 0,5 milha náutica."
+
+                ]
+            },
+
+            {
+                titulo: "Notas da tabela",
+
+                itens: [
+
+                    "* Quando as frequências medidas estiverem situadas na faixa de 180 a 450 Hz.",
+
+                    "** Quando as frequências medidas estiverem situadas na faixa de 450 a 800 Hz.",
+
+                    "*** Quando as frequências medidas estiverem situadas na faixa de 800 a 2100 Hz."
+
+                ]
+            },
+
+            // =========================================
+            // 1(d) — PROPRIEDADES DIRECIONAIS
+            // =========================================
+
+            {
+                titulo: "1(d) — Propriedades direcionais",
+
+                texto:
+                    "O nível de pressão sonora de um apito direcional não deverá ser mais de 4 dB inferior ao nível de pressão sonora prescrito no eixo, em qualquer direção no plano horizontal dentro de ±45 graus do eixo. O nível de pressão sonora em qualquer outra direção no plano horizontal não deverá ser mais de 10 dB inferior ao nível de pressão sonora prescrito no eixo, de modo que o alcance em qualquer direção seja de pelo menos metade do alcance no eixo de vante. O nível de pressão sonora deverá ser medido naquela banda de um terço de oitava que determina o alcance de audibilidade."
+            },
+
+            // =========================================
+            // 1(e) — POSICIONAMENTO DOS APITOS
+            // =========================================
+
+            {
+                titulo: "1(e) — Posicionamento dos apitos",
+
+                texto:
+                    "Quando um apito direcional for utilizado como o único apito de uma embarcação, deverá ser instalado com sua intensidade máxima dirigida diretamente para vante."
+            },
+
+            {
+                texto:
+                    "Um apito deverá ser posicionado tão alto quanto praticável em uma embarcação, a fim de reduzir a interceptação do som emitido por obstruções e também minimizar o risco de danos à audição do pessoal. O nível de pressão sonora do próprio sinal da embarcação nos postos de escuta não deverá exceder 110 dB(A) e, tanto quanto praticável, não deveria exceder 100 dB(A)."
+            },
+
+            // =========================================
+            // 1(f) — MAIS DE UM APITO
+            // =========================================
+
+            {
+                titulo: "1(f) — Instalação de mais de um apito",
+
+                texto:
+                    "Se os apitos forem instalados a uma distância superior a 100 metros entre si, deverão ser dispostos de modo que não sejam acionados simultaneamente."
+            },
+
+            // =========================================
+            // 1(g) — SISTEMAS COMBINADOS
+            // =========================================
+
+            {
+                titulo: "1(g) — Sistemas combinados de apitos",
+
+                texto:
+                    "Se, devido à presença de obstruções, o campo sonoro de um único apito ou de um dos apitos mencionados na alínea 1(f) acima estiver sujeito a apresentar uma zona de nível de sinal muito reduzido, recomenda-se a instalação de um sistema combinado de apitos, de modo a superar essa redução."
+            },
+
+            {
+                texto:
+                    "Para os fins das Regras, um sistema combinado de apitos deverá ser considerado como um único apito. Os apitos de um sistema combinado deverão estar localizados a uma distância não superior a 100 metros entre si e dispostos de modo a serem acionados simultaneamente. A frequência de qualquer um dos apitos deverá diferir das frequências dos demais em pelo menos 10 Hz."
+            }
+
+        ],
+
+        // =============================================
+        // TEXTO ORIGINAL EM INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "(The subparagraphs (a) and (c) shall enter into force on 29 November 2003, as amended by Resolution A.910(22))"
+            },
+
+            {
+                titulo: "(a) Frequencies and range of audibility.",
+
+                texto:
+                    "The fundamental frequency of the signal shall lie within the range 70-700Hz. The range of audibility of the signal from a whistle shall be determined by those frequencies, which may include the fundamental and/or one or more higher frequencies, which lie within the range 180-700Hz (+/-1%) for a vessel of 20 metres or more in length, or 180-2100Hz (+/-1%) for a vessel of less than 20 metres in length and which provide the sound pressure levels specified in paragraph 1(c) below."
+            },
+
+            {
+                titulo: "(b) Limits of fundamental frequencies.",
+
+                texto:
+                    "To ensure a wide variety of whistle characteristics, the fundamental frequency of a whistle shall be between the following limits :",
+
+                itens: [
+
+                    "(i) 70 - 200 Hz, for a vessel 200 metres or more in length;",
+
+                    "(ii) 130 - 350 Hz, for a vessel 75 metres but less than 200 metres in length;",
+
+                    "(iii) 250 - 700 Hz, for a vessel less than 75 metres in length."
+
+                ]
+            },
+
+            {
+                titulo: "(c) Sound signal intensity and range of audibility.",
+
+                texto:
+                    "A whistle fitted in a vessel shall provide, in the direction of maximum. intensity of the whistle and at a distance of 1 metre from it, a sound pressure level in at least one 1/3rd-octave band within the range of frequencies 180-700Hz (+/-1%) for a vessel of 20 metres or more in length, or 180-2100Hz (+/-1%) for a vessel of less than 20 metres in length, of not less than the appropriate figure given in the table below."
+            },
+
+            {
+                titulo:
+                    "Length of vessel in metres | 1/3rd-octave band level at 1 metre in dB referred to 2 x 10⁻⁵ N/m² | Audibility range in nautical miles",
+
+                itens: [
+
+                    "200 or more | 143 | 2",
+
+                    "75 but less than 200 | 138 | 1.5",
+
+                    "20 but less than 75 | 130 | 1",
+
+                    "Less than 20 | 120* / 115** / 111*** | 0.5"
+
+                ]
+            },
+
+            {
+                itens: [
+
+                    "* When the measured frequencies lie within the range 180-450Hz",
+
+                    "** When the measured frequencies lie within the range 450-800Hz",
+
+                    "*** When the measure frequencies lie within the range 800-2100Hz"
+
+                ]
+            },
+
+            {
+                titulo: "(d) Directional properties.",
+
+                texto:
+                    "The sound pressure level of a directional whistle shall be not more than 4 dB below the prescribed sound pressure level on the axis at any direction in the horizontal plane within ±45 degrees of the axis. The sound pressure level at any other direction in the horizontal plane shall be not more than 10 dB below the prescribed sound pressure level on the axis, so that the range in any direction will be at least half the range on the forward axis. The sound pressure level shall be measured in that 1/3rd-octave band which determines the audibility range."
+            },
+
+            {
+                titulo: "(e) Positioning of whistles.",
+
+                texto:
+                    "When a directional whistle is to be used as the only whistle on a vessel, it shall be installed with its maximum intensity directed straight ahead."
+            },
+
+            {
+                texto:
+                    "A whistle shall be placed as high as practicable on a vessel, in order to reduce interception of the emitted sound by obstructions and also to minimize hearing damage risk to personnel. The sound pressure level of the vessel's own signal at listening posts shall not exceed 110 dB (A) and so far as practicable should not exceed 100 dB (A)."
+            },
+
+            {
+                titulo: "(f) Fitting of more than one whistle.",
+
+                texto:
+                    "If whistles are fitted at a distance apart of more than 100 m, it shall be so arranged that they are not sounded simultaneously."
+            },
+
+            {
+                titulo: "(g) Combined whistle systems.",
+
+                texto:
+                    "If due to the presence of obstructions the sound field of a single whistle or of one of the whistles referred to in paragraph 1(f) above is likely to have a zone of greatly reduced signal level, it is recommended that a combined whistle system be fitted so as to overcome this reduction. For the purposes of the Rules a combined whistle system is to be regarded as a single whistle. The whistles of a combined system shall be located at a distance apart of not more than 100metres and arranged to be sounded simultaneously. The frequency of any one whistle shall differ from those of the others by at least 10 Hz"
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Relação com a Regra 32(a)",
+
+                texto:
+                    "A definição regulamentar de whistle compreende qualquer aparelho de sinalização sonora capaz de produzir as apitadas prescritas e que satisfaça as especificações do Anexo III."
+            },
+
+            {
+                titulo: "Relação com a Regra 33",
+
+                texto:
+                    "Enquanto a Regra 33 estabelece os equipamentos de sinalização sonora exigidos conforme o comprimento da embarcação, o Anexo III estabelece suas características técnicas."
+            },
+
+            {
+                titulo: "Frequência fundamental",
+
+                texto:
+                    "A frequência fundamental corresponde à frequência básica de repetição de um sinal sonoro periódico. O Anexo III estabelece uma faixa geral de 70 a 700 Hz, posteriormente subdividida conforme o comprimento da embarcação."
+            },
+
+            {
+                titulo: "Frequência fundamental versus componentes de audibilidade",
+
+                texto:
+                    "As frequências utilizadas para determinar o alcance de audibilidade não precisam corresponder exclusivamente à frequência fundamental. Poderão incluir a fundamental e/ou componentes de frequência superior, desde que atendam às faixas e aos níveis de pressão sonora regulamentares."
+            },
+
+            {
+                titulo: "Faixas de frequência para avaliação da audibilidade",
+
+                itens: [
+
+                    "Embarcações de 20 metros ou mais: 180 a 700 Hz (+/-1%).",
+
+                    "Embarcações menores que 20 metros: 180 a 2100 Hz (+/-1%)."
+
+                ]
+            },
+
+            {
+                titulo: "Influência do comprimento da embarcação",
+
+                texto:
+                    "As faixas de frequência fundamental estabelecidas na alínea 1(b) tendem a associar embarcações maiores a frequências mais baixas e embarcações menores a frequências mais altas. Entretanto, as faixas regulamentares apresentam sobreposições."
+            },
+
+            {
+                titulo: "Sobreposição das frequências",
+
+                texto:
+                    "Uma frequência fundamental de 180 Hz, por exemplo, encontra-se tanto na faixa de embarcações de 200 metros ou mais quanto na faixa de embarcações de 75 metros a menos de 200 metros. Portanto, não é possível determinar inequivocamente o comprimento da embarcação apenas pela frequência fundamental percebida."
+            },
+
+            {
+                titulo: "Sound pressure level — SPL",
+
+                texto:
+                    "O nível de pressão sonora é uma grandeza logarítmica expressa em decibéis. A tabela da alínea 1(c) utiliza como pressão sonora de referência 2 × 10⁻⁵ N/m², equivalente a 20 micropascais."
+            },
+
+            {
+                titulo: "Expressão física do nível de pressão sonora",
+
+                texto:
+                    "Como complemento didático de acústica, o nível de pressão sonora pode ser expresso pela relação Lp = 20 × log10(p/p0), em que p é a pressão sonora eficaz e p0 é a pressão de referência. Essa expressão não constitui uma fórmula adicional prescrita pela Seção 1."
+            },
+
+            {
+                titulo: "Banda de um terço de oitava",
+
+                texto:
+                    "Uma banda de um terço de oitava corresponde a um intervalo de frequências definido em escala logarítmica. O requisito da alínea 1(c) deverá ser satisfeito em pelo menos uma dessas bandas dentro da faixa regulamentar aplicável."
+            },
+
+            {
+                titulo: "Condição de medição",
+
+                texto:
+                    "Os níveis mínimos de pressão sonora da tabela são especificados a 1 metro do apito e na direção de sua intensidade máxima. Não correspondem aos níveis de pressão sonora percebidos a uma milha náutica ou nos postos de escuta."
+            },
+
+            {
+                titulo: "Alcance de audibilidade",
+
+                texto:
+                    "Os alcances indicados na tabela constituem referências regulamentares associadas às características técnicas dos apitos. A distância efetiva de percepção poderá ser influenciada pelas condições de propagação acústica, pelo ruído ambiente e pelas condições de escuta."
+            },
+
+            {
+                titulo: "Propriedades direcionais",
+
+                texto:
+                    "O Anexo III estabelece dois limites de redução do nível de pressão sonora no plano horizontal, tomando como referência o nível prescrito no eixo do apito.",
+
+                itens: [
+
+                    "Dentro de ±45 graus do eixo: redução máxima de 4 dB.",
+
+                    "Nas demais direções: redução máxima de 10 dB.",
+
+                    "Alcance em qualquer direção: pelo menos metade do alcance no eixo de vante."
+
+                ]
+            },
+
+            {
+                titulo: "Posicionamento do apito",
+
+                texto:
+                    "A instalação elevada procura reduzir a interceptação do som pelas estruturas da embarcação e minimizar o risco de danos auditivos ao pessoal. Quando um apito direcional constitui o único apito da embarcação, sua intensidade máxima deverá estar dirigida diretamente para vante."
+            },
+
+            {
+                titulo: "Níveis sonoros nos postos de escuta",
+
+                texto:
+                    "A alínea 1(e) estabelece um limite máximo de 110 dB(A) para o próprio sinal da embarcação nos postos de escuta. Adicionalmente, estabelece que, tanto quanto praticável, esse nível não deveria exceder 100 dB(A)."
+            },
+
+            {
+                titulo: "Distinção entre dB e dB(A)",
+
+                texto:
+                    "Os níveis da tabela da alínea 1(c) referem-se a bandas de um terço de oitava. Os limites nos postos de escuta da alínea 1(e) são expressos em dB(A), grandeza que utiliza a ponderação de frequência A. São requisitos de medição distintos."
+            },
+
+            {
+                titulo: "Apitos separados por mais de 100 metros",
+
+                texto:
+                    "A alínea 1(f) proíbe o acionamento simultâneo quando a distância entre os apitos for superior a 100 metros."
+            },
+
+            {
+                titulo: "Combined whistle system",
+
+                texto:
+                    "A instalação de um sistema combinado é recomendada quando obstruções puderem produzir zonas de nível sonoro muito reduzido. Uma vez adotado, o sistema deverá atender aos requisitos específicos da alínea 1(g).",
+
+                itens: [
+
+                    "Distância entre os apitos não superior a 100 metros.",
+
+                    "Acionamento simultâneo.",
+
+                    "Diferença de frequência de pelo menos 10 Hz entre quaisquer dois apitos.",
+
+                    "Consideração do conjunto como um único apito para os fins das Regras."
+
+                ]
+            },
+
+            {
+                titulo: "Nota editorial",
+
+                texto:
+                    "Foram preservadas no texto inglês as expressões 'maximum. intensity', 'measure frequencies' e '100metres', assim como a referência histórica à Resolução A.910(22), conforme aparecem no PDF fornecido."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "70–700 Hz",
+
+                texto:
+                    "Faixa geral da frequência fundamental do sinal."
+            },
+
+            {
+                titulo: "70–200 Hz",
+
+                texto:
+                    "Frequência fundamental para embarcações de 200 metros ou mais."
+            },
+
+            {
+                titulo: "130–350 Hz",
+
+                texto:
+                    "Frequência fundamental para embarcações de 75 metros a menos de 200 metros."
+            },
+
+            {
+                titulo: "250–700 Hz",
+
+                texto:
+                    "Frequência fundamental para embarcações menores que 75 metros."
+            },
+
+            {
+                titulo: "180–700 Hz",
+
+                texto:
+                    "Faixa de frequências utilizada na avaliação da audibilidade para embarcações de 20 metros ou mais, observada a tolerância regulamentar."
+            },
+
+            {
+                titulo: "180–2100 Hz",
+
+                texto:
+                    "Faixa de frequências utilizada na avaliação da audibilidade para embarcações menores que 20 metros, observada a tolerância regulamentar."
+            },
+
+            {
+                titulo: "At least one 1/3rd-octave band",
+
+                texto:
+                    "O nível mínimo de pressão sonora deverá ser satisfeito em pelo menos uma banda de um terço de oitava."
+            },
+
+            {
+                titulo: "143 — 138 — 130 dB",
+
+                texto:
+                    "Níveis mínimos correspondentes, respectivamente, às categorias de 200 metros ou mais, 75 a menos de 200 metros e 20 a menos de 75 metros."
+            },
+
+            {
+                titulo: "120 — 115 — 111 dB",
+
+                texto:
+                    "Valores aplicáveis às embarcações menores que 20 metros, conforme a faixa de frequência medida."
+            },
+
+            {
+                titulo: "2 — 1,5 — 1 — 0,5 milha náutica",
+
+                texto:
+                    "Alcances de audibilidade indicados na tabela, em ordem decrescente das categorias de comprimento."
+            },
+
+            {
+                titulo: "±45 graus — 4 dB",
+
+                texto:
+                    "Redução máxima permitida dentro do setor horizontal de 45 graus para cada lado do eixo."
+            },
+
+            {
+                titulo: "10 dB",
+
+                texto:
+                    "Redução máxima permitida nas demais direções do plano horizontal."
+            },
+
+            {
+                titulo: "Straight ahead",
+
+                texto:
+                    "O único apito direcional da embarcação deverá apresentar sua intensidade máxima diretamente para vante."
+            },
+
+            {
+                titulo: "110 dB(A) versus 100 dB(A)",
+
+                texto:
+                    "110 dB(A) é o limite que não deverá ser excedido nos postos de escuta. O valor de 100 dB(A) está associado à expressão so far as practicable should not exceed."
+            },
+
+            {
+                titulo: "More than 100 metres",
+
+                texto:
+                    "Apitos separados por mais de 100 metros não deverão ser acionados simultaneamente."
+            },
+
+            {
+                titulo: "Not more than 100 metres",
+
+                texto:
+                    "Nos sistemas combinados, a distância entre os apitos não deverá ser superior a 100 metros."
+            },
+
+            {
+                titulo: "At least 10 Hz",
+
+                texto:
+                    "Diferença mínima de frequência entre os apitos de um sistema combinado."
+            },
+
+            {
+                titulo: "Single whistle",
+
+                texto:
+                    "Um sistema combinado de apitos é considerado um único apito para os fins das Regras."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Whistle",
+                pt: "Apito",
+                significado:
+                    "Aparelho de sinalização sonora definido na Regra 32(a)."
+            },
+
+            {
+                en: "Fundamental frequency",
+                pt: "Frequência fundamental",
+                significado:
+                    "Frequência básica de um sinal sonoro periódico."
+            },
+
+            {
+                en: "Higher frequencies",
+                pt: "Frequências superiores",
+                significado:
+                    "Componentes de frequência superiores à fundamental que poderão contribuir para a audibilidade do sinal."
+            },
+
+            {
+                en: "Range of audibility",
+                pt: "Alcance de audibilidade",
+                significado:
+                    "Alcance associado à percepção do sinal sonoro."
+            },
+
+            {
+                en: "Sound pressure level",
+                pt: "Nível de pressão sonora",
+                significado:
+                    "Grandeza logarítmica expressa em decibéis, referida a uma pressão sonora de referência."
+            },
+
+            {
+                en: "One-third octave band",
+                pt: "Banda de um terço de oitava",
+                significado:
+                    "Intervalo de frequências utilizado na avaliação espectral do sinal sonoro."
+            },
+
+            {
+                en: "Directional whistle",
+                pt: "Apito direcional",
+                significado:
+                    "Apito que apresenta características de emissão sonora dependentes da direção."
+            },
+
+            {
+                en: "Forward axis",
+                pt: "Eixo de vante",
+                significado:
+                    "Eixo de referência dirigido para vante, utilizado na avaliação das propriedades direcionais."
+            },
+
+            {
+                en: "Maximum intensity",
+                pt: "Intensidade máxima",
+                significado:
+                    "Direção de maior intensidade de emissão do sinal."
+            },
+
+            {
+                en: "Listening posts",
+                pt: "Postos de escuta",
+                significado:
+                    "Locais destinados à escuta dos sinais sonoros, abrangidos pelos limites da alínea 1(e)."
+            },
+
+            {
+                en: "Hearing damage risk",
+                pt: "Risco de danos auditivos",
+                significado:
+                    "Risco decorrente da exposição do pessoal a níveis sonoros elevados."
+            },
+
+            {
+                en: "Sound field",
+                pt: "Campo sonoro",
+                significado:
+                    "Distribuição espacial do som emitido por uma fonte."
+            },
+
+            {
+                en: "Obstructions",
+                pt: "Obstruções",
+                significado:
+                    "Elementos capazes de interceptar ou reduzir a propagação do som."
+            },
+
+            {
+                en: "Combined whistle system",
+                pt: "Sistema combinado de apitos",
+                significado:
+                    "Conjunto de apitos que atende às condições da alínea 1(g), considerado um único apito para os fins das Regras."
+            },
+
+            {
+                en: "Sounded simultaneously",
+                pt: "Acionados simultaneamente",
+                significado:
+                    "Emissão simultânea dos sinais pelos apitos."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Navio de 250 metros",
+
+                itens: [
+
+                    "Frequência fundamental: 70 a 200 Hz.",
+
+                    "Faixa de avaliação da audibilidade: 180 a 700 Hz (+/-1%).",
+
+                    "Nível mínimo de pressão sonora: 143 dB.",
+
+                    "Alcance indicado na tabela: 2 milhas náuticas."
+
+                ]
+            },
+
+            {
+                titulo: "Situação 2 — Navio de 150 metros",
+
+                itens: [
+
+                    "Frequência fundamental: 130 a 350 Hz.",
+
+                    "Faixa de avaliação da audibilidade: 180 a 700 Hz (+/-1%).",
+
+                    "Nível mínimo de pressão sonora: 138 dB.",
+
+                    "Alcance indicado na tabela: 1,5 milha náutica."
+
+                ]
+            },
+
+            {
+                titulo: "Situação 3 — Embarcação de 50 metros",
+
+                itens: [
+
+                    "Frequência fundamental: 250 a 700 Hz.",
+
+                    "Faixa de avaliação da audibilidade: 180 a 700 Hz (+/-1%).",
+
+                    "Nível mínimo de pressão sonora: 130 dB.",
+
+                    "Alcance indicado na tabela: 1 milha náutica."
+
+                ]
+            },
+
+            {
+                titulo: "Situação 4 — Embarcação de 15 metros",
+
+                texto:
+                    "A frequência fundamental deverá situar-se entre 250 e 700 Hz. Entretanto, a avaliação da audibilidade poderá considerar componentes de frequência entre 180 e 2100 Hz (+/-1%).",
+
+                itens: [
+
+                    "Componente medida a 300 Hz: mínimo de 120 dB.",
+
+                    "Componente medida a 600 Hz: mínimo de 115 dB.",
+
+                    "Componente medida a 1000 Hz: mínimo de 111 dB.",
+
+                    "Alcance indicado na tabela: 0,5 milha náutica."
+
+                ]
+            },
+
+            {
+                titulo: "Situação 5 — Frequência fundamental inferior à faixa de audibilidade",
+
+                texto:
+                    "Um navio de 250 metros poderá possuir um apito com frequência fundamental de 100 Hz. Essa frequência atende à alínea 1(b)(i), mas não está compreendida na faixa de 180 a 700 Hz utilizada na avaliação da audibilidade. Componentes superiores do sinal poderão satisfazer os requisitos da alínea 1(c)."
+            },
+
+            {
+                titulo: "Situação 6 — Avaliação direcional",
+
+                texto:
+                    "Considere um apito de uma embarcação de 220 metros, cujo nível prescrito no eixo seja de 143 dB.",
+
+                itens: [
+
+                    "Dentro de ±45 graus: 143 - 4 = 139 dB.",
+
+                    "Nas demais direções: 143 - 10 = 133 dB."
+
+                ]
+            },
+
+            {
+                titulo: "Situação 7 — Dois apitos separados por 120 metros",
+
+                texto:
+                    "Conforme a alínea 1(f), esses apitos deverão ser dispostos de modo que não sejam acionados simultaneamente."
+            },
+
+            {
+                titulo: "Situação 8 — Sistema combinado",
+
+                texto:
+                    "Considere dois apitos separados por 80 metros, com frequências de 150 e 165 Hz. A separação espacial não excede 100 metros e a diferença de frequência é de 15 Hz. Esses dois requisitos da alínea 1(g) são satisfeitos. O sistema deverá também atender às demais disposições aplicáveis, inclusive ao acionamento simultâneo."
+            },
+
+            {
+                titulo: "Situação 9 — Diferença insuficiente de frequência",
+
+                texto:
+                    "Dois apitos de um sistema combinado possuem frequências de 150 e 157 Hz. A diferença é de apenas 7 Hz, inferior aos 10 Hz exigidos pela alínea 1(g)."
+            },
+
+            {
+                titulo: "Situação 10 — Postos de escuta",
+
+                texto:
+                    "Um nível de pressão sonora de 105 dB(A) nos postos de escuta não ultrapassa o limite máximo de 110 dB(A), mas excede o valor de 100 dB(A) que não deveria ser ultrapassado tanto quanto praticável. Os dois critérios deverão ser interpretados separadamente."
+            },
+
+            {
+                titulo: "Aplicação operacional do prático",
+
+                texto:
+                    "O reconhecimento dos sinais sonoros constitui um elemento importante da vigilância, especialmente em visibilidade restrita. Entretanto, a intensidade e a frequência percebidas não permitem determinar isoladamente a distância, o comprimento ou a posição exata da embarcação emissora. A avaliação deverá considerar as demais informações disponíveis e as disposições aplicáveis do COLREG."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Visibilidade restrita e radar",
+                href: "#colreg-radar"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex III — Technical Details of Sound Signal Appliances, Section 1, paragraphs (a) to (g), including table and notes. Referências cruzadas: Rules 32 and 33. Conteúdo programático PSCPP: 39.1.8."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 20
+//
+// ANNEX III
+//
+// SECTION 1 — WHISTLES
+// SUBPARAGRAPHS (a) TO (g)
+//
+// PRÓXIMO BLOCO:
+//
+// SECTION 2 — BELL OR GONG
+// SECTION 3 — APPROVAL
+//
+// Conteúdo programático: 39.1.8
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 21 — ANNEX III
+//
+// TECHNICAL DETAILS OF SOUND SIGNAL APPLIANCES
+//
+// SECTION 2 — BELL OR GONG
+// SECTION 3 — APPROVALS
+//
+// Referência: COLREG — Consolidated Edition 2018
+// Conteúdo programático: 39.1.8
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // ANEXO III — SEÇÃO 2
+    // BELL OR GONG
+    // =================================================
+
+    {
+
+        id: "anexo-3-secao-2",
+
+        numero: 57,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo III — Seção 2 — Sino ou gongo",
+
+        tituloEn:
+            "Annex III — Section 2 — Bell or gong",
+
+        // =============================================
+        // TEXTO NORMATIVO EM PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "(A alínea (b) entrará em vigor em 29 de novembro de 2003, conforme alterada pela Resolução A.919(22))"
+            },
+
+            {
+                titulo: "2(a) — Intensidade do sinal",
+
+                texto:
+                    "Um sino ou gongo, ou outro dispositivo que possua características sonoras semelhantes, deverá produzir um nível de pressão sonora não inferior a 110 dB, a uma distância de 1 metro dele."
+            },
+
+            {
+                titulo: "2(b) — Construção",
+
+                texto:
+                    "Os sinos e gongos deverão ser fabricados com material resistente à corrosão e projetados para produzir um tom claro. O diâmetro da boca do sino não deverá ser inferior a 300 mm para embarcações de comprimento igual ou superior a 20 metros. Quando praticável, recomenda-se um percussor do sino acionado mecanicamente para assegurar uma força constante, porém deverá ser possível a operação manual. A massa do percussor não deverá ser inferior a 3 por cento da massa do sino."
+            }
+
+        ],
+
+        // =============================================
+        // TEXTO ORIGINAL EM INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "(The subparagraph (b) shall enter into force on 29 November 2003, as amended by Resolution A.919(22))"
+            },
+
+            {
+                titulo: "(a) Intensity of signal",
+
+                texto:
+                    "A bell or gong, or other device having similar sound characteristics shall produce a sound pressure level of not less than 110 dB at a distance of 1 metre from it."
+            },
+
+            {
+                titulo: "(b) Construction",
+
+                texto:
+                    "Bells and gongs shall be made of corrosion-resistant material and designed to give a clear tone. The diameter of the mouth of the bell shall be not less than 300 mm for vessels of 20 metres or more in length. Where practicable, a power-driven bell striker is recommended to ensure constant force but manual operation shall be possible. The mass of the striker shall be not less than 3 per cent of the mass of the bell."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Relação com a Regra 33",
+
+                texto:
+                    "A Regra 33 estabelece os requisitos de dotação dos aparelhos de sinalização sonora conforme o comprimento da embarcação. A Seção 2 do Anexo III estabelece as características técnicas do sino e do gongo."
+            },
+
+            {
+                titulo: "Relação com a Regra 35",
+
+                texto:
+                    "O sino e o gongo são empregados nos sinais sonoros em visibilidade restrita, nas condições estabelecidas pela Regra 35, particularmente em suas disposições relativas às embarcações fundeadas e encalhadas."
+            },
+
+            {
+                titulo: "Intensity of signal",
+
+                texto:
+                    "O nível mínimo de pressão sonora exigido para o sino, o gongo ou outro dispositivo com características sonoras semelhantes é de 110 dB, medido a uma distância de 1 metro do aparelho."
+            },
+
+            {
+                titulo: "Distinção entre os requisitos de pressão sonora",
+
+                texto:
+                    "O valor de 110 dB da Seção 2(a) corresponde ao nível mínimo de pressão sonora produzido pelo sino ou gongo a 1 metro. Não deverá ser confundido com o limite máximo de 110 dB(A) estabelecido pela Seção 1(e) para o próprio sinal do apito da embarcação nos postos de escuta."
+            },
+
+            {
+                titulo: "Corrosion-resistant material",
+
+                texto:
+                    "O requisito de resistência à corrosão aplica-se tanto aos sinos quanto aos gongos. O dispositivo deverá também ser projetado para produzir um tom claro."
+            },
+
+            {
+                titulo: "Diameter of the mouth of the bell",
+
+                texto:
+                    "O requisito dimensional de 300 mm refere-se especificamente ao diâmetro da boca do sino, para embarcações de comprimento igual ou superior a 20 metros."
+            },
+
+            {
+                titulo: "Power-driven bell striker",
+
+                texto:
+                    "O emprego de um percussor acionado mecanicamente é recomendado, quando praticável, com a finalidade expressamente indicada de assegurar uma força constante."
+            },
+
+            {
+                titulo: "Manual operation",
+
+                texto:
+                    "Independentemente da adoção de um mecanismo de acionamento, a operação manual deverá permanecer possível. A redação distingue uma recomendação de instalação de um requisito obrigatório de operação."
+            },
+
+            {
+                titulo: "Mass of the striker",
+
+                texto:
+                    "A massa do percussor deverá corresponder a pelo menos 3 por cento da massa do sino. O requisito pode ser representado matematicamente por m_percussor ≥ 0,03 × m_sino."
+            },
+
+            {
+                titulo: "Nota editorial",
+
+                texto:
+                    "A referência histórica à Resolução A.919(22) foi mantida conforme aparece no PDF fornecido ao projeto. A nota foi preservada como parte da transcrição da publicação, sem atualização editorial."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Not less than 110 dB",
+
+                texto:
+                    "110 dB é o nível mínimo de pressão sonora do sino ou gongo, medido a 1 metro."
+            },
+
+            {
+                titulo: "110 dB versus 110 dB(A)",
+
+                texto:
+                    "Não confundir o requisito mínimo da Seção 2(a) com o limite máximo nos postos de escuta previsto na Seção 1(e)."
+            },
+
+            {
+                titulo: "Corrosion-resistant material",
+
+                texto:
+                    "O requisito de resistência à corrosão abrange tanto o sino quanto o gongo."
+            },
+
+            {
+                titulo: "Clear tone",
+
+                texto:
+                    "Os aparelhos deverão ser projetados para produzir um tom claro."
+            },
+
+            {
+                titulo: "300 mm",
+
+                texto:
+                    "Diâmetro mínimo da boca do sino para embarcações de comprimento igual ou superior a 20 metros."
+            },
+
+            {
+                titulo: "Where practicable",
+
+                texto:
+                    "O acionamento mecanizado do percussor é recomendado quando praticável. Não constitui uma exigência absoluta de instalação."
+            },
+
+            {
+                titulo: "Manual operation shall be possible",
+
+                texto:
+                    "A possibilidade de operação manual constitui requisito obrigatório."
+            },
+
+            {
+                titulo: "Not less than 3 per cent",
+
+                texto:
+                    "A massa do percussor não deverá ser inferior a 3 por cento da massa do sino."
+            },
+
+            {
+                titulo: "Bell versus gong",
+
+                texto:
+                    "Os requisitos relativos ao diâmetro da boca e à proporção entre as massas do percussor e do sino são expressamente formulados para o sino."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Bell",
+                pt: "Sino",
+                significado:
+                    "Aparelho de sinalização sonora empregado nas condições previstas pelo COLREG."
+            },
+
+            {
+                en: "Gong",
+                pt: "Gongo",
+                significado:
+                    "Aparelho de sinalização sonora sujeito aos requisitos técnicos aplicáveis da Seção 2."
+            },
+
+            {
+                en: "Intensity of signal",
+                pt: "Intensidade do sinal",
+                significado:
+                    "Título da alínea que estabelece o nível mínimo de pressão sonora produzido pelo aparelho."
+            },
+
+            {
+                en: "Corrosion-resistant material",
+                pt: "Material resistente à corrosão",
+                significado:
+                    "Característica construtiva obrigatória dos sinos e gongos."
+            },
+
+            {
+                en: "Clear tone",
+                pt: "Tom claro",
+                significado:
+                    "Característica sonora exigida no projeto dos sinos e gongos."
+            },
+
+            {
+                en: "Mouth of the bell",
+                pt: "Boca do sino",
+                significado:
+                    "Abertura do sino cujo diâmetro mínimo é estabelecido pela Seção 2(b)."
+            },
+
+            {
+                en: "Bell striker",
+                pt: "Percussor do sino",
+                significado:
+                    "Componente responsável por golpear o sino e produzir o sinal sonoro."
+            },
+
+            {
+                en: "Power-driven bell striker",
+                pt: "Percussor acionado mecanicamente",
+                significado:
+                    "Mecanismo recomendado, quando praticável, para assegurar uma força constante de percussão."
+            },
+
+            {
+                en: "Constant force",
+                pt: "Força constante",
+                significado:
+                    "Finalidade expressamente associada ao acionamento mecanizado do percussor."
+            },
+
+            {
+                en: "Manual operation",
+                pt: "Operação manual",
+                significado:
+                    "Possibilidade obrigatória de acionamento manual do aparelho."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Intensidade insuficiente",
+
+                texto:
+                    "Um sino produz um nível de pressão sonora de 108 dB a uma distância de 1 metro. O aparelho não atende ao requisito mínimo de 110 dB estabelecido pela Seção 2(a)."
+            },
+
+            {
+                titulo: "Situação 2 — Diâmetro da boca do sino",
+
+                texto:
+                    "Uma embarcação de 25 metros possui um sino com diâmetro da boca de 280 mm. O aparelho não atende ao requisito dimensional mínimo de 300 mm estabelecido pela Seção 2(b)."
+            },
+
+            {
+                titulo: "Situação 3 — Embarcação de exatamente 20 metros",
+
+                texto:
+                    "Uma embarcação de exatamente 20 metros está incluída na expressão '20 metres or more in length'. Portanto, o requisito mínimo de 300 mm para a boca do sino é aplicável."
+            },
+
+            {
+                titulo: "Situação 4 — Massa mínima do percussor",
+
+                texto:
+                    "Considere um sino com massa de 25 kg.",
+
+                itens: [
+
+                    "Massa mínima = 25 × 0,03.",
+
+                    "Massa mínima = 0,75 kg.",
+
+                    "Massa mínima = 750 gramas."
+
+                ]
+            },
+
+            {
+                titulo: "Situação 5 — Percussor inadequado",
+
+                texto:
+                    "Um sino de 40 kg possui um percussor de 1 kg. A massa mínima exigida é de 1,2 kg. Portanto, o percussor não satisfaz o requisito de 3 por cento."
+            },
+
+            {
+                titulo: "Situação 6 — Acionamento exclusivamente mecanizado",
+
+                texto:
+                    "Um sino possui um sistema de acionamento mecanizado, mas não permite operação manual. Essa configuração não atende à exigência expressa da Seção 2(b)."
+            },
+
+            {
+                titulo: "Situação 7 — Acionamento manual",
+
+                texto:
+                    "A ausência de um percussor mecanizado não caracteriza, isoladamente, descumprimento da Seção 2(b), pois sua instalação é recomendada quando praticável. Os demais requisitos obrigatórios deverão ser satisfeitos."
+            },
+
+            {
+                titulo: "Aplicação operacional do prático",
+
+                texto:
+                    "O conhecimento das características dos aparelhos auxilia na compreensão dos sinais sonoros empregados em visibilidade restrita. A conformidade técnica do aparelho não substitui a necessidade de emitir os sinais corretos nas circunstâncias previstas pela Regra 35."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Visibilidade restrita e radar",
+                href: "#colreg-radar"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex III — Technical Details of Sound Signal Appliances, Section 2(a) and (b). Referências cruzadas: Rules 33 and 35. Conteúdo programático PSCPP: 39.1.8."
+
+    },
+
+
+    // =================================================
+    // ANEXO III — SEÇÃO 3
+    // APPROVALS
+    // =================================================
+
+    {
+
+        id: "anexo-3-secao-3",
+
+        numero: 58,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo III — Seção 3 — Aprovações",
+
+        tituloEn:
+            "Annex III — Section 3 — Approvals",
+
+        // =============================================
+        // TEXTO NORMATIVO EM PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "A construção dos aparelhos de sinalização sonora, seu desempenho e sua instalação a bordo da embarcação deverão ser considerados satisfatórios pela autoridade competente do Estado cuja bandeira a embarcação tem o direito de arvorar."
+            }
+
+        ],
+
+        // =============================================
+        // TEXTO ORIGINAL EM INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "The construction of sound signal appliances, their performance and their installation on board the vessel shall be to the satisfaction of the appropriate authority of the State whose flag the vessel is entitled to fly."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Abrangência da aprovação",
+
+                texto:
+                    "A Seção 3 estabelece três aspectos que deverão ser considerados satisfatórios pela autoridade competente.",
+
+                itens: [
+
+                    "Construction — construção dos aparelhos.",
+
+                    "Performance — desempenho dos aparelhos.",
+
+                    "Installation — instalação a bordo da embarcação."
+
+                ]
+            },
+
+            {
+                titulo: "Appropriate authority",
+
+                texto:
+                    "A disposição identifica a autoridade competente do Estado cuja bandeira a embarcação tem o direito de arvorar."
+            },
+
+            {
+                titulo: "Flag State",
+
+                texto:
+                    "A responsabilidade normativa indicada pela Seção 3 está vinculada ao Estado de bandeira da embarcação. O dispositivo não atribui essa responsabilidade especificamente ao Estado costeiro ou ao Estado do porto."
+            },
+
+            {
+                titulo: "Construção versus instalação",
+
+                texto:
+                    "A conformidade construtiva de um aparelho de sinalização sonora não é o único aspecto abrangido pela Seção 3. Seu desempenho e sua instalação a bordo também deverão ser considerados satisfatórios pela autoridade competente."
+            },
+
+            {
+                titulo: "Relação com o Anexo I",
+
+                texto:
+                    "O Anexo I, Seção 14, estabelece disposição semelhante para a construção das luzes e marcas e para a instalação das luzes a bordo. O Anexo III, Seção 3, menciona expressamente a construção, o desempenho e a instalação dos aparelhos de sinalização sonora."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Construction, performance and installation",
+
+                texto:
+                    "Memorizar os três elementos expressamente mencionados na Seção 3."
+            },
+
+            {
+                titulo: "Shall be to the satisfaction",
+
+                texto:
+                    "A redação estabelece uma exigência obrigatória de conformidade perante a autoridade competente."
+            },
+
+            {
+                titulo: "Appropriate authority of the State",
+
+                texto:
+                    "A autoridade indicada é a autoridade competente do Estado cuja bandeira a embarcação tem o direito de arvorar."
+            },
+
+            {
+                titulo: "Flag State versus Port State",
+
+                texto:
+                    "Para questões de literalidade da Seção 3, a referência é ao Estado de bandeira, e não ao Estado do porto."
+            },
+
+            {
+                titulo: "Comparação entre os Anexos I e III",
+
+                texto:
+                    "O termo performance aparece expressamente na disposição de aprovação dos aparelhos de sinalização sonora do Anexo III."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Approvals",
+                pt: "Aprovações",
+                significado:
+                    "Título da Seção 3 do Anexo III."
+            },
+
+            {
+                en: "Sound signal appliances",
+                pt: "Aparelhos de sinalização sonora",
+                significado:
+                    "Equipamentos destinados à emissão dos sinais sonoros regulamentares."
+            },
+
+            {
+                en: "Construction",
+                pt: "Construção",
+                significado:
+                    "Aspecto construtivo dos aparelhos submetido à apreciação da autoridade competente."
+            },
+
+            {
+                en: "Performance",
+                pt: "Desempenho",
+                significado:
+                    "Aspecto relacionado ao funcionamento e às características de desempenho dos aparelhos."
+            },
+
+            {
+                en: "Installation on board",
+                pt: "Instalação a bordo",
+                significado:
+                    "Instalação dos aparelhos na embarcação, também abrangida pela Seção 3."
+            },
+
+            {
+                en: "Appropriate authority",
+                pt: "Autoridade competente",
+                significado:
+                    "Autoridade do Estado identificado na disposição normativa."
+            },
+
+            {
+                en: "Flag State",
+                pt: "Estado de bandeira",
+                significado:
+                    "Estado cuja bandeira a embarcação tem o direito de arvorar."
+            },
+
+            {
+                en: "Entitled to fly",
+                pt: "Tem o direito de arvorar",
+                significado:
+                    "Expressão empregada na identificação da bandeira da embarcação."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Aparelho com instalação inadequada",
+
+                texto:
+                    "Um apito atende aos requisitos técnicos de fabricação, mas sua instalação a bordo não satisfaz as condições regulamentares aplicáveis. A conformidade construtiva isolada não é suficiente para atender à Seção 3."
+            },
+
+            {
+                titulo: "Situação 2 — Identificação da autoridade",
+
+                texto:
+                    "Um navio estrangeiro encontra-se em um porto brasileiro. Para fins de interpretação literal da Seção 3, a autoridade indicada é a autoridade competente do Estado cuja bandeira o navio tem o direito de arvorar. Isso não elimina eventuais competências de fiscalização exercidas com fundamento em outras disposições aplicáveis."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex III — Technical Details of Sound Signal Appliances, Section 3 — Approvals. Referência cruzada: Annex I, Section 14. Conteúdo programático PSCPP: 39.1.8."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 21
+//
+// ANNEX III — COMPLETO
+//
+// SECTION 1 — WHISTLES
+// SECTION 2 — BELL OR GONG
+// SECTION 3 — APPROVALS
+//
+// PRÓXIMO BLOCO:
+//
+// ANNEX IV — DISTRESS SIGNALS
+//
+// Conteúdo programático: 39.1.9
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 22 — ANNEX IV
+//
+// DISTRESS SIGNALS
+//
+// SECTION 1 — DISTRESS SIGNALS
+// SECTION 2 — PROHIBITED USE
+// SECTION 3 — ADDITIONAL REFERENCES AND SIGNALS
+//
+// Referência: COLREG — Consolidated Edition 2018
+// Conteúdo programático: 39.1.9
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // ANEXO IV — SEÇÃO 1
+    // SINAIS DE PERIGO
+    // =================================================
+
+    {
+
+        id: "anexo-4-secao-1",
+
+        numero: 59,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo IV — Seção 1 — Sinais de perigo",
+
+        tituloEn:
+            "Annex IV — Section 1 — Distress signals",
+
+        // =============================================
+        // TEXTO NORMATIVO EM PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "1",
+
+                texto:
+                    "Os seguintes sinais, utilizados ou exibidos conjunta ou separadamente, indicam perigo e necessidade de assistência:"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Um tiro de canhão ou outros sinais explosivos disparados a intervalos de aproximadamente um minuto;"
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Um som contínuo produzido por qualquer aparelho de sinalização de cerração;"
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Foguetes ou projéteis que lancem estrelas vermelhas, disparados um de cada vez, a curtos intervalos;"
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "Um sinal produzido por qualquer método de sinalização, consistindo no grupo ... --- ... (SOS) do Código Morse;"
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "Um sinal transmitido por radiotelefonia, consistindo na palavra falada MAYDAY;"
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "O sinal de perigo do Código Internacional de Sinais indicado por N.C.;"
+            },
+
+            {
+                titulo: "(g)",
+
+                texto:
+                    "Um sinal consistindo em uma bandeira quadrada tendo acima ou abaixo dela uma esfera ou qualquer objeto semelhante a uma esfera;"
+            },
+
+            {
+                titulo: "(h)",
+
+                texto:
+                    "Chamas a bordo da embarcação, como as provenientes de um barril de alcatrão, barril de óleo etc., em combustão;"
+            },
+
+            {
+                titulo: "(i)",
+
+                texto:
+                    "Um foguete luminoso com paraquedas ou um sinal luminoso manual exibindo uma luz vermelha;"
+            },
+
+            {
+                titulo: "(j)",
+
+                texto:
+                    "Um sinal fumígeno que emita fumaça de cor laranja;"
+            },
+
+            {
+                titulo: "(k)",
+
+                texto:
+                    "Levantar e abaixar lenta e repetidamente os braços estendidos lateralmente;"
+            },
+
+            {
+                titulo: "(l)",
+
+                texto:
+                    "Um alerta de perigo por meio de chamada seletiva digital (DSC), transmitido em:",
+
+                itens: [
+
+                    "(i) canal 70 de VHF; ou",
+
+                    "(ii) MF/HF nas frequências de 2187,5 kHz, 8414,5 kHz, 4207,5 kHz, 6312 kHz, 12577 kHz ou 16804,5 kHz;"
+
+                ]
+            },
+
+            {
+                titulo: "(m)",
+
+                texto:
+                    "Um alerta de perigo navio-terra transmitido pela estação terrena de navio do sistema Inmarsat ou de outro provedor de serviço móvel por satélite;"
+            },
+
+            {
+                titulo: "(n)",
+
+                texto:
+                    "Sinais transmitidos por radiobalizas indicadoras de posição em emergência;"
+            },
+
+            {
+                titulo: "(o)",
+
+                texto:
+                    "Sinais aprovados transmitidos por sistemas de radiocomunicações, incluindo transponders radar de embarcações de sobrevivência."
+            }
+
+        ],
+
+        // =============================================
+        // TEXTO ORIGINAL EM INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "1",
+
+                texto:
+                    "The following signals, used or exhibited either together or separately, indicate distress and need of assistance:"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "a gun or other explosive signals fired at intervals of about a minute;"
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "a continuous sounding with any fog-signalling apparatus;"
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "rockets or shells, throwing red stars fired one at a time at short intervals;"
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "a signal made by any signalling method consisting of the group ... --- ... (SOS) in the Morse Code;"
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "a signal sent by radiotelephony consisting of the spoken word “MAYDAY”;"
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "the International Code Signal of distress indicated by N.C.;"
+            },
+
+            {
+                titulo: "(g)",
+
+                texto:
+                    "a signal consisting of a square flag having above or below it a ball or anything resembling a ball;"
+            },
+
+            {
+                titulo: "(h)",
+
+                texto:
+                    "flames on the vessel (as from a burning tar barrel, oil barrel, etc.);"
+            },
+
+            {
+                titulo: "(i)",
+
+                texto:
+                    "a rocket parachute flare or a hand-flare showing a red light;"
+            },
+
+            {
+                titulo: "(j)",
+
+                texto:
+                    "a smoke signal giving off orange-coloured smoke;"
+            },
+
+            {
+                titulo: "(k)",
+
+                texto:
+                    "slowly and repeatedly raising and lowering arms outstretched to each side;"
+            },
+
+            {
+                titulo: "(l)",
+
+                texto:
+                    "a distress alert by means of digital selective calling (DSC) transmitted on:",
+
+                itens: [
+
+                    "(i) VHF channel 70, or",
+
+                    "(ii) MF/HF on the frequencies 2187.5 kHz, 8414.5 kHz, 4207.5 kHz, 6312 kHz, 12577 kHz or 16804.5 kHz;"
+
+                ]
+            },
+
+            {
+                titulo: "(m)",
+
+                texto:
+                    "a ship-to-shore distress alert transmitted by the ship’s Inmarsat or other mobile satellite service provider ship earth station;"
+            },
+
+            {
+                titulo: "(n)",
+
+                texto:
+                    "signals transmitted by emergency position-indicating radio beacons;"
+            },
+
+            {
+                titulo: "(o)",
+
+                texto:
+                    "approved signals transmitted by radiocommunications systems, including survival craft radar transponders."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Relação com a Regra 37",
+
+                texto:
+                    "A Regra 37 remete expressamente ao Anexo IV quando uma embarcação está em perigo e necessita de assistência. O Anexo estabelece os sinais correspondentes."
+            },
+
+            {
+                titulo: "Together or separately",
+
+                texto:
+                    "Os sinais podem ser utilizados conjunta ou separadamente. Não existe exigência de utilização simultânea de todos os sinais para caracterizar uma situação de perigo."
+            },
+
+            {
+                titulo: "Classificação didática dos sinais",
+
+                texto:
+                    "Para facilitar o estudo, os sinais podem ser agrupados segundo seus meios de emissão e reconhecimento. Essa classificação é didática e não altera a organização normativa do Anexo IV.",
+
+                itens: [
+
+                    "Sinais acústicos e explosivos.",
+
+                    "Sinais luminosos e pirotécnicos.",
+
+                    "Sinais visuais por bandeiras, objetos, fumaça e movimentos corporais.",
+
+                    "Sinais transmitidos por radiocomunicações.",
+
+                    "Alertas eletrônicos de perigo e localização."
+
+                ]
+            },
+
+            {
+                titulo: "Sinais explosivos",
+
+                texto:
+                    "A alínea (a) estabelece intervalos de aproximadamente um minuto. A expressão about indica que o intervalo não é formulado como um período rigorosamente exato."
+            },
+
+            {
+                titulo: "Continuous sounding",
+
+                texto:
+                    "A emissão sonora contínua prevista na alínea (b) não deverá ser confundida com as sequências de apitadas prescritas pelas Regras 34 e 35."
+            },
+
+            {
+                titulo: "Red stars",
+
+                texto:
+                    "A alínea (c) estabelece estrelas vermelhas lançadas individualmente a curtos intervalos. Não estabelece um intervalo numérico específico entre esses disparos."
+            },
+
+            {
+                titulo: "SOS — Morse Code",
+
+                texto:
+                    "O sinal consiste no grupo de três pontos, três traços e três pontos. A alínea (d) admite qualquer método de sinalização capaz de reproduzir esse grupo."
+            },
+
+            {
+                titulo: "MAYDAY",
+
+                texto:
+                    "A alínea (e) identifica expressamente a palavra falada MAYDAY transmitida por radiotelefonia como sinal de perigo."
+            },
+
+            {
+                titulo: "International Code Signal N.C.",
+
+                texto:
+                    "A combinação N.C. corresponde às bandeiras November e Charlie do Código Internacional de Sinais, constituindo o sinal internacional de perigo mencionado na alínea (f)."
+            },
+
+            {
+                titulo: "Square flag and ball",
+
+                texto:
+                    "A esfera ou objeto semelhante poderá estar acima ou abaixo da bandeira quadrada. Ambas as configurações são contempladas pela alínea (g)."
+            },
+
+            {
+                titulo: "Flames on the vessel",
+
+                texto:
+                    "A alínea (h) inclui chamas a bordo entre os sinais de perigo. Os exemplos apresentados entre parênteses fazem parte da redação normativa."
+            },
+
+            {
+                titulo: "Rocket parachute flare and hand-flare",
+
+                texto:
+                    "A alínea (i) contempla o foguete luminoso com paraquedas e o sinal luminoso manual, especificando a cor vermelha."
+            },
+
+            {
+                titulo: "Orange-coloured smoke",
+
+                texto:
+                    "A cor prescrita para o sinal fumígeno da alínea (j) é laranja."
+            },
+
+            {
+                titulo: "Movimento dos braços",
+
+                texto:
+                    "A alínea (k) exige movimentos lentos e repetidos de elevação e abaixamento dos braços estendidos lateralmente."
+            },
+
+            {
+                titulo: "Digital Selective Calling — DSC",
+
+                texto:
+                    "A alínea (l) estabelece o alerta de perigo por chamada seletiva digital e identifica expressamente o canal de VHF e as frequências de MF/HF aplicáveis."
+            },
+
+            {
+                titulo: "VHF channel 70",
+
+                texto:
+                    "O canal 70 é o canal expressamente indicado para o alerta de perigo por DSC em VHF. Não deverá ser confundido com o canal utilizado para comunicações radiotelefônicas de perigo."
+            },
+
+            {
+                titulo: "MF/HF distress alert",
+
+                texto:
+                    "O texto apresenta seis frequências de MF/HF para alertas de perigo por DSC. A sequência e os valores foram preservados conforme a publicação fornecida."
+            },
+
+            {
+                titulo: "Ship-to-shore distress alert",
+
+                texto:
+                    "A alínea (m) contempla alertas de perigo navio-terra transmitidos pela estação terrena de navio do sistema Inmarsat ou de outro provedor de serviço móvel por satélite."
+            },
+
+            {
+                titulo: "Emergency Position-Indicating Radio Beacon — EPIRB",
+
+                texto:
+                    "A alínea (n) reconhece os sinais transmitidos por radiobalizas indicadoras de posição em emergência."
+            },
+
+            {
+                titulo: "Survival craft radar transponders",
+
+                texto:
+                    "A alínea (o) inclui os sinais aprovados transmitidos por sistemas de radiocomunicações, entre eles os transponders radar de embarcações de sobrevivência."
+            },
+
+            {
+                titulo: "Nota sobre a versão bibliográfica",
+
+                texto:
+                    "O PDF fornecido apresenta duas redações do Anexo IV. Nesta biblioteca foi adotada a segunda redação, que contempla DSC, comunicações por satélite e a referência ao IAMSAR Manual, Volume III. Não foram combinadas disposições das duas redações."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Distress and need of assistance",
+
+                texto:
+                    "Os sinais indicam perigo e necessidade de assistência."
+            },
+
+            {
+                titulo: "Either together or separately",
+
+                texto:
+                    "Os sinais podem ser utilizados conjunta ou separadamente."
+            },
+
+            {
+                titulo: "About a minute",
+
+                texto:
+                    "Intervalo aproximado entre os sinais explosivos da alínea (a)."
+            },
+
+            {
+                titulo: "Continuous sounding",
+
+                texto:
+                    "O sinal acústico da alínea (b) consiste em emissão contínua."
+            },
+
+            {
+                titulo: "One at a time",
+
+                texto:
+                    "As estrelas vermelhas da alínea (c) são lançadas individualmente a curtos intervalos."
+            },
+
+            {
+                titulo: "SOS",
+
+                texto:
+                    "Três pontos, três traços e três pontos. Qualquer método de sinalização."
+            },
+
+            {
+                titulo: "MAYDAY",
+
+                texto:
+                    "Palavra falada transmitida por radiotelefonia."
+            },
+
+            {
+                titulo: "N.C.",
+
+                texto:
+                    "Sinal de perigo do Código Internacional de Sinais."
+            },
+
+            {
+                titulo: "Above or below",
+
+                texto:
+                    "A esfera pode estar acima ou abaixo da bandeira quadrada."
+            },
+
+            {
+                titulo: "Red light",
+
+                texto:
+                    "Cor do foguete luminoso com paraquedas ou do sinal luminoso manual da alínea (i)."
+            },
+
+            {
+                titulo: "Orange-coloured smoke",
+
+                texto:
+                    "A fumaça do sinal de perigo deverá ser de cor laranja."
+            },
+
+            {
+                titulo: "Slowly and repeatedly",
+
+                texto:
+                    "Os movimentos dos braços deverão ser lentos e repetidos."
+            },
+
+            {
+                titulo: "VHF channel 70",
+
+                texto:
+                    "Canal indicado para alertas de perigo por DSC em VHF."
+            },
+
+            {
+                titulo: "MF/HF frequencies",
+
+                itens: [
+
+                    "2187.5 kHz",
+
+                    "8414.5 kHz",
+
+                    "4207.5 kHz",
+
+                    "6312 kHz",
+
+                    "12577 kHz",
+
+                    "16804.5 kHz"
+
+                ]
+            },
+
+            {
+                titulo: "Inmarsat or other provider",
+
+                texto:
+                    "A alínea (m) não restringe os alertas por satélite exclusivamente ao sistema Inmarsat."
+            },
+
+            {
+                titulo: "EPIRB",
+
+                texto:
+                    "Sinais transmitidos por radiobalizas indicadoras de posição em emergência."
+            },
+
+            {
+                titulo: "Approved signals",
+
+                texto:
+                    "A alínea (o) refere-se a sinais aprovados transmitidos por sistemas de radiocomunicações."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Distress",
+                pt: "Perigo ou socorro",
+                significado:
+                    "Condição de perigo associada à necessidade de assistência."
+            },
+
+            {
+                en: "Need of assistance",
+                pt: "Necessidade de assistência",
+                significado:
+                    "Condição expressamente indicada pelos sinais do Anexo IV."
+            },
+
+            {
+                en: "Explosive signal",
+                pt: "Sinal explosivo",
+                significado:
+                    "Sinal acústico previsto na alínea (a)."
+            },
+
+            {
+                en: "Fog-signalling apparatus",
+                pt: "Aparelho de sinalização de cerração",
+                significado:
+                    "Aparelho cuja emissão contínua constitui um dos sinais de perigo."
+            },
+
+            {
+                en: "Red stars",
+                pt: "Estrelas vermelhas",
+                significado:
+                    "Sinais luminosos previstos na alínea (c)."
+            },
+
+            {
+                en: "Morse Code",
+                pt: "Código Morse",
+                significado:
+                    "Sistema de sinalização utilizado na representação do grupo SOS."
+            },
+
+            {
+                en: "Radiotelephony",
+                pt: "Radiotelefonia",
+                significado:
+                    "Meio de transmissão da palavra falada MAYDAY."
+            },
+
+            {
+                en: "International Code of Signals",
+                pt: "Código Internacional de Sinais",
+                significado:
+                    "Código internacional que contempla o sinal de perigo N.C."
+            },
+
+            {
+                en: "Square flag",
+                pt: "Bandeira quadrada",
+                significado:
+                    "Elemento do sinal visual previsto na alínea (g)."
+            },
+
+            {
+                en: "Rocket parachute flare",
+                pt: "Foguete luminoso com paraquedas",
+                significado:
+                    "Sinal pirotécnico luminoso previsto na alínea (i)."
+            },
+
+            {
+                en: "Hand-flare",
+                pt: "Sinal luminoso manual",
+                significado:
+                    "Sinal luminoso vermelho previsto na alínea (i)."
+            },
+
+            {
+                en: "Smoke signal",
+                pt: "Sinal fumígeno",
+                significado:
+                    "Sinal visual de perigo caracterizado pela emissão de fumaça laranja."
+            },
+
+            {
+                en: "Outstretched arms",
+                pt: "Braços estendidos",
+                significado:
+                    "Posição dos braços durante o sinal corporal da alínea (k)."
+            },
+
+            {
+                en: "Digital Selective Calling — DSC",
+                pt: "Chamada seletiva digital",
+                significado:
+                    "Sistema de chamada digital utilizado na transmissão dos alertas previstos na alínea (l)."
+            },
+
+            {
+                en: "Distress alert",
+                pt: "Alerta de perigo",
+                significado:
+                    "Alerta transmitido pelos sistemas de comunicação previstos no Anexo IV."
+            },
+
+            {
+                en: "Ship-to-shore",
+                pt: "Navio-terra",
+                significado:
+                    "Sentido de transmissão do alerta mencionado na alínea (m)."
+            },
+
+            {
+                en: "Ship earth station",
+                pt: "Estação terrena de navio",
+                significado:
+                    "Estação de comunicação por satélite instalada a bordo."
+            },
+
+            {
+                en: "Emergency Position-Indicating Radio Beacon — EPIRB",
+                pt: "Radiobaliza indicadora de posição em emergência",
+                significado:
+                    "Equipamento cujos sinais são reconhecidos pela alínea (n)."
+            },
+
+            {
+                en: "Survival craft",
+                pt: "Embarcação de sobrevivência",
+                significado:
+                    "Embarcação destinada à sobrevivência das pessoas em uma emergência."
+            },
+
+            {
+                en: "Search and Rescue Radar Transponder — SART",
+                pt: "Transponder radar de busca e salvamento",
+                significado:
+                    "Equipamento relacionado aos sinais de transponders radar mencionados na alínea (o)."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Reconhecimento de sinal isolado",
+
+                texto:
+                    "Uma embarcação exibe um sinal fumígeno de cor laranja. A ausência dos demais sinais do Anexo IV não impede seu reconhecimento como sinal de perigo, pois a Seção 1 admite a utilização separada dos sinais."
+            },
+
+            {
+                titulo: "Situação 2 — Bandeira quadrada e esfera",
+
+                texto:
+                    "Uma embarcação exibe uma esfera abaixo de uma bandeira quadrada. Essa configuração está expressamente contemplada na alínea (g)."
+            },
+
+            {
+                titulo: "Situação 3 — Sinal SOS luminoso",
+
+                texto:
+                    "Uma embarcação transmite o grupo SOS utilizando uma fonte luminosa. A alínea (d) admite qualquer método de sinalização, não restringindo o sinal à radiotelegrafia."
+            },
+
+            {
+                titulo: "Situação 4 — Alerta DSC",
+
+                texto:
+                    "Um alerta de perigo transmitido por DSC no canal 70 de VHF corresponde ao sinal previsto na alínea (l)(i)."
+            },
+
+            {
+                titulo: "Situação 5 — Comunicações por satélite",
+
+                texto:
+                    "Um alerta de perigo navio-terra transmitido pela estação terrena de navio de outro provedor de serviço móvel por satélite não está excluído da alínea (m), cuja redação não se limita ao Inmarsat."
+            },
+
+            {
+                titulo: "Aplicação operacional do prático",
+
+                texto:
+                    "O reconhecimento dos sinais de perigo deverá integrar a vigilância visual, auditiva e eletrônica. A identificação de um desses sinais não depende da confirmação simultânea por outro sinal do Anexo IV. Os procedimentos de resposta e coordenação de busca e salvamento deverão observar as demais disposições aplicáveis."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Sinais luminosos",
+                href: "#colreg-sinais-luminosos"
+            },
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex IV — Distress signals, Section 1, paragraphs (a) to (o). Segunda redação do Anexo IV presente no PDF fornecido. Referência cruzada: Rule 37. Conteúdo programático PSCPP: 39.1.9."
+
+    },
+
+
+    // =================================================
+    // ANEXO IV — SEÇÃO 2
+    // PROIBIÇÃO DE UTILIZAÇÃO INDEVIDA
+    // =================================================
+
+    {
+
+        id: "anexo-4-secao-2",
+
+        numero: 60,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo IV — Seção 2 — Proibição de utilização indevida",
+
+        tituloEn:
+            "Annex IV — Section 2",
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "2",
+
+                texto:
+                    "É proibida a utilização ou exibição de qualquer dos sinais precedentes, exceto com a finalidade de indicar perigo e necessidade de assistência, assim como a utilização de outros sinais que possam ser confundidos com qualquer dos sinais acima."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo: "2",
+
+                texto:
+                    "The use or exhibition of any of the foregoing signals, except for the purpose of indicating distress and need of assistance and the use of other signals which may be confused with any of the above signals, is prohibited."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Finalidade exclusiva",
+
+                texto:
+                    "A utilização ou exibição dos sinais da Seção 1 está vinculada à finalidade de indicar perigo e necessidade de assistência."
+            },
+
+            {
+                titulo: "Abrangência da proibição",
+
+                texto:
+                    "A disposição não se limita à utilização indevida dos sinais expressamente enumerados na Seção 1. Abrange também outros sinais que possam ser confundidos com aqueles sinais de perigo."
+            },
+
+            {
+                titulo: "Relação com a Regra 36",
+
+                texto:
+                    "A Regra 36 permite sinais destinados a chamar a atenção de outra embarcação, desde que observadas suas condições. Essa faculdade não autoriza a utilização indevida dos sinais de perigo do Anexo IV."
+            },
+
+            {
+                titulo: "Precisão normativa",
+
+                texto:
+                    "A expressão is prohibited estabelece uma proibição expressa, e não uma simples recomendação."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Use or exhibition",
+
+                texto:
+                    "A proibição abrange tanto a utilização quanto a exibição dos sinais."
+            },
+
+            {
+                titulo: "Except for the purpose",
+
+                texto:
+                    "A exceção está vinculada à finalidade de indicar perigo e necessidade de assistência."
+            },
+
+            {
+                titulo: "Other signals",
+
+                texto:
+                    "A proibição também alcança outros sinais que possam ser confundidos com os sinais de perigo."
+            },
+
+            {
+                titulo: "Is prohibited",
+
+                texto:
+                    "A redação estabelece uma proibição expressa."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Use or exhibition",
+                pt: "Utilização ou exibição",
+                significado:
+                    "Condutas abrangidas pela proibição da Seção 2."
+            },
+
+            {
+                en: "Foregoing signals",
+                pt: "Sinais precedentes",
+                significado:
+                    "Sinais enumerados na Seção 1 do Anexo IV."
+            },
+
+            {
+                en: "May be confused with",
+                pt: "Possam ser confundidos com",
+                significado:
+                    "Condição que também caracteriza a proibição de utilização de outros sinais."
+            },
+
+            {
+                en: "Is prohibited",
+                pt: "É proibido",
+                significado:
+                    "Expressão normativa de caráter proibitivo."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Utilização indevida",
+
+                texto:
+                    "A utilização de um sinal de perigo com finalidade exclusivamente comemorativa não corresponde à finalidade prevista na Seção 2."
+            },
+
+            {
+                titulo: "Situação 2 — Sinal semelhante",
+
+                texto:
+                    "Um sinal não expressamente enumerado na Seção 1 também poderá estar abrangido pela proibição caso possa ser confundido com um dos sinais de perigo."
+            },
+
+            {
+                titulo: "Treinamento no Bridge Trainer PSCPP",
+
+                texto:
+                    "As representações visuais e acústicas do aplicativo destinam-se exclusivamente à simulação didática. Não deverão ser utilizadas para transmitir alertas reais de perigo ou para interferir nas comunicações marítimas."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Sinais luminosos",
+                href: "#colreg-sinais-luminosos"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex IV — Distress signals, Section 2. Segunda redação presente no PDF fornecido. Referências cruzadas: Rules 36 and 37. Conteúdo programático PSCPP: 39.1.9."
+
+    },
+
+
+    // =================================================
+    // ANEXO IV — SEÇÃO 3
+    // REFERÊNCIAS E SINAIS COMPLEMENTARES
+    // =================================================
+
+    {
+
+        id: "anexo-4-secao-3",
+
+        numero: 61,
+
+        parte: "annexes",
+
+        tituloPt:
+            "Anexo IV — Seção 3 — Referências e sinais complementares",
+
+        tituloEn:
+            "Annex IV — Section 3",
+
+        // =============================================
+        // TEXTO NORMATIVO EM PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                titulo: "3",
+
+                texto:
+                    "Chama-se a atenção para as seções pertinentes do Código Internacional de Sinais, do Manual Internacional Aeronáutico e Marítimo de Busca e Salvamento, Volume III, e para os seguintes sinais:"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Um pedaço de lona de cor laranja com um quadrado e um círculo pretos ou outro símbolo apropriado, para identificação a partir do ar;"
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Um marcador corante."
+            }
+
+        ],
+
+        // =============================================
+        // TEXTO ORIGINAL EM INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo: "3",
+
+                texto:
+                    "Attention is drawn to the relevant sections of the International Code of Signals, the International Aeronautical and Maritime Search and Rescue Manual, Volume III and the following signals:"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "a piece of orange-coloured canvas with either a black square and circle or other appropriate symbol (for identification from the air);"
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "a dye marker."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "International Code of Signals",
+
+                texto:
+                    "O Anexo IV chama a atenção para as seções pertinentes do Código Internacional de Sinais, complementando a identificação dos sinais de perigo."
+            },
+
+            {
+                titulo: "IAMSAR Manual",
+
+                texto:
+                    "A segunda redação do Anexo IV presente no PDF fornecido faz referência expressa ao International Aeronautical and Maritime Search and Rescue Manual."
+            },
+
+            {
+                titulo: "Volume III",
+
+                texto:
+                    "O volume expressamente indicado pela Seção 3 é o Volume III do IAMSAR Manual."
+            },
+
+            {
+                titulo: "Orange-coloured canvas",
+
+                texto:
+                    "A alínea (a) contempla uma lona de cor laranja com um quadrado e um círculo pretos ou outro símbolo apropriado."
+            },
+
+            {
+                titulo: "Identification from the air",
+
+                texto:
+                    "A finalidade expressamente indicada para a lona é permitir a identificação a partir do ar."
+            },
+
+            {
+                titulo: "Dye marker",
+
+                texto:
+                    "O marcador corante constitui o segundo sinal mencionado na Seção 3. O dispositivo não estabelece uma cor específica para esse marcador."
+            },
+
+            {
+                titulo: "Distinção entre as Seções 1 e 3",
+
+                texto:
+                    "A Seção 1 enumera os sinais que indicam perigo e necessidade de assistência. A Seção 3 chama a atenção para referências complementares e para dois sinais adicionais. Essa distinção estrutural deverá ser preservada."
+            },
+
+            {
+                titulo: "Diferença entre as redações do PDF",
+
+                texto:
+                    "A primeira redação do Anexo IV presente no PDF menciona o Merchant Ship Search and Rescue Manual. A segunda redação menciona o International Aeronautical and Maritime Search and Rescue Manual, Volume III. A biblioteca utiliza a segunda redação."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "International Code of Signals",
+
+                texto:
+                    "Uma das referências expressamente mencionadas na Seção 3."
+            },
+
+            {
+                titulo: "IAMSAR — Volume III",
+
+                texto:
+                    "O volume indicado é o III, e não o I ou o II."
+            },
+
+            {
+                titulo: "Orange-coloured canvas",
+
+                texto:
+                    "A cor da lona é laranja."
+            },
+
+            {
+                titulo: "Black square and circle",
+
+                texto:
+                    "Quadrado e círculo pretos, ou outro símbolo apropriado."
+            },
+
+            {
+                titulo: "Identification from the air",
+
+                texto:
+                    "A finalidade indicada é a identificação a partir do ar."
+            },
+
+            {
+                titulo: "Dye marker",
+
+                texto:
+                    "Marcador corante. A Seção 3(b) não especifica sua cor."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "International Code of Signals",
+                pt: "Código Internacional de Sinais",
+                significado:
+                    "Publicação internacional mencionada expressamente na Seção 3."
+            },
+
+            {
+                en: "International Aeronautical and Maritime Search and Rescue Manual — IAMSAR",
+                pt: "Manual Internacional Aeronáutico e Marítimo de Busca e Salvamento",
+                significado:
+                    "Manual cujo Volume III é mencionado no Anexo IV."
+            },
+
+            {
+                en: "Search and Rescue — SAR",
+                pt: "Busca e salvamento",
+                significado:
+                    "Atividades relacionadas à localização e assistência a pessoas em perigo."
+            },
+
+            {
+                en: "Orange-coloured canvas",
+                pt: "Lona de cor laranja",
+                significado:
+                    "Elemento visual previsto na Seção 3(a)."
+            },
+
+            {
+                en: "Black square and circle",
+                pt: "Quadrado e círculo pretos",
+                significado:
+                    "Símbolos previstos na lona destinada à identificação aérea."
+            },
+
+            {
+                en: "Identification from the air",
+                pt: "Identificação a partir do ar",
+                significado:
+                    "Finalidade expressamente indicada na Seção 3(a)."
+            },
+
+            {
+                en: "Dye marker",
+                pt: "Marcador corante",
+                significado:
+                    "Sinal visual complementar mencionado na Seção 3(b)."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Identificação aérea",
+
+                texto:
+                    "Uma lona laranja contendo um quadrado e um círculo pretos corresponde à configuração expressamente mencionada na Seção 3(a), destinada à identificação a partir do ar."
+            },
+
+            {
+                titulo: "Situação 2 — Marcador corante",
+
+                texto:
+                    "A utilização de um marcador corante corresponde ao sinal mencionado na Seção 3(b). Não se deverá atribuir ao texto do Anexo IV uma exigência de cor que ele não estabelece."
+            },
+
+            {
+                titulo: "Delimitação bibliográfica",
+
+                texto:
+                    "A referência ao IAMSAR Manual e ao Código Internacional de Sinais não implica a reprodução integral dessas publicações nesta biblioteca. Seus procedimentos específicos deverão ser desenvolvidos mediante consulta direta às respectivas fontes."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Annex IV — Distress signals, Section 3(a) and (b). Segunda redação presente no PDF fornecido. Conteúdo programático PSCPP: 39.1.9."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 22
+//
+// ANNEX IV — COMPLETO
+//
+// PARTES A, B, C, D E E — COMPLETAS
+// ANEXOS I, II, III E IV — COMPLETOS
+//
+// TOTAL: 61 REGISTROS NORMATIVOS
+//
+// PRÓXIMA ETAPA:
+//
+// VERIFICAÇÃO DA PARTE F — CONTEÚDO COMPLEMENTAR
+//
+// REGRAS ESPECIAIS NACIONAIS:
+// NORMAM-202/DPC — CAPÍTULO 11
+//
+// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// =====================================================
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 23 — PART F
+//
+// VERIFICATION OF COMPLIANCE WITH THE
+// PROVISIONS OF THE CONVENTION
+//
+// RULES 39, 40 AND 41
+//
+// Referência: COLREG — Consolidated Edition 2018
+// Resolução A.1085(28)
+//
+// CLASSIFICAÇÃO: CONTEÚDO COMPLEMENTAR
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // REGRA 39 — DEFINITIONS
+    // =================================================
+
+    {
+
+        id: "regra-39",
+
+        numero: 39,
+
+        parte: "F",
+
+        tituloPt:
+            "Regra 39 — Definições",
+
+        tituloEn:
+            "Rule 39 — Definitions",
+
+        // =============================================
+        // TEXTO NORMATIVO EM PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "(Acrescentada pela Resolução A.1085(28))"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Auditoria significa um processo sistemático, independente e documentado para obtenção de evidências de auditoria e sua avaliação objetiva, a fim de determinar em que medida os critérios de auditoria são atendidos."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Programa de Auditoria significa o Programa de Auditoria dos Estados-Membros da IMO, estabelecido pela Organização e levando em consideração as diretrizes desenvolvidas pela Organização*."
+            },
+
+            {
+                texto:
+                    "* Consultar a Estrutura e os Procedimentos para o Programa de Auditoria dos Estados-Membros da IMO, adotados pela Organização por meio da Resolução A.1067(28)."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Código de Implementação significa o Código de Implementação dos Instrumentos da IMO (Código III), adotado pela Organização por meio da Resolução A.1070(28)."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "Padrão de Auditoria significa o Código de Implementação."
+            }
+
+        ],
+
+        // =============================================
+        // TEXTO ORIGINAL EM INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "(Added by Res.A.1085(28))"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Audit means a systematic, independent and documented process for obtaining audit evidence and evaluating it objectively to determine the extent to which audit criteria are fulfilled."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "Audit Scheme means the IMO Member State Audit Scheme established by the Organization and taking into account the guidelines developed by the Organization*."
+            },
+
+            {
+                texto:
+                    "* Refer to the Framework and Procedures for the IMO Member State Audit Scheme, adopted by the Organization by resolution A.1067(28)."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Code for Implementation means the IMO Instruments Implementation Code (III Code) adopted by the Organization by resolution A.1070(28)."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "Audit Standard means the Code for Implementation."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Finalidade da Parte F",
+
+                texto:
+                    "A Parte F estabelece disposições relacionadas à verificação do cumprimento e da implementação da Convenção pelos Estados contratantes. Sua natureza é distinta das regras operacionais de governo e navegação."
+            },
+
+            {
+                titulo: "Audit",
+
+                texto:
+                    "A definição de auditoria apresenta três características expressas: processo sistemático, independente e documentado. As evidências obtidas deverão ser avaliadas objetivamente."
+            },
+
+            {
+                titulo: "IMO Member State Audit Scheme",
+
+                texto:
+                    "O Programa de Auditoria dos Estados-Membros da IMO constitui o mecanismo identificado pela Regra 39(b). Sua estrutura e seus procedimentos são objeto da referência à Resolução A.1067(28)."
+            },
+
+            {
+                titulo: "IMO Instruments Implementation Code",
+
+                texto:
+                    "O Código III é o Código de Implementação dos Instrumentos da IMO, identificado pela Regra 39(c) mediante referência à Resolução A.1070(28)."
+            },
+
+            {
+                titulo: "Audit Standard",
+
+                texto:
+                    "A Regra 39(d) define expressamente o Código de Implementação como padrão de auditoria. Essa definição é fundamental para a interpretação da Regra 41."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Resolution A.1085(28)",
+
+                texto:
+                    "Resolução identificada na publicação como responsável pelo acréscimo das Regras 39, 40 e 41."
+            },
+
+            {
+                titulo: "Resolution A.1067(28)",
+
+                texto:
+                    "Framework and Procedures for the IMO Member State Audit Scheme."
+            },
+
+            {
+                titulo: "Resolution A.1070(28)",
+
+                texto:
+                    "IMO Instruments Implementation Code — III Code."
+            },
+
+            {
+                titulo: "Systematic, independent and documented",
+
+                texto:
+                    "Três características expressamente previstas na definição de auditoria."
+            },
+
+            {
+                titulo: "Audit Standard",
+
+                texto:
+                    "Corresponde ao Código de Implementação."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Audit",
+                pt: "Auditoria",
+                significado:
+                    "Processo sistemático, independente e documentado de obtenção e avaliação objetiva de evidências."
+            },
+
+            {
+                en: "Audit evidence",
+                pt: "Evidência de auditoria",
+                significado:
+                    "Evidência obtida e avaliada para determinar o atendimento aos critérios de auditoria."
+            },
+
+            {
+                en: "Audit criteria",
+                pt: "Critérios de auditoria",
+                significado:
+                    "Critérios cujo atendimento é avaliado durante o processo de auditoria."
+            },
+
+            {
+                en: "Audit Scheme",
+                pt: "Programa de Auditoria",
+                significado:
+                    "Programa de Auditoria dos Estados-Membros da IMO."
+            },
+
+            {
+                en: "Code for Implementation",
+                pt: "Código de Implementação",
+                significado:
+                    "Código de Implementação dos Instrumentos da IMO, denominado Código III."
+            },
+
+            {
+                en: "Audit Standard",
+                pt: "Padrão de Auditoria",
+                significado:
+                    "Código de Implementação, conforme a definição da Regra 39(d)."
+            },
+
+            {
+                en: "Compliance",
+                pt: "Cumprimento ou conformidade",
+                significado:
+                    "Atendimento às disposições aplicáveis da Convenção."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Delimitação operacional",
+
+                texto:
+                    "As definições da Regra 39 destinam-se à interpretação das disposições administrativas da Parte F. Não estabelecem novas manobras, sinais sonoros, luzes ou marcas para as embarcações."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part F — Rule 39 — Definitions. Added by Resolution A.1085(28). Referências normativas mencionadas: Resolutions A.1067(28) and A.1070(28). Classificação no Bridge Trainer PSCPP: conteúdo complementar."
+
+    },
+
+
+    // =================================================
+    // REGRA 40 — APPLICATION
+    // =================================================
+
+    {
+
+        id: "regra-40",
+
+        numero: 40,
+
+        parte: "F",
+
+        tituloPt:
+            "Regra 40 — Aplicação",
+
+        tituloEn:
+            "Rule 40 — Application",
+
+        // =============================================
+        // TEXTO NORMATIVO EM PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "(Acrescentada pela Resolução A.1085(28))"
+            },
+
+            {
+                texto:
+                    "As Partes Contratantes deverão utilizar as disposições do Código de Implementação na execução de suas obrigações e responsabilidades contidas na presente Convenção."
+            }
+
+        ],
+
+        // =============================================
+        // TEXTO ORIGINAL EM INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "(Added by Res.A.1085(28))"
+            },
+
+            {
+                texto:
+                    "Contracting Parties shall use the provisions of the Code for Implementation in the execution of their obligations and responsibilities contained in the present Convention."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Contracting Parties",
+
+                texto:
+                    "A disposição é dirigida às Partes Contratantes da Convenção."
+            },
+
+            {
+                titulo: "Shall use",
+
+                texto:
+                    "A expressão estabelece a obrigatoriedade de utilização das disposições do Código de Implementação."
+            },
+
+            {
+                titulo: "Obligations and responsibilities",
+
+                texto:
+                    "A utilização do Código de Implementação está relacionada à execução das obrigações e responsabilidades contidas na própria Convenção."
+            },
+
+            {
+                titulo: "Relação com a Regra 39",
+
+                texto:
+                    "O significado de Code for Implementation encontra-se expressamente definido na Regra 39(c), correspondendo ao IMO Instruments Implementation Code."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Contracting Parties",
+
+                texto:
+                    "A Regra 40 dirige-se às Partes Contratantes."
+            },
+
+            {
+                titulo: "Shall use",
+
+                texto:
+                    "A utilização das disposições do Código de Implementação é obrigatória, não constituindo mera recomendação."
+            },
+
+            {
+                titulo: "Present Convention",
+
+                texto:
+                    "A disposição refere-se às obrigações e responsabilidades contidas na presente Convenção."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Contracting Parties",
+                pt: "Partes Contratantes",
+                significado:
+                    "Partes vinculadas à Convenção."
+            },
+
+            {
+                en: "Obligations",
+                pt: "Obrigações",
+                significado:
+                    "Obrigações decorrentes das disposições da Convenção."
+            },
+
+            {
+                en: "Responsibilities",
+                pt: "Responsabilidades",
+                significado:
+                    "Responsabilidades atribuídas às Partes Contratantes."
+            },
+
+            {
+                en: "Execution",
+                pt: "Execução",
+                significado:
+                    "Cumprimento das obrigações e responsabilidades mencionadas pela Regra 40."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Interpretação normativa",
+
+                texto:
+                    "Uma afirmação segundo a qual a utilização do Código de Implementação pelas Partes Contratantes é meramente facultativa não corresponde à redação da Regra 40."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part F — Rule 40 — Application. Added by Resolution A.1085(28). Referência cruzada: Rule 39(c). Classificação no Bridge Trainer PSCPP: conteúdo complementar."
+
+    },
+
+
+    // =================================================
+    // REGRA 41 — VERIFICATION OF COMPLIANCE
+    // =================================================
+
+    {
+
+        id: "regra-41",
+
+        numero: 41,
+
+        parte: "F",
+
+        tituloPt:
+            "Regra 41 — Verificação do cumprimento",
+
+        tituloEn:
+            "Rule 41 — Verification of compliance",
+
+        // =============================================
+        // TEXTO NORMATIVO EM PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "(Acrescentada pela Resolução A.1085(28))"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Toda Parte Contratante deverá estar sujeita a auditorias periódicas pela Organização, de acordo com o padrão de auditoria, para verificar o cumprimento e a implementação da presente Convenção."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "O Secretário-Geral da Organização será responsável pela administração do Programa de Auditoria, com base nas diretrizes desenvolvidas pela Organização*."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Toda Parte Contratante será responsável por facilitar a realização da auditoria e a implementação de um programa de ações destinado a tratar as constatações, com base nas diretrizes desenvolvidas pela Organização*."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "A auditoria de todas as Partes Contratantes deverá ser:",
+
+                itens: [
+
+                    "(i) baseada em um cronograma geral desenvolvido pelo Secretário-Geral da Organização, levando em consideração as diretrizes desenvolvidas pela Organização*; e",
+
+                    "(ii) realizada em intervalos periódicos, levando em consideração as diretrizes desenvolvidas pela Organização*."
+
+                ]
+            },
+
+            {
+                texto:
+                    "* Consultar a Estrutura e os Procedimentos para o Programa de Auditoria dos Estados-Membros da IMO, adotados pela Organização por meio da Resolução A.1067(28)."
+            }
+
+        ],
+
+        // =============================================
+        // TEXTO ORIGINAL EM INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "(Added by Res.A.1085(28))"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "Every Contracting Party shall be subject to periodic audits by the Organization in accordance with the audit standard to verify compliance with and implementation of the present Convention."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "The Secretary-General of the Organization shall have responsibility for administering the Audit Scheme, based on the guidelines developed by the Organization*."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "Every Contracting Party shall have responsibility for facilitating the conduct of the audit and implementation of a programme of actions to address the findings, based on the guidelines developed by the Organization*."
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "Audit of all Contracting Parties shall be:",
+
+                itens: [
+
+                    "(i) based on an overall schedule developed by the Secretary-General of the Organization, taking into account the guidelines developed by the Organization*; and",
+
+                    "(ii) conducted at periodic intervals, taking into account the guidelines developed by the Organization*."
+
+                ]
+            },
+
+            {
+                texto:
+                    "* Refer to the Framework and Procedures for the IMO Member State Audit Scheme, adopted by the Organization by resolution A.1067(28)."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Periodic audits",
+
+                texto:
+                    "Toda Parte Contratante deverá estar sujeita a auditorias periódicas realizadas pela Organização."
+            },
+
+            {
+                titulo: "Compliance and implementation",
+
+                texto:
+                    "A finalidade expressamente indicada na Regra 41(a) é verificar tanto o cumprimento quanto a implementação da Convenção."
+            },
+
+            {
+                titulo: "Responsabilidade do Secretário-Geral",
+
+                texto:
+                    "A Regra 41(b) atribui ao Secretário-Geral da Organização a responsabilidade pela administração do Programa de Auditoria. A Regra 41(d)(i) também o identifica como responsável pelo desenvolvimento do cronograma geral."
+            },
+
+            {
+                titulo: "Responsabilidade das Partes Contratantes",
+
+                texto:
+                    "A Regra 41(c) estabelece duas responsabilidades expressas:",
+
+                itens: [
+
+                    "Facilitar a realização da auditoria.",
+
+                    "Implementar um programa de ações destinado a tratar as constatações da auditoria."
+
+                ]
+            },
+
+            {
+                titulo: "Overall schedule",
+
+                texto:
+                    "As auditorias deverão ser baseadas em um cronograma geral desenvolvido pelo Secretário-Geral, levando em consideração as diretrizes da Organização."
+            },
+
+            {
+                titulo: "Periodic intervals",
+
+                texto:
+                    "A Regra 41 estabelece a periodicidade das auditorias, mas não determina, em seu próprio texto, um intervalo numérico específico em anos."
+            },
+
+            {
+                titulo: "Audit findings",
+
+                texto:
+                    "As constatações da auditoria deverão ser tratadas mediante a implementação do programa de ações mencionado na Regra 41(c)."
+            },
+
+            {
+                titulo: "Delimitação bibliográfica",
+
+                texto:
+                    "A Resolução A.1067(28) é expressamente mencionada na Regra 41. Seus procedimentos específicos não são reproduzidos nesta aula, pois dependem de consulta direta à respectiva publicação."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Every Contracting Party",
+
+                texto:
+                    "A disposição abrange todas as Partes Contratantes."
+            },
+
+            {
+                titulo: "By the Organization",
+
+                texto:
+                    "A Regra 41(a) identifica a Organização como responsável pela realização das auditorias periódicas."
+            },
+
+            {
+                titulo: "Audit Standard",
+
+                texto:
+                    "Conforme a Regra 39(d), corresponde ao Código de Implementação."
+            },
+
+            {
+                titulo: "Secretary-General",
+
+                texto:
+                    "Responsável pela administração do Programa de Auditoria e pelo desenvolvimento do cronograma geral."
+            },
+
+            {
+                titulo: "Programme of actions",
+
+                texto:
+                    "Sua implementação para tratar as constatações constitui responsabilidade da Parte Contratante."
+            },
+
+            {
+                titulo: "Periodic intervals",
+
+                texto:
+                    "Não confundir a exigência de periodicidade com um intervalo numérico que não está expressamente estabelecido na Regra 41."
+            },
+
+            {
+                titulo: "Resolution A.1067(28)",
+
+                texto:
+                    "Referência expressamente indicada na nota da Regra 41."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Verification of compliance",
+                pt: "Verificação do cumprimento",
+                significado:
+                    "Verificação do atendimento às disposições da Convenção."
+            },
+
+            {
+                en: "Periodic audits",
+                pt: "Auditorias periódicas",
+                significado:
+                    "Auditorias realizadas em intervalos periódicos, conforme a Regra 41."
+            },
+
+            {
+                en: "Secretary-General",
+                pt: "Secretário-Geral",
+                significado:
+                    "Autoridade responsável pela administração do Programa de Auditoria e pelo desenvolvimento do cronograma geral."
+            },
+
+            {
+                en: "Conduct of the audit",
+                pt: "Realização da auditoria",
+                significado:
+                    "Processo cuja realização deverá ser facilitada pela Parte Contratante."
+            },
+
+            {
+                en: "Programme of actions",
+                pt: "Programa de ações",
+                significado:
+                    "Programa destinado a tratar as constatações da auditoria."
+            },
+
+            {
+                en: "Findings",
+                pt: "Constatações",
+                significado:
+                    "Constatações decorrentes do processo de auditoria."
+            },
+
+            {
+                en: "Overall schedule",
+                pt: "Cronograma geral",
+                significado:
+                    "Cronograma desenvolvido pelo Secretário-Geral para fundamentar a realização das auditorias."
+            },
+
+            {
+                en: "Implementation",
+                pt: "Implementação",
+                significado:
+                    "Implementação das disposições da Convenção, cuja verificação constitui uma das finalidades das auditorias."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Administração do Programa de Auditoria",
+
+                texto:
+                    "Uma questão atribui a administração do Programa de Auditoria individualmente a cada Parte Contratante. Essa afirmação não corresponde à Regra 41(b), que atribui essa responsabilidade ao Secretário-Geral da Organização."
+            },
+
+            {
+                titulo: "Situação 2 — Tratamento das constatações",
+
+                texto:
+                    "Após uma auditoria, a responsabilidade pela implementação de um programa de ações destinado a tratar as constatações é atribuída à Parte Contratante, conforme a Regra 41(c)."
+            },
+
+            {
+                titulo: "Situação 3 — Intervalo entre auditorias",
+
+                texto:
+                    "Uma questão afirma que a Regra 41 estabelece expressamente um intervalo fixo de cinco anos entre auditorias. A afirmação não corresponde à literalidade da regra, que determina intervalos periódicos sem estabelecer esse valor numérico."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part F — Rule 41 — Verification of compliance. Added by Resolution A.1085(28). Referências cruzadas: Rules 39 and 40; Resolution A.1067(28). Classificação no Bridge Trainer PSCPP: conteúdo complementar."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 23
+//
+// PART F — COMPLETA
+//
+// RULE 39 — DEFINITIONS
+// RULE 40 — APPLICATION
+// RULE 41 — VERIFICATION OF COMPLIANCE
+//
+// TOTAL: 64 REGISTROS NORMATIVOS
+//
+// PRÓXIMA ETAPA:
+//
+// NORMAM-202/DPC
+// CAPÍTULO 11
+//
+// REGRAS ESPECIAIS PARA EVITAR ABALROAMENTO
+// NA NAVEGAÇÃO INTERIOR
+// =====================================================
+
+
+
+
