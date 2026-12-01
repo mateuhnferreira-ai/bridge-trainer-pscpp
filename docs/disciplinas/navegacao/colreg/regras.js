@@ -43014,3 +43014,3622 @@ if (
 // =====================================================
      
             
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 33 — NORMAM-202/DPC
+//
+// CAPÍTULO 11
+// SEÇÃO IX — DETALHES TÉCNICOS DE
+// APARELHOS DE SINALIZAÇÃO SONORA
+//
+// ARTIGOS 11.54 A 11.56
+//
+// Conteúdo programático PSCPP: 39.2.1
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // 11.54 — APITOS
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-54",
+
+        numero: 118,
+
+        parte: "national",
+
+        tituloPt:
+            "11.54 — Apitos",
+
+        tituloEn:
+            "11.54 — Whistles",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                titulo:
+                    "a) Frequências e Alcance Audível",
+
+                texto:
+                    "Conforme estabelece o ANEXO III do RIPEAM 72."
+            },
+
+            {
+                titulo:
+                    "b) Limites das Frequências Fundamentais",
+
+                texto:
+                    "Conforme estabelece o ANEXO III do RIPEAM 72."
+            },
+
+            {
+                titulo:
+                    "c) Intensidade e Alcance Audível dos Sinais Sonoros",
+
+                texto:
+                    "Conforme estabelece o ANEXO III do RIPEAM 72"
+            },
+
+            {
+                titulo:
+                    "d) Propriedades Direcionais",
+
+                texto:
+                    "Conforme estabelece o ANEXO III do RIPEAM 72."
+            },
+
+            {
+                titulo:
+                    "e) Posicionamento de Apitos",
+
+                texto:
+                    "Conforme estabelece o ANEXO III do RIPEAM 72."
+            },
+
+            {
+                titulo:
+                    "f) Instalação de mais um Apito",
+
+                texto:
+                    "Conforme estabelece o ANEXO III do RIPEAM 72."
+            },
+
+            {
+                titulo:
+                    "g) Sistemas Combinados de Apitos",
+
+                texto:
+                    "Conforme estabelece o ANEXO III do RIPEAM 72."
+            },
+
+            {
+                titulo:
+                    "h) Apitos de Rebocadores",
+
+                texto:
+                    "A embarcação de propulsão mecânica que realiza normalmente trabalhos de reboque a contra bordo ou empurra, poderá, a qualquer momento, usar o apito cujas características estão descritas na alínea b), considerando o comprimento composto pelo rebocador e rebocado como o máximo."
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                titulo:
+                    "a) Frequencies and range of audibility",
+
+                texto:
+                    "As established in ANNEX III of COLREG 72."
+            },
+
+            {
+                titulo:
+                    "b) Limits of fundamental frequencies",
+
+                texto:
+                    "As established in ANNEX III of COLREG 72."
+            },
+
+            {
+                titulo:
+                    "c) Sound signal intensity and range of audibility",
+
+                texto:
+                    "As established in ANNEX III of COLREG 72."
+            },
+
+            {
+                titulo:
+                    "d) Directional properties",
+
+                texto:
+                    "As established in ANNEX III of COLREG 72."
+            },
+
+            {
+                titulo:
+                    "e) Positioning of whistles",
+
+                texto:
+                    "As established in ANNEX III of COLREG 72."
+            },
+
+            {
+                titulo:
+                    "f) Fitting of an additional whistle",
+
+                texto:
+                    "As established in ANNEX III of COLREG 72."
+            },
+
+            {
+                titulo:
+                    "g) Combined whistle systems",
+
+                texto:
+                    "As established in ANNEX III of COLREG 72."
+            },
+
+            {
+                titulo:
+                    "h) Whistles of tugboats",
+
+                texto:
+                    "A power-driven vessel normally engaged in towing alongside or pushing may, at any time, use a whistle whose characteristics are described in paragraph (b), taking the combined length of the tug and the towed vessel as the maximum."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo:
+                    "Estrutura do artigo 11.54",
+
+                texto:
+                    "As alíneas a) a g) remetem diretamente às disposições da seção 1 do Anexo III do RIPEAM 72. A alínea h) acrescenta uma disposição nacional específica para apitos de rebocadores."
+            },
+
+            {
+                titulo:
+                    "Embarcações abrangidas pela alínea h)",
+
+                texto:
+                    "A disposição refere-se à embarcação de propulsão mecânica que realiza normalmente trabalhos de reboque a contra bordo ou empurra."
+            },
+
+            {
+                titulo:
+                    "Reboque a contra bordo — Towing alongside",
+
+                texto:
+                    "Operação em que a embarcação rebocada se encontra disposta lateralmente em relação ao rebocador."
+            },
+
+            {
+                titulo:
+                    "Empurra — Pushing",
+
+                texto:
+                    "Operação em que a embarcação propulsora transmite esforço de propulsão à embarcação ou ao conjunto situado à sua vante."
+            },
+
+            {
+                titulo:
+                    "Natureza permissiva da disposição",
+
+                texto:
+                    "A expressão poderá estabelece uma faculdade. O dispositivo não determina que todos os rebocadores sejam obrigatoriamente equipados com apitos dimensionados pelo comprimento composto."
+            },
+
+            {
+                titulo:
+                    "A qualquer momento",
+
+                texto:
+                    "A redação não limita expressamente a utilização desse apito ao instante em que a embarcação estiver efetivamente realizando a operação de reboque a contra bordo ou empurra."
+            },
+
+            {
+                titulo:
+                    "Referência expressa à alínea b)",
+
+                texto:
+                    "A alínea h) remete especificamente à alínea b), relativa aos limites das frequências fundamentais. Portanto, não se deve ampliar automaticamente essa disposição para todos os demais requisitos técnicos do Anexo III."
+            },
+
+            {
+                titulo:
+                    "Comprimento composto",
+
+                texto:
+                    "A disposição admite considerar o comprimento composto pelo rebocador e rebocado como o máximo para a finalidade expressamente indicada."
+            },
+
+            {
+                titulo:
+                    "Comprimento na navegação interior",
+
+                texto:
+                    "O artigo 11.3(d) deverá ser estudado conjuntamente com a alínea h), especialmente quanto às definições de comprimento e boca da embarcação ou comboio."
+            },
+
+            {
+                titulo:
+                    "Limites das frequências fundamentais",
+
+                texto:
+                    "A seção 1(b) do Anexo III do RIPEAM estabelece as seguintes faixas de frequência fundamental em função do comprimento:",
+
+                itens: [
+
+                    "Comprimento igual ou superior a 200 m: 70 a 200 Hz.",
+
+                    "Comprimento igual ou superior a 75 m e inferior a 200 m: 130 a 350 Hz.",
+
+                    "Comprimento inferior a 75 m: 250 a 700 Hz."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "Frequência fundamental versus alcance audível",
+
+                texto:
+                    "Os limites da frequência fundamental são tratados na seção 1(b) do Anexo III. A intensidade e o alcance audível são tratados separadamente na seção 1(c). Essa distinção é importante para interpretar corretamente a remissão estabelecida pela alínea h)."
+            },
+
+            {
+                titulo:
+                    "Limites da interpretação",
+
+                texto:
+                    "O artigo não estabelece uma fórmula própria para calcular o comprimento composto em diferentes configurações de reboque. A simples soma dos comprimentos individuais não deverá ser adotada indiscriminadamente, especialmente em operações a contra bordo."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Normalmente",
+
+                texto:
+                    "A disposição refere-se à embarcação que realiza normalmente os trabalhos mencionados."
+            },
+
+            {
+                titulo: "Contra bordo ou empurra",
+
+                texto:
+                    "A alínea h) menciona expressamente essas duas modalidades. Não ampliar automaticamente sua aplicação ao reboque pela popa."
+            },
+
+            {
+                titulo: "Poderá",
+
+                texto:
+                    "A utilização do apito nas condições estabelecidas constitui uma faculdade, não uma obrigação geral."
+            },
+
+            {
+                titulo: "A qualquer momento",
+
+                texto:
+                    "Preservar essa expressão da redação original em questões de precisão normativa."
+            },
+
+            {
+                titulo: "Alínea b)",
+
+                texto:
+                    "A remissão é feita aos limites das frequências fundamentais, e não à alínea c), relativa à intensidade e ao alcance audível."
+            },
+
+            {
+                titulo: "Comprimento composto",
+
+                texto:
+                    "Não confundir o comprimento individual do rebocador com o comprimento composto mencionado na disposição nacional."
+            },
+
+            {
+                titulo: "Limites de 75 m e 200 m",
+
+                texto:
+                    "Esses valores pertencem aos grupos de comprimento definidos na seção 1(b) do Anexo III."
+            },
+
+            {
+                titulo: "Frequência fundamental",
+
+                texto:
+                    "Não confundir os limites da frequência fundamental com as faixas de frequência consideradas para determinar o alcance audível."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Whistle",
+                pt: "Apito",
+                significado:
+                    "Equipamento de sinalização sonora definido pela Regra 32(a) do RIPEAM."
+            },
+
+            {
+                en: "Fundamental frequency",
+                pt: "Frequência fundamental",
+                significado:
+                    "Frequência fundamental do som produzido pelo apito, sujeita aos limites normativos."
+            },
+
+            {
+                en: "Range of audibility",
+                pt: "Alcance audível",
+                significado:
+                    "Alcance de percepção do sinal sonoro nas condições consideradas pelo Anexo III."
+            },
+
+            {
+                en: "Directional properties",
+                pt: "Propriedades direcionais",
+                significado:
+                    "Características de distribuição espacial da intensidade do sinal sonoro."
+            },
+
+            {
+                en: "Combined whistle system",
+                pt: "Sistema combinado de apitos",
+                significado:
+                    "Sistema de apitos contemplado pela seção 1(g) do Anexo III."
+            },
+
+            {
+                en: "Tugboat",
+                pt: "Rebocador",
+                significado:
+                    "Embarcação empregada em operações de reboque ou assistência."
+            },
+
+            {
+                en: "Towing alongside",
+                pt: "Reboque a contra bordo",
+                significado:
+                    "Operação de reboque com a embarcação rebocada posicionada lateralmente."
+            },
+
+            {
+                en: "Pushing",
+                pt: "Empurra",
+                significado:
+                    "Operação em que a embarcação propulsora empurra outra embarcação ou conjunto."
+            },
+
+            {
+                en: "Combined length",
+                pt: "Comprimento composto",
+                significado:
+                    "Comprimento do conjunto considerado para a finalidade estabelecida pela alínea h)."
+            },
+
+            {
+                en: "Sound pressure level",
+                pt: "Nível de pressão sonora",
+                significado:
+                    "Grandeza acústica expressa em decibéis, contemplada pela seção 1(c) do Anexo III."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo:
+                    "Exemplo 1 — Comprimento inferior a 75 m",
+
+                texto:
+                    "Considere um rebocador de 25 m de comprimento. Pelo critério de comprimento individual da seção 1(b) do Anexo III, a faixa de frequência fundamental correspondente é de 250 a 700 Hz."
+            },
+
+            {
+                titulo:
+                    "Exemplo 2 — Comprimento composto de 120 m",
+
+                texto:
+                    "Admitindo que o rebocador esteja abrangido pela alínea h) e que o comprimento composto considerado seja de 120 m, a faixa correspondente a esse comprimento será de 130 a 350 Hz."
+            },
+
+            {
+                titulo:
+                    "Exemplo 3 — Comprimento composto de 200 m",
+
+                texto:
+                    "Para um comprimento composto considerado de exatamente 200 m, nas condições de aplicação da alínea h), a faixa correspondente será de 70 a 200 Hz."
+            },
+
+            {
+                titulo:
+                    "Exemplo 4 — Reboque a contra bordo",
+
+                texto:
+                    "A configuração lateral do conjunto não autoriza presumir que o comprimento composto seja necessariamente a soma aritmética dos comprimentos individuais."
+            },
+
+            {
+                titulo:
+                    "Exemplo 5 — Intensidade sonora",
+
+                texto:
+                    "A possibilidade prevista na alínea h) não deverá ser interpretada, isoladamente, como autorização para modificar todos os critérios de intensidade e alcance audível, uma vez que sua remissão expressa é feita à alínea b)."
+            },
+
+            {
+                titulo:
+                    "Referência cruzada",
+
+                texto:
+                    "Consultar integralmente a seção 1 do Anexo III do RIPEAM, especialmente as alíneas b) e c), para distinguir frequência fundamental, intensidade sonora e alcance audível."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção IX, artigo 11.54, páginas 11-10 e 11-11, REV.1. Referências cruzadas: artigo 11.3(d) e RIPEAM 72, Anexo III, seção 1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.55 — SINO OU GONGO
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-55",
+
+        numero: 119,
+
+        parte: "national",
+
+        tituloPt:
+            "11.55 — Sino ou gongo",
+
+        tituloEn:
+            "11.55 — Bell or gong",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                titulo:
+                    "a) Intensidade do Sinal",
+
+                texto:
+                    "Conforme estabelece o ANEXO III do RIPEAM 72."
+            },
+
+            {
+                titulo:
+                    "b) Construção",
+
+                texto:
+                    "Conforme estabelece o ANEXO III do RIPEAM 72."
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                titulo:
+                    "a) Intensity of signal",
+
+                texto:
+                    "As established in ANNEX III of COLREG 72."
+            },
+
+            {
+                titulo:
+                    "b) Construction",
+
+                texto:
+                    "As established in ANNEX III of COLREG 72."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo:
+                    "Remissão normativa",
+
+                texto:
+                    "O artigo 11.55 não estabelece alterações expressas aos requisitos técnicos relativos à intensidade do sinal e à construção do sino ou gongo."
+            },
+
+            {
+                titulo:
+                    "Intensidade sonora",
+
+                texto:
+                    "A seção 2(a) do Anexo III estabelece nível de pressão sonora não inferior a 110 dB, medido à distância de 1 m do sino, gongo ou outro dispositivo com características sonoras semelhantes."
+            },
+
+            {
+                titulo:
+                    "Características construtivas",
+
+                texto:
+                    "A seção 2(b) do Anexo III estabelece os requisitos relativos ao material, à qualidade sonora, às dimensões do sino e às características do percussor."
+            },
+
+            {
+                titulo:
+                    "Requisitos principais",
+
+                itens: [
+
+                    "Material resistente à corrosão.",
+
+                    "Construção destinada a produzir um som claro.",
+
+                    "Diâmetro mínimo da boca do sino de 300 mm para embarcações de comprimento igual ou superior a 20 m.",
+
+                    "Massa do percussor não inferior a 3% da massa do sino.",
+
+                    "Possibilidade de operação manual."
+
+                ]
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "110 dB a 1 m",
+
+                texto:
+                    "O requisito de intensidade sonora deverá ser associado à distância de medição estabelecida."
+            },
+
+            {
+                titulo: "300 mm",
+
+                texto:
+                    "Diâmetro mínimo da boca do sino para embarcações de comprimento igual ou superior a 20 m."
+            },
+
+            {
+                titulo: "3%",
+
+                texto:
+                    "Relação mínima entre a massa do percussor e a massa do sino."
+            },
+
+            {
+                titulo: "Operação manual",
+
+                texto:
+                    "A recomendação de percussor acionado mecanicamente, quando praticável, não elimina a exigência de possibilidade de operação manual."
+            },
+
+            {
+                titulo: "Obrigatoriedade versus construção",
+
+                texto:
+                    "A Regra 33 estabelece os requisitos de dotação dos equipamentos. O Anexo III estabelece suas características técnicas."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Bell",
+                pt: "Sino",
+                significado:
+                    "Equipamento de sinalização sonora contemplado pela Regra 33 e pelo Anexo III."
+            },
+
+            {
+                en: "Gong",
+                pt: "Gongo",
+                significado:
+                    "Equipamento de sinalização sonora com características distintas das do sino."
+            },
+
+            {
+                en: "Bell striker",
+                pt: "Percussor do sino",
+                significado:
+                    "Componente responsável por produzir o som mediante impacto no sino."
+            },
+
+            {
+                en: "Corrosion-resistant material",
+                pt: "Material resistente à corrosão",
+                significado:
+                    "Característica construtiva exigida para sinos e gongos."
+            },
+
+            {
+                en: "Diameter of the mouth",
+                pt: "Diâmetro da boca",
+                significado:
+                    "Dimensão utilizada para verificar o requisito dimensional do sino."
+            },
+
+            {
+                en: "Manual operation",
+                pt: "Operação manual",
+                significado:
+                    "Possibilidade de acionamento manual exigida pelo Anexo III."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo:
+                    "Exemplo — Massa do percussor",
+
+                texto:
+                    "Para um sino com massa de 20 kg, a massa mínima do percussor, considerando exclusivamente o requisito de 3%, será de 0,6 kg."
+            },
+
+            {
+                titulo:
+                    "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 33 e a seção 2 do Anexo III para revisar integralmente os requisitos de dotação, intensidade e construção dos aparelhos."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Visibilidade restrita",
+                href: "#colreg-radar"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção IX, artigo 11.55, página 11-11, REV.1. Referências cruzadas: RIPEAM 72, Regra 33 e Anexo III, seção 2. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.56 — APROVAÇÃO
+    //
+    // DISPOSIÇÃO NACIONAL PRÓPRIA
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-56",
+
+        numero: 120,
+
+        parte: "national",
+
+        tituloPt:
+            "11.56 — Aprovação",
+
+        tituloEn:
+            "11.56 — Approval",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "A construção de aparelhos de sinalização sonora, seu desempenho e sua instalação a bordo de embarcações deverão satisfazer a requisitos específicos estabelecidos pela DPC."
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "The construction of sound signal appliances, their performance and their installation on board vessels shall comply with specific requirements established by the Directorate of Ports and Coasts (DPC)."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo:
+                    "Disposição nacional própria",
+
+                texto:
+                    "O artigo 11.56 apresenta redação específica, identificando expressamente a DPC como responsável pelo estabelecimento dos requisitos mencionados."
+            },
+
+            {
+                titulo:
+                    "Aspectos abrangidos",
+
+                itens: [
+
+                    "Construção dos aparelhos de sinalização sonora.",
+
+                    "Desempenho dos aparelhos.",
+
+                    "Instalação dos aparelhos a bordo das embarcações."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "Construção",
+
+                texto:
+                    "Abrange as características construtivas dos aparelhos, observados os requisitos técnicos aplicáveis."
+            },
+
+            {
+                titulo:
+                    "Desempenho",
+
+                texto:
+                    "Abrange as características de funcionamento dos aparelhos, incluindo os requisitos acústicos pertinentes."
+            },
+
+            {
+                titulo:
+                    "Instalação a bordo",
+
+                texto:
+                    "Abrange a instalação física dos aparelhos na embarcação, considerando os requisitos aplicáveis de posicionamento e funcionamento."
+            },
+
+            {
+                titulo:
+                    "Comparação com o Anexo III",
+
+                texto:
+                    "A seção 3 do Anexo III do RIPEAM estabelece que a construção, o desempenho e a instalação dos aparelhos de sinalização sonora deverão satisfazer a autoridade competente do Estado cuja bandeira a embarcação está autorizada a arvorar."
+            },
+
+            {
+                titulo:
+                    "Comparação com o artigo 11.50",
+
+                texto:
+                    "O artigo 11.50 trata da aprovação relativa às luzes e marcas. O artigo 11.56 trata especificamente dos aparelhos de sinalização sonora."
+            },
+
+            {
+                titulo:
+                    "Limites da disposição",
+
+                texto:
+                    "O artigo 11.56 não especifica procedimentos administrativos, certificados, prazos ou métodos de ensaio. Esses elementos não deverão ser presumidos a partir deste artigo isoladamente."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Construção, desempenho e instalação",
+
+                texto:
+                    "Memorizar os três aspectos expressamente enumerados no dispositivo."
+            },
+
+            {
+                titulo: "Deverão satisfazer",
+
+                texto:
+                    "A redação estabelece uma obrigação de atendimento aos requisitos específicos."
+            },
+
+            {
+                titulo: "DPC",
+
+                texto:
+                    "Identificar corretamente a autoridade expressamente mencionada pelo artigo."
+            },
+
+            {
+                titulo: "Aparelhos de sinalização sonora",
+
+                texto:
+                    "Não confundir o objeto do artigo 11.56 com as luzes e marcas tratadas pelo artigo 11.50."
+            },
+
+            {
+                titulo: "Desempenho",
+
+                texto:
+                    "O desempenho é expressamente mencionado no artigo 11.56 e constitui um dos elementos relevantes para questões de literalidade normativa."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Sound signal appliances",
+                pt: "Aparelhos de sinalização sonora",
+                significado:
+                    "Equipamentos empregados na produção dos sinais sonoros previstos pelo regulamento."
+            },
+
+            {
+                en: "Construction",
+                pt: "Construção",
+                significado:
+                    "Características construtivas dos aparelhos."
+            },
+
+            {
+                en: "Performance",
+                pt: "Desempenho",
+                significado:
+                    "Características de funcionamento dos aparelhos."
+            },
+
+            {
+                en: "Installation on board",
+                pt: "Instalação a bordo",
+                significado:
+                    "Instalação dos aparelhos na embarcação."
+            },
+
+            {
+                en: "Approval",
+                pt: "Aprovação",
+                significado:
+                    "Matéria disciplinada pelo artigo 11.56 e pela seção 3 do Anexo III."
+            },
+
+            {
+                en: "Appropriate authority",
+                pt: "Autoridade competente",
+                significado:
+                    "Expressão empregada na disposição internacional correspondente."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo:
+                    "Situação 1 — Construção e desempenho",
+
+                texto:
+                    "Um aparelho construído com materiais adequados deverá também atender aos requisitos de desempenho aplicáveis."
+            },
+
+            {
+                titulo:
+                    "Situação 2 — Instalação",
+
+                texto:
+                    "O atendimento às características construtivas e acústicas não demonstra, isoladamente, que a instalação a bordo satisfaz todos os requisitos aplicáveis."
+            },
+
+            {
+                titulo:
+                    "Situação 3 — Avaliação integrada",
+
+                texto:
+                    "A avaliação normativa deverá considerar conjuntamente a construção, o desempenho e a instalação do aparelho."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção IX, artigo 11.56, página 11-11, REV.1. Referência comparativa: RIPEAM 72, Anexo III, seção 3. Conteúdo programático PSCPP: 39.2.1."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 33
+//
+// NORMAM-202/DPC
+// CAPÍTULO 11
+//
+// SEÇÃO IX — COMPLETA
+//
+// ARTIGOS 11.54 A 11.56 — COMPLETOS
+//
+// TOTAL: 120 REGISTROS NORMATIVOS
+//
+// PRÓXIMO BLOCO:
+//
+// SEÇÃO X — SINAIS DE PERIGO
+//
+// ARTIGOS 11.57 A 11.59
+// =====================================================
+
+    
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 34 — NORMAM-202/DPC
+//
+// CAPÍTULO 11
+// SEÇÃO X — SINAIS DE PERIGO
+//
+// ARTIGOS 11.57 A 11.59
+//
+// Conteúdo programático PSCPP: 39.2.1
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // 11.57 — RELAÇÃO DOS SINAIS DE PERIGO
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-57",
+
+        numero: 121,
+
+        parte: "national",
+
+        tituloPt:
+            "11.57 — Relação dos sinais de perigo",
+
+        tituloEn:
+            "11.57 — List of distress signals",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme estabelece o ANEXO IV do RIPEAM 72, substituindo o texto da alínea i) pelo seguinte:"
+            },
+
+            {
+                texto:
+                    "- Facho manual de luz vermelha."
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As established in ANNEX IV of COLREG 72, replacing the text of paragraph (i) with the following:"
+            },
+
+            {
+                texto:
+                    "- Red hand flare."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo:
+                    "Alteração nacional expressa",
+
+                texto:
+                    "O artigo 11.57 estabelece a substituição específica do texto da alínea i) da relação de sinais de perigo do Anexo IV do RIPEAM 72."
+            },
+
+            {
+                titulo:
+                    "Comparação com o RIPEAM",
+
+                texto:
+                    "Na publicação internacional, a alínea i) contempla o foguete luminoso com paraquedas ou o facho manual que produza luz vermelha. A redação nacional substitui essa alínea pelo texto Facho manual de luz vermelha."
+            },
+
+            {
+                titulo:
+                    "Alcance da substituição",
+
+                texto:
+                    "A alteração é expressamente dirigida à alínea i). O artigo não determina a substituição integral da relação de sinais de perigo do Anexo IV."
+            },
+
+            {
+                titulo:
+                    "Distinção entre as alíneas g) e i)",
+
+                texto:
+                    "A alteração da alínea i) não elimina a disposição da alínea g) do Anexo IV, relativa a foguetes ou granadas que projetem estrelas vermelhas, lançados um de cada vez a curtos intervalos."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo:
+                    "Substituição e não acréscimo",
+
+                texto:
+                    "A expressão utilizada pela NORMAM-202 é substituindo o texto da alínea i). Não se trata de simples acréscimo à redação internacional."
+            },
+
+            {
+                titulo:
+                    "Facho manual de luz vermelha",
+
+                texto:
+                    "Memorizar a redação nacional integral, sem acrescentar a referência ao foguete luminoso com paraquedas presente na redação internacional da alínea i)."
+            },
+
+            {
+                titulo:
+                    "Demais sinais de perigo",
+
+                texto:
+                    "Não interpretar a alteração como exclusão dos demais sinais previstos no Anexo IV."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Distress signal",
+                pt: "Sinal de perigo",
+                significado:
+                    "Sinal destinado a indicar perigo e necessidade de auxílio."
+            },
+
+            {
+                en: "Red hand flare",
+                pt: "Facho manual de luz vermelha",
+                significado:
+                    "Sinal pirotécnico expressamente mencionado na redação nacional do artigo 11.57."
+            },
+
+            {
+                en: "Rocket parachute flare",
+                pt: "Foguete luminoso com paraquedas",
+                significado:
+                    "Sinal mencionado na redação internacional da alínea i) do Anexo IV."
+            },
+
+            {
+                en: "Red stars",
+                pt: "Estrelas vermelhas",
+                significado:
+                    "Característica dos sinais pirotécnicos contemplados pela alínea g) do Anexo IV."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo:
+                    "Reconhecimento de sinais de perigo",
+
+                texto:
+                    "O reconhecimento de um facho manual de luz vermelha deverá ser associado às disposições relativas aos sinais de perigo e à necessidade de auxílio."
+            },
+
+            {
+                titulo:
+                    "Referência cruzada",
+
+                texto:
+                    "Consultar a Regra 37 e a seção 1 do Anexo IV do RIPEAM, observando a substituição nacional específica da alínea i)."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais luminosos",
+                href: "#colreg-sinais-luminosos"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção X, artigo 11.57, páginas 11-11 e 11-12, REV.1. Referências cruzadas: RIPEAM 72, Regra 37 e Anexo IV, seção 1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.58 — PROIBIÇÃO
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-58",
+
+        numero: 122,
+
+        parte: "national",
+
+        tituloPt:
+            "11.58 — Proibição",
+
+        tituloEn:
+            "11.58 — Prohibition",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "São proibidos o uso ou a exibição de qualquer um dos sinais do artigo anterior ou de outros sinais que com eles possam ser confundidos, exceto quando com o propósito de indicar situação de perigo ou necessidade de auxílio."
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "The use or exhibition of any of the signals in the preceding article, or of other signals which may be confused with them, is prohibited, except for the purpose of indicating a situation of distress or need of assistance."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo:
+                    "Abrangência da proibição",
+
+                texto:
+                    "O dispositivo não se limita aos sinais expressamente relacionados no artigo 11.57. Abrange também outros sinais que possam ser confundidos com eles."
+            },
+
+            {
+                titulo:
+                    "Uso ou exibição",
+
+                texto:
+                    "A redação contempla tanto o uso quanto a exibição dos sinais."
+            },
+
+            {
+                titulo:
+                    "Exceção expressa",
+
+                texto:
+                    "A finalidade admitida pelo dispositivo é indicar situação de perigo ou necessidade de auxílio."
+            },
+
+            {
+                titulo:
+                    "Comparação de literalidade normativa",
+
+                texto:
+                    "A redação nacional utiliza a expressão situação de perigo ou necessidade de auxílio. A seção 2 do Anexo IV internacional utiliza a expressão distress and need of assistance. Essa diferença textual deverá ser preservada, sem presumir, exclusivamente a partir da conjunção empregada, uma diferença de aplicação jurídica."
+            },
+
+            {
+                titulo:
+                    "Relação com a Regra 36",
+
+                texto:
+                    "A Regra 36 admite sinais destinados a chamar a atenção, desde que não possam ser confundidos com sinais autorizados em outras disposições do regulamento. O artigo 11.58 protege especificamente a identificação dos sinais de perigo."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo:
+                    "Sinais semelhantes",
+
+                texto:
+                    "A proibição abrange também sinais que possam ser confundidos com os sinais de perigo."
+            },
+
+            {
+                titulo:
+                    "Uso ou exibição",
+
+                texto:
+                    "Preservar ambos os termos em questões de literalidade normativa."
+            },
+
+            {
+                titulo:
+                    "Perigo ou necessidade de auxílio",
+
+                texto:
+                    "Observar a conjunção ou empregada na redação original da NORMAM-202."
+            },
+
+            {
+                titulo:
+                    "Sinais para chamar a atenção",
+
+                texto:
+                    "Não confundir a finalidade dos sinais da Regra 36 com a finalidade dos sinais de perigo da Regra 37 e do Anexo IV."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Prohibition",
+                pt: "Proibição",
+                significado:
+                    "Restrição normativa ao uso ou à exibição dos sinais nas condições estabelecidas."
+            },
+
+            {
+                en: "Need of assistance",
+                pt: "Necessidade de auxílio",
+                significado:
+                    "Finalidade expressamente contemplada pelo artigo 11.58."
+            },
+
+            {
+                en: "Signals which may be confused",
+                pt: "Sinais que possam ser confundidos",
+                significado:
+                    "Sinais semelhantes cuja utilização também é abrangida pela proibição."
+            },
+
+            {
+                en: "Signals to attract attention",
+                pt: "Sinais para chamar a atenção",
+                significado:
+                    "Categoria de sinais disciplinada pela Regra 36 do RIPEAM."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo:
+                    "Utilização indevida",
+
+                texto:
+                    "A utilização de sinais que possam ser confundidos com sinais de perigo para uma finalidade alheia àquela prevista pelo artigo 11.58 está abrangida pela proibição."
+            },
+
+            {
+                titulo:
+                    "Referência cruzada",
+
+                texto:
+                    "Consultar as Regras 36 e 37 e a seção 2 do Anexo IV do RIPEAM."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Sinais sonoros",
+                href: "#colreg-sinais-sonoros"
+            },
+
+            {
+                titulo: "Sinais luminosos",
+                href: "#colreg-sinais-luminosos"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção X, artigo 11.58, página 11-12, REV.1. Referências cruzadas: RIPEAM 72, Regras 36 e 37 e Anexo IV, seção 2. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.59 — SINAIS ADICIONAIS
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-59",
+
+        numero: 123,
+
+        parte: "national",
+
+        tituloPt:
+            "11.59 — Sinais adicionais",
+
+        tituloEn:
+            "11.59 — Additional signals",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Chama-se atenção para as seções pertinentes do Código Internacional de Sinais, para o Manual de Busca e Salvamento para Navios Mercantes (MERSAR) e para os seguintes sinais:"
+            },
+
+            {
+                titulo: "a)",
+
+                texto:
+                    "Um pedaço de lona de cor laranja, com um círculo e um quadrado pretos ou outros símbolos apropriados (para identificação aérea); e"
+            },
+
+            {
+                titulo: "b)",
+
+                texto:
+                    "Um corante de água."
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "Attention is drawn to the relevant sections of the International Code of Signals, to the Merchant Ship Search and Rescue Manual (MERSAR) and to the following signals:"
+            },
+
+            {
+                titulo: "a)",
+
+                texto:
+                    "A piece of orange-coloured canvas with a black circle and square or other appropriate symbols (for identification from the air); and"
+            },
+
+            {
+                titulo: "b)",
+
+                texto:
+                    "A dye marker."
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo:
+                    "Referências expressamente mencionadas",
+
+                itens: [
+
+                    "Código Internacional de Sinais.",
+
+                    "Manual de Busca e Salvamento para Navios Mercantes (MERSAR)."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "MERSAR versus IAMSAR",
+
+                texto:
+                    "A redação original do artigo 11.59 menciona expressamente o MERSAR. A versão mais recente do Anexo IV presente na publicação internacional utilizada neste ambiente de estudo faz referência ao International Aeronautical and Maritime Search and Rescue Manual, Volume III (IAMSAR)."
+            },
+
+            {
+                titulo:
+                    "Preservação da redação normativa",
+
+                texto:
+                    "A referência ao MERSAR foi mantida no texto nacional conforme a publicação fornecida. Não deverá ser substituída silenciosamente por IAMSAR em uma transcrição do artigo 11.59."
+            },
+
+            {
+                titulo:
+                    "Identificação aérea",
+
+                texto:
+                    "A lona de cor laranja, contendo um círculo e um quadrado pretos ou outros símbolos apropriados, possui finalidade expressamente indicada de identificação aérea."
+            },
+
+            {
+                titulo:
+                    "Corante de água",
+
+                texto:
+                    "O corante de água constitui um recurso visual de sinalização que facilita a identificação de uma posição na superfície da água."
+            },
+
+            {
+                titulo:
+                    "Natureza do dispositivo",
+
+                texto:
+                    "O artigo chama a atenção para as referências e os sinais adicionais enumerados. Sua redação não estabelece, isoladamente, uma obrigação geral de dotação desses materiais para todas as embarcações."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo:
+                    "MERSAR — NORMAM-202",
+
+                texto:
+                    "É a referência expressamente presente no artigo 11.59 da edição fornecida."
+            },
+
+            {
+                titulo:
+                    "IAMSAR — Anexo IV",
+
+                texto:
+                    "É a referência presente na versão mais recente do Anexo IV estudada na Biblioteca Normativa."
+            },
+
+            {
+                titulo:
+                    "Lona laranja",
+
+                texto:
+                    "Não confundir a cor da lona com a cor dos símbolos nela representados."
+            },
+
+            {
+                titulo:
+                    "Círculo e quadrado pretos",
+
+                texto:
+                    "A redação contempla um círculo e um quadrado pretos ou outros símbolos apropriados."
+            },
+
+            {
+                titulo:
+                    "Identificação aérea",
+
+                texto:
+                    "É a finalidade expressamente indicada entre parênteses na alínea a)."
+            },
+
+            {
+                titulo:
+                    "Corante de água",
+
+                texto:
+                    "É o sinal adicional previsto na alínea b). Não confundir com o sinal de fumaça de cor laranja."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "International Code of Signals",
+                pt: "Código Internacional de Sinais",
+                significado:
+                    "Publicação internacional expressamente mencionada no artigo 11.59."
+            },
+
+            {
+                en: "Merchant Ship Search and Rescue Manual",
+                pt: "Manual de Busca e Salvamento para Navios Mercantes",
+                significado:
+                    "Publicação identificada pela sigla MERSAR."
+            },
+
+            {
+                en: "International Aeronautical and Maritime Search and Rescue Manual",
+                pt: "Manual Internacional Aeronáutico e Marítimo de Busca e Salvamento",
+                significado:
+                    "Publicação identificada pela sigla IAMSAR."
+            },
+
+            {
+                en: "Search and Rescue — SAR",
+                pt: "Busca e salvamento",
+                significado:
+                    "Atividades relacionadas à localização e ao auxílio de pessoas em perigo."
+            },
+
+            {
+                en: "Orange-coloured canvas",
+                pt: "Lona de cor laranja",
+                significado:
+                    "Material visual de sinalização mencionado na alínea a)."
+            },
+
+            {
+                en: "Identification from the air",
+                pt: "Identificação aérea",
+                significado:
+                    "Finalidade da sinalização visual prevista na alínea a)."
+            },
+
+            {
+                en: "Dye marker",
+                pt: "Corante de água",
+                significado:
+                    "Recurso de sinalização visual mencionado na alínea b)."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo:
+                    "Identificação por aeronaves",
+
+                texto:
+                    "A lona laranja com símbolos pretos constitui um recurso de identificação visual a partir do ar."
+            },
+
+            {
+                titulo:
+                    "Sinalização na superfície da água",
+
+                texto:
+                    "O corante de água pode facilitar a localização visual de uma posição durante operações de busca e salvamento."
+            },
+
+            {
+                titulo:
+                    "Precisão bibliográfica",
+
+                texto:
+                    "Em questões que solicitem a redação do artigo 11.59 da NORMAM-202, deverá ser identificada a referência ao MERSAR. Em questões relativas à versão mais recente do Anexo IV estudada, deverá ser observada a referência ao IAMSAR."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção X, artigo 11.59, página 11-12, REV.1. Referência comparativa: RIPEAM 72, Anexo IV, seção 3. Conteúdo programático PSCPP: 39.2.1."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 34
+//
+// NORMAM-202/DPC
+// CAPÍTULO 11
+//
+// SEÇÃO X — COMPLETA
+//
+// ARTIGOS 11.57 A 11.59 — COMPLETOS
+//
+// TOTAL: 123 REGISTROS NORMATIVOS
+//
+// PRÓXIMO BLOCO:
+//
+// SEÇÃO XI — REGRAS GERAIS
+//
+// ARTIGOS 11.60 A 11.66
+// =====================================================
+
+
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 35 — NORMAM-202/DPC
+//
+// CAPÍTULO 11
+// SEÇÃO XI — REGRAS GERAIS
+//
+// ARTIGOS 11.60 A 11.66
+//
+// Conteúdo programático PSCPP: 39.2.1
+// =====================================================
+
+window.COLREG_REGRAS.push(
+
+    // =================================================
+    // 11.60 — OBRIGATORIEDADE DAS REGRAS A BORDO
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-60",
+
+        numero: 124,
+
+        parte: "national",
+
+        tituloPt:
+            "11.60 — Obrigatoriedade das regras a bordo",
+
+        tituloEn:
+            "11.60 — Mandatory carriage of the rules on board",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "O Comandante ou patrão das embarcações com propulsão própria com 12 m de comprimento ou mais, deverá levar a bordo um exemplar destas regras para consulta imediata quando for necessário."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "The master or skipper of self-propelled vessels of 12 m or more in length shall carry on board a copy of these rules for immediate consultation whenever necessary."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Condições de aplicação",
+
+                itens: [
+
+                    "Embarcação com propulsão própria.",
+
+                    "Comprimento igual ou superior a 12 m.",
+
+                    "Responsabilidade atribuída ao Comandante ou patrão.",
+
+                    "Disponibilidade de um exemplar das regras para consulta imediata."
+
+                ]
+            },
+
+            {
+                titulo: "Consulta imediata",
+
+                texto:
+                    "A finalidade expressamente estabelecida é permitir a consulta imediata das regras quando necessário."
+            },
+
+            {
+                titulo: "Limites do dispositivo",
+
+                texto:
+                    "O artigo não especifica o formato físico ou eletrônico do exemplar. Não se deve presumir, exclusivamente a partir deste dispositivo, a aceitação de determinado formato."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "12 m ou mais",
+
+                texto:
+                    "Uma embarcação com exatamente 12 m de comprimento está abrangida pelo requisito."
+            },
+
+            {
+                titulo: "Propulsão própria",
+
+                texto:
+                    "A disposição menciona expressamente embarcações com propulsão própria."
+            },
+
+            {
+                titulo: "Comandante ou patrão",
+
+                texto:
+                    "Identificar corretamente os responsáveis expressamente mencionados pela norma."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Master",
+                pt: "Comandante",
+                significado:
+                    "Responsável pelo comando da embarcação."
+            },
+
+            {
+                en: "Skipper",
+                pt: "Patrão",
+                significado:
+                    "Termo empregado para designar o responsável pela condução de determinadas embarcações."
+            },
+
+            {
+                en: "Self-propelled vessel",
+                pt: "Embarcação com propulsão própria",
+                significado:
+                    "Embarcação dotada de meios próprios de propulsão."
+            },
+
+            {
+                en: "Immediate consultation",
+                pt: "Consulta imediata",
+                significado:
+                    "Disponibilidade das regras para consulta quando necessária."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Embarcação de 12 m",
+
+                texto:
+                    "Uma embarcação com propulsão própria e comprimento de exatamente 12 m está abrangida pela obrigação estabelecida no artigo 11.60."
+            },
+
+            {
+                titulo: "Embarcação de 11,9 m",
+
+                texto:
+                    "A embarcação não está abrangida pelo critério dimensional deste artigo específico, sem prejuízo de outras exigências normativas aplicáveis."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção XI, artigo 11.60, página 11-12, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.61 — MASTROS REBATÍVEIS
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-61",
+
+        numero: 125,
+
+        parte: "national",
+
+        tituloPt:
+            "11.61 — Mastros rebatíveis",
+
+        tituloEn:
+            "11.61 — Lowerable masts",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "As luzes de navegação e marcas poderão ser rebatidas, quando a embarcação necessitar passar embaixo de uma ponte sendo que, para mastros maiores que o gabarito das pontes e eclusas, deve ser prevista a utilização de sistema de mastro rebatível (manual ou eletromecânico)."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "Navigation lights and shapes may be lowered when the vessel needs to pass beneath a bridge. For masts exceeding the clearance of bridges and locks, a lowerable mast system (manual or electromechanical) shall be provided for."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Faculdade de rebatimento",
+
+                texto:
+                    "A primeira parte do artigo permite o rebatimento das luzes de navegação e marcas quando a embarcação necessitar passar sob uma ponte."
+            },
+
+            {
+                titulo: "Previsão obrigatória do sistema",
+
+                texto:
+                    "Para mastros maiores que o gabarito das pontes e eclusas, a norma determina que seja prevista a utilização de sistema de mastro rebatível."
+            },
+
+            {
+                titulo: "Tipos de acionamento",
+
+                itens: [
+
+                    "Manual.",
+
+                    "Eletromecânico."
+
+                ]
+            },
+
+            {
+                titulo: "Gabarito vertical — Vertical clearance",
+
+                texto:
+                    "Na avaliação operacional da passagem, a altura da embarcação acima da superfície da água deverá ser confrontada com a altura livre disponível sob a estrutura."
+            },
+
+            {
+                titulo: "Relação com o nível da água",
+
+                texto:
+                    "A elevação do nível da água pode reduzir a altura livre disponível sob uma ponte fixa. Trata-se de uma consideração operacional complementar ao dispositivo."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Poderão versus deve",
+
+                texto:
+                    "Distinguir a faculdade de rebater luzes e marcas da exigência de previsão do sistema de mastro rebatível nas condições estabelecidas."
+            },
+
+            {
+                titulo: "Pontes e eclusas",
+
+                texto:
+                    "A exigência relativa ao sistema de mastro rebatível menciona expressamente pontes e eclusas."
+            },
+
+            {
+                titulo: "Manual ou eletromecânico",
+
+                texto:
+                    "A norma contempla expressamente essas duas modalidades de acionamento."
+            },
+
+            {
+                titulo: "Ausência de autorização geral",
+
+                texto:
+                    "O dispositivo não estabelece uma autorização irrestrita para manter luzes e marcas rebatidas durante toda a navegação."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Lowerable mast",
+                pt: "Mastro rebatível",
+                significado:
+                    "Mastro que pode ser abaixado para reduzir a altura da embarcação."
+            },
+
+            {
+                en: "Air draught",
+                pt: "Calado aéreo",
+                significado:
+                    "Distância vertical entre a superfície da água e o ponto mais elevado da embarcação na condição considerada."
+            },
+
+            {
+                en: "Vertical clearance",
+                pt: "Gabarito vertical",
+                significado:
+                    "Altura livre disponível para passagem sob determinada estrutura."
+            },
+
+            {
+                en: "Lock",
+                pt: "Eclusa",
+                significado:
+                    "Estrutura destinada à transposição de desníveis de água pelas embarcações."
+            },
+
+            {
+                en: "Electromechanical system",
+                pt: "Sistema eletromecânico",
+                significado:
+                    "Uma das modalidades de acionamento expressamente mencionadas pelo artigo."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Planejamento da passagem",
+
+                texto:
+                    "Antes da passagem sob uma ponte, verificar o calado aéreo da embarcação, o gabarito disponível e a necessidade de utilização do sistema de mastro rebatível."
+            },
+
+            {
+                titulo: "Exemplo didático",
+
+                texto:
+                    "Uma embarcação apresenta calado aéreo de 9 m e deverá passar sob uma ponte com altura livre de 7 m. O rebatimento do mastro deverá reduzir suficientemente a altura total, considerando também as margens de segurança aplicáveis."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção XI, artigo 11.61, página 11-12, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.62 — LUZES NAS BARCAÇAS QUE SE ENCONTREM
+    // NAS PROXIMIDADES DA COSTA OU MARGEM
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-62",
+
+        numero: 126,
+
+        parte: "national",
+
+        tituloPt:
+            "11.62 — Luzes nas barcaças que se encontrem nas proximidades da costa ou margem",
+
+        tituloEn:
+            "11.62 — Lights on barges in the vicinity of the coast or bank",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                titulo: "a)",
+
+                texto:
+                    "As barcaças que se encontrem em uma das situações descritas a seguir, devem exibir durante a noite e em períodos de visibilidade reduzida, as luzes descritas na alínea b) deste artigo.",
+
+                itens: [
+
+                    "I) Toda barcaça que se encontre atracada reduzindo a largura disponível de qualquer canal com menos de 80 m;",
+
+                    "II) Barcaças atracadas a contra bordo com uma largura total superior a de duas barcaças ou com uma largura máxima maior do que 25 m; e",
+
+                    "III) Toda barcaça não atracada em sentido paralelo a costa ou margem."
+
+                ]
+            },
+
+            {
+                titulo: "b)",
+
+                texto:
+                    "As barcaças descritas na alínea a) deverão exibir duas luzes brancas sem obstrução, com intensidade tal que permitam serem vistas, pelo menos, a 1 milha em noites calmas e dispostas como se segue:",
+
+                itens: [
+
+                    "I) Se existir só uma barcaça atracada, as luzes serão obrigatoriamente instaladas nas extremidades mais afastadas da costa ou margem; e",
+
+                    "II) Nas barcaças atracadas em grupo, as luzes serão colocadas nas extremidades do conjunto que estiverem a favor e contra a corrente, nas posições mais afastadas da costa ou margem."
+
+                ]
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                titulo: "a)",
+
+                texto:
+                    "Barges in any of the following situations shall exhibit, at night and during periods of restricted visibility, the lights described in paragraph (b) of this article.",
+
+                itens: [
+
+                    "I) Any barge moored so as to reduce the available width of any channel less than 80 m wide;",
+
+                    "II) Barges moored alongside one another with a total breadth greater than that of two barges or with a maximum breadth greater than 25 m; and",
+
+                    "III) Any barge not moored parallel to the coast or bank."
+
+                ]
+            },
+
+            {
+                titulo: "b)",
+
+                texto:
+                    "The barges described in paragraph (a) shall exhibit two unobstructed white lights of such intensity that they can be seen at a distance of at least 1 mile on calm nights, arranged as follows:",
+
+                itens: [
+
+                    "I) Where only one barge is moored, the lights shall be installed at the extremities farthest from the coast or bank; and",
+
+                    "II) Where barges are moored in a group, the lights shall be placed at the upstream and downstream extremities of the group, at the positions farthest from the coast or bank."
+
+                ]
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Hipóteses de aplicação",
+
+                texto:
+                    "A alínea a) estabelece três situações alternativas. A ocorrência de uma delas é suficiente para enquadrar a barcaça na disposição."
+            },
+
+            {
+                titulo: "Primeira hipótese — Canal estreito",
+
+                texto:
+                    "Barcaça atracada que reduza a largura disponível de qualquer canal com menos de 80 m."
+            },
+
+            {
+                titulo: "Segunda hipótese — Atracação a contra bordo",
+
+                texto:
+                    "Barcaças atracadas a contra bordo cuja largura total seja superior à de duas barcaças ou cuja largura máxima seja maior do que 25 m."
+            },
+
+            {
+                titulo: "Terceira hipótese — Orientação da barcaça",
+
+                texto:
+                    "Barcaça que não esteja atracada em sentido paralelo à costa ou margem."
+            },
+
+            {
+                titulo: "Período de exibição",
+
+                itens: [
+
+                    "Durante a noite.",
+
+                    "Durante períodos de visibilidade reduzida."
+
+                ]
+            },
+
+            {
+                titulo: "Características das luzes",
+
+                itens: [
+
+                    "Quantidade: duas luzes.",
+
+                    "Cor: branca.",
+
+                    "Sem obstrução.",
+
+                    "Alcance mínimo: 1 milha em noites calmas."
+
+                ]
+            },
+
+            {
+                titulo: "Barcaça isolada",
+
+                texto:
+                    "As duas luzes deverão ser instaladas nas extremidades mais afastadas da costa ou margem."
+            },
+
+            {
+                titulo: "Grupo de barcaças",
+
+                texto:
+                    "As luzes deverão identificar as extremidades do conjunto a favor e contra a corrente, nas posições mais afastadas da costa ou margem."
+            },
+
+            {
+                titulo: "Finalidade operacional",
+
+                texto:
+                    "O posicionamento permite identificar visualmente os limites externos da barcaça ou do conjunto de barcaças em relação à área disponível para navegação."
+            },
+
+            {
+                titulo: "Precisão terminológica",
+
+                texto:
+                    "O artigo utiliza a expressão luzes brancas sem obstrução. Essa redação deverá ser preservada, sem substituição automática pela definição de luz circular da Regra 21(e)."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "80 m",
+
+                texto:
+                    "O inciso I utiliza a expressão canal com menos de 80 m."
+            },
+
+            {
+                titulo: "25 m",
+
+                texto:
+                    "O inciso II utiliza a expressão largura máxima maior do que 25 m."
+            },
+
+            {
+                titulo: "Conjunção ou",
+
+                texto:
+                    "No inciso II, os critérios de largura total superior à de duas barcaças e largura máxima maior do que 25 m são alternativos."
+            },
+
+            {
+                titulo: "Duas luzes brancas",
+
+                texto:
+                    "Não confundir essa sinalização específica com as luzes de fundeio da Regra 30."
+            },
+
+            {
+                titulo: "Uma milha",
+
+                texto:
+                    "Alcance mínimo estabelecido para as luzes das barcaças, em noites calmas."
+            },
+
+            {
+                titulo: "Extremidades externas",
+
+                texto:
+                    "As luzes devem ocupar as posições mais afastadas da costa ou margem."
+            },
+
+            {
+                titulo: "A favor e contra a corrente",
+
+                texto:
+                    "Essa referência é expressamente utilizada para determinar a posição das luzes nas barcaças atracadas em grupo."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Barge",
+                pt: "Barcaça",
+                significado:
+                    "Embarcação contemplada pelas disposições específicas deste artigo."
+            },
+
+            {
+                en: "Moored alongside",
+                pt: "Atracada a contra bordo",
+                significado:
+                    "Condição de atracação lateral junto a outra embarcação."
+            },
+
+            {
+                en: "Available channel width",
+                pt: "Largura disponível do canal",
+                significado:
+                    "Dimensão transversal disponível para navegação."
+            },
+
+            {
+                en: "River bank",
+                pt: "Margem do rio",
+                significado:
+                    "Limite lateral do curso de água."
+            },
+
+            {
+                en: "Unobstructed white light",
+                pt: "Luz branca sem obstrução",
+                significado:
+                    "Característica da luz expressamente prescrita pelo artigo 11.62."
+            },
+
+            {
+                en: "Upstream",
+                pt: "A montante",
+                significado:
+                    "Direção correspondente ao sentido de origem da corrente."
+            },
+
+            {
+                en: "Downstream",
+                pt: "A jusante",
+                significado:
+                    "Direção correspondente ao sentido de escoamento da corrente."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Canal de 70 m",
+
+                texto:
+                    "Uma barcaça atracada que reduza a largura disponível de um canal de 70 m enquadra-se na hipótese prevista na alínea a), inciso I."
+            },
+
+            {
+                titulo: "Situação 2 — Largura máxima de 28 m",
+
+                texto:
+                    "Um conjunto de barcaças atracadas a contra bordo com largura máxima de 28 m satisfaz o critério dimensional previsto na segunda parte do inciso II."
+            },
+
+            {
+                titulo: "Situação 3 — Atracação oblíqua",
+
+                texto:
+                    "Uma barcaça que não esteja atracada paralelamente à costa ou margem enquadra-se na hipótese prevista no inciso III."
+            },
+
+            {
+                titulo: "Situação 4 — Barcaça isolada",
+
+                texto:
+                    "As duas luzes brancas deverão identificar as extremidades da barcaça mais afastadas da margem."
+            },
+
+            {
+                titulo: "Situação 5 — Grupo de barcaças",
+
+                texto:
+                    "As luzes deverão identificar as extremidades externas do conjunto a montante e a jusante, nas posições mais afastadas da margem."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção XI, artigo 11.62, página 11-13, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.63 — LUZES DE TUBULAÇÃO DE DRAGAGEM
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-63",
+
+        numero: 127,
+
+        parte: "national",
+
+        tituloPt:
+            "11.63 — Luzes de tubulação de dragagem",
+
+        tituloEn:
+            "11.63 — Dredging pipeline lights",
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                titulo: "a)",
+
+                texto:
+                    "As tubulações de dragagem que estiverem flutuando ou apoiadas em cavaletes, deverão exibir, durante a noite e em períodos de visibilidade reduzida, uma fileira de luzes circulares amarelas com as seguintes características:",
+
+                itens: [
+
+                    "I) Seu alcance será de pelo menos 2 milhas em noite escura e calma;",
+
+                    "II) Sua altura sobre a água não será inferior a 1 m e nem superior a 3,5 m; e",
+
+                    "III) O espaçamento das luzes não será superior a 10 m, quando a tubulação cruzar um canal navegável. Quando não cruzar uma via de navegação, as luzes deverão ser em número suficiente para mostrar corretamente o comprimento e a posição da tubulação."
+
+                ]
+            },
+
+            {
+                titulo: "b)",
+
+                texto:
+                    "Tubulações de dragagem exibirão, adicionalmente, mais duas luzes circulares vermelhas nos extremos da tubulação, incluindo aqueles que se formam quando se separa a tubulação para permitir a passagem de embarcações, tanto na sua posição fechada ou aberta, com as seguintes características:",
+
+                itens: [
+
+                    "I) Alcance destas luzes deve ser, pelo menos, de 2 milhas em noite escura e clara; e",
+
+                    "II) Estas luzes serão posicionadas a uma altura não inferior a 1 m acima da fileira das luzes amarelas."
+
+                ]
+            }
+
+        ],
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                titulo: "a)",
+
+                texto:
+                    "Dredging pipelines which are floating or supported on trestles shall exhibit, at night and during periods of restricted visibility, a row of all-round yellow lights with the following characteristics:",
+
+                itens: [
+
+                    "I) Their range shall be at least 2 miles on a dark and calm night;",
+
+                    "II) Their height above the water shall be not less than 1 m and not more than 3.5 m; and",
+
+                    "III) The spacing between lights shall not exceed 10 m when the pipeline crosses a navigable channel. When it does not cross a navigable waterway, the lights shall be sufficient in number to correctly indicate the length and position of the pipeline."
+
+                ]
+            },
+
+            {
+                titulo: "b)",
+
+                texto:
+                    "Dredging pipelines shall additionally exhibit two further all-round red lights at the ends of the pipeline, including those formed when the pipeline is separated to allow vessels to pass, both in its closed and open positions, with the following characteristics:",
+
+                itens: [
+
+                    "I) The range of these lights shall be at least 2 miles on a dark and clear night; and",
+
+                    "II) These lights shall be positioned at a height of not less than 1 m above the row of yellow lights."
+
+                ]
+            }
+
+        ],
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Tubulações abrangidas",
+
+                itens: [
+
+                    "Tubulações de dragagem flutuantes.",
+
+                    "Tubulações de dragagem apoiadas em cavaletes."
+
+                ]
+            },
+
+            {
+                titulo: "Fileira de luzes amarelas",
+
+                texto:
+                    "A sinalização principal da tubulação consiste em uma fileira de luzes circulares amarelas."
+            },
+
+            {
+                titulo: "Alcance luminoso",
+
+                texto:
+                    "As luzes amarelas deverão apresentar alcance de pelo menos 2 milhas em noite escura e calma."
+            },
+
+            {
+                titulo: "Altura acima da água",
+
+                itens: [
+
+                    "Altura mínima: 1 m.",
+
+                    "Altura máxima: 3,5 m.",
+
+                    "Referência vertical: superfície da água."
+
+                ]
+            },
+
+            {
+                titulo: "Tubulação cruzando canal navegável",
+
+                texto:
+                    "O espaçamento entre as luzes amarelas não deverá ser superior a 10 m."
+            },
+
+            {
+                titulo: "Tubulação que não cruza via de navegação",
+
+                texto:
+                    "O artigo não estabelece expressamente o limite de 10 m para essa situação. Determina que as luzes sejam em número suficiente para mostrar corretamente o comprimento e a posição da tubulação."
+            },
+
+            {
+                titulo: "Luzes vermelhas adicionais",
+
+                texto:
+                    "As extremidades da tubulação deverão ser identificadas pelas luzes circulares vermelhas adicionais previstas na alínea b)."
+            },
+
+            {
+                titulo: "Abertura para passagem de embarcações",
+
+                texto:
+                    "A sinalização vermelha abrange também as extremidades formadas quando a tubulação é separada para permitir a passagem de embarcações."
+            },
+
+            {
+                titulo: "Posição aberta ou fechada",
+
+                texto:
+                    "A disposição contempla expressamente ambas as posições da tubulação."
+            },
+
+            {
+                titulo: "Altura das luzes vermelhas",
+
+                texto:
+                    "As luzes vermelhas deverão estar posicionadas pelo menos 1 m acima da fileira das luzes amarelas."
+            },
+
+            {
+                titulo: "Condições de alcance",
+
+                texto:
+                    "A redação utiliza noite escura e calma para as luzes amarelas e noite escura e clara para as luzes vermelhas. Essa diferença textual deverá ser preservada."
+            },
+
+            {
+                titulo: "Relação com a Regra 27",
+
+                texto:
+                    "A sinalização das tubulações de dragagem constitui uma disposição específica, distinta das luzes e marcas exibidas pela própria draga conforme a Regra 27(d)."
+            }
+
+        ],
+
+        // =============================================
+        // ATENÇÃO PSCPP
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Amarelas — Circulares",
+
+                texto:
+                    "As luzes que identificam o desenvolvimento longitudinal da tubulação são circulares amarelas."
+            },
+
+            {
+                titulo: "Vermelhas — Circulares",
+
+                texto:
+                    "As luzes adicionais das extremidades são circulares vermelhas."
+            },
+
+            {
+                titulo: "2 milhas",
+
+                texto:
+                    "Alcance mínimo estabelecido tanto para as luzes amarelas quanto para as vermelhas, observadas as respectivas condições descritas na norma."
+            },
+
+            {
+                titulo: "1 m a 3,5 m",
+
+                texto:
+                    "Intervalo de altura das luzes amarelas acima da superfície da água."
+            },
+
+            {
+                titulo: "10 m",
+
+                texto:
+                    "Espaçamento máximo entre as luzes amarelas quando a tubulação cruzar um canal navegável."
+            },
+
+            {
+                titulo: "1 m acima das amarelas",
+
+                texto:
+                    "A altura das luzes vermelhas é determinada em relação à fileira das luzes amarelas, e não diretamente em relação à superfície da água."
+            },
+
+            {
+                titulo: "Aberta ou fechada",
+
+                texto:
+                    "A sinalização das extremidades deverá considerar ambas as posições da tubulação."
+            },
+
+            {
+                titulo: "Noite escura e calma",
+
+                texto:
+                    "Expressão utilizada para o alcance das luzes amarelas."
+            },
+
+            {
+                titulo: "Noite escura e clara",
+
+                texto:
+                    "Expressão utilizada para o alcance das luzes vermelhas."
+            }
+
+        ],
+
+        // =============================================
+        // MARITIME TERMINOLOGY
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Dredging pipeline",
+                pt: "Tubulação de dragagem",
+                significado:
+                    "Tubulação empregada em operações de dragagem."
+            },
+
+            {
+                en: "Floating pipeline",
+                pt: "Tubulação flutuante",
+                significado:
+                    "Tubulação sustentada na superfície da água."
+            },
+
+            {
+                en: "Trestle",
+                pt: "Cavalete",
+                significado:
+                    "Estrutura de apoio mencionada no artigo 11.63."
+            },
+
+            {
+                en: "All-round yellow light",
+                pt: "Luz circular amarela",
+                significado:
+                    "Luz utilizada na sinalização longitudinal da tubulação."
+            },
+
+            {
+                en: "All-round red light",
+                pt: "Luz circular vermelha",
+                significado:
+                    "Luz adicional empregada na identificação das extremidades da tubulação."
+            },
+
+            {
+                en: "Navigable channel",
+                pt: "Canal navegável",
+                significado:
+                    "Canal destinado à passagem de embarcações."
+            },
+
+            {
+                en: "Height above the water",
+                pt: "Altura sobre a água",
+                significado:
+                    "Referência vertical utilizada para o posicionamento das luzes amarelas."
+            },
+
+            {
+                en: "Pipeline opening",
+                pt: "Abertura da tubulação",
+                significado:
+                    "Separação de segmentos da tubulação para permitir a passagem de embarcações."
+            }
+
+        ],
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Exemplo 1 — Espaçamento",
+
+                texto:
+                    "Uma tubulação que cruze um canal navegável e apresente espaçamento de 12 m entre luzes amarelas não satisfaz o requisito máximo de 10 m."
+            },
+
+            {
+                titulo: "Exemplo 2 — Altura das luzes amarelas",
+
+                texto:
+                    "Uma luz amarela instalada a 2,5 m acima da superfície da água satisfaz o requisito de altura estabelecido na alínea a), inciso II."
+            },
+
+            {
+                titulo: "Exemplo 3 — Altura das luzes vermelhas",
+
+                texto:
+                    "Se a fileira de luzes amarelas estiver a 2,5 m acima da água, as luzes vermelhas correspondentes deverão estar a pelo menos 3,5 m acima da água, considerando a mesma referência vertical."
+            },
+
+            {
+                titulo: "Exemplo 4 — Limite superior",
+
+                texto:
+                    "Uma fileira de luzes amarelas instalada a 4 m acima da superfície da água não satisfaz o limite máximo de 3,5 m."
+            },
+
+            {
+                titulo: "Exemplo 5 — Tubulação fora do canal",
+
+                texto:
+                    "Quando a tubulação não cruzar uma via de navegação, deverá ser verificado se a quantidade de luzes permite identificar corretamente seu comprimento e sua posição."
+            },
+
+            {
+                titulo: "Reconhecimento operacional",
+
+                texto:
+                    "A identificação das luzes da tubulação auxilia na avaliação da área ocupada pela instalação de dragagem. A existência de uma abertura não dispensa a avaliação das condições efetivas de segurança para passagem."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Luzes e marcas",
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção XI, artigo 11.63, páginas 11-13 e 11-14, REV.1. Referência complementar: RIPEAM 72, Regra 27(d). Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.64 — PASSAGEM SOB PONTES MÓVEIS
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-64",
+
+        numero: 128,
+
+        parte: "national",
+
+        tituloPt:
+            "11.64 — Passagem sob pontes móveis",
+
+        tituloEn:
+            "11.64 — Passage under movable bridges",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "As embarcações, à aproximação da passagem de pontes móveis, obedecerão às ordens eventualmente dadas pela administração da ponte."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "Vessels approaching the passage of movable bridges shall comply with any orders given by the bridge administration."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Obrigatoriedade",
+
+                texto:
+                    "A expressão obedecerão estabelece a obrigação de cumprir as ordens eventualmente dadas pela administração da ponte."
+            },
+
+            {
+                titulo: "Momento de aplicação",
+
+                texto:
+                    "O dispositivo refere-se expressamente à aproximação da passagem de pontes móveis."
+            },
+
+            {
+                titulo: "Limites do dispositivo",
+
+                texto:
+                    "O artigo não estabelece sinais específicos de autorização, canais de comunicação, velocidades ou distâncias de aproximação."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Administração da ponte",
+
+                texto:
+                    "Identificar corretamente a entidade expressamente mencionada pela norma."
+            },
+
+            {
+                titulo: "Pontes móveis",
+
+                texto:
+                    "Não confundir o objeto deste artigo com a disposição relativa aos mastros rebatíveis do artigo 11.61."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Movable bridge",
+                pt: "Ponte móvel",
+                significado:
+                    "Ponte dotada de estrutura móvel destinada, entre outras finalidades, a permitir a passagem de embarcações."
+            },
+
+            {
+                en: "Bridge administration",
+                pt: "Administração da ponte",
+                significado:
+                    "Entidade mencionada no artigo como responsável pelas ordens relativas à passagem."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Aproximação da ponte",
+
+                texto:
+                    "O planejamento da aproximação deverá considerar as ordens eventualmente emitidas pela administração da ponte, além das condições de segurança da navegação."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção XI, artigo 11.64, página 11-14, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.65 — APROXIMAÇÃO DE ECLUSAS
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-65",
+
+        numero: 129,
+
+        parte: "national",
+
+        tituloPt:
+            "11.65 — Aproximação de eclusas",
+
+        tituloEn:
+            "11.65 — Approach to locks",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "As embarcações, à aproximação de eclusas, obedecerão às ordens eventualmente dadas pela administração da eclusa."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "Vessels approaching locks shall comply with any orders given by the lock administration."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Obrigatoriedade",
+
+                texto:
+                    "O artigo determina o cumprimento das ordens eventualmente dadas pela administração da eclusa durante a aproximação."
+            },
+
+            {
+                titulo: "Definição de eclusa",
+
+                texto:
+                    "Consultar a definição nacional de eclusa estabelecida no artigo 11.3(e)."
+            },
+
+            {
+                titulo: "Comparação com o artigo 11.64",
+
+                texto:
+                    "Os dois artigos apresentam estruturas normativas semelhantes, diferenciando-se pela instalação e pela respectiva administração."
+            },
+
+            {
+                titulo: "Limites do dispositivo",
+
+                texto:
+                    "O artigo não estabelece uma sequência detalhada de eclusagem, procedimentos de amarração ou sinais específicos de autorização."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "Administração da eclusa",
+
+                texto:
+                    "É a entidade expressamente mencionada pelo artigo 11.65."
+            },
+
+            {
+                titulo: "Aproximação",
+
+                texto:
+                    "A obrigação é expressamente estabelecida para a aproximação de eclusas."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Lock",
+                pt: "Eclusa",
+                significado:
+                    "Estrutura utilizada para permitir a transposição de desníveis de água pelas embarcações."
+            },
+
+            {
+                en: "Lock approach",
+                pt: "Aproximação de eclusa",
+                significado:
+                    "Fase da navegação anterior à entrada na eclusa."
+            },
+
+            {
+                en: "Lock administration",
+                pt: "Administração da eclusa",
+                significado:
+                    "Entidade mencionada pelo artigo 11.65."
+            },
+
+            {
+                en: "Lockage",
+                pt: "Eclusagem",
+                significado:
+                    "Operação de passagem de uma embarcação por uma eclusa."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Coordenação operacional",
+
+                texto:
+                    "Durante a aproximação, as embarcações deverão cumprir as ordens eventualmente dadas pela administração da eclusa."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Canais estreitos",
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção XI, artigo 11.65, página 11-14, REV.1. Referência cruzada: artigo 11.3(e). Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.66 — CASOS OMISSOS
+    // =================================================
+
+    {
+
+        id: "normam-202-artigo-11-66",
+
+        numero: 130,
+
+        parte: "national",
+
+        tituloPt:
+            "11.66 — Casos omissos",
+
+        tituloEn:
+            "11.66 — Cases not provided for",
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Os casos omissos ou não previstos serão resolvidos pela DPC."
+            }
+
+        ],
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "Cases omitted or not provided for shall be resolved by the Directorate of Ports and Coasts (DPC)."
+            }
+
+        ],
+
+        analise: [
+
+            {
+                titulo: "Competência expressa",
+
+                texto:
+                    "O último artigo do Capítulo 11 atribui à Diretoria de Portos e Costas a resolução dos casos omissos ou não previstos."
+            },
+
+            {
+                titulo: "Limites da disposição",
+
+                texto:
+                    "O artigo não estabelece procedimentos administrativos específicos para encaminhamento ou resolução desses casos."
+            },
+
+            {
+                titulo: "Responsabilidade pela navegação",
+
+                texto:
+                    "A disposição relativa aos casos omissos não elimina as responsabilidades estabelecidas pela Regra 2 do RIPEAM e pelo artigo 11.2 da NORMAM-202/DPC."
+            }
+
+        ],
+
+        atencao: [
+
+            {
+                titulo: "DPC",
+
+                texto:
+                    "É a autoridade expressamente indicada no artigo 11.66 para resolução dos casos omissos ou não previstos."
+            },
+
+            {
+                titulo: "Literalidade normativa",
+
+                texto:
+                    "Preservar a expressão casos omissos ou não previstos."
+            }
+
+        ],
+
+        termos: [
+
+            {
+                en: "Cases not provided for",
+                pt: "Casos não previstos",
+                significado:
+                    "Situações não expressamente contempladas pelas disposições normativas."
+            },
+
+            {
+                en: "Directorate of Ports and Coasts",
+                pt: "Diretoria de Portos e Costas",
+                significado:
+                    "Autoridade expressamente mencionada no artigo 11.66."
+            }
+
+        ],
+
+        aplicacao: [
+
+            {
+                titulo: "Precisão normativa",
+
+                texto:
+                    "Em questões relativas à competência para resolver casos omissos ou não previstos no Capítulo 11, identificar a DPC conforme a redação original."
+            }
+
+        ],
+
+        relacionados: [
+
+            {
+                titulo: "Questões PSCPP",
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção XI, artigo 11.66, página 11-14, REV.1. Conteúdo programático PSCPP: 39.2.1."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 35
+//
+// NORMAM-202/DPC
+// CAPÍTULO 11
+//
+// SEÇÃO XI — COMPLETA
+//
+// ARTIGOS 11.60 A 11.66 — COMPLETOS
+//
+// =====================================================
+// BIBLIOTECA NORMATIVA
+//
+// COLREG — PARTES A A F
+// COLREG — ANEXOS I A IV
+// NORMAM-202/DPC — CAPÍTULO 11
+//
+// TOTAL PREVISTO: 130 REGISTROS NORMATIVOS
+//
+// FIM DA INCLUSÃO DO CONTEÚDO NORMATIVO
+// =====================================================
+
