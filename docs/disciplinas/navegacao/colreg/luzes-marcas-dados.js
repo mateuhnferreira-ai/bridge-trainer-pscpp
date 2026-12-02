@@ -1,1 +1,3186 @@
 
+
+/* =====================================================
+   BRIDGE TRAINER PSCPP
+
+   RIPEAM INTERACTIVE TRAINER
+
+   MÓDULO 02 — LUZES E MARCAS
+
+   LUZES-MARCAS-DADOS.JS
+   VERSÃO 1.0
+
+   Banco de dados normativos e geométricos.
+
+   Referência principal:
+   COLREG — Consolidated Edition, 2018
+   Parte C — Regras 20 a 31.
+
+   Disciplina: navegacao
+   Aula: colreg
+
+   Arquivo independente da Biblioteca Normativa.
+===================================================== */
+
+
+(function () {
+
+    "use strict";
+
+
+    // =================================================
+    // 01 — IDENTIFICAÇÃO
+    // =================================================
+
+    const METADADOS = {
+
+        versao: "1.0",
+
+        disciplina: "navegacao",
+
+        aula: "colreg",
+
+        modulo: "luzes-marcas",
+
+        referencia:
+            "COLREG — Consolidated Edition, 2018",
+
+        conteudoProgramatico: [
+            "39.1.3",
+            "39.1.6",
+            "39.1.7",
+            "39.2.1"
+        ],
+
+        unidadeDistancia: "milha náutica",
+
+        unidadeComprimento: "metro",
+
+        unidadeAngular: "grau"
+
+    };
+
+
+    // =================================================
+    // 02 — CONVENÇÃO ANGULAR
+    //
+    // Ângulo do observador em relação à proa
+    // da embarcação observada.
+    //
+    // 000° — Proa
+    // 090° — Través de boreste
+    // 180° — Popa
+    // 270° — Través de bombordo
+    //
+    // Crescimento angular no sentido horário.
+    // =================================================
+
+    const CONVENCAO_ANGULAR = {
+
+        proa: 0,
+
+        boreste: 90,
+
+        popa: 180,
+
+        bombordo: 270,
+
+        limiteBoreste: 112.5,
+
+        limiteBombordo: 247.5,
+
+        circuloCompleto: 360,
+
+        sentido: "horario",
+
+        referencia: "proa-embarcacao-observada"
+
+    };
+
+
+    // =================================================
+    // 03 — CORES DAS LUZES
+    //
+    // Valores destinados à representação visual.
+    // Não constituem especificações fotométricas.
+    // =================================================
+
+    const CORES = {
+
+        branca: {
+
+            nomePt: "Branca",
+
+            nomeEn: "White",
+
+            cor: "#FFFFFF",
+
+            brilho: "#E2E8F0"
+
+        },
+
+        vermelha: {
+
+            nomePt: "Vermelha",
+
+            nomeEn: "Red",
+
+            cor: "#FF3030",
+
+            brilho: "#FF6464"
+
+        },
+
+        verde: {
+
+            nomePt: "Verde",
+
+            nomeEn: "Green",
+
+            cor: "#00E676",
+
+            brilho: "#69F0AE"
+
+        },
+
+        amarela: {
+
+            nomePt: "Amarela",
+
+            nomeEn: "Yellow",
+
+            cor: "#FFD600",
+
+            brilho: "#FFEA70"
+
+        }
+
+    };
+
+
+    // =================================================
+    // 04 — TIPOS DE LUZES
+    //
+    // COLREG — REGRA 21
+    //
+    // Os intervalos representam setores
+    // geométricos nominais.
+    //
+    // O motor deverá tratar separadamente
+    // os limites e tolerâncias do Anexo I.
+    // =================================================
+
+    const TIPOS_LUZES = {
+
+        mastro: {
+
+            id: "mastro",
+
+            nomePt: "Luz de mastro",
+
+            nomeEn: "Masthead light",
+
+            cor: "branca",
+
+            abertura: 225,
+
+            setores: [
+                [0, 112.5],
+                [247.5, 360]
+            ],
+
+            circular: false,
+
+            intermitente: false,
+
+            categoriaAlcance: "mastro",
+
+            referencia: "Regra 21(a)"
+
+        },
+
+
+        boreste: {
+
+            id: "boreste",
+
+            nomePt: "Luz de boreste",
+
+            nomeEn: "Starboard sidelight",
+
+            cor: "verde",
+
+            abertura: 112.5,
+
+            setores: [
+                [0, 112.5]
+            ],
+
+            circular: false,
+
+            intermitente: false,
+
+            categoriaAlcance: "bordo",
+
+            referencia: "Regra 21(b)"
+
+        },
+
+
+        bombordo: {
+
+            id: "bombordo",
+
+            nomePt: "Luz de bombordo",
+
+            nomeEn: "Port sidelight",
+
+            cor: "vermelha",
+
+            abertura: 112.5,
+
+            setores: [
+                [247.5, 360]
+            ],
+
+            circular: false,
+
+            intermitente: false,
+
+            categoriaAlcance: "bordo",
+
+            referencia: "Regra 21(b)"
+
+        },
+
+
+        alcancado: {
+
+            id: "alcancado",
+
+            nomePt: "Luz de alcançado",
+
+            nomeEn: "Sternlight",
+
+            cor: "branca",
+
+            abertura: 135,
+
+            setores: [
+                [112.5, 247.5]
+            ],
+
+            circular: false,
+
+            intermitente: false,
+
+            categoriaAlcance: "alcancado",
+
+            referencia: "Regra 21(c)"
+
+        },
+
+
+        reboque: {
+
+            id: "reboque",
+
+            nomePt: "Luz de reboque",
+
+            nomeEn: "Towing light",
+
+            cor: "amarela",
+
+            abertura: 135,
+
+            setores: [
+                [112.5, 247.5]
+            ],
+
+            circular: false,
+
+            intermitente: false,
+
+            categoriaAlcance: "reboque",
+
+            referencia: "Regra 21(d)"
+
+        },
+
+
+        circular_branca: {
+
+            id: "circular_branca",
+
+            nomePt: "Luz circular branca",
+
+            nomeEn: "White all-round light",
+
+            cor: "branca",
+
+            abertura: 360,
+
+            setores: [
+                [0, 360]
+            ],
+
+            circular: true,
+
+            intermitente: false,
+
+            categoriaAlcance: "circular",
+
+            referencia: "Regra 21(e)"
+
+        },
+
+
+        circular_vermelha: {
+
+            id: "circular_vermelha",
+
+            nomePt: "Luz circular vermelha",
+
+            nomeEn: "Red all-round light",
+
+            cor: "vermelha",
+
+            abertura: 360,
+
+            setores: [
+                [0, 360]
+            ],
+
+            circular: true,
+
+            intermitente: false,
+
+            categoriaAlcance: "circular",
+
+            referencia: "Regra 21(e)"
+
+        },
+
+
+        circular_verde: {
+
+            id: "circular_verde",
+
+            nomePt: "Luz circular verde",
+
+            nomeEn: "Green all-round light",
+
+            cor: "verde",
+
+            abertura: 360,
+
+            setores: [
+                [0, 360]
+            ],
+
+            circular: true,
+
+            intermitente: false,
+
+            categoriaAlcance: "circular",
+
+            referencia: "Regra 21(e)"
+
+        },
+
+
+        circular_amarela: {
+
+            id: "circular_amarela",
+
+            nomePt: "Luz circular amarela",
+
+            nomeEn: "Yellow all-round light",
+
+            cor: "amarela",
+
+            abertura: 360,
+
+            setores: [
+                [0, 360]
+            ],
+
+            circular: true,
+
+            intermitente: false,
+
+            categoriaAlcance: "circular",
+
+            referencia: "Regra 21(e)"
+
+        },
+
+
+        intermitente_amarela: {
+
+            id: "intermitente_amarela",
+
+            nomePt: "Luz circular intermitente amarela",
+
+            nomeEn: "Yellow all-round flashing light",
+
+            cor: "amarela",
+
+            abertura: 360,
+
+            setores: [
+                [0, 360]
+            ],
+
+            circular: true,
+
+            intermitente: true,
+
+            frequenciaMinima: 120,
+
+            unidadeFrequencia: "lampejos/min",
+
+            categoriaAlcance: null,
+
+            referencia: "Regras 21(f) e 23(b)"
+
+        },
+
+
+        intermitente_vermelha: {
+
+            id: "intermitente_vermelha",
+
+            nomePt:
+                "Luz circular intermitente vermelha de alta intensidade",
+
+            nomeEn:
+                "High intensity red all-round flashing light",
+
+            cor: "vermelha",
+
+            abertura: 360,
+
+            setores: [
+                [0, 360]
+            ],
+
+            circular: true,
+
+            intermitente: true,
+
+            altaIntensidade: true,
+
+            frequenciaMinima: 120,
+
+            unidadeFrequencia: "lampejos/min",
+
+            categoriaAlcance: null,
+
+            referencia: "Regras 21(f) e 23(c)"
+
+        }
+
+    };
+
+
+    // =================================================
+    // 05 — ALCANCES LUMINOSOS
+    //
+    // COLREG — REGRA 22
+    //
+    // Alcances mínimos em milhas náuticas.
+    //
+    // Não representam garantia de detecção
+    // em qualquer condição meteorológica.
+    // =================================================
+
+    const ALCANCES = [
+
+        {
+
+            id: "menor-12",
+
+            comprimentoMinimo: 0,
+
+            comprimentoMaximoExclusivo: 12,
+
+            mastro: 2,
+
+            bordo: 1,
+
+            alcancado: 2,
+
+            reboque: 2,
+
+            circular: 2,
+
+            referencia: "Regra 22(c)"
+
+        },
+
+        {
+
+            id: "12-a-20",
+
+            comprimentoMinimo: 12,
+
+            comprimentoMaximoExclusivo: 20,
+
+            mastro: 3,
+
+            bordo: 2,
+
+            alcancado: 2,
+
+            reboque: 2,
+
+            circular: 2,
+
+            referencia: "Regra 22(b)"
+
+        },
+
+        {
+
+            id: "20-a-50",
+
+            comprimentoMinimo: 20,
+
+            comprimentoMaximoExclusivo: 50,
+
+            mastro: 5,
+
+            bordo: 2,
+
+            alcancado: 2,
+
+            reboque: 2,
+
+            circular: 2,
+
+            referencia: "Regra 22(b)"
+
+        },
+
+        {
+
+            id: "50-ou-mais",
+
+            comprimentoMinimo: 50,
+
+            comprimentoMaximoExclusivo: null,
+
+            mastro: 6,
+
+            bordo: 3,
+
+            alcancado: 3,
+
+            reboque: 3,
+
+            circular: 3,
+
+            referencia: "Regra 22(a)"
+
+        }
+
+    ];
+
+
+    const ALCANCES_ESPECIAIS = {
+
+        objetoParcialmenteSubmersoRebocado: {
+
+            tipoLuz: "circular_branca",
+
+            alcance: 3,
+
+            referencia: "Regra 22(d)"
+
+        }
+
+    };
+
+
+    // =================================================
+    // 06 — MARCAS DIURNAS
+    //
+    // COLREG — ANEXO I
+    //
+    // As dimensões técnicas serão incorporadas
+    // no banco de especificações do módulo.
+    // =================================================
+
+    const MARCAS = {
+
+        esfera: {
+
+            id: "esfera",
+
+            nomePt: "Esfera",
+
+            nomeEn: "Ball",
+
+            geometria: "circulo",
+
+            cor: "#111111"
+
+        },
+
+
+        cone_vertice_cima: {
+
+            id: "cone_vertice_cima",
+
+            nomePt: "Cone com vértice para cima",
+
+            nomeEn: "Cone apex upwards",
+
+            geometria: "triangulo-cima",
+
+            cor: "#111111"
+
+        },
+
+
+        cone_vertice_baixo: {
+
+            id: "cone_vertice_baixo",
+
+            nomePt: "Cone com vértice para baixo",
+
+            nomeEn: "Cone apex downwards",
+
+            geometria: "triangulo-baixo",
+
+            cor: "#111111"
+
+        },
+
+
+        losango: {
+
+            id: "losango",
+
+            nomePt: "Losango",
+
+            nomeEn: "Diamond",
+
+            geometria: "losango",
+
+            cor: "#111111"
+
+        },
+
+
+        cilindro: {
+
+            id: "cilindro",
+
+            nomePt: "Cilindro",
+
+            nomeEn: "Cylinder",
+
+            geometria: "retangulo",
+
+            cor: "#111111"
+
+        },
+
+
+        cones_vertices_unidos: {
+
+            id: "cones_vertices_unidos",
+
+            nomePt: "Dois cones unidos pelos vértices",
+
+            nomeEn: "Two cones with apexes together",
+
+            geometria: "ampulheta",
+
+            cor: "#111111"
+
+        },
+
+
+        bandeira_alfa: {
+
+            id: "bandeira_alfa",
+
+            nomePt: "Bandeira Alfa",
+
+            nomeEn: "International Code flag A",
+
+            geometria: "bandeira-alfa",
+
+            replicaRigida: true,
+
+            alturaMinima: 1,
+
+            visibilidadeCircular: true,
+
+            referencia: "Regra 27(e)(ii)"
+
+        }
+
+    };
+
+
+    // =================================================
+    // 07 — CONDIÇÕES OPERACIONAIS
+    // =================================================
+
+    const CONDICOES = {
+
+        underway: {
+
+            nomePt: "Em movimento",
+
+            nomeEn: "Underway",
+
+            fundeada: false,
+
+            amarradaTerra: false,
+
+            encalhada: false,
+
+            referencia: "Regra 3(i)"
+
+        },
+
+
+        making_way: {
+
+            nomePt: "Com seguimento através da água",
+
+            nomeEn: "Making way through the water",
+
+            underway: true,
+
+            seguimento: true
+
+        },
+
+
+        underway_no_way: {
+
+            nomePt: "Em movimento, sem seguimento",
+
+            nomeEn: "Underway but not making way",
+
+            underway: true,
+
+            seguimento: false
+
+        },
+
+
+        at_anchor: {
+
+            nomePt: "Fundeada",
+
+            nomeEn: "At anchor",
+
+            fundeada: true,
+
+            underway: false
+
+        },
+
+
+        aground: {
+
+            nomePt: "Encalhada",
+
+            nomeEn: "Aground",
+
+            encalhada: true,
+
+            underway: false
+
+        }
+
+    };
+
+
+    // =================================================
+    // 08 — CONDIÇÕES DE OBSERVAÇÃO
+    //
+    // COLREG — REGRA 20
+    // =================================================
+
+    const OBSERVACAO = {
+
+        dia: {
+
+            nomePt: "Diurna",
+
+            nomeEn: "Daylight",
+
+            exibirMarcas: true,
+
+            luzesObrigatorias: false,
+
+            luzesFacultativasQuandoNecessario: true
+
+        },
+
+
+        noite: {
+
+            nomePt: "Noturna",
+
+            nomeEn: "Night",
+
+            exibirMarcas: false,
+
+            luzesObrigatorias: true
+
+        },
+
+
+        dia_visibilidade_restrita: {
+
+            nomePt: "Dia com visibilidade restrita",
+
+            nomeEn: "Daylight in restricted visibility",
+
+            exibirMarcas: true,
+
+            luzesObrigatoriasSeInstaladas: true
+
+        },
+
+
+        noite_visibilidade_restrita: {
+
+            nomePt: "Noite com visibilidade restrita",
+
+            nomeEn: "Night in restricted visibility",
+
+            exibirMarcas: false,
+
+            luzesObrigatorias: true
+
+        }
+
+    };
+
+
+    // =================================================
+    // 09 — FUNÇÕES DE CONSTRUÇÃO DOS REGISTROS
+    //
+    // As posições são esquemáticas.
+    // Não representam dimensões de instalação.
+    // =================================================
+
+    function luz(
+
+        tipo,
+
+        posicao,
+
+        ordem = 1,
+
+        obrigatoriedade = "obrigatoria",
+
+        referencia = null
+
+    ) {
+
+        return {
+
+            tipo,
+
+            posicao,
+
+            ordem,
+
+            obrigatoriedade,
+
+            referencia
+
+        };
+
+    }
+
+
+    function marca(
+
+        tipo,
+
+        posicao,
+
+        ordem = 1,
+
+        obrigatoriedade = "obrigatoria",
+
+        referencia = null
+
+    ) {
+
+        return {
+
+            tipo,
+
+            posicao,
+
+            ordem,
+
+            obrigatoriedade,
+
+            referencia
+
+        };
+
+    }
+
+
+    // =================================================
+    // 10 — CONJUNTOS ELEMENTARES
+    //
+    // Ordem vertical crescente:
+    // 1 = elemento inferior.
+    // =================================================
+
+    const CONJUNTOS = {
+
+        bordos: [
+
+            luz("boreste", "boreste"),
+
+            luz("bombordo", "bombordo")
+
+        ],
+
+
+        bordos_alcancado: [
+
+            luz("boreste", "boreste"),
+
+            luz("bombordo", "bombordo"),
+
+            luz("alcancado", "popa")
+
+        ],
+
+
+        propulsao_mecanica_basico: [
+
+            luz("mastro", "mastro_vante"),
+
+            luz("boreste", "boreste"),
+
+            luz("bombordo", "bombordo"),
+
+            luz("alcancado", "popa")
+
+        ],
+
+
+        nuc_luzes: [
+
+            luz("circular_vermelha", "sinais_centrais", 2),
+
+            luz("circular_vermelha", "sinais_centrais", 1)
+
+        ],
+
+
+        nuc_marcas: [
+
+            marca("esfera", "sinais_centrais", 2),
+
+            marca("esfera", "sinais_centrais", 1)
+
+        ],
+
+
+        ram_luzes: [
+
+            luz("circular_vermelha", "sinais_centrais", 3),
+
+            luz("circular_branca", "sinais_centrais", 2),
+
+            luz("circular_vermelha", "sinais_centrais", 1)
+
+        ],
+
+
+        ram_marcas: [
+
+            marca("esfera", "sinais_centrais", 3),
+
+            marca("losango", "sinais_centrais", 2),
+
+            marca("esfera", "sinais_centrais", 1)
+
+        ],
+
+
+        cbd_luzes: [
+
+            luz(
+                "circular_vermelha",
+                "sinais_centrais",
+                3,
+                "facultativa"
+            ),
+
+            luz(
+                "circular_vermelha",
+                "sinais_centrais",
+                2,
+                "facultativa"
+            ),
+
+            luz(
+                "circular_vermelha",
+                "sinais_centrais",
+                1,
+                "facultativa"
+            )
+
+        ],
+
+
+        cbd_marcas: [
+
+            marca(
+                "cilindro",
+                "sinais_centrais",
+                1,
+                "facultativa"
+            )
+
+        ],
+
+
+        pesca_arrasto_luzes: [
+
+            luz("circular_verde", "sinais_centrais", 2),
+
+            luz("circular_branca", "sinais_centrais", 1)
+
+        ],
+
+
+        pesca_sem_arrasto_luzes: [
+
+            luz("circular_vermelha", "sinais_centrais", 2),
+
+            luz("circular_branca", "sinais_centrais", 1)
+
+        ],
+
+
+        pesca_marcas: [
+
+            marca(
+                "cones_vertices_unidos",
+                "sinais_centrais"
+            )
+
+        ],
+
+
+        praticagem_luzes: [
+
+            luz("circular_branca", "topo_mastro", 2),
+
+            luz("circular_vermelha", "topo_mastro", 1)
+
+        ],
+
+
+        fundeio_duas_luzes: [
+
+            luz("circular_branca", "proa", 2),
+
+            luz("circular_branca", "popa", 1)
+
+        ],
+
+
+        fundeio_uma_luz: [
+
+            luz(
+                "circular_branca",
+                "melhor_visibilidade"
+            )
+
+        ],
+
+
+        fundeio_marcas: [
+
+            marca("esfera", "proa")
+
+        ],
+
+
+        encalhe_luzes_adicionais: [
+
+            luz("circular_vermelha", "sinais_centrais", 2),
+
+            luz("circular_vermelha", "sinais_centrais", 1)
+
+        ],
+
+
+        encalhe_marcas: [
+
+            marca("esfera", "sinais_centrais", 3),
+
+            marca("esfera", "sinais_centrais", 2),
+
+            marca("esfera", "sinais_centrais", 1)
+
+        ]
+
+    };
+
+
+    // =================================================
+    // 11 — CONFIGURAÇÕES DE EMBARCAÇÕES
+    //
+    // Banco declarativo.
+    //
+    // O controlador deverá interpretar as
+    // condições, alternativas e exceções.
+    //
+    // Não exibir simultaneamente alternativas
+    // normativas mutuamente excludentes.
+    // =================================================
+
+    const EMBARCACOES = [
+
+
+        // =============================================
+        // 11.1 — PROPULSÃO MECÂNICA
+        // REGRA 23(a)
+        // =============================================
+
+        {
+
+            id: "propulsao-mecanica",
+
+            nomePt: "Embarcação de propulsão mecânica",
+
+            nomeEn: "Power-driven vessel",
+
+            categoria: "propulsao",
+
+            referencia: "Regra 23(a)",
+
+            condicoes: [
+                "making_way",
+                "underway_no_way"
+            ],
+
+            conjuntosBase: [
+                "propulsao_mecanica_basico"
+            ],
+
+            complementos: [
+
+                {
+
+                    quando: {
+                        comprimentoMinimo: 50
+                    },
+
+                    luzes: [
+
+                        luz(
+                            "mastro",
+                            "mastro_re",
+                            2,
+                            "obrigatoria",
+                            "Regra 23(a)(ii)"
+                        )
+
+                    ]
+
+                },
+
+                {
+
+                    quando: {
+                        comprimentoMaximoExclusivo: 50
+                    },
+
+                    luzes: [
+
+                        luz(
+                            "mastro",
+                            "mastro_re",
+                            2,
+                            "facultativa",
+                            "Regra 23(a)(ii)"
+                        )
+
+                    ]
+
+                }
+
+            ],
+
+            marcas: [],
+
+            atencao:
+
+                "A Regra 23 aplica-se à embarcação underway, mesmo quando não apresenta seguimento através da água."
+
+        },
+
+
+        // =============================================
+        // 11.2 — PROPULSÃO MECÂNICA MENOR QUE 12 M
+        // REGRA 23(d)(i)
+        // =============================================
+
+        {
+
+            id: "propulsao-menor-12",
+
+            nomePt: "Propulsão mecânica menor que 12 m",
+
+            nomeEn: "Power-driven vessel less than 12 m",
+
+            categoria: "propulsao",
+
+            referencia: "Regra 23(d)(i)",
+
+            comprimentoMaximoExclusivo: 12,
+
+            condicoes: [
+                "making_way",
+                "underway_no_way"
+            ],
+
+            alternativaDe: "propulsao-mecanica",
+
+            conjuntosBase: [
+                "bordos"
+            ],
+
+            luzes: [
+
+                luz(
+                    "circular_branca",
+                    "mastro"
+                )
+
+            ],
+
+            marcas: [],
+
+            atencao:
+
+                "Configuração alternativa às luzes prescritas na Regra 23(a)."
+
+        },
+
+
+        // =============================================
+        // 11.3 — PROPULSÃO MENOR QUE 7 M
+        // VELOCIDADE MÁXIMA ATÉ 7 NÓS
+        // REGRA 23(d)(ii)
+        // =============================================
+
+        {
+
+            id: "propulsao-menor-7",
+
+            nomePt: "Propulsão mecânica menor que 7 m",
+
+            nomeEn: "Power-driven vessel less than 7 m",
+
+            categoria: "propulsao",
+
+            referencia: "Regra 23(d)(ii)",
+
+            comprimentoMaximoExclusivo: 7,
+
+            velocidadeMaximaAdmitida: 7,
+
+            condicoes: [
+                "making_way",
+                "underway_no_way"
+            ],
+
+            alternativaDe: "propulsao-mecanica",
+
+            luzes: [
+
+                luz(
+                    "circular_branca",
+                    "mastro"
+                ),
+
+                luz(
+                    "boreste",
+                    "boreste",
+                    1,
+                    "se_praticavel"
+                ),
+
+                luz(
+                    "bombordo",
+                    "bombordo",
+                    1,
+                    "se_praticavel"
+                )
+
+            ],
+
+            marcas: [],
+
+            atencao:
+
+                "A condição de 7 nós refere-se à velocidade máxima da embarcação, não à velocidade instantânea."
+
+        },
+
+
+        // =============================================
+        // 11.4 — EMBARCAÇÃO SOBRE COLCHÃO DE AR
+        // REGRA 23(b)
+        // =============================================
+
+        {
+
+            id: "colchao-ar",
+
+            nomePt: "Embarcação sobre colchão de ar",
+
+            nomeEn: "Air-cushion vessel",
+
+            categoria: "propulsao",
+
+            referencia: "Regra 23(b)",
+
+            herda: "propulsao-mecanica",
+
+            modoOperacional: "non-displacement",
+
+            luzes: [
+
+                luz(
+                    "intermitente_amarela",
+                    "topo_mastro"
+                )
+
+            ],
+
+            marcas: []
+
+        },
+
+
+        // =============================================
+        // 11.5 — WIG CRAFT
+        // REGRA 23(c)
+        // =============================================
+
+        {
+
+            id: "wig-craft",
+
+            nomePt: "Embarcação de efeito de superfície",
+
+            nomeEn: "Wing-in-ground craft",
+
+            categoria: "propulsao",
+
+            referencia: "Regra 23(c)",
+
+            herda: "propulsao-mecanica",
+
+            modosOperacionais: [
+                "decolagem",
+                "pouso",
+                "voo_proximo_superficie"
+            ],
+
+            luzes: [
+
+                luz(
+                    "intermitente_vermelha",
+                    "topo_mastro"
+                )
+
+            ],
+
+            marcas: [],
+
+            atencao:
+
+                "A luz adicional é exigida somente nas condições operacionais especificadas na Regra 23(c)."
+
+        },
+
+
+        // =============================================
+        // 11.6 — REBOQUE PELA POPA
+        // REGRA 24(a) E (d)
+        // =============================================
+
+        {
+
+            id: "rebocador-popa",
+
+            nomePt: "Embarcação rebocando pela popa",
+
+            nomeEn: "Power-driven vessel towing astern",
+
+            categoria: "reboque",
+
+            referencia: "Regra 24(a) e (d)",
+
+            condicoes: [
+                "making_way",
+                "underway_no_way"
+            ],
+
+            conjuntosBase: [
+                "bordos_alcancado"
+            ],
+
+            luzes: [
+
+                luz("mastro", "grupo_reboque", 1),
+
+                luz("mastro", "grupo_reboque", 2),
+
+                luz("reboque", "popa", 2)
+
+            ],
+
+            complementos: [
+
+                {
+
+                    quando: {
+                        comprimentoReboqueSuperior: 200
+                    },
+
+                    luzes: [
+
+                        luz("mastro", "grupo_reboque", 3)
+
+                    ],
+
+                    marcas: [
+
+                        marca(
+                            "losango",
+                            "melhor_visibilidade"
+                        )
+
+                    ]
+
+                },
+
+                {
+
+                    quando: {
+                        comprimentoMinimo: 50
+                    },
+
+                    luzes: [
+
+                        luz(
+                            "mastro",
+                            "mastro_re",
+                            1,
+                            "obrigatoria",
+                            "Regra 24(d)"
+                        )
+
+                    ]
+
+                },
+
+                {
+
+                    quando: {
+                        comprimentoMaximoExclusivo: 50
+                    },
+
+                    luzes: [
+
+                        luz(
+                            "mastro",
+                            "mastro_re",
+                            1,
+                            "facultativa",
+                            "Regra 24(d)"
+                        )
+
+                    ]
+
+                }
+
+            ],
+
+            configuracaoGrupoMastro: "vante",
+
+            atencao:
+
+                "O comprimento do reboque é medido da popa do rebocador até a extremidade de ré do reboque. O terceiro mastro é exigido quando esse comprimento excede 200 m."
+
+        },
+
+
+        // =============================================
+        // 11.7 — EMPURRA OU REBOQUE A CONTRABORDO
+        // REGRA 24(c) E (d)
+        // =============================================
+
+        {
+
+            id: "empurra-contrabordo",
+
+            nomePt: "Empurra ou reboque a contrabordo",
+
+            nomeEn: "Pushing ahead or towing alongside",
+
+            categoria: "reboque",
+
+            referencia: "Regra 24(c) e (d)",
+
+            condicoes: [
+                "making_way",
+                "underway_no_way"
+            ],
+
+            conjuntosBase: [
+                "bordos_alcancado"
+            ],
+
+            luzes: [
+
+                luz("mastro", "grupo_reboque", 1),
+
+                luz("mastro", "grupo_reboque", 2)
+
+            ],
+
+            complementos: [
+
+                {
+
+                    quando: {
+                        comprimentoMinimo: 50
+                    },
+
+                    luzes: [
+
+                        luz(
+                            "mastro",
+                            "mastro_re",
+                            1,
+                            "obrigatoria"
+                        )
+
+                    ]
+
+                },
+
+                {
+
+                    quando: {
+                        comprimentoMaximoExclusivo: 50
+                    },
+
+                    luzes: [
+
+                        luz(
+                            "mastro",
+                            "mastro_re",
+                            1,
+                            "facultativa"
+                        )
+
+                    ]
+
+                }
+
+            ],
+
+            configuracaoGrupoMastro: "vante",
+
+            marcas: [],
+
+            atencao:
+
+                "Esta configuração não se aplica a uma unidade composta rigidamente conectada."
+
+        },
+
+
+        // =============================================
+        // 11.8 — UNIDADE COMPOSTA
+        // REGRA 24(b)
+        // =============================================
+
+        {
+
+            id: "unidade-composta",
+
+            nomePt: "Unidade composta",
+
+            nomeEn: "Composite unit",
+
+            categoria: "reboque",
+
+            referencia: "Regra 24(b)",
+
+            herda: "propulsao-mecanica",
+
+            conexaoRigida: true,
+
+            atencao:
+
+                "A unidade composta é considerada uma embarcação de propulsão mecânica para aplicação da Regra 23."
+
+        },
+
+
+        // =============================================
+        // 11.9 — EMBARCAÇÃO OU OBJETO REBOCADO
+        // REGRA 24(e)
+        // =============================================
+
+        {
+
+            id: "embarcacao-rebocada",
+
+            nomePt: "Embarcação ou objeto rebocado",
+
+            nomeEn: "Vessel or object being towed",
+
+            categoria: "reboque",
+
+            referencia: "Regra 24(e)",
+
+            conjuntosBase: [
+                "bordos_alcancado"
+            ],
+
+            complementos: [
+
+                {
+
+                    quando: {
+                        comprimentoReboqueSuperior: 200
+                    },
+
+                    marcas: [
+
+                        marca(
+                            "losango",
+                            "melhor_visibilidade"
+                        )
+
+                    ]
+
+                }
+
+            ]
+
+        },
+
+
+        // =============================================
+        // 11.10 — EMBARCAÇÃO EMPURRADA
+        // REGRA 24(f)(i)
+        // =============================================
+
+        {
+
+            id: "embarcacao-empurrada",
+
+            nomePt: "Embarcação sendo empurrada",
+
+            nomeEn: "Vessel being pushed ahead",
+
+            categoria: "reboque",
+
+            referencia: "Regra 24(f)(i)",
+
+            luzes: [
+
+                luz("boreste", "proa_boreste"),
+
+                luz("bombordo", "proa_bombordo")
+
+            ],
+
+            marcas: [],
+
+            atencao:
+
+                "Não integrante de unidade composta."
+
+        },
+
+
+        // =============================================
+        // 11.11 — EMBARCAÇÃO REBOCADA A CONTRABORDO
+        // REGRA 24(f)(ii)
+        // =============================================
+
+        {
+
+            id: "rebocada-contrabordo",
+
+            nomePt: "Embarcação rebocada a contrabordo",
+
+            nomeEn: "Vessel being towed alongside",
+
+            categoria: "reboque",
+
+            referencia: "Regra 24(f)(ii)",
+
+            luzes: [
+
+                luz("boreste", "proa_boreste"),
+
+                luz("bombordo", "proa_bombordo"),
+
+                luz("alcancado", "popa")
+
+            ],
+
+            marcas: []
+
+        },
+
+
+        // =============================================
+        // 11.12 — EMBARCAÇÃO A VELA
+        // REGRA 25(a)
+        // =============================================
+
+        {
+
+            id: "vela",
+
+            nomePt: "Embarcação a vela",
+
+            nomeEn: "Sailing vessel",
+
+            categoria: "vela",
+
+            referencia: "Regra 25(a) e (c)",
+
+            condicoes: [
+                "making_way",
+                "underway_no_way"
+            ],
+
+            conjuntosBase: [
+                "bordos_alcancado"
+            ],
+
+            luzesFacultativas: [
+
+                luz(
+                    "circular_vermelha",
+                    "topo_mastro",
+                    2,
+                    "facultativa"
+                ),
+
+                luz(
+                    "circular_verde",
+                    "topo_mastro",
+                    1,
+                    "facultativa"
+                )
+
+            ],
+
+            marcas: [],
+
+            atencao:
+
+                "O conjunto facultativo vermelho sobre verde não pode ser exibido em conjunto com a lanterna combinada da Regra 25(b)."
+
+        },
+
+
+        // =============================================
+        // 11.13 — VELA MENOR QUE 20 M
+        // LANTERNA COMBINADA
+        // REGRA 25(b)
+        // =============================================
+
+        {
+
+            id: "vela-lanterna-combinada",
+
+            nomePt: "Veleiro com lanterna combinada",
+
+            nomeEn: "Sailing vessel with combined lantern",
+
+            categoria: "vela",
+
+            referencia: "Regra 25(b)",
+
+            comprimentoMaximoExclusivo: 20,
+
+            alternativaDe: "vela",
+
+            condicoes: [
+                "making_way",
+                "underway_no_way"
+            ],
+
+            luzes: [
+
+                luz("boreste", "topo_mastro"),
+
+                luz("bombordo", "topo_mastro"),
+
+                luz("alcancado", "topo_mastro")
+
+            ],
+
+            marcas: [],
+
+            proibirConjuntoVermelhoVerde: true
+
+        },
+
+
+        // =============================================
+        // 11.14 — VELA E PROPULSÃO MECÂNICA
+        // REGRA 25(e)
+        // =============================================
+
+        {
+
+            id: "vela-motor",
+
+            nomePt: "Embarcação a vela utilizando motor",
+
+            nomeEn: "Sailing vessel also propelled by machinery",
+
+            categoria: "vela",
+
+            referencia: "Regras 3(c), 23 e 25(e)",
+
+            herda: "propulsao-mecanica",
+
+            marcas: [
+
+                marca(
+                    "cone_vertice_baixo",
+                    "proa"
+                )
+
+            ],
+
+            atencao:
+
+                "A embarcação utilizando simultaneamente vela e propulsão mecânica é tratada como embarcação de propulsão mecânica."
+
+        },
+
+
+        // =============================================
+        // 11.15 — PESCA DE ARRASTO
+        // REGRA 26(b)
+        // =============================================
+
+        {
+
+            id: "pesca-arrasto",
+
+            nomePt: "Embarcação pescando por arrasto",
+
+            nomeEn: "Vessel engaged in trawling",
+
+            categoria: "pesca",
+
+            referencia: "Regra 26(b)",
+
+            condicoes: [
+                "making_way",
+                "underway_no_way",
+                "at_anchor"
+            ],
+
+            conjuntosBase: [
+
+                "pesca_arrasto_luzes",
+
+                "pesca_marcas"
+
+            ],
+
+            complementos: [
+
+                {
+
+                    quando: {
+                        comprimentoMinimo: 50
+                    },
+
+                    luzes: [
+
+                        luz(
+                            "mastro",
+                            "mastro_re",
+                            3
+                        )
+
+                    ]
+
+                },
+
+                {
+
+                    quando: {
+                        comprimentoMaximoExclusivo: 50
+                    },
+
+                    luzes: [
+
+                        luz(
+                            "mastro",
+                            "mastro_re",
+                            3,
+                            "facultativa"
+                        )
+
+                    ]
+
+                },
+
+                {
+
+                    quando: {
+                        condicao: "making_way"
+                    },
+
+                    conjuntos: [
+                        "bordos_alcancado"
+                    ]
+
+                }
+
+            ],
+
+            suprimirSinaisFundeio: true,
+
+            atencao:
+
+                "Verde sobre branco. A luz de mastro deve ficar a ré e acima da luz circular verde."
+
+        },
+
+
+        // =============================================
+        // 11.16 — PESCA DIFERENTE DE ARRASTO
+        // REGRA 26(c)
+        // =============================================
+
+        {
+
+            id: "pesca-sem-arrasto",
+
+            nomePt: "Embarcação pescando sem arrasto",
+
+            nomeEn: "Vessel engaged in fishing other than trawling",
+
+            categoria: "pesca",
+
+            referencia: "Regra 26(c)",
+
+            condicoes: [
+                "making_way",
+                "underway_no_way",
+                "at_anchor"
+            ],
+
+            conjuntosBase: [
+
+                "pesca_sem_arrasto_luzes",
+
+                "pesca_marcas"
+
+            ],
+
+            complementos: [
+
+                {
+
+                    quando: {
+                        condicao: "making_way"
+                    },
+
+                    conjuntos: [
+                        "bordos_alcancado"
+                    ]
+
+                },
+
+                {
+
+                    quando: {
+                        aparelhoPescaSuperior: 150
+                    },
+
+                    luzes: [
+
+                        luz(
+                            "circular_branca",
+                            "direcao_aparelho_pesca"
+                        )
+
+                    ],
+
+                    marcas: [
+
+                        marca(
+                            "cone_vertice_cima",
+                            "direcao_aparelho_pesca"
+                        )
+
+                    ]
+
+                }
+
+            ],
+
+            suprimirSinaisFundeio: true,
+
+            atencao:
+
+                "Vermelho sobre branco. A sinalização adicional indica a direção do aparelho de pesca que se estende horizontalmente por mais de 150 m."
+
+        },
+
+
+        // =============================================
+        // 11.17 — EMBARCAÇÃO SEM GOVERNO
+        // REGRA 27(a)
+        // =============================================
+
+        {
+
+            id: "sem-governo",
+
+            nomePt: "Embarcação sem governo",
+
+            nomeEn: "Not under command",
+
+            sigla: "NUC",
+
+            categoria: "restricao",
+
+            referencia: "Regra 27(a) e (g)",
+
+            condicoes: [
+                "making_way",
+                "underway_no_way"
+            ],
+
+            conjuntosBase: [
+
+                "nuc_luzes",
+
+                "nuc_marcas"
+
+            ],
+
+            complementos: [
+
+                {
+
+                    quando: {
+                        condicao: "making_way"
+                    },
+
+                    conjuntos: [
+                        "bordos_alcancado"
+                    ]
+
+                }
+
+            ],
+
+            dispensaComprimentoMenor: 12,
+
+            atencao:
+
+                "Quando com seguimento, acrescenta luzes de bordo e alcançado. A Regra 27(a) não prescreve luz de mastro."
+
+        },
+
+
+        // =============================================
+        // 11.18 — CAPACIDADE DE MANOBRA RESTRITA
+        // REGRA 27(b)
+        // =============================================
+
+        {
+
+            id: "manobra-restrita",
+
+            nomePt: "Capacidade de manobra restrita",
+
+            nomeEn: "Restricted in ability to manoeuvre",
+
+            sigla: "RAM",
+
+            categoria: "restricao",
+
+            referencia: "Regra 27(b) e (g)",
+
+            condicoes: [
+                "making_way",
+                "underway_no_way",
+                "at_anchor"
+            ],
+
+            conjuntosBase: [
+
+                "ram_luzes",
+
+                "ram_marcas"
+
+            ],
+
+            complementos: [
+
+                {
+
+                    quando: {
+                        condicao: "making_way"
+                    },
+
+                    incorporar: "propulsao-mecanica"
+
+                },
+
+                {
+
+                    quando: {
+                        condicao: "at_anchor"
+                    },
+
+                    incorporar: "fundeada"
+
+                }
+
+            ],
+
+            dispensaComprimentoMenor: 12,
+
+            atencao:
+
+                "Vermelho, branco e vermelho. As marcas são esfera, losango e esfera."
+
+        },
+
+
+        // =============================================
+        // 11.19 — REBOQUE COM RESTRIÇÃO SEVERA
+        // REGRA 27(c)
+        // =============================================
+
+        {
+
+            id: "reboque-manobra-restrita",
+
+            nomePt: "Reboque com capacidade de manobra restrita",
+
+            nomeEn: "Towing operation severely restricting manoeuvrability",
+
+            categoria: "reboque",
+
+            referencia: "Regra 27(c)",
+
+            herda: "rebocador-popa",
+
+            conjuntosBase: [
+
+                "ram_luzes",
+
+                "ram_marcas"
+
+            ],
+
+            dispensaSinaisRAMComprimentoMenor: 12,
+
+            atencao:
+
+                "Os sinais RAM são adicionais aos sinais de reboque da Regra 24(a)."
+
+        },
+
+
+        // =============================================
+        // 11.20 — DRAGAGEM E OPERAÇÕES SUBMARINAS
+        // REGRA 27(d)
+        // =============================================
+
+        {
+
+            id: "dragagem",
+
+            nomePt: "Dragagem ou operações submarinas",
+
+            nomeEn: "Dredging or underwater operations",
+
+            categoria: "restricao",
+
+            referencia: "Regra 27(d)",
+
+            condicoes: [
+                "making_way",
+                "underway_no_way",
+                "at_anchor"
+            ],
+
+            conjuntosBase: [
+
+                "ram_luzes",
+
+                "ram_marcas"
+
+            ],
+
+            complementos: [
+
+                {
+
+                    quando: {
+                        condicao: "making_way"
+                    },
+
+                    incorporar: "propulsao-mecanica"
+
+                },
+
+                {
+
+                    quando: {
+                        existeObstrucao: true
+                    },
+
+                    luzes: [
+
+                        luz(
+                            "circular_vermelha",
+                            "lado_obstruido",
+                            2
+                        ),
+
+                        luz(
+                            "circular_vermelha",
+                            "lado_obstruido",
+                            1
+                        ),
+
+                        luz(
+                            "circular_verde",
+                            "lado_passagem",
+                            2
+                        ),
+
+                        luz(
+                            "circular_verde",
+                            "lado_passagem",
+                            1
+                        )
+
+                    ],
+
+                    marcas: [
+
+                        marca(
+                            "esfera",
+                            "lado_obstruido",
+                            2
+                        ),
+
+                        marca(
+                            "esfera",
+                            "lado_obstruido",
+                            1
+                        ),
+
+                        marca(
+                            "losango",
+                            "lado_passagem",
+                            2
+                        ),
+
+                        marca(
+                            "losango",
+                            "lado_passagem",
+                            1
+                        )
+
+                    ]
+
+                }
+
+            ],
+
+            suprimirSinaisFundeio: true,
+
+            dispensaComprimentoMenor: 12,
+
+            atencao:
+
+                "Duas luzes vermelhas ou duas esferas indicam o lado obstruído. Duas luzes verdes ou dois losangos indicam o lado pelo qual outra embarcação pode passar."
+
+        },
+
+
+        // =============================================
+        // 11.21 — OPERAÇÕES DE MERGULHO
+        // REGRA 27(e)
+        // =============================================
+
+        {
+
+            id: "mergulho",
+
+            nomePt: "Embarcação em operações de mergulho",
+
+            nomeEn: "Vessel engaged in diving operations",
+
+            categoria: "restricao",
+
+            referencia: "Regra 27(e) e (g)",
+
+            condicoes: [
+                "making_way",
+                "underway_no_way",
+                "at_anchor"
+            ],
+
+            requisito:
+
+                "Dimensões tornam impraticável a exibição de todos os sinais da Regra 27(d).",
+
+            conjuntosBase: [
+                "ram_luzes"
+            ],
+
+            marcas: [
+
+                marca(
+                    "bandeira_alfa",
+                    "melhor_visibilidade"
+                )
+
+            ],
+
+            dispensaComprimentoMenor: null,
+
+            atencao:
+
+                "A réplica rígida da bandeira Alfa deve ter altura mínima de 1 m e visibilidade em todo o horizonte."
+
+        },
+
+
+        // =============================================
+        // 11.22 — VARREDURA DE MINAS
+        // REGRA 27(f)
+        // =============================================
+
+        {
+
+            id: "varredura-minas",
+
+            nomePt: "Embarcação em varredura de minas",
+
+            nomeEn: "Vessel engaged in mineclearance operations",
+
+            categoria: "restricao",
+
+            referencia: "Regra 27(f)",
+
+            condicoes: [
+                "making_way",
+                "underway_no_way",
+                "at_anchor"
+            ],
+
+            luzes: [
+
+                luz(
+                    "circular_verde",
+                    "topo_mastro_vante"
+                ),
+
+                luz(
+                    "circular_verde",
+                    "extremidade_verga_boreste"
+                ),
+
+                luz(
+                    "circular_verde",
+                    "extremidade_verga_bombordo"
+                )
+
+            ],
+
+            marcas: [
+
+                marca(
+                    "esfera",
+                    "topo_mastro_vante"
+                ),
+
+                marca(
+                    "esfera",
+                    "extremidade_verga_boreste"
+                ),
+
+                marca(
+                    "esfera",
+                    "extremidade_verga_bombordo"
+                )
+
+            ],
+
+            complementos: [
+
+                {
+
+                    quando: {
+                        condicao: "making_way"
+                    },
+
+                    incorporar: "propulsao-mecanica"
+
+                },
+
+                {
+
+                    quando: {
+                        condicao: "underway_no_way"
+                    },
+
+                    incorporar: "propulsao-mecanica"
+
+                },
+
+                {
+
+                    quando: {
+                        condicao: "at_anchor"
+                    },
+
+                    incorporar: "fundeada"
+
+                }
+
+            ],
+
+            distanciaPerigoMetros: 1000,
+
+            dispensaComprimentoMenor: 12,
+
+            atencao:
+
+                "As três luzes verdes ou três esferas não formam uma linha vertical. Indicam perigo de aproximação a menos de 1.000 m."
+
+        },
+
+
+        // =============================================
+        // 11.23 — RESTRITA DEVIDO AO CALADO
+        // REGRA 28
+        // =============================================
+
+        {
+
+            id: "restrita-calado",
+
+            nomePt: "Embarcação restrita devido ao calado",
+
+            nomeEn: "Vessel constrained by her draught",
+
+            sigla: "CBD",
+
+            categoria: "restricao",
+
+            referencia: "Regra 28",
+
+            herda: "propulsao-mecanica",
+
+            conjuntosBase: [
+
+                "cbd_luzes",
+
+                "cbd_marcas"
+
+            ],
+
+            atencao:
+
+                "Os sinais adicionais da Regra 28 são facultativos, não obrigatórios."
+
+        },
+
+
+        // =============================================
+        // 11.24 — EMBARCAÇÃO DE PRATICAGEM
+        // REGRA 29
+        // =============================================
+
+        {
+
+            id: "praticagem",
+
+            nomePt: "Embarcação em serviço de praticagem",
+
+            nomeEn: "Vessel engaged on pilotage duty",
+
+            categoria: "servico",
+
+            referencia: "Regra 29(a)",
+
+            condicoes: [
+                "making_way",
+                "underway_no_way",
+                "at_anchor"
+            ],
+
+            conjuntosBase: [
+                "praticagem_luzes"
+            ],
+
+            complementos: [
+
+                {
+
+                    quando: {
+                        condicao: "making_way"
+                    },
+
+                    conjuntos: [
+                        "bordos_alcancado"
+                    ]
+
+                },
+
+                {
+
+                    quando: {
+                        condicao: "underway_no_way"
+                    },
+
+                    conjuntos: [
+                        "bordos_alcancado"
+                    ]
+
+                },
+
+                {
+
+                    quando: {
+                        condicao: "at_anchor"
+                    },
+
+                    incorporar: "fundeada"
+
+                }
+
+            ],
+
+            atencao:
+
+                "Branco sobre vermelho. Os sinais identificam a embarcação efetivamente em serviço de praticagem."
+
+        },
+
+
+        // =============================================
+        // 11.25 — EMBARCAÇÃO FUNDEADA
+        // REGRA 30(a), (b), (c) E (e)
+        // =============================================
+
+        {
+
+            id: "fundeada",
+
+            nomePt: "Embarcação fundeada",
+
+            nomeEn: "Vessel at anchor",
+
+            categoria: "fundeio",
+
+            referencia: "Regra 30(a), (b), (c) e (e)",
+
+            condicoes: [
+                "at_anchor"
+            ],
+
+            conjuntosBase: [
+                "fundeio_marcas"
+            ],
+
+            complementos: [
+
+                {
+
+                    quando: {
+                        comprimentoMinimo: 50
+                    },
+
+                    conjuntos: [
+                        "fundeio_duas_luzes"
+                    ]
+
+                },
+
+                {
+
+                    quando: {
+                        comprimentoMaximoExclusivo: 50
+                    },
+
+                    alternativasConjuntos: [
+
+                        "fundeio_uma_luz",
+
+                        "fundeio_duas_luzes"
+
+                    ]
+
+                }
+
+            ],
+
+            iluminacaoConves: {
+
+                facultativa: true,
+
+                obrigatoriaComprimentoMinimo: 100,
+
+                referencia: "Regra 30(c)"
+
+            },
+
+            excecao: {
+
+                comprimentoMaximoExclusivo: 7,
+
+                foraAreasNavegacaoNormal: true,
+
+                foraCanalEstreito: true,
+
+                foraViaNavegavel: true,
+
+                foraFundeadouro: true,
+
+                afastadaDessasAreas: true,
+
+                dispensaLuzesMarcasFundeio: true,
+
+                referencia: "Regra 30(e)"
+
+            },
+
+            atencao:
+
+                "A luz circular branca de ré deve ficar em nível inferior ao da luz de vante quando utilizadas duas luzes de fundeio."
+
+        },
+
+
+        // =============================================
+        // 11.26 — EMBARCAÇÃO ENCALHADA
+        // REGRA 30(d) E (f)
+        // =============================================
+
+        {
+
+            id: "encalhada",
+
+            nomePt: "Embarcação encalhada",
+
+            nomeEn: "Vessel aground",
+
+            categoria: "fundeio",
+
+            referencia: "Regra 30(d) e (f)",
+
+            condicoes: [
+                "aground"
+            ],
+
+            herda: "fundeada",
+
+            excluirConjuntosHerdados: [
+                "fundeio_marcas"
+            ],
+
+            excluirExcecaoHerdada: true,
+
+            excluirIluminacaoConvesHerdada: true,
+
+            complementos: [
+
+                {
+
+                    quando: {
+                        comprimentoMinimo: 12
+                    },
+
+                    conjuntos: [
+
+                        "encalhe_luzes_adicionais",
+
+                        "encalhe_marcas"
+
+                    ]
+
+                },
+
+                {
+
+                    quando: {
+                        comprimentoMaximoExclusivo: 12
+                    },
+
+                    conjuntosFacultativos: [
+
+                        "encalhe_luzes_adicionais",
+
+                        "encalhe_marcas"
+
+                    ]
+
+                }
+
+            ],
+
+            atencao:
+
+                "As embarcações menores que 12 m são dispensadas dos sinais adicionais da Regra 30(d)(i) e (ii), mas não automaticamente das luzes previstas na Regra 30(a) ou (b)."
+
+        }
+
+    ];
+
+
+    // =================================================
+    // 12 — LIMITES NORMATIVOS IMPORTANTES
+    //
+    // Operadores explícitos para impedir
+    // interpretações incorretas nos limites.
+    // =================================================
+
+    const LIMITES = {
+
+        comprimento7: {
+
+            valor: 7,
+
+            unidade: "m",
+
+            operador: "<",
+
+            referencias: [
+                "23(d)(ii)",
+                "25(d)(i)",
+                "30(e)"
+            ]
+
+        },
+
+
+        comprimento12: {
+
+            valor: 12,
+
+            unidade: "m",
+
+            operador: "<",
+
+            referencias: [
+                "23(d)(i)",
+                "27(g)",
+                "30(f)"
+            ]
+
+        },
+
+
+        comprimento20: {
+
+            valor: 20,
+
+            unidade: "m",
+
+            operador: "<",
+
+            referencias: [
+                "21(b)",
+                "22(b)",
+                "25(b)"
+            ]
+
+        },
+
+
+        comprimento50: {
+
+            valor: 50,
+
+            unidade: "m",
+
+            operador: ">=",
+
+            referencias: [
+                "22(a)",
+                "23(a)(ii)",
+                "26(b)(ii)"
+            ]
+
+        },
+
+
+        comprimento100: {
+
+            valor: 100,
+
+            unidade: "m",
+
+            operador: ">=",
+
+            referencia: "30(c)"
+
+        },
+
+
+        aparelhoPesca150: {
+
+            valor: 150,
+
+            unidade: "m",
+
+            operador: ">",
+
+            referencia: "26(c)(ii)"
+
+        },
+
+
+        reboque200: {
+
+            valor: 200,
+
+            unidade: "m",
+
+            operador: ">",
+
+            referencia: "24(a)"
+
+        },
+
+
+        velocidade7: {
+
+            valor: 7,
+
+            unidade: "kn",
+
+            operador: "<=",
+
+            referencia: "23(d)(ii)"
+
+        },
+
+
+        frequencia120: {
+
+            valor: 120,
+
+            unidade: "lampejos/min",
+
+            operador: ">=",
+
+            referencia: "21(f)"
+
+        }
+
+    };
+
+
+    // =================================================
+    // 13 — COBERTURA NORMATIVA
+    //
+    // Evita que configurações ainda não
+    // implementadas sejam consideradas completas.
+    // =================================================
+
+    const COBERTURA = {
+
+        regra20: "base-implementada",
+
+        regra21: "base-implementada",
+
+        regra22: "base-implementada",
+
+        regra23: "parcial",
+
+        regra24: "parcial",
+
+        regra25: "parcial",
+
+        regra26: "parcial",
+
+        regra27: "base-implementada",
+
+        regra28: "base-implementada",
+
+        regra29: "parcial",
+
+        regra30: "base-implementada",
+
+        regra31: "pendente",
+
+        anexo1: "pendente",
+
+        anexo2: "pendente",
+
+        normam202: "pendente"
+
+    };
+
+
+    // =================================================
+    // 14 — PENDÊNCIAS PARA EXPANSÃO
+    // =================================================
+
+    const PENDENCIAS = [
+
+        {
+
+            referencia: "Regra 23(d)(iii)",
+
+            assunto:
+                "Deslocamento das luzes em embarcações menores que 12 m"
+
+        },
+
+        {
+
+            referencia: "Regra 24(f)",
+
+            assunto:
+                "Sinalização de grupos de embarcações como uma unidade"
+
+        },
+
+        {
+
+            referencia: "Regra 24(g)",
+
+            assunto:
+                "Objetos e embarcações pouco visíveis parcialmente submersos"
+
+        },
+
+        {
+
+            referencia: "Regra 24(h) e (i)",
+
+            assunto:
+                "Impraticabilidade de exibição dos sinais e reboque de assistência"
+
+        },
+
+        {
+
+            referencia: "Regra 25(d)",
+
+            assunto:
+                "Embarcações a remo e veleiros menores que 7 m"
+
+        },
+
+        {
+
+            referencia: "Regra 26(d) e Anexo II",
+
+            assunto:
+                "Sinais adicionais de pesca em proximidade"
+
+        },
+
+        {
+
+            referencia: "Regra 26(e)",
+
+            assunto:
+                "Embarcação pesqueira não engajada na pesca"
+
+        },
+
+        {
+
+            referencia: "Regra 29(b)",
+
+            assunto:
+                "Embarcação de praticagem fora de serviço"
+
+        },
+
+        {
+
+            referencia: "Regra 31",
+
+            assunto:
+                "Hidroaviões e WIG craft — impraticabilidade"
+
+        },
+
+        {
+
+            referencia: "Anexo I",
+
+            assunto:
+                "Dimensões, posicionamento, intensidade e tolerâncias"
+
+        },
+
+        {
+
+            referencia: "NORMAM-202 — Capítulo 11",
+
+            assunto:
+                "Configurações especiais para navegação interior"
+
+        }
+
+    ];
+
+
+    // =================================================
+    // 15 — PROTEÇÃO DO BANCO DE DADOS
+    //
+    // Impede alterações acidentais durante
+    // a execução dos simuladores.
+    // =================================================
+
+    function congelarProfundamente(objeto) {
+
+        if (
+
+            objeto === null ||
+
+            typeof objeto !== "object" ||
+
+            Object.isFrozen(objeto)
+
+        ) {
+
+            return objeto;
+
+        }
+
+
+        Object.values(objeto).forEach(
+
+            congelarProfundamente
+
+        );
+
+
+        return Object.freeze(objeto);
+
+    }
+
+
+    // =================================================
+    // 16 — INTERFACE PÚBLICA
+    // =================================================
+
+    window.COLREG_LUZES_DADOS =
+
+        congelarProfundamente({
+
+            metadados: METADADOS,
+
+            convencaoAngular: CONVENCAO_ANGULAR,
+
+            cores: CORES,
+
+            tiposLuzes: TIPOS_LUZES,
+
+            alcances: ALCANCES,
+
+            alcancesEspeciais: ALCANCES_ESPECIAIS,
+
+            marcas: MARCAS,
+
+            condicoes: CONDICOES,
+
+            observacao: OBSERVACAO,
+
+            conjuntos: CONJUNTOS,
+
+            embarcacoes: EMBARCACOES,
+
+            limites: LIMITES,
+
+            cobertura: COBERTURA,
+
+            pendencias: PENDENCIAS
+
+        });
+
+
+    console.info(
+
+        "COLREG — Banco de Luzes e Marcas v1.0 carregado.",
+
+        {
+
+            tiposLuzes:
+                Object.keys(TIPOS_LUZES).length,
+
+            marcas:
+                Object.keys(MARCAS).length,
+
+            configuracoes:
+                EMBARCACOES.length,
+
+            faixasAlcance:
+                ALCANCES.length
+
+        }
+
+    );
+
+
+})();
+
+
+/* =====================================================
+   FIM DO ARQUIVO
+
+   LUZES-MARCAS-DADOS.JS — VERSÃO 1.0
+
+   BRIDGE TRAINER PSCPP
+
+   RIPEAM INTERACTIVE TRAINER
+===================================================== */
