@@ -9012,3 +9012,4291 @@
     // A seguir será inserida uma inicialização
     // provisória para permitir testes no aplicativo.
     // =================================================
+    /* =================================================
+       PARTE 5 — TREINAMENTO E INICIALIZAÇÃO DEFINITIVA
+
+       BRIDGE TRAINER PSCPP
+       RIPEAM INTERACTIVE TRAINER
+
+       Navigation Lights and Shapes
+
+       Treinamento de reconhecimento
+       Setores de visibilidade
+       Alcances luminosos
+       Marcas diurnas
+       Correção comentada
+       Estatísticas de desempenho
+       Interface pública
+       Inicialização definitiva
+    ================================================= */
+
+
+    // =================================================
+    // 121 — CONFIGURAÇÕES DO TREINAMENTO
+    // =================================================
+
+    const CONFIG_TREINAMENTO_LM = Object.freeze({
+
+        versao: "1.0",
+
+        chaveArmazenamento:
+
+            "bridgeTrainerPSCPP_colreg_luzes_treinamento",
+
+        quantidadePadrao: 10,
+
+        quantidadesPermitidas: [5, 10, 20],
+
+        categorias: [
+
+            {
+
+                id: "geral",
+
+                nome: "Treinamento misto"
+
+            },
+
+            {
+
+                id: "setores",
+
+                nome: "Setores de visibilidade"
+
+            },
+
+            {
+
+                id: "alcances",
+
+                nome: "Alcances luminosos"
+
+            },
+
+            {
+
+                id: "marcas",
+
+                nome: "Marcas diurnas"
+
+            },
+
+            {
+
+                id: "reconhecimento",
+
+                nome: "Reconhecimento de luzes"
+
+            }
+
+        ]
+
+    });
+
+
+    // =================================================
+    // 122 — ESTADO DO TREINAMENTO
+    // =================================================
+
+    function criarEstadoTreinamentoLM() {
+
+        return {
+
+            iniciado: false,
+
+            finalizado: false,
+
+            categoria: "geral",
+
+            quantidade: 10,
+
+            questoes: [],
+
+            indiceAtual: 0,
+
+            respondida: false,
+
+            respostaSelecionada: null,
+
+            acertos: 0,
+
+            erros: 0,
+
+            respostas: [],
+
+            inicio: null,
+
+            termino: null
+
+        };
+
+    }
+
+
+    let treinamentoLM = criarEstadoTreinamentoLM();
+
+
+    let historicoTreinamentoLM = {
+
+        sessoes: 0,
+
+        questoes: 0,
+
+        acertos: 0,
+
+        erros: 0,
+
+        melhorPercentual: 0,
+
+        ultimaSessao: null,
+
+        categorias: {}
+
+    };
+
+
+    let controladorTreinamentoLM = null;
+
+
+    // =================================================
+    // 123 — FUNÇÕES AUXILIARES DO TREINAMENTO
+    // =================================================
+
+    function embaralharTreinamentoLM(lista) {
+
+        const resultado = [...lista];
+
+
+        for (
+
+            let i = resultado.length - 1;
+
+            i > 0;
+
+            i--
+
+        ) {
+
+            const j = Math.floor(
+
+                Math.random() * (i + 1)
+
+            );
+
+
+            [
+
+                resultado[i],
+
+                resultado[j]
+
+            ] = [
+
+                resultado[j],
+
+                resultado[i]
+
+            ];
+
+        }
+
+
+        return resultado;
+
+    }
+
+
+    function obterPercentualTreinamentoLM(
+
+        acertos,
+
+        total
+
+    ) {
+
+        if (!total) {
+
+            return 0;
+
+        }
+
+
+        return Math.round(
+
+            acertos / total * 100
+
+        );
+
+    }
+
+
+    function formatarDuracaoTreinamentoLM(ms) {
+
+        const segundos = Math.max(
+
+            0,
+
+            Math.floor(ms / 1000)
+
+        );
+
+
+        const minutos = Math.floor(
+
+            segundos / 60
+
+        );
+
+
+        const restante = segundos % 60;
+
+
+        return (
+
+            String(minutos).padStart(2, "0") +
+
+            ":" +
+
+            String(restante).padStart(2, "0")
+
+        );
+
+    }
+
+
+    function obterRegistrosTreinamentoLM(colecao) {
+
+        if (Array.isArray(colecao)) {
+
+            return colecao;
+
+        }
+
+
+        if (
+
+            colecao &&
+
+            typeof colecao === "object"
+
+        ) {
+
+            return Object.values(colecao);
+
+        }
+
+
+        return [];
+
+    }
+
+
+    // =================================================
+    // 124 — CONSTRUÇÃO PADRONIZADA DAS QUESTÕES
+    // =================================================
+
+    function criarQuestaoLM({
+
+        id,
+
+        categoria,
+
+        enunciado,
+
+        resposta,
+
+        distratores,
+
+        explicacao,
+
+        referencia,
+
+        figura = null
+
+    }) {
+
+        const correta = String(resposta);
+
+
+        const alternativasIncorretas = [
+
+            ...new Set(
+
+                distratores.map(String)
+
+            )
+
+        ].filter(
+
+            alternativa => alternativa !== correta
+
+        );
+
+
+        if (alternativasIncorretas.length < 3) {
+
+            return null;
+
+        }
+
+
+        const alternativas = embaralharTreinamentoLM([
+
+            correta,
+
+            ...embaralharTreinamentoLM(
+
+                alternativasIncorretas
+
+            ).slice(0, 3)
+
+        ]);
+
+
+        return {
+
+            id,
+
+            categoria,
+
+            enunciado,
+
+            alternativas,
+
+            resposta: correta,
+
+            explicacao,
+
+            referencia,
+
+            figura
+
+        };
+
+    }
+
+
+    // =================================================
+    // 125 — QUESTÕES SOBRE SETORES LUMINOSOS
+    //
+    // Fonte de dados:
+    // COLREG_LUZES_DADOS.tiposLuzes
+    // =================================================
+
+    function gerarQuestoesSetoresLM() {
+
+        const questoes = [];
+
+
+        const tipos = obterRegistrosTreinamentoLM(
+
+            DADOS.tiposLuzes
+
+        );
+
+
+        tipos.forEach(tipo => {
+
+            const abertura = Number(
+
+                tipo.abertura
+
+            );
+
+
+            if (
+
+                !Number.isFinite(abertura) ||
+
+                abertura <= 0
+
+            ) {
+
+                return;
+
+            }
+
+
+            const nome =
+
+                tipo.nomePt || tipo.id;
+
+
+            const questao = criarQuestaoLM({
+
+                id: "setor-" + tipo.id,
+
+                categoria: "setores",
+
+                enunciado:
+
+                    "Qual é a abertura angular nominal da " +
+
+                    nome.toLowerCase() +
+
+                    "?",
+
+                resposta:
+
+                    abertura + "°",
+
+                distratores: [
+
+                    "112.5°",
+
+                    "135°",
+
+                    "225°",
+
+                    "360°",
+
+                    "180°",
+
+                    "90°"
+
+                ],
+
+                explicacao:
+
+                    nome +
+
+                    " apresenta um setor horizontal nominal de " +
+
+                    abertura +
+
+                    "°. O setor geométrico não representa, " +
+
+                    "isoladamente, uma garantia de detecção visual.",
+
+                referencia:
+
+                    tipo.referencia || "COLREG — Regra 21"
+
+            });
+
+
+            if (questao) {
+
+                questoes.push(questao);
+
+            }
+
+        });
+
+
+        return questoes;
+
+    }
+
+
+    // =================================================
+    // 126 — GEOMETRIA DOS SETORES
+    //
+    // Utilizada nas questões de reconhecimento.
+    // Os limites exatos dos setores são evitados
+    // para não gerar questões ambíguas.
+    // =================================================
+
+    function luzVisivelTreinamentoLM(tipo, angulo) {
+
+        const normalizado = (
+
+            (Number(angulo) % 360) + 360
+
+        ) % 360;
+
+
+        if (
+
+            tipo.circular ||
+
+            Number(tipo.abertura) === 360
+
+        ) {
+
+            return true;
+
+        }
+
+
+        if (!Array.isArray(tipo.setores)) {
+
+            return null;
+
+        }
+
+
+        return tipo.setores.some(setor => {
+
+            if (!Array.isArray(setor)) {
+
+                return false;
+
+            }
+
+
+            return (
+
+                normalizado >= Number(setor[0]) &&
+
+                normalizado <= Number(setor[1])
+
+            );
+
+        });
+
+    }
+
+
+    // =================================================
+    // 127 — FIGURA DIDÁTICA DE UMA LUZ
+    // =================================================
+
+    function criarFiguraLuzTreinamentoLM(tipo) {
+
+        const cores = {
+
+            branca: "#ffffff",
+
+            vermelha: "#ff3030",
+
+            verde: "#00e676",
+
+            amarela: "#ffd740"
+
+        };
+
+
+        const cor = cores[tipo.cor];
+
+
+        if (!cor) {
+
+            return null;
+
+        }
+
+
+        return `
+
+            <svg
+
+                viewBox="0 0 320 160"
+
+                xmlns="http://www.w3.org/2000/svg"
+
+                role="img"
+
+                aria-label="Representação esquemática de uma luz"
+
+            >
+
+                <rect
+
+                    width="320"
+
+                    height="160"
+
+                    rx="12"
+
+                    fill="#071421"
+
+                />
+
+
+                <circle
+
+                    cx="160"
+
+                    cy="80"
+
+                    r="30"
+
+                    fill="${cor}"
+
+                    opacity="0.08"
+
+                />
+
+
+                <circle
+
+                    cx="160"
+
+                    cy="80"
+
+                    r="19"
+
+                    fill="${cor}"
+
+                    opacity="0.16"
+
+                />
+
+
+                <circle
+
+                    cx="160"
+
+                    cy="80"
+
+                    r="10"
+
+                    fill="${cor}"
+
+                    opacity="0.35"
+
+                />
+
+
+                <circle
+
+                    cx="160"
+
+                    cy="80"
+
+                    r="5"
+
+                    fill="${cor}"
+
+                />
+
+            </svg>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 128 — QUESTÕES DE RECONHECIMENTO
+    //
+    // Não se determina o tipo de embarcação
+    // exclusivamente pela cor de uma luz.
+    // =================================================
+
+    function gerarQuestoesReconhecimentoLM() {
+
+        const questoes = [];
+
+
+        const tipos = obterRegistrosTreinamentoLM(
+
+            DADOS.tiposLuzes
+
+        );
+
+
+        const tiposDirecionais = tipos.filter(
+
+            tipo =>
+
+                Number(tipo.abertura) < 360 &&
+
+                Array.isArray(tipo.setores)
+
+        );
+
+
+        const nomesCores = {
+
+            branca: "Branca",
+
+            vermelha: "Vermelha",
+
+            verde: "Verde",
+
+            amarela: "Amarela"
+
+        };
+
+
+        // ---------------------------------------------
+        // Reconhecimento da cor regulamentar
+        // ---------------------------------------------
+
+        tiposDirecionais.forEach(tipo => {
+
+            const cor = nomesCores[tipo.cor];
+
+
+            if (!cor) {
+
+                return;
+
+            }
+
+
+            const questao = criarQuestaoLM({
+
+                id: "cor-" + tipo.id,
+
+                categoria: "reconhecimento",
+
+                enunciado:
+
+                    "Qual é a cor regulamentar da " +
+
+                    tipo.nomePt.toLowerCase() +
+
+                    "?",
+
+                resposta: cor,
+
+                distratores: Object.values(nomesCores),
+
+                explicacao:
+
+                    tipo.nomePt +
+
+                    " — " +
+
+                    (tipo.nomeEn || "") +
+
+                    " — apresenta cor " +
+
+                    cor.toLowerCase() +
+
+                    " e abertura nominal de " +
+
+                    tipo.abertura +
+
+                    "°.",
+
+                referencia:
+
+                    tipo.referencia || "COLREG — Regra 21"
+
+            });
+
+
+            if (questao) {
+
+                questoes.push(questao);
+
+            }
+
+        });
+
+
+        // ---------------------------------------------
+        // Reconhecimento da luz por cor e setor
+        // ---------------------------------------------
+
+        tiposDirecionais.forEach(tipo => {
+
+            const equivalentes = tipos.filter(
+
+                registro =>
+
+                    registro.cor === tipo.cor &&
+
+                    Number(registro.abertura) ===
+
+                        Number(tipo.abertura)
+
+            );
+
+
+            // Evita mais de uma resposta correta.
+
+            if (equivalentes.length !== 1) {
+
+                return;
+
+            }
+
+
+            const questao = criarQuestaoLM({
+
+                id: "reconhecimento-" + tipo.id,
+
+                categoria: "reconhecimento",
+
+                enunciado:
+
+                    "A figura apresenta uma luz cujo setor " +
+
+                    "horizontal nominal é de " +
+
+                    tipo.abertura +
+
+                    "°. Qual é a sua identificação?",
+
+                resposta: tipo.nomePt,
+
+                distratores: tiposDirecionais.map(
+
+                    registro => registro.nomePt
+
+                ),
+
+                explicacao:
+
+                    "A identificação decorre da combinação " +
+
+                    "entre a cor " +
+
+                    (nomesCores[tipo.cor] || tipo.cor) +
+
+                    " e o setor nominal de " +
+
+                    tipo.abertura +
+
+                    "°. Essa informação não determina, " +
+
+                    "por si só, o tipo da embarcação.",
+
+                referencia:
+
+                    tipo.referencia || "COLREG — Regra 21",
+
+                figura:
+
+                    criarFiguraLuzTreinamentoLM(tipo)
+
+            });
+
+
+            if (questao) {
+
+                questoes.push(questao);
+
+            }
+
+        });
+
+
+        // ---------------------------------------------
+        // Reconhecimento da visibilidade angular
+        // ---------------------------------------------
+
+        const angulos = [
+
+            45,
+
+            90,
+
+            135,
+
+            180,
+
+            225,
+
+            270,
+
+            315
+
+        ];
+
+
+        tiposDirecionais.forEach(tipo => {
+
+            const visiveis = angulos.filter(
+
+                angulo =>
+
+                    luzVisivelTreinamentoLM(
+
+                        tipo,
+
+                        angulo
+
+                    ) === true
+
+            );
+
+
+            const naoVisiveis = angulos.filter(
+
+                angulo =>
+
+                    luzVisivelTreinamentoLM(
+
+                        tipo,
+
+                        angulo
+
+                    ) === false
+
+            );
+
+
+            if (
+
+                visiveis.length &&
+
+                naoVisiveis.length >= 3
+
+            ) {
+
+                const resposta =
+
+                    embaralharTreinamentoLM(visiveis)[0];
+
+
+                const questao = criarQuestaoLM({
+
+                    id: "visibilidade-" + tipo.id,
+
+                    categoria: "reconhecimento",
+
+                    enunciado:
+
+                        "Considerando exclusivamente o setor " +
+
+                        "horizontal nominal da " +
+
+                        tipo.nomePt.toLowerCase() +
+
+                        ", em qual dos seguintes ângulos " +
+
+                        "relativos ela pode ser observada? " +
+
+                        "Adote 000° pela proa e 090° por boreste.",
+
+                    resposta:
+
+                        resposta + "°",
+
+                    distratores:
+
+                        naoVisiveis.map(
+
+                            angulo => angulo + "°"
+
+                        ),
+
+                    explicacao:
+
+                        "O ângulo de " +
+
+                        resposta +
+
+                        "° pertence ao setor nominal dessa luz. " +
+
+                        "A questão desconsidera ocultações, " +
+
+                        "distância e condições atmosféricas.",
+
+                    referencia:
+
+                        tipo.referencia || "COLREG — Regra 21"
+
+                });
+
+
+                if (questao) {
+
+                    questoes.push(questao);
+
+                }
+
+            }
+
+        });
+
+
+        return questoes;
+
+    }
+
+
+    // =================================================
+    // 129 — QUESTÕES SOBRE ALCANCES LUMINOSOS
+    //
+    // Os valores são obtidos do banco de dados.
+    // Não há uma segunda tabela normativa.
+    // =================================================
+
+    function gerarQuestoesAlcancesLM() {
+
+        const questoes = [];
+
+
+        const faixas = obterRegistrosTreinamentoLM(
+
+            DADOS.alcances
+
+        );
+
+
+        const categorias = [
+
+            {
+
+                id: "mastro",
+
+                nome: "luz de mastro"
+
+            },
+
+            {
+
+                id: "bordo",
+
+                nome: "luz de bordo"
+
+            },
+
+            {
+
+                id: "alcancado",
+
+                nome: "luz de alcançado"
+
+            },
+
+            {
+
+                id: "reboque",
+
+                nome: "luz de reboque"
+
+            },
+
+            {
+
+                id: "circular",
+
+                nome: "luz circular"
+
+            }
+
+        ];
+
+
+        faixas.forEach((faixa, indice) => {
+
+            const minimo = Number(
+
+                faixa.comprimentoMinimo ?? 0
+
+            );
+
+
+            const maximo =
+
+                faixa.comprimentoMaximoExclusivo;
+
+
+            const comprimento =
+
+                maximo === null ||
+
+                maximo === undefined
+
+                    ? minimo + 25
+
+                    : (minimo + Number(maximo)) / 2;
+
+
+            const valores =
+
+                faixa.alcances ||
+
+                faixa.valores ||
+
+                faixa;
+
+
+            categorias.forEach(categoria => {
+
+                const valor = Number(
+
+                    valores[categoria.id]
+
+                );
+
+
+                if (
+
+                    !Number.isFinite(valor) ||
+
+                    valor <= 0
+
+                ) {
+
+                    return;
+
+                }
+
+
+                const questao = criarQuestaoLM({
+
+                    id:
+
+                        "alcance-" +
+
+                        indice +
+
+                        "-" +
+
+                        categoria.id,
+
+                    categoria: "alcances",
+
+                    enunciado:
+
+                        "Uma embarcação possui " +
+
+                        comprimento +
+
+                        " metros de comprimento. Qual é " +
+
+                        "o alcance luminoso mínimo regulamentar " +
+
+                        "da sua " +
+
+                        categoria.nome +
+
+                        "?",
+
+                    resposta:
+
+                        valor + " MN",
+
+                    distratores: [
+
+                        "1 MN",
+
+                        "2 MN",
+
+                        "3 MN",
+
+                        "4 MN",
+
+                        "5 MN",
+
+                        "6 MN"
+
+                    ],
+
+                    explicacao:
+
+                        "Para a faixa de comprimento " +
+
+                        "correspondente, o alcance mínimo " +
+
+                        "regulamentar dessa luz é de " +
+
+                        valor +
+
+                        " milhas náuticas. Não se trata " +
+
+                        "de uma distância garantida de detecção.",
+
+                    referencia:
+
+                        "COLREG — Regra 22"
+
+                });
+
+
+                if (questao) {
+
+                    questoes.push(questao);
+
+                }
+
+            });
+
+        });
+
+
+        return questoes;
+
+    }
+
+
+    // =================================================
+    // 130 — FIGURAS PARA RECONHECIMENTO
+    // DE MARCAS DIURNAS
+    //
+    // Representações esquemáticas sem escala.
+    // =================================================
+
+    function criarFiguraMarcaTreinamentoLM(id) {
+
+        const formas = {
+
+            esfera: `
+
+                <circle
+
+                    cx="160"
+
+                    cy="80"
+
+                    r="30"
+
+                    fill="#111820"
+
+                />
+
+            `,
+
+            cone_vertice_cima: `
+
+                <path
+
+                    d="M160 35 L195 115 L125 115 Z"
+
+                    fill="#111820"
+
+                />
+
+            `,
+
+            cone_vertice_baixo: `
+
+                <path
+
+                    d="M125 45 L195 45 L160 125 Z"
+
+                    fill="#111820"
+
+                />
+
+            `,
+
+            losango: `
+
+                <path
+
+                    d="M160 30 L195 80 L160 130 L125 80 Z"
+
+                    fill="#111820"
+
+                />
+
+            `,
+
+            cilindro: `
+
+                <rect
+
+                    x="135"
+
+                    y="35"
+
+                    width="50"
+
+                    height="90"
+
+                    fill="#111820"
+
+                />
+
+            `,
+
+            cones_vertices_unidos: `
+
+                <path
+
+                    d="M125 25 L195 25 L160 80 Z"
+
+                    fill="#111820"
+
+                />
+
+                <path
+
+                    d="M160 80 L195 135 L125 135 Z"
+
+                    fill="#111820"
+
+                />
+
+            `,
+
+            bandeira_alfa: `
+
+                <path
+
+                    d="M105 35 H215 L190 80 L215 125 H105 Z"
+
+                    fill="#ffffff"
+
+                    stroke="#64748b"
+
+                    stroke-width="1"
+
+                />
+
+                <path
+
+                    d="M160 35 H215 L190 80 L215 125 H160 Z"
+
+                    fill="#1455a0"
+
+                />
+
+            `
+
+        };
+
+
+        if (!formas[id]) {
+
+            return null;
+
+        }
+
+
+        return `
+
+            <svg
+
+                viewBox="0 0 320 160"
+
+                xmlns="http://www.w3.org/2000/svg"
+
+                role="img"
+
+                aria-label="Marca diurna para identificação"
+
+            >
+
+                <rect
+
+                    width="320"
+
+                    height="160"
+
+                    rx="12"
+
+                    fill="#e6eef3"
+
+                />
+
+
+                ${formas[id]}
+
+            </svg>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 131 — QUESTÕES SOBRE MARCAS DIURNAS
+    // =================================================
+
+    function gerarQuestoesMarcasLM() {
+
+        const questoes = [];
+
+
+        const marcas = obterRegistrosTreinamentoLM(
+
+            DADOS.marcas
+
+        );
+
+
+        marcas.forEach(marca => {
+
+            const figura =
+
+                criarFiguraMarcaTreinamentoLM(
+
+                    marca.id
+
+                );
+
+
+            if (!figura || !marca.nomePt) {
+
+                return;
+
+            }
+
+
+            const questao = criarQuestaoLM({
+
+                id: "marca-" + marca.id,
+
+                categoria: "marcas",
+
+                enunciado:
+
+                    "Identifique a marca diurna " +
+
+                    "representada na figura.",
+
+                resposta: marca.nomePt,
+
+                distratores: marcas.map(
+
+                    registro => registro.nomePt
+
+                ).filter(Boolean),
+
+                explicacao:
+
+                    "A representação corresponde a: " +
+
+                    marca.nomePt +
+
+                    (marca.nomeEn
+
+                        ? " — " + marca.nomeEn
+
+                        : ""
+
+                    ) +
+
+                    ". A interpretação operacional depende " +
+
+                    "da combinação de marcas e da condição " +
+
+                    "da embarcação.",
+
+                referencia:
+
+                    marca.referencia ||
+
+                    "COLREG — Parte C e Anexo I",
+
+                figura
+
+            });
+
+
+            if (questao) {
+
+                questoes.push(questao);
+
+            }
+
+        });
+
+
+        return questoes;
+
+    }
+
+
+    // =================================================
+    // 132 — BANCO DINÂMICO DE QUESTÕES
+    // =================================================
+
+    function gerarBancoQuestoesLM(categoria = "geral") {
+
+        const geradores = {
+
+            setores:
+
+                gerarQuestoesSetoresLM,
+
+            alcances:
+
+                gerarQuestoesAlcancesLM,
+
+            marcas:
+
+                gerarQuestoesMarcasLM,
+
+            reconhecimento:
+
+                gerarQuestoesReconhecimentoLM
+
+        };
+
+
+        let questoes = [];
+
+
+        if (categoria === "geral") {
+
+            Object.values(geradores).forEach(
+
+                gerar => {
+
+                    questoes.push(...gerar());
+
+                }
+
+            );
+
+        } else if (geradores[categoria]) {
+
+            questoes = geradores[categoria]();
+
+        }
+
+
+        const registrosUnicos = new Map();
+
+
+        questoes.filter(Boolean).forEach(questao => {
+
+            registrosUnicos.set(
+
+                questao.id,
+
+                questao
+
+            );
+
+        });
+
+
+        return embaralharTreinamentoLM(
+
+            [...registrosUnicos.values()]
+
+        );
+
+    }
+
+
+    // =================================================
+    // 133 — CARREGAMENTO DO HISTÓRICO
+    // =================================================
+
+    function carregarHistoricoTreinamentoLM() {
+
+        try {
+
+            const registro = localStorage.getItem(
+
+                CONFIG_TREINAMENTO_LM
+
+                    .chaveArmazenamento
+
+            );
+
+
+            if (!registro) {
+
+                return;
+
+            }
+
+
+            const dados = JSON.parse(registro);
+
+
+            if (
+
+                dados &&
+
+                typeof dados === "object" &&
+
+                !Array.isArray(dados)
+
+            ) {
+
+                historicoTreinamentoLM = {
+
+                    ...historicoTreinamentoLM,
+
+                    ...dados
+
+                };
+
+
+                [
+
+                    "sessoes",
+
+                    "questoes",
+
+                    "acertos",
+
+                    "erros",
+
+                    "melhorPercentual"
+
+                ].forEach(chave => {
+
+                    const valor = Number(
+
+                        historicoTreinamentoLM[chave]
+
+                    );
+
+
+                    historicoTreinamentoLM[chave] =
+
+                        Number.isFinite(valor) && valor >= 0
+
+                            ? valor
+
+                            : 0;
+
+                });
+
+
+                if (
+
+                    !historicoTreinamentoLM.categorias ||
+
+                    typeof historicoTreinamentoLM.categorias
+
+                        !== "object"
+
+                ) {
+
+                    historicoTreinamentoLM.categorias = {};
+
+                }
+
+            }
+
+        } catch (erro) {
+
+            console.warn(
+
+                "[Luzes e Marcas] Histórico indisponível.",
+
+                erro
+
+            );
+
+        }
+
+    }
+
+
+    // =================================================
+    // 134 — SALVAMENTO DO HISTÓRICO
+    // =================================================
+
+    function salvarHistoricoTreinamentoLM() {
+
+        try {
+
+            localStorage.setItem(
+
+                CONFIG_TREINAMENTO_LM
+
+                    .chaveArmazenamento,
+
+                JSON.stringify(
+
+                    historicoTreinamentoLM
+
+                )
+
+            );
+
+
+            return true;
+
+        } catch (erro) {
+
+            console.warn(
+
+                "[Luzes e Marcas] Não foi possível salvar o histórico.",
+
+                erro
+
+            );
+
+
+            return false;
+
+        }
+
+    }
+
+
+    // =================================================
+    // 135 — ATUALIZAÇÃO DAS ESTATÍSTICAS
+    // =================================================
+
+    function registrarSessaoTreinamentoLM() {
+
+        const total =
+
+            treinamentoLM.respostas.length;
+
+
+        if (!total) {
+
+            return;
+
+        }
+
+
+        const percentual =
+
+            obterPercentualTreinamentoLM(
+
+                treinamentoLM.acertos,
+
+                total
+
+            );
+
+
+        historicoTreinamentoLM.sessoes++;
+
+
+        historicoTreinamentoLM.questoes += total;
+
+
+        historicoTreinamentoLM.acertos +=
+
+            treinamentoLM.acertos;
+
+
+        historicoTreinamentoLM.erros +=
+
+            treinamentoLM.erros;
+
+
+        historicoTreinamentoLM.melhorPercentual =
+
+            Math.max(
+
+                historicoTreinamentoLM.melhorPercentual,
+
+                percentual
+
+            );
+
+
+        historicoTreinamentoLM.ultimaSessao =
+
+            new Date().toISOString();
+
+
+        // Estatísticas por categoria real da questão.
+
+        treinamentoLM.respostas.forEach(resposta => {
+
+            const categoria = resposta.categoria;
+
+
+            if (
+
+                !historicoTreinamentoLM
+
+                    .categorias[categoria]
+
+            ) {
+
+                historicoTreinamentoLM
+
+                    .categorias[categoria] = {
+
+                        questoes: 0,
+
+                        acertos: 0,
+
+                        erros: 0
+
+                    };
+
+            }
+
+
+            const registro =
+
+                historicoTreinamentoLM
+
+                    .categorias[categoria];
+
+
+            registro.questoes++;
+
+
+            if (resposta.correta) {
+
+                registro.acertos++;
+
+            } else {
+
+                registro.erros++;
+
+            }
+
+        });
+
+
+        salvarHistoricoTreinamentoLM();
+
+    }
+
+
+    // =================================================
+    // 136 — TELA INICIAL DO TREINAMENTO
+    // =================================================
+
+    function renderizarInicioTreinamentoLM() {
+
+        if (!elementos.treinamento) {
+
+            return;
+
+        }
+
+
+        const percentual =
+
+            obterPercentualTreinamentoLM(
+
+                historicoTreinamentoLM.acertos,
+
+                historicoTreinamentoLM.questoes
+
+            );
+
+
+        elementos.treinamento.innerHTML = `
+
+            <div class="lm-panel">
+
+
+                <div class="lm-training-header">
+
+                    <div>
+
+                        <span class="lm-section-label">
+
+                            RECOGNITION TRAINING
+
+                        </span>
+
+                        <h3>
+
+                            Treinamento de reconhecimento
+
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <p>
+
+                    Exercícios de identificação de luzes,
+
+                    marcas diurnas, setores horizontais
+
+                    e alcances luminosos.
+
+                </p>
+
+
+                <div class="lm-training-score">
+
+
+                    <div class="lm-score-card">
+
+                        <span>Sessões realizadas</span>
+
+                        <strong>
+
+                            ${historicoTreinamentoLM.sessoes}
+
+                        </strong>
+
+                    </div>
+
+
+                    <div class="lm-score-card">
+
+                        <span>Questões respondidas</span>
+
+                        <strong>
+
+                            ${historicoTreinamentoLM.questoes}
+
+                        </strong>
+
+                    </div>
+
+
+                    <div class="lm-score-card">
+
+                        <span>Aproveitamento geral</span>
+
+                        <strong>
+
+                            ${percentual}%
+
+                        </strong>
+
+                    </div>
+
+
+                    <div class="lm-score-card">
+
+                        <span>Melhor resultado</span>
+
+                        <strong>
+
+                            ${historicoTreinamentoLM.melhorPercentual}%
+
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+
+                <div class="lm-control-group">
+
+                    <label
+
+                        class="lm-control-label"
+
+                        for="lm-training-categoria"
+
+                    >
+
+                        Categoria
+
+                    </label>
+
+
+                    <select
+
+                        id="lm-training-categoria"
+
+                        class="lm-select"
+
+                    >
+
+                        ${CONFIG_TREINAMENTO_LM
+
+                            .categorias.map(categoria => `
+
+                                <option
+
+                                    value="${categoria.id}"
+
+                                    ${categoria.id ===
+
+                                        treinamentoLM.categoria
+
+                                            ? "selected"
+
+                                            : ""
+
+                                    }
+
+                                >
+
+                                    ${escaparHTML(categoria.nome)}
+
+                                </option>
+
+                            `).join("")
+
+                        }
+
+                    </select>
+
+                </div>
+
+
+                <div class="lm-control-group">
+
+                    <label
+
+                        class="lm-control-label"
+
+                        for="lm-training-quantidade"
+
+                    >
+
+                        Quantidade de questões
+
+                    </label>
+
+
+                    <select
+
+                        id="lm-training-quantidade"
+
+                        class="lm-select"
+
+                    >
+
+                        ${CONFIG_TREINAMENTO_LM
+
+                            .quantidadesPermitidas.map(
+
+                                quantidade => `
+
+                                    <option
+
+                                        value="${quantidade}"
+
+                                        ${quantidade ===
+
+                                            treinamentoLM.quantidade
+
+                                                ? "selected"
+
+                                                : ""
+
+                                        }
+
+                                    >
+
+                                        ${quantidade} questões
+
+                                    </option>
+
+                                `
+
+                            ).join("")
+
+                        }
+
+                    </select>
+
+                </div>
+
+
+                <p class="lm-control-help">
+
+                    Quando a categoria possuir menos questões
+
+                    disponíveis do que a quantidade selecionada,
+
+                    a sessão será limitada ao banco existente,
+
+                    sem repetição de questões.
+
+                </p>
+
+
+                <div class="lm-button-group">
+
+                    <button
+
+                        type="button"
+
+                        class="lm-button"
+
+                        data-lm-training-action="iniciar"
+
+                    >
+
+                        Iniciar treinamento
+
+                    </button>
+
+                </div>
+
+
+                <div
+
+                    id="lm-training-mensagem"
+
+                    role="status"
+
+                ></div>
+
+
+            </div>
+
+
+            ${renderizarDesempenhoCategoriasLM()}
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 137 — DESEMPENHO POR CATEGORIA
+    // =================================================
+
+    function renderizarDesempenhoCategoriasLM() {
+
+        const categorias =
+
+            CONFIG_TREINAMENTO_LM.categorias.filter(
+
+                categoria => categoria.id !== "geral"
+
+            );
+
+
+        return `
+
+            <div class="lm-panel">
+
+                <h3 class="lm-panel-title">
+
+                    Desempenho por assunto
+
+                </h3>
+
+
+                <div class="lm-table-wrapper">
+
+                    <table class="lm-table">
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Assunto</th>
+
+                                <th>Questões</th>
+
+                                <th>Acertos</th>
+
+                                <th>Erros</th>
+
+                                <th>Aproveitamento</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+                            ${categorias.map(categoria => {
+
+                                const dados =
+
+                                    historicoTreinamentoLM
+
+                                        .categorias[categoria.id] ||
+
+                                    {
+
+                                        questoes: 0,
+
+                                        acertos: 0,
+
+                                        erros: 0
+
+                                    };
+
+
+                                const percentual =
+
+                                    obterPercentualTreinamentoLM(
+
+                                        dados.acertos,
+
+                                        dados.questoes
+
+                                    );
+
+
+                                return `
+
+                                    <tr>
+
+                                        <td>
+
+                                            ${escaparHTML(categoria.nome)}
+
+                                        </td>
+
+                                        <td>
+
+                                            ${dados.questoes}
+
+                                        </td>
+
+                                        <td>
+
+                                            ${dados.acertos}
+
+                                        </td>
+
+                                        <td>
+
+                                            ${dados.erros}
+
+                                        </td>
+
+                                        <td>
+
+                                            ${percentual}%
+
+                                        </td>
+
+                                    </tr>
+
+                                `;
+
+                            }).join("")}
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 138 — INICIAR SESSÃO
+    // =================================================
+
+    function iniciarTreinamentoLM(
+
+        categoria = "geral",
+
+        quantidade = 10
+
+    ) {
+
+        const categoriaValida =
+
+            CONFIG_TREINAMENTO_LM.categorias.some(
+
+                registro => registro.id === categoria
+
+            );
+
+
+        if (!categoriaValida) {
+
+            categoria = "geral";
+
+        }
+
+
+        quantidade = Number(quantidade);
+
+
+        if (
+
+            !CONFIG_TREINAMENTO_LM
+
+                .quantidadesPermitidas
+
+                .includes(quantidade)
+
+        ) {
+
+            quantidade =
+
+                CONFIG_TREINAMENTO_LM.quantidadePadrao;
+
+        }
+
+
+        const banco = gerarBancoQuestoesLM(
+
+            categoria
+
+        );
+
+
+        if (!banco.length) {
+
+            const mensagem =
+
+                elementos.treinamento.querySelector(
+
+                    "#lm-training-mensagem"
+
+                );
+
+
+            if (mensagem) {
+
+                mensagem.innerHTML = `
+
+                    <div class="lm-attention">
+
+                        Não existem questões disponíveis
+
+                        para esta categoria.
+
+                    </div>
+
+                `;
+
+            }
+
+
+            return false;
+
+        }
+
+
+        treinamentoLM = criarEstadoTreinamentoLM();
+
+
+        treinamentoLM.iniciado = true;
+
+
+        treinamentoLM.categoria = categoria;
+
+
+        treinamentoLM.quantidade = quantidade;
+
+
+        treinamentoLM.questoes =
+
+            banco.slice(0, quantidade);
+
+
+        treinamentoLM.inicio = Date.now();
+
+
+        renderizarQuestaoTreinamentoLM();
+
+
+        return true;
+
+    }
+
+
+    // =================================================
+    // 139 — QUESTÃO ATUAL
+    // =================================================
+
+    function obterQuestaoAtualLM() {
+
+        return (
+
+            treinamentoLM.questoes[
+
+                treinamentoLM.indiceAtual
+
+            ] || null
+
+        );
+
+    }
+
+
+    // =================================================
+    // 140 — RENDERIZAÇÃO DA QUESTÃO
+    // =================================================
+
+    function renderizarQuestaoTreinamentoLM() {
+
+        const questao = obterQuestaoAtualLM();
+
+
+        if (!questao) {
+
+            finalizarTreinamentoLM();
+
+            return;
+
+        }
+
+
+        const numero =
+
+            treinamentoLM.indiceAtual + 1;
+
+
+        const total =
+
+            treinamentoLM.questoes.length;
+
+
+        const categoria =
+
+            CONFIG_TREINAMENTO_LM.categorias.find(
+
+                registro =>
+
+                    registro.id === questao.categoria
+
+            );
+
+
+        elementos.treinamento.innerHTML = `
+
+            <div class="lm-panel">
+
+
+                <div class="lm-training-header">
+
+                    <div>
+
+                        <span class="lm-section-label">
+
+                            ${escaparHTML(
+
+                                categoria?.nome || "Treinamento"
+
+                            )}
+
+                        </span>
+
+                        <h3>
+
+                            Questão ${numero} de ${total}
+
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="lm-training-score">
+
+                    <div class="lm-score-card">
+
+                        <span>Acertos</span>
+
+                        <strong>
+
+                            ${treinamentoLM.acertos}
+
+                        </strong>
+
+                    </div>
+
+
+                    <div class="lm-score-card">
+
+                        <span>Erros</span>
+
+                        <strong>
+
+                            ${treinamentoLM.erros}
+
+                        </strong>
+
+                    </div>
+
+
+                    <div class="lm-score-card">
+
+                        <span>Aproveitamento</span>
+
+                        <strong>
+
+                            ${obterPercentualTreinamentoLM(
+
+                                treinamentoLM.acertos,
+
+                                treinamentoLM.respostas.length
+
+                            )}%
+
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="lm-question">
+
+                    <p>
+
+                        ${escaparHTML(questao.enunciado)}
+
+                    </p>
+
+
+                    ${questao.figura
+
+                        ? `
+
+                            <div class="lm-config-preview">
+
+                                ${questao.figura}
+
+                            </div>
+
+                        `
+
+                        : ""
+
+                    }
+
+
+                    <div class="lm-answer-list">
+
+                        ${questao.alternativas.map(
+
+                            (alternativa, indice) => `
+
+                                <button
+
+                                    type="button"
+
+                                    class="lm-answer"
+
+                                    data-lm-training-answer="${indice}"
+
+                                >
+
+                                    <strong>
+
+                                        ${String.fromCharCode(65 + indice)}.
+
+                                    </strong>
+
+                                    ${escaparHTML(alternativa)}
+
+                                </button>
+
+                            `
+
+                        ).join("")}
+
+                    </div>
+
+                </div>
+
+
+                <div
+
+                    id="lm-training-feedback"
+
+                    role="status"
+
+                    hidden
+
+                ></div>
+
+
+                <div class="lm-button-group">
+
+                    <button
+
+                        type="button"
+
+                        class="lm-button"
+
+                        data-lm-training-action="proxima"
+
+                        id="lm-training-proxima"
+
+                        hidden
+
+                    >
+
+                        ${numero === total
+
+                            ? "Ver resultado"
+
+                            : "Próxima questão"
+
+                        }
+
+                    </button>
+
+
+                    <button
+
+                        type="button"
+
+                        class="lm-button-secondary"
+
+                        data-lm-training-action="abandonar"
+
+                    >
+
+                        Encerrar treinamento
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 141 — CORREÇÃO DA RESPOSTA
+    // =================================================
+
+    function responderQuestaoLM(indice) {
+
+        if (
+
+            !treinamentoLM.iniciado ||
+
+            treinamentoLM.finalizado ||
+
+            treinamentoLM.respondida
+
+        ) {
+
+            return false;
+
+        }
+
+
+        const questao = obterQuestaoAtualLM();
+
+
+        if (!questao) {
+
+            return false;
+
+        }
+
+
+        indice = Number(indice);
+
+
+        if (
+
+            !Number.isInteger(indice) ||
+
+            indice < 0 ||
+
+            indice >= questao.alternativas.length
+
+        ) {
+
+            return false;
+
+        }
+
+
+        const resposta =
+
+            questao.alternativas[indice];
+
+
+        const correta =
+
+            resposta === questao.resposta;
+
+
+        treinamentoLM.respondida = true;
+
+
+        treinamentoLM.respostaSelecionada = indice;
+
+
+        if (correta) {
+
+            treinamentoLM.acertos++;
+
+        } else {
+
+            treinamentoLM.erros++;
+
+        }
+
+
+        treinamentoLM.respostas.push({
+
+            id: questao.id,
+
+            categoria: questao.categoria,
+
+            enunciado: questao.enunciado,
+
+            respostaSelecionada: resposta,
+
+            respostaCorreta: questao.resposta,
+
+            correta,
+
+            explicacao: questao.explicacao,
+
+            referencia: questao.referencia
+
+        });
+
+
+        // ---------------------------------------------
+        // Identificação visual das alternativas
+        // ---------------------------------------------
+
+        elementos.treinamento.querySelectorAll(
+
+            "[data-lm-training-answer]"
+
+        ).forEach(botao => {
+
+            const posicao = Number(
+
+                botao.dataset.lmTrainingAnswer
+
+            );
+
+
+            const alternativa =
+
+                questao.alternativas[posicao];
+
+
+            botao.disabled = true;
+
+
+            if (alternativa === questao.resposta) {
+
+                botao.classList.add("correct");
+
+            }
+
+
+            if (
+
+                posicao === indice &&
+
+                !correta
+
+            ) {
+
+                botao.classList.add("incorrect");
+
+            }
+
+
+            if (posicao === indice) {
+
+                botao.classList.add("selected");
+
+            }
+
+        });
+
+
+        // ---------------------------------------------
+        // Atualização imediata do placar
+        // ---------------------------------------------
+
+        const placar =
+
+            elementos.treinamento.querySelectorAll(
+
+                ".lm-training-score .lm-score-card strong"
+
+            );
+
+
+        if (placar.length >= 3) {
+
+            placar[0].textContent =
+
+                treinamentoLM.acertos;
+
+
+            placar[1].textContent =
+
+                treinamentoLM.erros;
+
+
+            placar[2].textContent =
+
+                obterPercentualTreinamentoLM(
+
+                    treinamentoLM.acertos,
+
+                    treinamentoLM.respostas.length
+
+                ) + "%";
+
+        }
+
+
+        // ---------------------------------------------
+        // Correção comentada
+        // ---------------------------------------------
+
+        const feedback =
+
+            elementos.treinamento.querySelector(
+
+                "#lm-training-feedback"
+
+            );
+
+
+        if (feedback) {
+
+            feedback.hidden = false;
+
+
+            feedback.className = correta
+
+                ? "lm-feedback lm-feedback-success"
+
+                : "lm-feedback lm-feedback-error";
+
+
+            feedback.innerHTML = `
+
+                <h4>
+
+                    ${correta
+
+                        ? "Resposta correta"
+
+                        : "Resposta incorreta"
+
+                    }
+
+                </h4>
+
+
+                <p>
+
+                    <strong>Gabarito:</strong>
+
+                    ${escaparHTML(questao.resposta)}
+
+                </p>
+
+
+                <p>
+
+                    ${escaparHTML(questao.explicacao)}
+
+                </p>
+
+
+                <div class="lm-reference">
+
+                    <strong>Referência:</strong>
+
+                    ${escaparHTML(questao.referencia)}
+
+                </div>
+
+            `;
+
+        }
+
+
+        const proxima =
+
+            elementos.treinamento.querySelector(
+
+                "#lm-training-proxima"
+
+            );
+
+
+        if (proxima) {
+
+            proxima.hidden = false;
+
+        }
+
+
+        return correta;
+
+    }
+
+
+    // =================================================
+    // 142 — AVANÇAR QUESTÃO
+    // =================================================
+
+    function avancarQuestaoLM() {
+
+        if (
+
+            !treinamentoLM.iniciado ||
+
+            treinamentoLM.finalizado ||
+
+            !treinamentoLM.respondida
+
+        ) {
+
+            return false;
+
+        }
+
+
+        if (
+
+            treinamentoLM.indiceAtual + 1 >=
+
+            treinamentoLM.questoes.length
+
+        ) {
+
+            finalizarTreinamentoLM();
+
+            return true;
+
+        }
+
+
+        treinamentoLM.indiceAtual++;
+
+
+        treinamentoLM.respondida = false;
+
+
+        treinamentoLM.respostaSelecionada = null;
+
+
+        renderizarQuestaoTreinamentoLM();
+
+
+        return true;
+
+    }
+
+
+    // =================================================
+    // 143 — FINALIZAÇÃO DA SESSÃO
+    // =================================================
+
+    function finalizarTreinamentoLM() {
+
+        if (
+
+            !treinamentoLM.iniciado ||
+
+            treinamentoLM.finalizado
+
+        ) {
+
+            return false;
+
+        }
+
+
+        treinamentoLM.finalizado = true;
+
+
+        treinamentoLM.termino = Date.now();
+
+
+        registrarSessaoTreinamentoLM();
+
+
+        renderizarResultadoTreinamentoLM();
+
+
+        return true;
+
+    }
+
+
+    // =================================================
+    // 144 — RESULTADO FINAL
+    // =================================================
+
+    function renderizarResultadoTreinamentoLM() {
+
+        const total =
+
+            treinamentoLM.respostas.length;
+
+
+        const planejadas =
+
+            treinamentoLM.questoes.length;
+
+
+        const percentual =
+
+            obterPercentualTreinamentoLM(
+
+                treinamentoLM.acertos,
+
+                total
+
+            );
+
+
+        const duracao =
+
+            formatarDuracaoTreinamentoLM(
+
+                treinamentoLM.termino -
+
+                treinamentoLM.inicio
+
+            );
+
+
+        elementos.treinamento.innerHTML = `
+
+            <div class="lm-panel">
+
+
+                <span class="lm-section-label">
+
+                    TRAINING RESULTS
+
+                </span>
+
+
+                <h3>
+
+                    Resultado do treinamento
+
+                </h3>
+
+
+                <div class="lm-training-score">
+
+
+                    <div class="lm-score-card">
+
+                        <span>Respondidas</span>
+
+                        <strong>
+
+                            ${total}/${planejadas}
+
+                        </strong>
+
+                    </div>
+
+
+                    <div class="lm-score-card">
+
+                        <span>Acertos</span>
+
+                        <strong>
+
+                            ${treinamentoLM.acertos}
+
+                        </strong>
+
+                    </div>
+
+
+                    <div class="lm-score-card">
+
+                        <span>Erros</span>
+
+                        <strong>
+
+                            ${treinamentoLM.erros}
+
+                        </strong>
+
+                    </div>
+
+
+                    <div class="lm-score-card">
+
+                        <span>Aproveitamento</span>
+
+                        <strong>
+
+                            ${percentual}%
+
+                        </strong>
+
+                    </div>
+
+
+                    <div class="lm-score-card">
+
+                        <span>Tempo de sessão</span>
+
+                        <strong>
+
+                            ${duracao}
+
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+
+                ${total < planejadas
+
+                    ? `
+
+                        <div class="lm-attention">
+
+                            Sessão encerrada antecipadamente.
+
+                            O aproveitamento considera apenas
+
+                            as questões efetivamente respondidas.
+
+                        </div>
+
+                    `
+
+                    : ""
+
+                }
+
+
+                <div class="lm-button-group">
+
+                    <button
+
+                        type="button"
+
+                        class="lm-button"
+
+                        data-lm-training-action="reiniciar"
+
+                    >
+
+                        Novo treinamento
+
+                    </button>
+
+
+                    <button
+
+                        type="button"
+
+                        class="lm-button-secondary"
+
+                        data-lm-training-action="revisar"
+
+                    >
+
+                        Revisar erros
+
+                    </button>
+
+
+                    <button
+
+                        type="button"
+
+                        class="lm-button-secondary"
+
+                        data-lm-training-action="inicio"
+
+                    >
+
+                        Voltar ao treinamento
+
+                    </button>
+
+                </div>
+
+
+            </div>
+
+
+            <div id="lm-training-revisao"></div>
+
+
+            ${renderizarDesempenhoCategoriasLM()}
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 145 — REVISÃO DOS ERROS
+    // =================================================
+
+    function renderizarRevisaoErrosLM() {
+
+        const destino =
+
+            elementos.treinamento.querySelector(
+
+                "#lm-training-revisao"
+
+            );
+
+
+        if (!destino) {
+
+            return;
+
+        }
+
+
+        const erros =
+
+            treinamentoLM.respostas.filter(
+
+                resposta => !resposta.correta
+
+            );
+
+
+        if (!erros.length) {
+
+            destino.innerHTML = `
+
+                <div class="lm-panel">
+
+                    <h3>
+
+                        Revisão de erros
+
+                    </h3>
+
+                    <p>
+
+                        Nenhuma resposta incorreta registrada
+
+                        nesta sessão.
+
+                    </p>
+
+                </div>
+
+            `;
+
+
+            return;
+
+        }
+
+
+        destino.innerHTML = `
+
+            <div class="lm-panel">
+
+                <h3 class="lm-panel-title">
+
+                    Revisão de respostas incorretas
+
+                </h3>
+
+
+                ${erros.map((registro, indice) => `
+
+                    <div class="lm-analysis">
+
+
+                        <h4>
+
+                            Revisão ${indice + 1}
+
+                        </h4>
+
+
+                        <p>
+
+                            ${escaparHTML(registro.enunciado)}
+
+                        </p>
+
+
+                        <p>
+
+                            <strong>Sua resposta:</strong>
+
+                            ${escaparHTML(
+
+                                registro.respostaSelecionada
+
+                            )}
+
+                        </p>
+
+
+                        <p>
+
+                            <strong>Resposta correta:</strong>
+
+                            ${escaparHTML(
+
+                                registro.respostaCorreta
+
+                            )}
+
+                        </p>
+
+
+                        <p>
+
+                            ${escaparHTML(registro.explicacao)}
+
+                        </p>
+
+
+                        <div class="lm-reference">
+
+                            ${escaparHTML(registro.referencia)}
+
+                        </div>
+
+
+                    </div>
+
+                `).join("")}
+
+
+            </div>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 146 — EVENTOS DO TREINAMENTO
+    // =================================================
+
+    function tratarCliqueTreinamentoLM(evento) {
+
+        const botao = evento.target.closest("button");
+
+
+        if (
+
+            !botao ||
+
+            !elementos.treinamento.contains(botao)
+
+        ) {
+
+            return;
+
+        }
+
+
+        if (
+
+            botao.dataset.lmTrainingAnswer !== undefined
+
+        ) {
+
+            responderQuestaoLM(
+
+                Number(botao.dataset.lmTrainingAnswer)
+
+            );
+
+
+            return;
+
+        }
+
+
+        const acao =
+
+            botao.dataset.lmTrainingAction;
+
+
+        switch (acao) {
+
+
+            case "iniciar": {
+
+                const categoria =
+
+                    elementos.treinamento.querySelector(
+
+                        "#lm-training-categoria"
+
+                    )?.value || "geral";
+
+
+                const quantidade = Number(
+
+                    elementos.treinamento.querySelector(
+
+                        "#lm-training-quantidade"
+
+                    )?.value || 10
+
+                );
+
+
+                iniciarTreinamentoLM(
+
+                    categoria,
+
+                    quantidade
+
+                );
+
+
+                break;
+
+            }
+
+
+            case "proxima":
+
+                avancarQuestaoLM();
+
+                break;
+
+
+            case "abandonar":
+
+                if (
+
+                    window.confirm(
+
+                        "Deseja encerrar o treinamento atual?"
+
+                    )
+
+                ) {
+
+                    finalizarTreinamentoLM();
+
+                }
+
+                break;
+
+
+            case "reiniciar":
+
+                iniciarTreinamentoLM(
+
+                    treinamentoLM.categoria,
+
+                    treinamentoLM.quantidade
+
+                );
+
+                break;
+
+
+            case "revisar":
+
+                renderizarRevisaoErrosLM();
+
+                break;
+
+
+            case "inicio": {
+
+                const categoria =
+
+                    treinamentoLM.categoria;
+
+
+                const quantidade =
+
+                    treinamentoLM.quantidade;
+
+
+                treinamentoLM =
+
+                    criarEstadoTreinamentoLM();
+
+
+                treinamentoLM.categoria = categoria;
+
+
+                treinamentoLM.quantidade = quantidade;
+
+
+                renderizarInicioTreinamentoLM();
+
+
+                break;
+
+            }
+
+        }
+
+    }
+
+
+    // =================================================
+    // 147 — INICIALIZAÇÃO DO TREINAMENTO
+    // =================================================
+
+    function inicializarTreinamentoLM() {
+
+        if (!elementos.treinamento) {
+
+            return false;
+
+        }
+
+
+        carregarHistoricoTreinamentoLM();
+
+
+        if (controladorTreinamentoLM) {
+
+            controladorTreinamentoLM.abort();
+
+        }
+
+
+        controladorTreinamentoLM =
+
+            new AbortController();
+
+
+        elementos.treinamento.addEventListener(
+
+            "click",
+
+            tratarCliqueTreinamentoLM,
+
+            {
+
+                signal:
+
+                    controladorTreinamentoLM.signal
+
+            }
+
+        );
+
+
+        renderizarInicioTreinamentoLM();
+
+
+        return true;
+
+    }
+
+
+    // =================================================
+    // 148 — DIAGNÓSTICO DO BANCO DE QUESTÕES
+    // =================================================
+
+    function diagnosticarTreinamentoLM() {
+
+        const categorias = {};
+
+
+        let total = 0;
+
+
+        const erros = [];
+
+
+        const ids = new Set();
+
+
+        const questoes = gerarBancoQuestoesLM(
+
+            "geral"
+
+        );
+
+
+        questoes.forEach(questao => {
+
+            total++;
+
+
+            categorias[questao.categoria] =
+
+                (categorias[questao.categoria] || 0) + 1;
+
+
+            if (ids.has(questao.id)) {
+
+                erros.push(
+
+                    "Identificador duplicado: " +
+
+                    questao.id
+
+                );
+
+            }
+
+
+            ids.add(questao.id);
+
+
+            const respostasCorretas =
+
+                questao.alternativas.filter(
+
+                    alternativa =>
+
+                        alternativa === questao.resposta
+
+                ).length;
+
+
+            if (
+
+                questao.alternativas.length !== 4 ||
+
+                respostasCorretas !== 1 ||
+
+                new Set(questao.alternativas).size !== 4
+
+            ) {
+
+                erros.push(
+
+                    "Alternativas inválidas: " +
+
+                    questao.id
+
+                );
+
+            }
+
+
+            if (
+
+                !questao.explicacao ||
+
+                !questao.referencia
+
+            ) {
+
+                erros.push(
+
+                    "Questão sem explicação ou referência: " +
+
+                    questao.id
+
+                );
+
+            }
+
+        });
+
+
+        return {
+
+            versao:
+
+                CONFIG_TREINAMENTO_LM.versao,
+
+            total,
+
+            categorias,
+
+            erros,
+
+            valido:
+
+                total > 0 && erros.length === 0
+
+        };
+
+    }
+
+
+    // =================================================
+    // 149 — INICIALIZAÇÃO DEFINITIVA
+    // DO MÓDULO LUZES E MARCAS
+    // =================================================
+
+    function inicializarLuzesMarcas() {
+
+        if (inicializado) {
+
+            return true;
+
+        }
+
+
+        raizModulo = document.getElementById(
+
+            CONFIG.elementoRaiz
+
+        );
+
+
+        if (!raizModulo) {
+
+            return false;
+
+        }
+
+
+        diagnostico.interfaceLocalizada = true;
+
+
+        const destino = raizModulo.querySelector(
+
+            "#lm-app"
+
+        );
+
+
+        try {
+
+
+            // -----------------------------------------
+            // Banco de dados
+            // -----------------------------------------
+
+            if (!carregarBancoDados()) {
+
+                throw new Error(
+
+                    "Banco de dados de luzes e marcas não localizado."
+
+                );
+
+            }
+
+
+            if (!validarBancoDados()) {
+
+                throw new Error(
+
+                    "O banco de dados apresentou incompatibilidades estruturais."
+
+                );
+
+            }
+
+
+            // -----------------------------------------
+            // Índices e preferências
+            // -----------------------------------------
+
+            criarIndices();
+
+
+            carregarPreferencias();
+
+
+            // -----------------------------------------
+            // Interface principal
+            // -----------------------------------------
+
+            if (!montarInterface()) {
+
+                throw new Error(
+
+                    "Não foi possível montar a interface."
+
+                );
+
+            }
+
+
+            // -----------------------------------------
+            // Treinamento
+            // -----------------------------------------
+
+            if (!inicializarTreinamentoLM()) {
+
+                throw new Error(
+
+                    "Não foi possível inicializar o treinamento."
+
+                );
+
+            }
+
+
+            diagnostico.treinamento =
+
+                diagnosticarTreinamentoLM();
+
+
+            diagnostico.treinamentoInicializado = true;
+
+
+            // -----------------------------------------
+            // Módulo disponível
+            // -----------------------------------------
+
+            inicializado = true;
+
+
+            console.info(
+
+                "[COLREG — Luzes e Marcas] Módulo inicializado.",
+
+                {
+
+                    versao: CONFIG.versao,
+
+                    treinamento:
+
+                        diagnostico.treinamento
+
+                }
+
+            );
+
+
+            return true;
+
+
+        } catch (erro) {
+
+
+            if (controladorEventos) {
+
+                controladorEventos.abort();
+
+            }
+
+
+            if (controladorTreinamentoLM) {
+
+                controladorTreinamentoLM.abort();
+
+            }
+
+
+            registrarErro(
+
+                erro.message
+
+            );
+
+
+            inicializado = false;
+
+
+            diagnostico.interfaceInicializada = false;
+
+
+            diagnostico.treinamentoInicializado = false;
+
+
+            if (destino) {
+
+                destino.innerHTML = `
+
+                    <div class="lm-error-state">
+
+
+                        <h3>
+
+                            Falha na inicialização
+
+                        </h3>
+
+
+                        <p>
+
+                            ${escaparHTML(erro.message)}
+
+                        </p>
+
+
+                        <ul>
+
+                            ${diagnostico.erros.map(
+
+                                mensagem => `
+
+                                    <li>
+
+                                        ${escaparHTML(mensagem)}
+
+                                    </li>
+
+                                `
+
+                            ).join("")}
+
+                        </ul>
+
+
+                    </div>
+
+                `;
+
+            }
+
+
+            console.error(
+
+                "[COLREG — Luzes e Marcas]",
+
+                erro
+
+            );
+
+
+            return false;
+
+        }
+
+    }
+
+
+    // =================================================
+    // 150 — INTERFACE PÚBLICA DEFINITIVA
+    //
+    // Integração com os demais módulos COLREG.
+    // Não interfere no COLREG_APP nem no progresso.js.
+    // =================================================
+
+    window.COLREG_LUZES_APP = Object.freeze({
+
+
+        versao: CONFIG.versao,
+
+
+        experimental: true,
+
+
+        // ---------------------------------------------
+        // Inicialização
+        // ---------------------------------------------
+
+        inicializar:
+
+            inicializarLuzesMarcas,
+
+
+        estaInicializado() {
+
+            return inicializado;
+
+        },
+
+
+        // ---------------------------------------------
+        // Estado do simulador
+        // ---------------------------------------------
+
+        obterEstado() {
+
+            return copiarDados(estado);
+
+        },
+
+
+        obterResultado() {
+
+            return copiarDados(resultadoAtual);
+
+        },
+
+
+        obterDiagnostico() {
+
+            return copiarDados(diagnostico);
+
+        },
+
+
+        // ---------------------------------------------
+        // Navegação interna
+        // ---------------------------------------------
+
+        selecionarAba(id) {
+
+            if (!inicializado) {
+
+                return false;
+
+            }
+
+
+            return abrirAbaLuzesMarcas(id);
+
+        },
+
+
+        // ---------------------------------------------
+        // Motor de interpretação
+        // ---------------------------------------------
+
+        calcularCenario(cenario) {
+
+            if (!inicializado) {
+
+                return null;
+
+            }
+
+
+            return copiarDados(
+
+                calcularCenario(cenario)
+
+            );
+
+        },
+
+
+        atualizarCenario(alteracoes) {
+
+            if (!inicializado) {
+
+                return null;
+
+            }
+
+
+            return copiarDados(
+
+                atualizarInterface(
+
+                    alteracoes,
+
+                    {
+
+                        recarregarCondicoes: true,
+
+                        recarregarControles: true
+
+                    }
+
+                )
+
+            );
+
+        },
+
+
+        restaurarCenario() {
+
+            if (!inicializado) {
+
+                return false;
+
+            }
+
+
+            restaurarSimulador();
+
+
+            return true;
+
+        },
+
+
+        // ---------------------------------------------
+        // Treinamento
+        // ---------------------------------------------
+
+        iniciarTreinamento(
+
+            categoria = "geral",
+
+            quantidade = 10
+
+        ) {
+
+            if (!inicializado) {
+
+                return false;
+
+            }
+
+
+            if (
+
+                treinamentoLM.iniciado &&
+
+                !treinamentoLM.finalizado
+
+            ) {
+
+                return false;
+
+            }
+
+
+            abrirAbaLuzesMarcas("treinamento");
+
+
+            return iniciarTreinamentoLM(
+
+                categoria,
+
+                quantidade
+
+            );
+
+        },
+
+
+        obterHistoricoTreinamento() {
+
+            return copiarDados(
+
+                historicoTreinamentoLM
+
+            );
+
+        },
+
+
+        obterEstadoTreinamento() {
+
+            return copiarDados({
+
+                iniciado:
+
+                    treinamentoLM.iniciado,
+
+                finalizado:
+
+                    treinamentoLM.finalizado,
+
+                categoria:
+
+                    treinamentoLM.categoria,
+
+                indiceAtual:
+
+                    treinamentoLM.indiceAtual,
+
+                total:
+
+                    treinamentoLM.questoes.length,
+
+                respondidas:
+
+                    treinamentoLM.respostas.length,
+
+                acertos:
+
+                    treinamentoLM.acertos,
+
+                erros:
+
+                    treinamentoLM.erros
+
+            });
+
+        },
+
+
+        diagnosticarTreinamento() {
+
+            if (!inicializado) {
+
+                return null;
+
+            }
+
+
+            return diagnosticarTreinamentoLM();
+
+        },
+
+
+        // ---------------------------------------------
+        // Testes internos
+        // ---------------------------------------------
+
+        executarTestes() {
+
+            if (!inicializado) {
+
+                return {
+
+                    erro:
+
+                        "Simulador ainda não inicializado."
+
+                };
+
+            }
+
+
+            const testes = {
+
+                geometria:
+
+                    testarGeometria,
+
+                alcances:
+
+                    testarAlcances,
+
+                motor:
+
+                    testarMotorNormativo,
+
+                treinamento:
+
+                    diagnosticarTreinamentoLM
+
+            };
+
+
+            const resultados = {};
+
+
+            Object.entries(testes).forEach(
+
+                ([nome, executar]) => {
+
+                    try {
+
+                        resultados[nome] = executar();
+
+                    } catch (erro) {
+
+                        resultados[nome] = {
+
+                            erro: erro.message
+
+                        };
+
+                    }
+
+                }
+
+            );
+
+
+            return resultados;
+
+        }
+
+    });
+
+
+    // =================================================
+    // 151 — CARREGAMENTO AUTOMÁTICO
+    // =================================================
+
+    if (document.readyState === "loading") {
+
+        document.addEventListener(
+
+            "DOMContentLoaded",
+
+            inicializarLuzesMarcas,
+
+            {
+
+                once: true
+
+            }
+
+        );
+
+    } else {
+
+        inicializarLuzesMarcas();
+
+    }
+
+
+    /* =================================================
+
+       FIM DO ARQUIVO LUZES-MARCAS.JS
+
+       BRIDGE TRAINER PSCPP
+
+       RIPEAM INTERACTIVE TRAINER
+
+       PARTE 1 — INFRAESTRUTURA E GEOMETRIA
+
+       PARTE 2 — MOTOR DE INTERPRETAÇÃO NORMATIVA
+
+       PARTE 3 — REPRESENTAÇÃO GRÁFICA SVG
+
+       PARTE 4 — INTERFACE INTERATIVA
+
+       PARTE 5 — TREINAMENTO E INICIALIZAÇÃO
+
+    ================================================= */
+
+
+})();
