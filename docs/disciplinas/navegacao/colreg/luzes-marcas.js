@@ -6314,3 +6314,2701 @@
     //
     // NÃO ENCERRAR A FUNÇÃO PRINCIPAL.
     // =================================================
+    /* =================================================
+       PARTE 4 — INTERFACE INTERATIVA
+
+       BRIDGE TRAINER PSCPP
+       RIPEAM INTERACTIVE TRAINER
+
+       Navigation Lights and Shapes Simulator
+
+       Interface compatível com luzes-marcas.css
+    ================================================= */
+
+
+    // =================================================
+    // 95 — CONSTRUÇÃO DA INTERFACE PRINCIPAL
+    // =================================================
+
+    function construirInterface() {
+
+        return `
+
+            <div class="lm-container">
+
+
+                <!-- CABEÇALHO -->
+
+                <div class="lm-header">
+
+                    <div>
+
+                        <span class="lm-section-label">
+
+                            RIPEAM INTERACTIVE TRAINER
+
+                        </span>
+
+                        <h3>
+
+                            Luzes e Marcas
+
+                        </h3>
+
+                        <p class="lm-header-subtitle">
+
+                            Navigation Lights and Shapes
+
+                        </p>
+
+                    </div>
+
+                    <span class="lm-version">
+
+                        v${CONFIG.versao}
+
+                    </span>
+
+                </div>
+
+
+                <!-- AVISO DE DESENVOLVIMENTO -->
+
+                <div class="lm-attention">
+
+                    <strong>
+
+                        Versão experimental
+
+                    </strong>
+
+                    <p>
+
+                        Simulador didático em desenvolvimento.
+
+                        Configurações, posições e combinações
+
+                        de sinais ainda sujeitas à validação
+
+                        normativa e funcional.
+
+                    </p>
+
+                </div>
+
+
+                <!-- NAVEGAÇÃO INTERNA -->
+
+                <div
+
+                    class="lm-tabs"
+
+                    role="tablist"
+
+                    aria-label="Luzes e Marcas"
+
+                >
+
+                    <button
+
+                        type="button"
+
+                        class="lm-tab active"
+
+                        data-lm-tab="simulador"
+
+                        role="tab"
+
+                        aria-selected="true"
+
+                        aria-controls="lm-tab-simulador"
+
+                    >
+
+                        Simulador
+
+                    </button>
+
+
+                    <button
+
+                        type="button"
+
+                        class="lm-tab"
+
+                        data-lm-tab="alcances"
+
+                        role="tab"
+
+                        aria-selected="false"
+
+                        aria-controls="lm-tab-alcances"
+
+                    >
+
+                        Alcances luminosos
+
+                    </button>
+
+
+                    <button
+
+                        type="button"
+
+                        class="lm-tab"
+
+                        data-lm-tab="marcas"
+
+                        role="tab"
+
+                        aria-selected="false"
+
+                        aria-controls="lm-tab-marcas"
+
+                    >
+
+                        Marcas diurnas
+
+                    </button>
+
+
+                    <button
+
+                        type="button"
+
+                        class="lm-tab"
+
+                        data-lm-tab="treinamento"
+
+                        role="tab"
+
+                        aria-selected="false"
+
+                        aria-controls="lm-tab-treinamento"
+
+                    >
+
+                        Treinamento
+
+                    </button>
+
+                </div>
+
+
+                <!-- SIMULADOR -->
+
+                <div
+
+                    id="lm-tab-simulador"
+
+                    class="lm-tab-panel"
+
+                    role="tabpanel"
+
+                    data-lm-panel="simulador"
+
+                >
+
+                    ${construirPainelSimulador()}
+
+                </div>
+
+
+                <!-- ALCANCES -->
+
+                <div
+
+                    id="lm-tab-alcances"
+
+                    class="lm-tab-panel"
+
+                    role="tabpanel"
+
+                    data-lm-panel="alcances"
+
+                    hidden
+
+                >
+
+                    ${construirPainelAlcances()}
+
+                </div>
+
+
+                <!-- MARCAS -->
+
+                <div
+
+                    id="lm-tab-marcas"
+
+                    class="lm-tab-panel"
+
+                    role="tabpanel"
+
+                    data-lm-panel="marcas"
+
+                    hidden
+
+                >
+
+                    <div class="lm-panel">
+
+                        <h3 class="lm-panel-title">
+
+                            Catálogo de marcas diurnas
+
+                        </h3>
+
+                        <div id="lm-catalogo-marcas"></div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TREINAMENTO -->
+
+                <div
+
+                    id="lm-tab-treinamento"
+
+                    class="lm-tab-panel"
+
+                    role="tabpanel"
+
+                    data-lm-panel="treinamento"
+
+                    hidden
+
+                >
+
+                    <div
+
+                        id="lm-treinamento"
+
+                        class="lm-training"
+
+                    >
+
+                        <div class="lm-empty-state">
+
+                            <h3>
+
+                                Treinamento de reconhecimento
+
+                            </h3>
+
+                            <p>
+
+                                Módulo reservado para a próxima
+
+                                etapa de desenvolvimento.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 96 — PAINEL PRINCIPAL DO SIMULADOR
+    // =================================================
+
+    function construirPainelSimulador() {
+
+        return `
+
+            <div class="lm-simulator-layout">
+
+
+                <!-- CONTROLES OPERACIONAIS -->
+
+                <div class="lm-controls">
+
+                    ${construirPainelControles()}
+
+                </div>
+
+
+                <!-- VISUALIZAÇÃO -->
+
+                <div class="lm-visualization">
+
+                    ${construirPainelVisualizacao()}
+
+                </div>
+
+
+            </div>
+
+
+            <!-- INFORMAÇÕES COMPLEMENTARES -->
+
+            <div class="lm-panel">
+
+                <h3 class="lm-panel-title">
+
+                    Configuração dos sinais
+
+                </h3>
+
+                <h4>Luzes de navegação</h4>
+
+                <div id="lm-lista-luzes"></div>
+
+                <h4>Marcas diurnas</h4>
+
+                <div id="lm-lista-marcas"></div>
+
+            </div>
+
+
+            <div id="lm-observacoes"></div>
+
+            <div id="lm-referencias"></div>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 97 — CONTROLES OPERACIONAIS
+    // =================================================
+
+    function construirPainelControles() {
+
+        return `
+
+            <h3 class="lm-panel-title">
+
+                Configuração operacional
+
+            </h3>
+
+
+            <!-- EMBARCAÇÃO -->
+
+            <div class="lm-control-group">
+
+                <label
+
+                    class="lm-control-label"
+
+                    for="lm-embarcacao"
+
+                >
+
+                    Tipo de embarcação
+
+                </label>
+
+                <select
+
+                    id="lm-embarcacao"
+
+                    class="lm-select"
+
+                ></select>
+
+            </div>
+
+
+            <!-- COMPRIMENTO -->
+
+            <div class="lm-control-group">
+
+                <label
+
+                    class="lm-control-label"
+
+                    for="lm-comprimento"
+
+                >
+
+                    Comprimento da embarcação (m)
+
+                </label>
+
+                <input
+
+                    id="lm-comprimento"
+
+                    class="lm-input"
+
+                    type="number"
+
+                    min="0.1"
+
+                    step="0.1"
+
+                    value="100"
+
+                >
+
+                <small class="lm-control-help">
+
+                    Length overall — LOA
+
+                </small>
+
+            </div>
+
+
+            <!-- CONDIÇÃO OPERACIONAL -->
+
+            <div class="lm-control-group">
+
+                <label
+
+                    class="lm-control-label"
+
+                    for="lm-condicao"
+
+                >
+
+                    Condição operacional
+
+                </label>
+
+                <select
+
+                    id="lm-condicao"
+
+                    class="lm-select"
+
+                ></select>
+
+            </div>
+
+
+            <!-- OBSERVAÇÃO -->
+
+            <div class="lm-control-group">
+
+                <span class="lm-control-label">
+
+                    Condição de observação
+
+                </span>
+
+                <div class="lm-mode-selector">
+
+                    <button
+
+                        type="button"
+
+                        class="lm-mode-button"
+
+                        data-lm-observacao="dia"
+
+                        aria-pressed="false"
+
+                    >
+
+                        ☀️ Dia
+
+                    </button>
+
+
+                    <button
+
+                        type="button"
+
+                        class="lm-mode-button active"
+
+                        data-lm-observacao="noite"
+
+                        aria-pressed="true"
+
+                    >
+
+                        🌙 Noite
+
+                    </button>
+
+
+                    <button
+
+                        type="button"
+
+                        class="lm-mode-button"
+
+                        data-lm-observacao="dia_visibilidade_restrita"
+
+                        aria-pressed="false"
+
+                    >
+
+                        Dia — vis. restrita
+
+                    </button>
+
+
+                    <button
+
+                        type="button"
+
+                        class="lm-mode-button"
+
+                        data-lm-observacao="noite_visibilidade_restrita"
+
+                        aria-pressed="false"
+
+                    >
+
+                        Noite — vis. restrita
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTROLES CONDICIONAIS -->
+
+            <div
+
+                id="lm-controles-condicionais"
+
+                class="lm-conditional-controls"
+
+            ></div>
+
+
+            <div class="lm-control-divider"></div>
+
+
+            <!-- PREFERÊNCIAS -->
+
+            <div class="lm-control-group">
+
+                <span class="lm-control-label">
+
+                    Opções de apresentação
+
+                </span>
+
+
+                <label class="lm-checkbox">
+
+                    <input
+
+                        type="checkbox"
+
+                        id="lm-facultativas"
+
+                    >
+
+                    Incluir sinais facultativos
+
+                </label>
+
+
+                <label class="lm-checkbox">
+
+                    <input
+
+                        type="checkbox"
+
+                        id="lm-exibir-setores"
+
+                        checked
+
+                    >
+
+                    Exibir diagrama dos setores
+
+                </label>
+
+
+                <label class="lm-checkbox">
+
+                    <input
+
+                        type="checkbox"
+
+                        id="lm-nao-visiveis"
+
+                        checked
+
+                    >
+
+                    Listar também sinais não visíveis
+
+                </label>
+
+
+                <label
+
+                    class="lm-checkbox"
+
+                    id="lm-opcao-luzes-dia"
+
+                    hidden
+
+                >
+
+                    <input
+
+                        type="checkbox"
+
+                        id="lm-luzes-dia"
+
+                    >
+
+                    Exibir luzes durante o dia
+
+                </label>
+
+            </div>
+
+
+            <div class="lm-button-group">
+
+                <button
+
+                    type="button"
+
+                    id="lm-restaurar"
+
+                    class="lm-button-secondary"
+
+                >
+
+                    Restaurar configuração
+
+                </button>
+
+            </div>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 98 — PAINEL DE VISUALIZAÇÃO
+    // =================================================
+
+    function construirPainelVisualizacao() {
+
+        return `
+
+            <div class="lm-instrument">
+
+
+                <div class="lm-instrument-header">
+
+                    <div>
+
+                        <span class="lm-instrument-label">
+
+                            VISTA DO OBSERVADOR
+
+                        </span>
+
+                        <h3 id="lm-nome-embarcacao">
+
+                            —
+
+                        </h3>
+
+                    </div>
+
+
+                    <span
+
+                        id="lm-condicao-atual"
+
+                        class="lm-instrument-status"
+
+                    >
+
+                        —
+
+                    </span>
+
+                </div>
+
+
+                <!-- CENÁRIO SVG -->
+
+                <div
+
+                    id="lm-cena"
+
+                    class="lm-scene"
+
+                    data-mode="noite"
+
+                    data-visibility="normal"
+
+                ></div>
+
+
+                <p class="lm-scene-caption">
+
+                    Representação esquemática.
+
+                    Dimensões e espaçamentos sem escala.
+
+                </p>
+
+
+                <!-- CONTROLE ANGULAR -->
+
+                ${construirControleAngular()}
+
+
+            </div>
+
+
+            <!-- ERROS DO CENÁRIO -->
+
+            <div
+
+                id="lm-erros"
+
+                hidden
+
+            ></div>
+
+
+            <!-- INDICADORES -->
+
+            <div id="lm-indicadores"></div>
+
+
+            <!-- DIAGRAMA ANGULAR -->
+
+            <div
+
+                id="lm-painel-setores"
+
+                class="lm-sector-panel"
+
+            >
+
+                <h3 class="lm-panel-title">
+
+                    Setores de visibilidade
+
+                </h3>
+
+                <p class="lm-control-help">
+
+                    Horizontal sectors of visibility
+
+                </p>
+
+
+                <div
+
+                    id="lm-diagrama-setores"
+
+                    class="lm-sector-diagram"
+
+                ></div>
+
+
+                <div
+
+                    id="lm-legenda-setores"
+
+                    class="lm-sector-legend"
+
+                ></div>
+
+
+                <p class="lm-simulator-note">
+
+                    Setores geométricos nominais.
+
+                    A intensidade luminosa, as ocultações
+
+                    e as tolerâncias do Anexo I ainda
+
+                    não estão modeladas.
+
+                </p>
+
+            </div>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 99 — CONTROLE ANGULAR
+    // =================================================
+
+    function construirControleAngular() {
+
+        return `
+
+            <div class="lm-angle-panel">
+
+
+                <div class="lm-angle-header">
+
+                    <span>
+
+                        Ângulo relativo do observador
+
+                    </span>
+
+                    <strong
+
+                        id="lm-valor-angulo"
+
+                        class="lm-angle-value"
+
+                    >
+
+                        045°
+
+                    </strong>
+
+                </div>
+
+
+                <p
+
+                    id="lm-descricao-angulo"
+
+                    class="lm-angle-description"
+
+                ></p>
+
+
+                <input
+
+                    type="range"
+
+                    id="lm-angulo"
+
+                    min="0"
+
+                    max="360"
+
+                    step="0.5"
+
+                    value="45"
+
+                    aria-label="Ângulo relativo do observador"
+
+                >
+
+
+                <div class="lm-angle-scale">
+
+                    <span>000°</span>
+
+                    <span>090°</span>
+
+                    <span>180°</span>
+
+                    <span>270°</span>
+
+                    <span>360°</span>
+
+                </div>
+
+
+                <div class="lm-angle-presets">
+
+                    ${[
+
+                        [0, "Proa"],
+
+                        [45, "Amura BE"],
+
+                        [90, "Través BE"],
+
+                        [112.5, "112,5°"],
+
+                        [135, "Alheta BE"],
+
+                        [180, "Popa"],
+
+                        [225, "Alheta BB"],
+
+                        [247.5, "247,5°"],
+
+                        [270, "Través BB"],
+
+                        [315, "Amura BB"]
+
+                    ].map(([angulo, nome]) => `
+
+                        <button
+
+                            type="button"
+
+                            class="lm-angle-button"
+
+                            data-lm-angulo="${angulo}"
+
+                            aria-pressed="false"
+
+                        >
+
+                            ${nome}
+
+                        </button>
+
+                    `).join("")}
+
+                </div>
+
+            </div>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 100 — PAINEL DE ALCANCES
+    // =================================================
+
+    function construirPainelAlcances() {
+
+        return `
+
+            <div class="lm-panel">
+
+                <h3 class="lm-panel-title">
+
+                    Alcance mínimo das luzes
+
+                </h3>
+
+                <p>
+
+                    Visibility of lights
+
+                </p>
+
+                <div id="lm-tabela-alcances"></div>
+
+                <div class="lm-attention">
+
+                    <strong>
+
+                        Atenção do Prático
+
+                    </strong>
+
+                    <p>
+
+                        O alcance mínimo regulamentar não
+
+                        representa uma distância garantida
+
+                        de detecção em qualquer condição
+
+                        meteorológica.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 101 — INDEXAÇÃO DOS ELEMENTOS HTML
+    // =================================================
+
+    function localizarElementosInterface() {
+
+        const ids = {
+
+            embarcacao: "lm-embarcacao",
+
+            comprimento: "lm-comprimento",
+
+            condicao: "lm-condicao",
+
+            angulo: "lm-angulo",
+
+            facultativas: "lm-facultativas",
+
+            exibirSetores: "lm-exibir-setores",
+
+            naoVisiveis: "lm-nao-visiveis",
+
+            luzesDia: "lm-luzes-dia",
+
+            opcaoLuzesDia: "lm-opcao-luzes-dia",
+
+            restaurar: "lm-restaurar",
+
+            controlesCondicionais:
+
+                "lm-controles-condicionais",
+
+            cena: "lm-cena",
+
+            erros: "lm-erros",
+
+            indicadores: "lm-indicadores",
+
+            painelSetores: "lm-painel-setores",
+
+            diagramaSetores: "lm-diagrama-setores",
+
+            legendaSetores: "lm-legenda-setores",
+
+            listaLuzes: "lm-lista-luzes",
+
+            listaMarcas: "lm-lista-marcas",
+
+            observacoes: "lm-observacoes",
+
+            referencias: "lm-referencias",
+
+            tabelaAlcances: "lm-tabela-alcances",
+
+            catalogoMarcas: "lm-catalogo-marcas",
+
+            valorAngulo: "lm-valor-angulo",
+
+            descricaoAngulo: "lm-descricao-angulo",
+
+            nomeEmbarcacao: "lm-nome-embarcacao",
+
+            condicaoAtual: "lm-condicao-atual",
+
+            treinamento: "lm-treinamento"
+
+        };
+
+
+        for (
+
+            const [chave, id] of
+
+            Object.entries(ids)
+
+        ) {
+
+            elementos[chave] =
+
+                raizModulo.querySelector(
+
+                    "#" + id
+
+                );
+
+        }
+
+
+        return [
+
+            "embarcacao",
+
+            "comprimento",
+
+            "condicao",
+
+            "angulo",
+
+            "cena"
+
+        ].every(
+
+            chave => Boolean(elementos[chave])
+
+        );
+
+    }
+
+
+    // =================================================
+    // 102 — SELETOR DE EMBARCAÇÕES
+    // =================================================
+
+    function preencherSeletorEmbarcacoes() {
+
+        if (!elementos.embarcacao) {
+
+            return;
+
+        }
+
+
+        elementos.embarcacao.innerHTML =
+
+            DADOS.embarcacoes.map(registro => `
+
+                <option
+
+                    value="${escaparHTML(registro.id)}"
+
+                >
+
+                    ${escaparHTML(obterNome(registro))}
+
+                </option>
+
+            `).join("");
+
+
+        elementos.embarcacao.value =
+
+            estado.embarcacao;
+
+    }
+
+
+    // =================================================
+    // 103 — SELETOR DE CONDIÇÕES OPERACIONAIS
+    // =================================================
+
+    function preencherSeletorCondicoes() {
+
+        const condicoes =
+
+            obterCondicoesDisponiveis(
+
+                estado.embarcacao
+
+            );
+
+
+        elementos.condicao.innerHTML =
+
+            condicoes.map(id => `
+
+                <option value="${escaparHTML(id)}">
+
+                    ${escaparHTML(
+
+                        obterNomeCondicao(id)
+
+                    )}
+
+                </option>
+
+            `).join("");
+
+
+        if (!condicoes.includes(estado.condicao)) {
+
+            estado.condicao =
+
+                condicoes[0] || "making_way";
+
+        }
+
+
+        elementos.condicao.value =
+
+            estado.condicao;
+
+    }
+
+
+    // =================================================
+    // 104 — COMPONENTES DOS CONTROLES CONDICIONAIS
+    // =================================================
+
+    function criarControleNumerico(
+
+        chave,
+
+        titulo,
+
+        valor,
+
+        minimo = 0,
+
+        unidade = ""
+
+    ) {
+
+        return `
+
+            <div class="lm-control-group">
+
+                <label
+
+                    class="lm-control-label"
+
+                    for="lm-extra-${chave}"
+
+                >
+
+                    ${escaparHTML(titulo)}
+
+                    ${unidade ? `(${unidade})` : ""}
+
+                </label>
+
+                <input
+
+                    id="lm-extra-${chave}"
+
+                    class="lm-input"
+
+                    type="number"
+
+                    min="${minimo}"
+
+                    step="0.1"
+
+                    data-lm-estado="${chave}"
+
+                    value="${escaparHTML(valor ?? "")}"
+
+                >
+
+            </div>
+
+        `;
+
+    }
+
+
+    function criarControleCheckbox(
+
+        chave,
+
+        titulo,
+
+        marcado
+
+    ) {
+
+        return `
+
+            <label class="lm-checkbox">
+
+                <input
+
+                    type="checkbox"
+
+                    data-lm-estado="${chave}"
+
+                    ${marcado ? "checked" : ""}
+
+                >
+
+                ${escaparHTML(titulo)}
+
+            </label>
+
+        `;
+
+    }
+
+
+    function criarControleSelect(
+
+        chave,
+
+        titulo,
+
+        opcoes,
+
+        selecionado
+
+    ) {
+
+        return `
+
+            <div class="lm-control-group">
+
+                <label
+
+                    class="lm-control-label"
+
+                    for="lm-extra-${chave}"
+
+                >
+
+                    ${escaparHTML(titulo)}
+
+                </label>
+
+
+                <select
+
+                    id="lm-extra-${chave}"
+
+                    class="lm-select"
+
+                    data-lm-estado="${chave}"
+
+                >
+
+                    ${opcoes.map(opcao => `
+
+                        <option
+
+                            value="${escaparHTML(opcao.valor)}"
+
+                            ${opcao.valor === selecionado
+
+                                ? "selected"
+
+                                : ""
+
+                            }
+
+                        >
+
+                            ${escaparHTML(opcao.texto)}
+
+                        </option>
+
+                    `).join("")}
+
+                </select>
+
+            </div>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 105 — CONTROLES DE REBOQUE
+    // =================================================
+
+    function construirControlesReboque() {
+
+        if (![
+
+            "rebocador-popa",
+
+            "embarcacao-rebocada",
+
+            "reboque-manobra-restrita"
+
+        ].includes(estado.embarcacao)) {
+
+            return "";
+
+        }
+
+
+        return criarControleNumerico(
+
+            "comprimentoReboque",
+
+            "Comprimento total do reboque",
+
+            estado.comprimentoReboque,
+
+            0.1,
+
+            "m"
+
+        ) + `
+
+            <p class="lm-control-help">
+
+                Medido da popa da embarcação
+
+                rebocadora até a extremidade
+
+                de ré do reboque.
+
+            </p>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 106 — CONTROLES DE PESCA
+    // =================================================
+
+    function construirControlesPesca() {
+
+        if (
+
+            estado.embarcacao !==
+
+                "pesca-sem-arrasto"
+
+        ) {
+
+            return "";
+
+        }
+
+
+        return criarControleNumerico(
+
+            "aparelhoPesca",
+
+            "Extensão horizontal do aparelho de pesca",
+
+            estado.aparelhoPesca,
+
+            0,
+
+            "m"
+
+        );
+
+    }
+
+
+    // =================================================
+    // 107 — CONTROLES DE DRAGAGEM
+    // =================================================
+
+    function construirControlesDragagem() {
+
+        if (estado.embarcacao !== "dragagem") {
+
+            return "";
+
+        }
+
+
+        let html = criarControleCheckbox(
+
+            "existeObstrucao",
+
+            "Existe obstrução à passagem",
+
+            estado.existeObstrucao
+
+        );
+
+
+        if (estado.existeObstrucao) {
+
+            html += criarControleSelect(
+
+                "ladoObstruido",
+
+                "Lado da obstrução",
+
+                [
+
+                    {
+
+                        valor: "bombordo",
+
+                        texto: "Bombordo — Port"
+
+                    },
+
+                    {
+
+                        valor: "boreste",
+
+                        texto: "Boreste — Starboard"
+
+                    }
+
+                ],
+
+                estado.ladoObstruido
+
+            );
+
+        }
+
+
+        return html;
+
+    }
+
+
+    // =================================================
+    // 108 — CONTROLES DE FUNDEIO E ENCALHE
+    // =================================================
+
+    function construirControlesFundeio() {
+
+        const fundeio =
+
+            estado.condicao === "at_anchor";
+
+
+        const encalhe =
+
+            estado.embarcacao === "encalhada";
+
+
+        if (!fundeio && !encalhe) {
+
+            return "";
+
+        }
+
+
+        let html = "";
+
+
+        if (estado.comprimento < 50) {
+
+            html += criarControleSelect(
+
+                "alternativaFundeio",
+
+                "Configuração das luzes de fundeio",
+
+                [
+
+                    {
+
+                        valor: "uma-luz",
+
+                        texto: "Uma luz circular branca"
+
+                    },
+
+                    {
+
+                        valor: "duas-luzes",
+
+                        texto: "Duas luzes circulares brancas"
+
+                    }
+
+                ],
+
+                estado.alternativaFundeio
+
+            );
+
+        }
+
+
+        if (
+
+            estado.embarcacao === "fundeada" &&
+
+            estado.comprimento < 100
+
+        ) {
+
+            html += criarControleCheckbox(
+
+                "exibirIluminacaoConves",
+
+                "Incluir iluminação do convés",
+
+                estado.exibirIluminacaoConves
+
+            );
+
+        }
+
+
+        if (
+
+            estado.embarcacao === "fundeada" &&
+
+            estado.comprimento < 7
+
+        ) {
+
+            html += `
+
+                <div class="lm-control-group">
+
+                    <strong>
+
+                        Condições da Regra 30(e)
+
+                    </strong>
+
+                    ${criarControleCheckbox(
+
+                        "foraAreasNavegacaoNormal",
+
+                        "Fora de áreas de navegação normal",
+
+                        estado.foraAreasNavegacaoNormal
+
+                    )}
+
+                    ${criarControleCheckbox(
+
+                        "foraCanalEstreito",
+
+                        "Fora de canal estreito",
+
+                        estado.foraCanalEstreito
+
+                    )}
+
+                    ${criarControleCheckbox(
+
+                        "foraViaNavegavel",
+
+                        "Fora de via navegável",
+
+                        estado.foraViaNavegavel
+
+                    )}
+
+                    ${criarControleCheckbox(
+
+                        "foraFundeadouro",
+
+                        "Fora de fundeadouro",
+
+                        estado.foraFundeadouro
+
+                    )}
+
+                    ${criarControleCheckbox(
+
+                        "afastadaDessasAreas",
+
+                        "Afastada dessas áreas",
+
+                        estado.afastadaDessasAreas
+
+                    )}
+
+                </div>
+
+            `;
+
+        }
+
+
+        return html;
+
+    }
+
+
+    // =================================================
+    // 109 — EMBARCAÇÕES MENORES QUE 7 METROS
+    // =================================================
+
+    function construirControlesPequenaEmbarcacao() {
+
+        if (
+
+            estado.embarcacao !==
+
+                "propulsao-menor-7"
+
+        ) {
+
+            return "";
+
+        }
+
+
+        return criarControleNumerico(
+
+            "velocidadeMaxima",
+
+            "Velocidade máxima da embarcação",
+
+            estado.velocidadeMaxima,
+
+            0,
+
+            "nós"
+
+        ) +
+
+        criarControleCheckbox(
+
+            "bordosPraticaveis",
+
+            "É praticável exibir luzes de bordo",
+
+            estado.bordosPraticaveis
+
+        );
+
+    }
+
+
+    // =================================================
+    // 110 — MODOS OPERACIONAIS ESPECIAIS
+    // =================================================
+
+    function construirControlesModoOperacional() {
+
+        const registro = obterEmbarcacao(
+
+            estado.embarcacao
+
+        );
+
+
+        if (!registro) {
+
+            return "";
+
+        }
+
+
+        if (registro.modoOperacional) {
+
+            return `
+
+                <div class="lm-control-group">
+
+                    <strong>
+
+                        Modo operacional
+
+                    </strong>
+
+                    <p>
+
+                        ${escaparHTML(
+
+                            registro.modoOperacional
+
+                                .replace(/_/g, " ")
+
+                        )}
+
+                    </p>
+
+                </div>
+
+            `;
+
+        }
+
+
+        if (
+
+            Array.isArray(
+
+                registro.modosOperacionais
+
+            )
+
+        ) {
+
+            return criarControleSelect(
+
+                "modoOperacional",
+
+                "Modo operacional",
+
+                registro.modosOperacionais.map(
+
+                    modo => ({
+
+                        valor: modo,
+
+                        texto: modo.replace(/_/g, " ")
+
+                    })
+
+                ),
+
+                estado.modoOperacional
+
+            );
+
+        }
+
+
+        return "";
+
+    }
+
+
+    // =================================================
+    // 111 — ATUALIZAÇÃO DOS CONTROLES CONDICIONAIS
+    // =================================================
+
+    function atualizarControlesCondicionais() {
+
+        if (!elementos.controlesCondicionais) {
+
+            return;
+
+        }
+
+
+        const html = [
+
+            construirControlesReboque(),
+
+            construirControlesPesca(),
+
+            construirControlesDragagem(),
+
+            construirControlesFundeio(),
+
+            construirControlesPequenaEmbarcacao(),
+
+            construirControlesModoOperacional()
+
+        ].join("");
+
+
+        elementos.controlesCondicionais.innerHTML =
+
+            html;
+
+
+        elementos.controlesCondicionais.hidden =
+
+            html.trim() === "";
+
+    }
+
+
+    // =================================================
+    // 112 — SINCRONIZAÇÃO DOS CONTROLES
+    // =================================================
+
+    function sincronizarControles() {
+
+        elementos.embarcacao.value =
+
+            estado.embarcacao;
+
+
+        elementos.comprimento.value =
+
+            estado.comprimento ?? "";
+
+
+        elementos.condicao.value =
+
+            estado.condicao;
+
+
+        elementos.angulo.value =
+
+            estado.angulo ?? 0;
+
+
+        elementos.facultativas.checked =
+
+            estado.exibirFacultativas;
+
+
+        elementos.exibirSetores.checked =
+
+            estado.exibirSetores;
+
+
+        elementos.naoVisiveis.checked =
+
+            estado.exibirSinaisNaoVisiveis;
+
+
+        elementos.luzesDia.checked =
+
+            estado.exibirLuzesDuranteDia;
+
+
+        elementos.opcaoLuzesDia.hidden =
+
+            estado.observacao !== "dia";
+
+
+        // ---------------------------------------------
+        // Botões de observação
+        // ---------------------------------------------
+
+        raizModulo.querySelectorAll(
+
+            "[data-lm-observacao]"
+
+        ).forEach(botao => {
+
+            const ativo =
+
+                botao.dataset.lmObservacao ===
+
+                estado.observacao;
+
+
+            botao.classList.toggle(
+
+                "active",
+
+                ativo
+
+            );
+
+
+            botao.setAttribute(
+
+                "aria-pressed",
+
+                String(ativo)
+
+            );
+
+        });
+
+
+        // ---------------------------------------------
+        // Botões de ângulo
+        // ---------------------------------------------
+
+        raizModulo.querySelectorAll(
+
+            "[data-lm-angulo]"
+
+        ).forEach(botao => {
+
+            const ativo = angulosEquivalentes(
+
+                Number(botao.dataset.lmAngulo),
+
+                estado.angulo
+
+            );
+
+
+            botao.classList.toggle(
+
+                "active",
+
+                ativo
+
+            );
+
+
+            botao.setAttribute(
+
+                "aria-pressed",
+
+                String(ativo)
+
+            );
+
+        });
+
+    }
+
+
+    // =================================================
+    // 113 — NAVEGAÇÃO ENTRE ABAS
+    //
+    // Cada aba possui painel independente.
+    // Não utiliza rolagem para outros assuntos.
+    // =================================================
+
+    function abrirAbaLuzesMarcas(id) {
+
+        const abasPermitidas = [
+
+            "simulador",
+
+            "alcances",
+
+            "marcas",
+
+            "treinamento"
+
+        ];
+
+
+        if (!abasPermitidas.includes(id)) {
+
+            return false;
+
+        }
+
+
+        estado.abaAtiva = id;
+
+
+        raizModulo.querySelectorAll(
+
+            "[data-lm-tab]"
+
+        ).forEach(botao => {
+
+            const ativo =
+
+                botao.dataset.lmTab === id;
+
+
+            botao.classList.toggle(
+
+                "active",
+
+                ativo
+
+            );
+
+
+            botao.setAttribute(
+
+                "aria-selected",
+
+                String(ativo)
+
+            );
+
+        });
+
+
+        raizModulo.querySelectorAll(
+
+            "[data-lm-panel]"
+
+        ).forEach(painel => {
+
+            painel.hidden =
+
+                painel.dataset.lmPanel !== id;
+
+        });
+
+
+        return true;
+
+    }
+
+
+    // =================================================
+    // 114 — ATUALIZAÇÃO CENTRAL DA INTERFACE
+    // =================================================
+
+    function atualizarInterface(
+
+        alteracoes = {},
+
+        opcoes = {}
+
+    ) {
+
+        atualizarEstadoCenario(alteracoes);
+
+
+        if (opcoes.recarregarCondicoes) {
+
+            preencherSeletorCondicoes();
+
+        }
+
+
+        if (opcoes.recarregarControles) {
+
+            atualizarControlesCondicionais();
+
+        }
+
+
+        sincronizarControles();
+
+
+        atualizarRepresentacaoGrafica(
+
+            resultadoAtual
+
+        );
+
+
+        if (opcoes.salvar) {
+
+            salvarPreferencias();
+
+        }
+
+
+        return resultadoAtual;
+
+    }
+
+
+    // =================================================
+    // 115 — RESTAURAÇÃO DO SIMULADOR
+    // =================================================
+
+    function restaurarSimulador() {
+
+        estado = criarEstadoInicial();
+
+
+        preencherSeletorEmbarcacoes();
+
+        preencherSeletorCondicoes();
+
+        atualizarControlesCondicionais();
+
+
+        atualizarInterface(
+
+            {},
+
+            {
+
+                salvar: true
+
+            }
+
+        );
+
+
+        abrirAbaLuzesMarcas("simulador");
+
+    }
+
+
+    // =================================================
+    // 116 — EVENTOS DE CLIQUE
+    // =================================================
+
+    function tratarCliqueInterface(evento) {
+
+        const botao = evento.target.closest(
+
+            "button"
+
+        );
+
+
+        if (
+
+            !botao ||
+
+            !raizModulo.contains(botao)
+
+        ) {
+
+            return;
+
+        }
+
+
+        // Navegação interna.
+
+        if (botao.dataset.lmTab) {
+
+            abrirAbaLuzesMarcas(
+
+                botao.dataset.lmTab
+
+            );
+
+            return;
+
+        }
+
+
+        // Condição de observação.
+
+        if (botao.dataset.lmObservacao) {
+
+            atualizarInterface({
+
+                observacao:
+
+                    botao.dataset.lmObservacao
+
+            });
+
+            return;
+
+        }
+
+
+        // Ângulo predefinido.
+
+        if (
+
+            botao.dataset.lmAngulo !== undefined
+
+        ) {
+
+            atualizarInterface({
+
+                angulo:
+
+                    Number(botao.dataset.lmAngulo)
+
+            });
+
+            return;
+
+        }
+
+
+        // Restaurar configuração.
+
+        if (botao.id === "lm-restaurar") {
+
+            restaurarSimulador();
+
+        }
+
+    }
+
+
+    // =================================================
+    // 117 — EVENTOS DOS SELETORES
+    // =================================================
+
+    function tratarAlteracaoInterface(evento) {
+
+        const alvo = evento.target;
+
+
+        switch (alvo.id) {
+
+            case "lm-embarcacao":
+
+                atualizarInterface(
+
+                    {
+
+                        embarcacao: alvo.value
+
+                    },
+
+                    {
+
+                        recarregarCondicoes: true,
+
+                        recarregarControles: true
+
+                    }
+
+                );
+
+                return;
+
+
+            case "lm-comprimento":
+
+                atualizarInterface(
+
+                    {
+
+                        comprimento: alvo.value
+
+                    },
+
+                    {
+
+                        recarregarControles: true
+
+                    }
+
+                );
+
+                return;
+
+
+            case "lm-condicao":
+
+                atualizarInterface(
+
+                    {
+
+                        condicao: alvo.value
+
+                    },
+
+                    {
+
+                        recarregarControles: true
+
+                    }
+
+                );
+
+                return;
+
+
+            case "lm-facultativas":
+
+                atualizarInterface({
+
+                    exibirFacultativas: alvo.checked
+
+                });
+
+                return;
+
+
+            case "lm-exibir-setores":
+
+                atualizarInterface(
+
+                    {
+
+                        exibirSetores: alvo.checked
+
+                    },
+
+                    {
+
+                        salvar: true
+
+                    }
+
+                );
+
+                return;
+
+
+            case "lm-nao-visiveis":
+
+                atualizarInterface(
+
+                    {
+
+                        exibirSinaisNaoVisiveis:
+
+                            alvo.checked
+
+                    },
+
+                    {
+
+                        salvar: true
+
+                    }
+
+                );
+
+                return;
+
+
+            case "lm-luzes-dia":
+
+                atualizarInterface({
+
+                    exibirLuzesDuranteDia:
+
+                        alvo.checked
+
+                });
+
+                return;
+
+        }
+
+
+        // ---------------------------------------------
+        // Controles condicionais dinâmicos
+        // ---------------------------------------------
+
+        const chave = alvo.dataset.lmEstado;
+
+
+        if (!chave) {
+
+            return;
+
+        }
+
+
+        const chavesPermitidas = [
+
+            "comprimentoReboque",
+
+            "aparelhoPesca",
+
+            "velocidadeMaxima",
+
+            "existeObstrucao",
+
+            "ladoObstruido",
+
+            "modoOperacional",
+
+            "alternativaFundeio",
+
+            "bordosPraticaveis",
+
+            "exibirIluminacaoConves",
+
+            "foraAreasNavegacaoNormal",
+
+            "foraCanalEstreito",
+
+            "foraViaNavegavel",
+
+            "foraFundeadouro",
+
+            "afastadaDessasAreas"
+
+        ];
+
+
+        if (!chavesPermitidas.includes(chave)) {
+
+            return;
+
+        }
+
+
+        const valor = alvo.type === "checkbox"
+
+            ? alvo.checked
+
+            : alvo.value;
+
+
+        atualizarInterface(
+
+            {
+
+                [chave]: valor
+
+            },
+
+            {
+
+                recarregarControles:
+
+                    chave === "existeObstrucao"
+
+            }
+
+        );
+
+    }
+
+
+    // =================================================
+    // 118 — CONTROLE ANGULAR EM TEMPO REAL
+    // =================================================
+
+    function tratarEntradaInterface(evento) {
+
+        if (evento.target.id !== "lm-angulo") {
+
+            return;
+
+        }
+
+
+        const valor = Number(
+
+            evento.target.value
+
+        );
+
+
+        atualizarEstadoCenario({
+
+            angulo: valor
+
+        });
+
+
+        atualizarRepresentacaoGrafica(
+
+            resultadoAtual
+
+        );
+
+
+        // Mantém o controle na extremidade 360°,
+
+        // embora o motor normalize 360° para 000°.
+
+        elementos.angulo.value = valor;
+
+
+        raizModulo.querySelectorAll(
+
+            "[data-lm-angulo]"
+
+        ).forEach(botao => {
+
+            const ativo = angulosEquivalentes(
+
+                Number(botao.dataset.lmAngulo),
+
+                estado.angulo
+
+            );
+
+
+            botao.classList.toggle(
+
+                "active",
+
+                ativo
+
+            );
+
+
+            botao.setAttribute(
+
+                "aria-pressed",
+
+                String(ativo)
+
+            );
+
+        });
+
+    }
+
+
+    // =================================================
+    // 119 — REGISTRO DOS EVENTOS
+    //
+    // Delegação de eventos.
+    // Compatível com controles gerados dinamicamente.
+    // =================================================
+
+    function registrarEventosInterface() {
+
+        if (controladorEventos) {
+
+            controladorEventos.abort();
+
+        }
+
+
+        controladorEventos = new AbortController();
+
+
+        const opcoes = {
+
+            signal: controladorEventos.signal
+
+        };
+
+
+        raizModulo.addEventListener(
+
+            "click",
+
+            tratarCliqueInterface,
+
+            opcoes
+
+        );
+
+
+        raizModulo.addEventListener(
+
+            "change",
+
+            tratarAlteracaoInterface,
+
+            opcoes
+
+        );
+
+
+        raizModulo.addEventListener(
+
+            "input",
+
+            tratarEntradaInterface,
+
+            opcoes
+
+        );
+
+    }
+
+
+    // =================================================
+    // 120 — MONTAGEM DA INTERFACE
+    // =================================================
+
+    function montarInterface() {
+
+        const destino = raizModulo.querySelector(
+
+            "#lm-app"
+
+        );
+
+
+        if (!destino) {
+
+            registrarErro(
+
+                "Elemento lm-app não localizado."
+
+            );
+
+            return false;
+
+        }
+
+
+        destino.innerHTML = construirInterface();
+
+
+        if (!localizarElementosInterface()) {
+
+            registrarErro(
+
+                "Elementos essenciais da interface não localizados."
+
+            );
+
+            return false;
+
+        }
+
+
+        preencherSeletorEmbarcacoes();
+
+        preencherSeletorCondicoes();
+
+        atualizarControlesCondicionais();
+
+
+        elementos.catalogoMarcas.innerHTML =
+
+            renderizarCatalogoMarcas();
+
+
+        registrarEventosInterface();
+
+
+        atualizarInterface();
+
+
+        abrirAbaLuzesMarcas("simulador");
+
+
+        diagnostico.interfaceInicializada = true;
+
+
+        return true;
+
+    }
+
+
+    // =================================================
+    // FIM DA PARTE 4
+    //
+    // A seguir será inserida uma inicialização
+    // provisória para permitir testes no aplicativo.
+    // =================================================
