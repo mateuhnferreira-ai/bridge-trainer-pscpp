@@ -8938,7 +8938,127 @@
     // =================================================
     // 120 — MONTAGEM DA INTERFACE
     // =================================================
+    // =================================================
+    // COMPLEMENTO — CATÁLOGO DE MARCAS DIURNAS
+    // =================================================
 
+    function renderizarCatalogoMarcas() {
+
+        const marcas = Object.values(
+
+            DADOS.marcas || {}
+
+        );
+
+
+        if (!marcas.length) {
+
+            return `
+
+                <div class="lm-empty-state">
+
+                    Nenhuma marca diurna disponível.
+
+                </div>
+
+            `;
+
+        }
+
+
+        return `
+
+            <div class="lm-config-grid">
+
+                ${marcas.map(marca => {
+
+                    const figura =
+
+                        criarFiguraMarcaTreinamentoLM(
+
+                            marca.id
+
+                        );
+
+
+                    return `
+
+                        <article class="lm-config-card">
+
+
+                            <div class="lm-config-preview">
+
+                                ${figura || ""}
+
+                            </div>
+
+
+                            <h3>
+
+                                ${escaparHTML(
+
+                                    marca.nomePt || marca.id
+
+                                )}
+
+                            </h3>
+
+
+                            <p>
+
+                                <strong>
+
+                                    ${escaparHTML(
+
+                                        marca.nomeEn || ""
+
+                                    )}
+
+                                </strong>
+
+                            </p>
+
+
+                            <p>
+
+                                ${escaparHTML(
+
+                                    marca.descricao || ""
+
+                                )}
+
+                            </p>
+
+
+                            <div class="lm-reference">
+
+                                ${escaparHTML(
+
+                                    marca.referencia ||
+
+                                    "COLREG — Parte C e Anexo I"
+
+                                )}
+
+                            </div>
+
+
+                        </article>
+
+                    `;
+
+                }).join("")}
+
+            </div>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // FIM DO COMPLEMENTO
+    // =================================================
     function montarInterface() {
 
         const destino = raizModulo.querySelector(
