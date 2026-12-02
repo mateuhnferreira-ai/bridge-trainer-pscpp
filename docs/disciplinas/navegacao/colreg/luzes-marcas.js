@@ -3408,3 +3408,2909 @@
     //
     // NÃO ENCERRAR A FUNÇÃO PRINCIPAL.
     // =================================================
+
+     /* =================================================
+       PARTE 2 — MOTOR DE INTERPRETAÇÃO NORMATIVA
+
+       BRIDGE TRAINER PSCPP
+       RIPEAM INTERACTIVE TRAINER
+    ================================================= */
+
+
+    // =================================================
+    // 28 — CONDIÇÕES OPERACIONAIS DISPONÍVEIS
+    // =================================================
+
+    function obterCondicoesDisponiveis(id) {
+
+        const visitados = new Set();
+
+        let registro = obterEmbarcacao(id);
+
+        while (registro) {
+
+            if (visitados.has(registro.id)) {
+
+                return [];
+
+            }
+
+            visitados.add(registro.id);
+
+            if (Array.isArray(registro.condicoes)) {
+
+                return [...registro.condicoes];
+
+            }
+
+            registro = registro.herda
+
+                ? obterEmbarcacao(registro.herda)
+
+                : null;
+
+        }
+
+        return [
+
+            "making_way",
+
+            "underway_no_way"
+
+        ];
+
+    }
+
+
+    // =================================================
+    // 29 — NORMALIZAÇÃO DO CENÁRIO
+    // =================================================
+
+    function normalizarCenario(cenario = {}) {
+
+        const resultado = {
+
+            ...criarEstadoInicial(),
+
+            ...cenario
+
+        };
+
+
+        resultado.comprimento = converterNumero(
+
+            resultado.comprimento
+
+        );
+
+
+        resultado.comprimentoReboque = converterNumero(
+
+            resultado.comprimentoReboque
+
+        );
+
+
+        resultado.aparelhoPesca = converterNumero(
+
+            resultado.aparelhoPesca
+
+        );
+
+
+        resultado.velocidadeMaxima = converterNumero(
+
+            resultado.velocidadeMaxima
+
+        );
+
+
+        resultado.angulo = normalizarAngulo(
+
+            resultado.angulo
+
+        );
+
+
+        return resultado;
+
+    }
+
+
+    // =================================================
+    // 30 — VALIDAÇÃO OPERACIONAL DO CENÁRIO
+    // =================================================
+
+    function validarCenario(cenario) {
+
+        const erros = [];
+
+        const avisos = [];
+
+
+        const embarcacao = obterEmbarcacao(
+
+            cenario.embarcacao
+
+        );
+
+
+        if (!embarcacao) {
+
+            erros.push(
+
+                "Configuração de embarcação inexistente."
+
+            );
+
+            return { valido: false, erros, avisos };
+
+        }
+
+
+        const L = cenario.comprimento;
+
+
+        if (!Number.isFinite(L) || L <= 0) {
+
+            erros.push(
+
+                "Informe um comprimento superior a zero."
+
+            );
+
+        }
+
+
+        if (
+
+            Number.isFinite(
+
+                embarcacao.comprimentoMaximoExclusivo
+
+            ) &&
+
+            L >= embarcacao.comprimentoMaximoExclusivo
+
+        ) {
+
+            erros.push(
+
+                "Esta configuração exige comprimento inferior a " +
+
+                embarcacao.comprimentoMaximoExclusivo +
+
+                " m."
+
+            );
+
+        }
+
+
+        if (
+
+            Number.isFinite(
+
+                embarcacao.velocidadeMaximaAdmitida
+
+            )
+
+        ) {
+
+            if (
+
+                !Number.isFinite(
+
+                    cenario.velocidadeMaxima
+
+                ) ||
+
+                cenario.velocidadeMaxima < 0 ||
+
+                cenario.velocidadeMaxima >
+
+                    embarcacao.velocidadeMaximaAdmitida
+
+            ) {
+
+                erros.push(
+
+                    "A velocidade máxima da embarcação deve ser informada e não pode exceder " +
+
+                    embarcacao.velocidadeMaximaAdmitida +
+
+                    " nós."
+
+                );
+
+            }
+
+        }
+
+
+        const condicoes = obterCondicoesDisponiveis(
+
+            embarcacao.id
+
+        );
+
+
+        if (!condicoes.includes(cenario.condicao)) {
+
+            erros.push(
+
+                "Condição operacional incompatível com a configuração selecionada."
+
+            );
+
+        }
+
+
+        if (
+
+            !obterCondicaoObservacao(
+
+                cenario.observacao
+
+            )
+
+        ) {
+
+            erros.push(
+
+                "Condição de observação inválida."
+
+            );
+
+        }
+
+
+        if (cenario.angulo === null) {
+
+            erros.push(
+
+                "Ângulo de observação inválido."
+
+            );
+
+        }
+
+
+        if (
+
+            [
+
+                "rebocador-popa",
+
+                "embarcacao-rebocada",
+
+                "reboque-manobra-restrita"
+
+            ].includes(embarcacao.id) &&
+
+            (
+
+                !Number.isFinite(
+
+                    cenario.comprimentoReboque
+
+                ) ||
+
+                cenario.comprimentoReboque <= 0
+
+            )
+
+        ) {
+
+            erros.push(
+
+                "Informe o comprimento total do reboque."
+
+            );
+
+        }
+
+
+        if (
+
+            embarcacao.id === "pesca-sem-arrasto" &&
+
+            (
+
+                !Number.isFinite(
+
+                    cenario.aparelhoPesca
+
+                ) ||
+
+                cenario.aparelhoPesca < 0
+
+            )
+
+        ) {
+
+            erros.push(
+
+                "Informe a extensão horizontal do aparelho de pesca."
+
+            );
+
+        }
+
+
+        if (
+
+            embarcacao.id === "dragagem" &&
+
+            cenario.existeObstrucao &&
+
+            !["boreste", "bombordo"].includes(
+
+                cenario.ladoObstruido
+
+            )
+
+        ) {
+
+            erros.push(
+
+                "Informe o lado da obstrução."
+
+            );
+
+        }
+
+
+        if (
+
+            embarcacao.modoOperacional &&
+
+            cenario.modoOperacional !==
+
+                embarcacao.modoOperacional
+
+        ) {
+
+            erros.push(
+
+                "Selecione o modo operacional exigido para esta configuração."
+
+            );
+
+        }
+
+
+        if (
+
+            Array.isArray(
+
+                embarcacao.modosOperacionais
+
+            ) &&
+
+            !embarcacao.modosOperacionais.includes(
+
+                cenario.modoOperacional
+
+            )
+
+        ) {
+
+            erros.push(
+
+                "Selecione uma condição operacional prevista para o WIG craft."
+
+            );
+
+        }
+
+
+        if (embarcacao.requisito) {
+
+            avisos.push(embarcacao.requisito);
+
+        }
+
+
+        return {
+
+            valido: erros.length === 0,
+
+            erros,
+
+            avisos
+
+        };
+
+    }
+
+
+    // =================================================
+    // 31 — INTERPRETAÇÃO DAS CONDIÇÕES
+    //
+    // Os operadores são aplicados exatamente
+    // conforme a estrutura do banco.
+    // =================================================
+
+    function atendeCondicao(quando, cenario) {
+
+        if (!quando) {
+
+            return true;
+
+        }
+
+
+        for (
+
+            const [chave, valor] of
+
+            Object.entries(quando)
+
+        ) {
+
+            switch (chave) {
+
+                case "comprimentoMinimo":
+
+                    if (!(cenario.comprimento >= valor)) {
+
+                        return false;
+
+                    }
+
+                    break;
+
+
+                case "comprimentoMaximoExclusivo":
+
+                    if (!(cenario.comprimento < valor)) {
+
+                        return false;
+
+                    }
+
+                    break;
+
+
+                case "condicao":
+
+                    if (valor === "underway") {
+
+                        if (
+
+                            !estaEmNavegacao(
+
+                                cenario.condicao
+
+                            )
+
+                        ) {
+
+                            return false;
+
+                        }
+
+                    } else if (
+
+                        cenario.condicao !== valor
+
+                    ) {
+
+                        return false;
+
+                    }
+
+                    break;
+
+
+                case "comprimentoReboqueSuperior":
+
+                    if (
+
+                        !(cenario.comprimentoReboque > valor)
+
+                    ) {
+
+                        return false;
+
+                    }
+
+                    break;
+
+
+                case "aparelhoPescaSuperior":
+
+                    if (
+
+                        !(cenario.aparelhoPesca > valor)
+
+                    ) {
+
+                        return false;
+
+                    }
+
+                    break;
+
+
+                case "existeObstrucao":
+
+                    if (
+
+                        cenario.existeObstrucao !== valor
+
+                    ) {
+
+                        return false;
+
+                    }
+
+                    break;
+
+
+                default:
+
+                    registrarAviso(
+
+                        "Condição ainda não implementada: " +
+
+                        chave
+
+                    );
+
+                    return false;
+
+            }
+
+        }
+
+
+        return true;
+
+    }
+
+
+    // =================================================
+    // 32 — ESTRUTURA DO RESULTADO
+    // =================================================
+
+    function criarResultadoCenario(cenario) {
+
+        return {
+
+            valido: true,
+
+            cenario: copiarDados(cenario),
+
+            embarcacao: null,
+
+            luzes: [],
+
+            marcas: [],
+
+            luzesExibidas: [],
+
+            marcasExibidas: [],
+
+            luzesVisiveis: [],
+
+            luzesNaoVisiveis: [],
+
+            referencias: [],
+
+            dispensas: [],
+
+            observacoes: [],
+
+            erros: [],
+
+            avisos: [],
+
+            iluminacaoConves: null,
+
+            cobertura: "parcial",
+
+            estatisticas: {
+
+                totalLuzes: 0,
+
+                totalMarcas: 0,
+
+                luzesExibidas: 0,
+
+                luzesVisiveis: 0,
+
+                marcasExibidas: 0
+
+            }
+
+        };
+
+    }
+
+
+    // =================================================
+    // 33 — REGISTRO DE REFERÊNCIAS
+    // =================================================
+
+    function adicionarReferencia(resultado, referencia) {
+
+        if (
+
+            referencia &&
+
+            !resultado.referencias.includes(referencia)
+
+        ) {
+
+            resultado.referencias.push(referencia);
+
+        }
+
+    }
+
+
+    function adicionarObservacao(resultado, texto) {
+
+        if (
+
+            texto &&
+
+            !resultado.observacoes.includes(texto)
+
+        ) {
+
+            resultado.observacoes.push(texto);
+
+        }
+
+    }
+
+
+    // =================================================
+    // 34 — NORMALIZAÇÃO DOS SINAIS
+    // =================================================
+
+    function prepararSinal(
+
+        sinal,
+
+        origem,
+
+        conjunto = null,
+
+        obrigatoriedade = null,
+
+        grupoFacultativo = null
+
+    ) {
+
+        const tipoLuz = obterTipoLuz(sinal.tipo);
+
+        const marca = obterMarca(sinal.tipo);
+
+
+        if (!tipoLuz && !marca) {
+
+            return null;
+
+        }
+
+
+        const registro = tipoLuz || marca;
+
+
+        return {
+
+            ...copiarDados(sinal),
+
+            natureza: tipoLuz ? "luz" : "marca",
+
+            nomePt: registro.nomePt,
+
+            nomeEn: registro.nomeEn,
+
+            origem,
+
+            conjunto,
+
+            grupoFacultativo,
+
+            obrigatoriedade:
+
+                obrigatoriedade ||
+
+                sinal.obrigatoriedade ||
+
+                "obrigatoria",
+
+            referencia:
+
+                sinal.referencia ||
+
+                obterEmbarcacao(origem)?.referencia ||
+
+                registro.referencia ||
+
+                null,
+
+            dispensada: false,
+
+            selecionada: false,
+
+            exibida: false,
+
+            visivel: false
+
+        };
+
+    }
+
+
+    // =================================================
+    // 35 — ADIÇÃO DE SINAIS
+    // =================================================
+
+    function adicionarSinal(
+
+        resultado,
+
+        sinal,
+
+        origem,
+
+        conjunto = null,
+
+        obrigatoriedade = null,
+
+        grupoFacultativo = null
+
+    ) {
+
+        const registro = prepararSinal(
+
+            sinal,
+
+            origem,
+
+            conjunto,
+
+            obrigatoriedade,
+
+            grupoFacultativo
+
+        );
+
+
+        if (!registro) {
+
+            resultado.erros.push(
+
+                "Sinal não reconhecido: " + sinal.tipo
+
+            );
+
+            return;
+
+        }
+
+
+        const lista = registro.natureza === "luz"
+
+            ? resultado.luzes
+
+            : resultado.marcas;
+
+
+        lista.push(registro);
+
+
+        adicionarReferencia(
+
+            resultado,
+
+            registro.referencia
+
+        );
+
+    }
+
+
+    function adicionarConjunto(
+
+        resultado,
+
+        idConjunto,
+
+        origem,
+
+        obrigatoriedade = null
+
+    ) {
+
+        const conjunto = obterConjunto(idConjunto);
+
+
+        if (!conjunto.length) {
+
+            resultado.erros.push(
+
+                "Conjunto de sinais não localizado: " +
+
+                idConjunto
+
+            );
+
+            return;
+
+        }
+
+
+        for (const sinal of conjunto) {
+
+            adicionarSinal(
+
+                resultado,
+
+                sinal,
+
+                origem,
+
+                idConjunto,
+
+                obrigatoriedade,
+
+                idConjunto
+
+            );
+
+        }
+
+    }
+
+
+    // =================================================
+    // 36 — REMOÇÃO SELETIVA DE CONJUNTOS
+    // =================================================
+
+    function removerConjuntos(resultado, conjuntos) {
+
+        resultado.luzes = resultado.luzes.filter(
+
+            sinal => !conjuntos.includes(sinal.conjunto)
+
+        );
+
+
+        resultado.marcas = resultado.marcas.filter(
+
+            sinal => !conjuntos.includes(sinal.conjunto)
+
+        );
+
+    }
+
+
+    // =================================================
+    // 37 — DISPENSAS NORMATIVAS
+    //
+    // Uma dispensa não elimina automaticamente
+    // sinais prescritos por outras regras.
+    // =================================================
+
+    function dispensarSinais(
+
+        resultado,
+
+        criterio,
+
+        referencia,
+
+        descricao
+
+    ) {
+
+        let quantidade = 0;
+
+
+        for (
+
+            const sinal of [
+
+                ...resultado.luzes,
+
+                ...resultado.marcas
+
+            ]
+
+        ) {
+
+            if (criterio(sinal)) {
+
+                sinal.dispensada = true;
+
+                sinal.referenciaDispensa = referencia;
+
+                quantidade++;
+
+            }
+
+        }
+
+
+        if (quantidade > 0) {
+
+            resultado.dispensas.push({
+
+                referencia,
+
+                descricao,
+
+                quantidade
+
+            });
+
+        }
+
+    }
+
+
+    // =================================================
+    // 38 — ALTERNATIVAS DE FUNDEIO
+    //
+    // Regra 30(a) e (b).
+    //
+    // Uma ou duas luzes abaixo de 50 m.
+    // Duas luzes a partir de 50 m.
+    // =================================================
+
+    function selecionarAlternativaConjunto(
+
+        alternativas,
+
+        cenario
+
+    ) {
+
+        if (
+
+            alternativas.includes("fundeio_uma_luz") &&
+
+            alternativas.includes("fundeio_duas_luzes")
+
+        ) {
+
+            if (
+
+                cenario.comprimento < 50 &&
+
+                cenario.alternativaFundeio === "uma-luz"
+
+            ) {
+
+                return "fundeio_uma_luz";
+
+            }
+
+
+            return "fundeio_duas_luzes";
+
+        }
+
+
+        // Não escolher automaticamente alternativas
+        // normativas ainda não interpretadas.
+
+        return null;
+
+    }
+
+
+    // =================================================
+    // 39 — ILUMINAÇÃO DO CONVÉS
+    //
+    // Regra 30(c).
+    //
+    // Não constitui uma luz de navegação
+    // individual com setor angular próprio.
+    // =================================================
+
+    function interpretarIluminacaoConves(
+
+        resultado,
+
+        registro,
+
+        cenario
+
+    ) {
+
+        if (
+
+            !registro.iluminacaoConves ||
+
+            cenario.condicao !== "at_anchor"
+
+        ) {
+
+            return;
+
+        }
+
+
+        const dados = registro.iluminacaoConves;
+
+
+        const obrigatoria =
+
+            cenario.comprimento >=
+
+            dados.obrigatoriaComprimentoMinimo;
+
+
+        resultado.iluminacaoConves = {
+
+            obrigatoria,
+
+            facultativa: !obrigatoria,
+
+            selecionada:
+
+                obrigatoria ||
+
+                cenario.exibirIluminacaoConves === true,
+
+            exibida:
+
+                deveExibirLuzes(
+
+                    cenario.observacao,
+
+                    cenario.exibirLuzesDuranteDia
+
+                ) &&
+
+                (
+
+                    obrigatoria ||
+
+                    cenario.exibirIluminacaoConves === true
+
+                ),
+
+            referencia: dados.referencia
+
+        };
+
+
+        adicionarReferencia(
+
+            resultado,
+
+            dados.referencia
+
+        );
+
+    }
+
+
+    // =================================================
+    // 40 — EXCEÇÃO DE FUNDEIO
+    //
+    // Regra 30(e).
+    //
+    // Todas as condições geográficas precisam
+    // ser satisfeitas.
+    // =================================================
+
+    function interpretarExcecaoFundeio(
+
+        resultado,
+
+        registro,
+
+        cenario
+
+    ) {
+
+        const excecao = registro.excecao;
+
+
+        if (
+
+            !excecao ||
+
+            cenario.condicao !== "at_anchor"
+
+        ) {
+
+            return;
+
+        }
+
+
+        if (
+
+            cenario.comprimento <
+
+                excecao.comprimentoMaximoExclusivo &&
+
+            cenario.foraAreasNavegacaoNormal &&
+
+            cenario.foraCanalEstreito &&
+
+            cenario.foraViaNavegavel &&
+
+            cenario.foraFundeadouro &&
+
+            cenario.afastadaDessasAreas
+
+        ) {
+
+            dispensarSinais(
+
+                resultado,
+
+                sinal =>
+
+                    sinal.origem === registro.id &&
+
+                    [
+
+                        "fundeio_marcas",
+
+                        "fundeio_uma_luz",
+
+                        "fundeio_duas_luzes"
+
+                    ].includes(sinal.conjunto),
+
+                excecao.referencia,
+
+                "Dispensa dos sinais de fundeio para embarcação menor que 7 m nas condições da Regra 30(e)."
+
+            );
+
+        }
+
+    }
+
+
+    // =================================================
+    // 41 — INTERPRETAÇÃO DOS COMPLEMENTOS
+    // =================================================
+
+    function interpretarComplemento(
+
+        resultado,
+
+        complemento,
+
+        registro,
+
+        cenario,
+
+        caminho
+
+    ) {
+
+        if (
+
+            !atendeCondicao(
+
+                complemento.quando,
+
+                cenario
+
+            )
+
+        ) {
+
+            return;
+
+        }
+
+
+        if (complemento.incorporar) {
+
+            interpretarConfiguracao(
+
+                resultado,
+
+                complemento.incorporar,
+
+                cenario,
+
+                caminho
+
+            );
+
+        }
+
+
+        for (
+
+            const conjunto of
+
+            complemento.conjuntos || []
+
+        ) {
+
+            adicionarConjunto(
+
+                resultado,
+
+                conjunto,
+
+                registro.id
+
+            );
+
+        }
+
+
+        for (
+
+            const conjunto of
+
+            complemento.conjuntosFacultativos || []
+
+        ) {
+
+            adicionarConjunto(
+
+                resultado,
+
+                conjunto,
+
+                registro.id,
+
+                "facultativa"
+
+            );
+
+        }
+
+
+        if (
+
+            Array.isArray(
+
+                complemento.alternativasConjuntos
+
+            )
+
+        ) {
+
+            const alternativa =
+
+                selecionarAlternativaConjunto(
+
+                    complemento.alternativasConjuntos,
+
+                    cenario
+
+                );
+
+
+            if (alternativa) {
+
+                adicionarConjunto(
+
+                    resultado,
+
+                    alternativa,
+
+                    registro.id
+
+                );
+
+            } else {
+
+                resultado.erros.push(
+
+                    "Alternativa normativa ainda não interpretada."
+
+                );
+
+            }
+
+        }
+
+
+        for (
+
+            const sinal of [
+
+                ...(complemento.luzes || []),
+
+                ...(complemento.marcas || [])
+
+            ]
+
+        ) {
+
+            adicionarSinal(
+
+                resultado,
+
+                sinal,
+
+                registro.id
+
+            );
+
+        }
+
+    }
+
+
+    // =================================================
+    // 42 — MOTOR RECURSIVO DE CONFIGURAÇÕES
+    //
+    // Interpreta:
+    //
+    // - herança;
+    // - conjuntos-base;
+    // - sinais individuais;
+    // - complementos;
+    // - alternativas;
+    // - dispensas.
+    // =================================================
+
+    function interpretarConfiguracao(
+
+        resultado,
+
+        id,
+
+        cenario,
+
+        caminho = []
+
+    ) {
+
+        if (caminho.includes(id)) {
+
+            resultado.erros.push(
+
+                "Referência circular entre configurações: " +
+
+                [...caminho, id].join(" → ")
+
+            );
+
+            return;
+
+        }
+
+
+        const registro = obterEmbarcacao(id);
+
+
+        if (!registro) {
+
+            resultado.erros.push(
+
+                "Configuração inexistente: " + id
+
+            );
+
+            return;
+
+        }
+
+
+        const novoCaminho = [...caminho, id];
+
+
+        // ---------------------------------------------
+        // 42.1 — Herança
+        // ---------------------------------------------
+
+        if (registro.herda) {
+
+            interpretarConfiguracao(
+
+                resultado,
+
+                registro.herda,
+
+                cenario,
+
+                novoCaminho
+
+            );
+
+        }
+
+
+        // ---------------------------------------------
+        // 42.2 — Exclusões herdadas
+        // ---------------------------------------------
+
+        if (
+
+            Array.isArray(
+
+                registro.excluirConjuntosHerdados
+
+            )
+
+        ) {
+
+            removerConjuntos(
+
+                resultado,
+
+                registro.excluirConjuntosHerdados
+
+            );
+
+        }
+
+
+        if (registro.excluirIluminacaoConvesHerdada) {
+
+            resultado.iluminacaoConves = null;
+
+        }
+
+
+        // ---------------------------------------------
+        // 42.3 — Conjuntos-base
+        // ---------------------------------------------
+
+        for (
+
+            const conjunto of
+
+            registro.conjuntosBase || []
+
+        ) {
+
+            adicionarConjunto(
+
+                resultado,
+
+                conjunto,
+
+                registro.id
+
+            );
+
+        }
+
+
+        // ---------------------------------------------
+        // 42.4 — Sinais individuais
+        // ---------------------------------------------
+
+        for (
+
+            const sinal of [
+
+                ...(registro.luzes || []),
+
+                ...(registro.marcas || [])
+
+            ]
+
+        ) {
+
+            adicionarSinal(
+
+                resultado,
+
+                sinal,
+
+                registro.id
+
+            );
+
+        }
+
+
+        // ---------------------------------------------
+        // 42.5 — Luzes facultativas
+        // ---------------------------------------------
+
+        for (
+
+            const sinal of
+
+            registro.luzesFacultativas || []
+
+        ) {
+
+            adicionarSinal(
+
+                resultado,
+
+                sinal,
+
+                registro.id,
+
+                null,
+
+                "facultativa",
+
+                registro.id + "-luzes-facultativas"
+
+            );
+
+        }
+
+
+        // ---------------------------------------------
+        // 42.6 — Complementos condicionais
+        // ---------------------------------------------
+
+        for (
+
+            const complemento of
+
+            registro.complementos || []
+
+        ) {
+
+            interpretarComplemento(
+
+                resultado,
+
+                complemento,
+
+                registro,
+
+                cenario,
+
+                novoCaminho
+
+            );
+
+        }
+
+
+        // ---------------------------------------------
+        // 42.7 — Supressão dos sinais de fundeio
+        // ---------------------------------------------
+
+        if (registro.suprimirSinaisFundeio) {
+
+            removerConjuntos(
+
+                resultado,
+
+                [
+
+                    "fundeio_marcas",
+
+                    "fundeio_uma_luz",
+
+                    "fundeio_duas_luzes"
+
+                ]
+
+            );
+
+        }
+
+
+        // ---------------------------------------------
+        // 42.8 — Dispensa da Regra 27(g)
+        //
+        // Preserva sinais de outras regras.
+        // ---------------------------------------------
+
+        if (
+
+            Number.isFinite(
+
+                registro.dispensaComprimentoMenor
+
+            ) &&
+
+            cenario.comprimento <
+
+                registro.dispensaComprimentoMenor
+
+        ) {
+
+            dispensarSinais(
+
+                resultado,
+
+                sinal =>
+
+                    sinal.origem === registro.id &&
+
+                    sinal.conjunto !== "bordos_alcancado",
+
+                "Regra 27(g)",
+
+                "Dispensa dos sinais prescritos pela Regra 27 para embarcações menores que 12 m, exceto as engajadas em operações de mergulho."
+
+            );
+
+
+            adicionarObservacao(
+
+                resultado,
+
+                "A dispensa não determina, isoladamente, quais outros sinais a embarcação deverá exibir."
+
+            );
+
+        }
+
+
+        // ---------------------------------------------
+        // 42.9 — Reboque com restrição severa
+        // ---------------------------------------------
+
+        if (
+
+            Number.isFinite(
+
+                registro.dispensaSinaisRAMComprimentoMenor
+
+            ) &&
+
+            cenario.comprimento <
+
+                registro.dispensaSinaisRAMComprimentoMenor
+
+        ) {
+
+            dispensarSinais(
+
+                resultado,
+
+                sinal =>
+
+                    [
+
+                        "ram_luzes",
+
+                        "ram_marcas"
+
+                    ].includes(sinal.conjunto),
+
+                "Regra 27(g)",
+
+                "Dispensa dos sinais RAM, preservando a sinalização de reboque."
+
+            );
+
+        }
+
+
+        // ---------------------------------------------
+        // 42.10 — Encalhe abaixo de 12 m
+        // ---------------------------------------------
+
+        if (
+
+            registro.id === "encalhada" &&
+
+            cenario.comprimento < 12
+
+        ) {
+
+            dispensarSinais(
+
+                resultado,
+
+                sinal =>
+
+                    [
+
+                        "encalhe_luzes_adicionais",
+
+                        "encalhe_marcas"
+
+                    ].includes(sinal.conjunto),
+
+                "Regra 30(f)",
+
+                "Dispensa dos sinais adicionais de encalhe para embarcação menor que 12 m."
+
+            );
+
+        }
+
+
+        // ---------------------------------------------
+        // 42.11 — Iluminação do convés
+        // ---------------------------------------------
+
+        interpretarIluminacaoConves(
+
+            resultado,
+
+            registro,
+
+            cenario
+
+        );
+
+
+        // ---------------------------------------------
+        // 42.12 — Exceção de fundeio
+        // ---------------------------------------------
+
+        interpretarExcecaoFundeio(
+
+            resultado,
+
+            registro,
+
+            cenario
+
+        );
+
+
+        adicionarReferencia(
+
+            resultado,
+
+            registro.referencia
+
+        );
+
+
+        adicionarObservacao(
+
+            resultado,
+
+            registro.atencao
+
+        );
+
+    }
+
+
+    // =================================================
+    // 43 — POSIÇÕES OPERACIONAIS
+    // =================================================
+
+    function resolverPosicaoSinal(sinal, cenario) {
+
+        if (sinal.posicao === "lado_obstruido") {
+
+            return cenario.ladoObstruido === "boreste"
+
+                ? "obstrucao_boreste"
+
+                : "obstrucao_bombordo";
+
+        }
+
+
+        if (sinal.posicao === "lado_passagem") {
+
+            return cenario.ladoObstruido === "boreste"
+
+                ? "passagem_bombordo"
+
+                : "passagem_boreste";
+
+        }
+
+
+        return sinal.posicao;
+
+    }
+
+
+    // =================================================
+    // 44 — SELEÇÃO DOS SINAIS
+    //
+    // Sinais facultativos são selecionados
+    // conjuntamente nesta primeira versão.
+    //
+    // Sinais sujeitos à praticabilidade
+    // possuem condição independente.
+    // =================================================
+
+    function sinalSelecionado(sinal, cenario) {
+
+        if (sinal.dispensada) {
+
+            return cenario.exibirFacultativas === true;
+
+        }
+
+
+        switch (sinal.obrigatoriedade) {
+
+            case "obrigatoria":
+
+                return true;
+
+
+            case "facultativa":
+
+                return cenario.exibirFacultativas === true;
+
+
+            case "se_praticavel":
+
+                return cenario.bordosPraticaveis === true;
+
+
+            default:
+
+                return false;
+
+        }
+
+    }
+
+
+    // =================================================
+    // 45 — PROCESSAMENTO DAS LUZES
+    // =================================================
+
+    function processarLuz(sinal, cenario) {
+
+        const tipo = obterTipoLuz(sinal.tipo);
+
+
+        const geometria = avaliarVisibilidadeLuz(
+
+            tipo,
+
+            cenario.angulo
+
+        );
+
+
+        const selecionada = sinalSelecionado(
+
+            sinal,
+
+            cenario
+
+        );
+
+
+        const exibida =
+
+            selecionada &&
+
+            deveExibirLuzes(
+
+                cenario.observacao,
+
+                cenario.exibirLuzesDuranteDia
+
+            );
+
+
+        return {
+
+            ...sinal,
+
+            posicaoResolvida:
+
+                resolverPosicaoSinal(sinal, cenario),
+
+            cor: tipo.cor,
+
+            abertura: tipo.abertura,
+
+            setores: copiarDados(tipo.setores),
+
+            circular: tipo.circular,
+
+            intermitente: tipo.intermitente,
+
+            frequenciaMinima:
+
+                tipo.frequenciaMinima || null,
+
+            alcanceMinimo:
+
+                obterAlcanceLuz(
+
+                    tipo,
+
+                    cenario.comprimento
+
+                ),
+
+            selecionada,
+
+            exibida,
+
+            geometricamenteVisivel:
+
+                geometria.visivel,
+
+            visivel:
+
+                exibida && geometria.visivel,
+
+            limiteSetor:
+
+                geometria.limiteSetor
+
+        };
+
+    }
+
+
+    // =================================================
+    // 46 — PROCESSAMENTO DAS MARCAS
+    // =================================================
+
+    function processarMarca(sinal, cenario) {
+
+        const marca = obterMarca(sinal.tipo);
+
+
+        const selecionada = sinalSelecionado(
+
+            sinal,
+
+            cenario
+
+        );
+
+
+        const exibida =
+
+            selecionada &&
+
+            deveExibirMarcas(cenario.observacao);
+
+
+        return {
+
+            ...sinal,
+
+            posicaoResolvida:
+
+                resolverPosicaoSinal(sinal, cenario),
+
+            geometria: marca.geometria,
+
+            cor: marca.cor || "#111111",
+
+            selecionada,
+
+            exibida,
+
+            visivel: exibida,
+
+            visibilidadeEsquematica: true
+
+        };
+
+    }
+
+
+    // =================================================
+    // 47 — ELIMINAÇÃO DE DUPLICIDADES
+    //
+    // Preserva sinais iguais em posições
+    // ou níveis verticais diferentes.
+    // =================================================
+
+    function eliminarDuplicidades(lista) {
+
+        const mapa = new Map();
+
+
+        for (const sinal of lista) {
+
+            const chave = [
+
+                sinal.tipo,
+
+                sinal.posicao,
+
+                sinal.ordem
+
+            ].join("|");
+
+
+            if (!mapa.has(chave)) {
+
+                mapa.set(chave, sinal);
+
+                continue;
+
+            }
+
+
+            const anterior = mapa.get(chave);
+
+
+            const prioridade = item => {
+
+                if (item.dispensada) {
+
+                    return 0;
+
+                }
+
+                if (item.obrigatoriedade === "obrigatoria") {
+
+                    return 3;
+
+                }
+
+                if (item.obrigatoriedade === "se_praticavel") {
+
+                    return 2;
+
+                }
+
+                return 1;
+
+            };
+
+
+            if (
+
+                prioridade(sinal) >
+
+                prioridade(anterior)
+
+            ) {
+
+                mapa.set(chave, sinal);
+
+            }
+
+        }
+
+
+        return [...mapa.values()];
+
+    }
+
+
+    // =================================================
+    // 48 — ORDENAÇÃO DOS SINAIS
+    // =================================================
+
+    function ordenarSinais(lista) {
+
+        return [...lista].sort(
+
+            (a, b) => {
+
+                const posicao = a.posicao.localeCompare(
+
+                    b.posicao
+
+                );
+
+
+                if (posicao !== 0) {
+
+                    return posicao;
+
+                }
+
+
+                return b.ordem - a.ordem;
+
+            }
+
+        );
+
+    }
+
+
+    // =================================================
+    // 49 — PROCESSAMENTO COMPLETO DO CENÁRIO
+    // =================================================
+
+    function calcularCenario(dadosCenario = estado) {
+
+        const cenario = normalizarCenario(
+
+            dadosCenario
+
+        );
+
+
+        const resultado = criarResultadoCenario(
+
+            cenario
+
+        );
+
+
+        const validacao = validarCenario(cenario);
+
+
+        resultado.erros = [...validacao.erros];
+
+        resultado.avisos = [...validacao.avisos];
+
+
+        if (!validacao.valido) {
+
+            resultado.valido = false;
+
+            return resultado;
+
+        }
+
+
+        resultado.embarcacao = copiarDados(
+
+            obterEmbarcacao(cenario.embarcacao)
+
+        );
+
+
+        interpretarConfiguracao(
+
+            resultado,
+
+            cenario.embarcacao,
+
+            cenario
+
+        );
+
+
+        if (resultado.erros.length > 0) {
+
+            resultado.valido = false;
+
+            return resultado;
+
+        }
+
+
+        resultado.luzes = ordenarSinais(
+
+            eliminarDuplicidades(resultado.luzes)
+
+        ).map(
+
+            sinal => processarLuz(sinal, cenario)
+
+        );
+
+
+        resultado.marcas = ordenarSinais(
+
+            eliminarDuplicidades(resultado.marcas)
+
+        ).map(
+
+            sinal => processarMarca(sinal, cenario)
+
+        );
+
+
+        resultado.luzesExibidas =
+
+            resultado.luzes.filter(
+
+                sinal => sinal.exibida
+
+            );
+
+
+        resultado.marcasExibidas =
+
+            resultado.marcas.filter(
+
+                sinal => sinal.exibida
+
+            );
+
+
+        resultado.luzesVisiveis =
+
+            resultado.luzes.filter(
+
+                sinal => sinal.visivel
+
+            );
+
+
+        resultado.luzesNaoVisiveis =
+
+            resultado.luzes.filter(
+
+                sinal =>
+
+                    sinal.exibida &&
+
+                    !sinal.visivel
+
+            );
+
+
+        resultado.estatisticas = {
+
+            totalLuzes:
+
+                resultado.luzes.length,
+
+            totalMarcas:
+
+                resultado.marcas.length,
+
+            luzesExibidas:
+
+                resultado.luzesExibidas.length,
+
+            luzesVisiveis:
+
+                resultado.luzesVisiveis.length,
+
+            marcasExibidas:
+
+                resultado.marcasExibidas.length
+
+        };
+
+
+        if (
+
+            resultado.luzesVisiveis.some(
+
+                sinal => sinal.limiteSetor
+
+            )
+
+        ) {
+
+            adicionarObservacao(
+
+                resultado,
+
+                "O observador encontra-se em um limite geométrico nominal de setor. As tolerâncias reais de intensidade luminosa do Anexo I ainda não estão modeladas."
+
+            );
+
+        }
+
+
+        if (
+
+            resultado.luzesExibidas.some(
+
+                sinal => sinal.dispensada
+
+            )
+
+        ) {
+
+            adicionarObservacao(
+
+                resultado,
+
+                "O cenário inclui sinais dispensados de exibição obrigatória."
+
+            );
+
+        }
+
+
+        adicionarObservacao(
+
+            resultado,
+
+            "Configuração didática baseada no banco atual. A cobertura normativa ainda é parcial."
+
+        );
+
+
+        return resultado;
+
+    }
+
+
+    // =================================================
+    // 50 — ATUALIZAÇÃO DO ESTADO OPERACIONAL
+    // =================================================
+
+    function atualizarEstadoCenario(alteracoes = {}) {
+
+        const anterior = estado.embarcacao;
+
+
+        estado = normalizarCenario({
+
+            ...estado,
+
+            ...alteracoes
+
+        });
+
+
+        if (anterior !== estado.embarcacao) {
+
+            const condicoes =
+
+                obterCondicoesDisponiveis(
+
+                    estado.embarcacao
+
+                );
+
+
+            if (!condicoes.includes(estado.condicao)) {
+
+                estado.condicao =
+
+                    condicoes[0] || "making_way";
+
+            }
+
+
+            const registro = obterEmbarcacao(
+
+                estado.embarcacao
+
+            );
+
+
+            if (registro) {
+
+                if (
+
+                    Number.isFinite(
+
+                        registro.comprimentoMaximoExclusivo
+
+                    ) &&
+
+                    estado.comprimento >=
+
+                        registro.comprimentoMaximoExclusivo
+
+                ) {
+
+                    estado.comprimento =
+
+                        registro.comprimentoMaximoExclusivo - 1;
+
+                }
+
+
+                if (registro.modoOperacional) {
+
+                    estado.modoOperacional =
+
+                        registro.modoOperacional;
+
+                } else if (
+
+                    registro.modosOperacionais?.length
+
+                ) {
+
+                    estado.modoOperacional =
+
+                        registro.modosOperacionais[0];
+
+                } else {
+
+                    estado.modoOperacional = null;
+
+                }
+
+            }
+
+        }
+
+
+        resultadoAtual = calcularCenario(estado);
+
+
+        return resultadoAtual;
+
+    }
+
+
+    // =================================================
+    // 51 — TESTES INTERNOS DO MOTOR
+    // =================================================
+
+    function testarMotorNormativo() {
+
+        const casos = [
+
+            {
+
+                nome: "Propulsão mecânica com 50 m",
+
+                cenario: {
+
+                    embarcacao: "propulsao-mecanica",
+
+                    comprimento: 50
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.filter(
+
+                        s => s.tipo === "mastro"
+
+                    ).length === 2
+
+            },
+
+            {
+
+                nome: "Propulsão mecânica abaixo de 50 m",
+
+                cenario: {
+
+                    embarcacao: "propulsao-mecanica",
+
+                    comprimento: 49.9
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.filter(
+
+                        s => s.tipo === "mastro"
+
+                    ).length === 1
+
+            },
+
+            {
+
+                nome: "Reboque com exatamente 200 m",
+
+                cenario: {
+
+                    embarcacao: "rebocador-popa",
+
+                    comprimento: 30,
+
+                    comprimentoReboque: 200
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.filter(
+
+                        s => s.posicao === "grupo_reboque"
+
+                    ).length === 2
+
+            },
+
+            {
+
+                nome: "Reboque superior a 200 m",
+
+                cenario: {
+
+                    embarcacao: "rebocador-popa",
+
+                    comprimento: 30,
+
+                    comprimentoReboque: 200.1
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.filter(
+
+                        s => s.posicao === "grupo_reboque"
+
+                    ).length === 3
+
+            },
+
+            {
+
+                nome: "NUC sem seguimento",
+
+                cenario: {
+
+                    embarcacao: "sem-governo",
+
+                    comprimento: 80,
+
+                    condicao: "underway_no_way"
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.length === 2
+
+            },
+
+            {
+
+                nome: "NUC com seguimento",
+
+                cenario: {
+
+                    embarcacao: "sem-governo",
+
+                    comprimento: 80,
+
+                    condicao: "making_way"
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.length === 5 &&
+
+                    !r.luzesExibidas.some(
+
+                        s => s.tipo === "mastro"
+
+                    )
+
+            },
+
+            {
+
+                nome: "RAM fundeada",
+
+                cenario: {
+
+                    embarcacao: "manobra-restrita",
+
+                    comprimento: 80,
+
+                    condicao: "at_anchor"
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.length === 5
+
+            },
+
+            {
+
+                nome: "Dragagem fundeada sem obstrução",
+
+                cenario: {
+
+                    embarcacao: "dragagem",
+
+                    comprimento: 80,
+
+                    condicao: "at_anchor",
+
+                    existeObstrucao: false
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.length === 3
+
+            },
+
+            {
+
+                nome: "Dragagem fundeada com obstrução",
+
+                cenario: {
+
+                    embarcacao: "dragagem",
+
+                    comprimento: 80,
+
+                    condicao: "at_anchor",
+
+                    existeObstrucao: true
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.length === 7
+
+            },
+
+            {
+
+                nome: "Pesca sem arrasto — aparelho de 150 m",
+
+                cenario: {
+
+                    embarcacao: "pesca-sem-arrasto",
+
+                    comprimento: 40,
+
+                    aparelhoPesca: 150,
+
+                    condicao: "underway_no_way"
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.length === 2
+
+            },
+
+            {
+
+                nome: "Pesca sem arrasto — aparelho superior a 150 m",
+
+                cenario: {
+
+                    embarcacao: "pesca-sem-arrasto",
+
+                    comprimento: 40,
+
+                    aparelhoPesca: 150.1,
+
+                    condicao: "underway_no_way"
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.length === 3
+
+            },
+
+            {
+
+                nome: "Fundeada com 49,9 m — alternativa de uma luz",
+
+                cenario: {
+
+                    embarcacao: "fundeada",
+
+                    comprimento: 49.9,
+
+                    condicao: "at_anchor",
+
+                    alternativaFundeio: "uma-luz"
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.length === 1
+
+            },
+
+            {
+
+                nome: "Fundeada com exatamente 50 m",
+
+                cenario: {
+
+                    embarcacao: "fundeada",
+
+                    comprimento: 50,
+
+                    condicao: "at_anchor"
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.length === 2
+
+            },
+
+            {
+
+                nome: "Fundeada com exatamente 100 m",
+
+                cenario: {
+
+                    embarcacao: "fundeada",
+
+                    comprimento: 100,
+
+                    condicao: "at_anchor"
+
+                },
+
+                verificar: r =>
+
+                    r.iluminacaoConves?.obrigatoria === true
+
+            },
+
+            {
+
+                nome: "Encalhada com 11,9 m",
+
+                cenario: {
+
+                    embarcacao: "encalhada",
+
+                    comprimento: 11.9,
+
+                    condicao: "aground"
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.length === 1
+
+            },
+
+            {
+
+                nome: "Encalhada com exatamente 12 m",
+
+                cenario: {
+
+                    embarcacao: "encalhada",
+
+                    comprimento: 12,
+
+                    condicao: "aground"
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.length === 3
+
+            },
+
+            {
+
+                nome: "Praticagem sem seguimento",
+
+                cenario: {
+
+                    embarcacao: "praticagem",
+
+                    comprimento: 20,
+
+                    condicao: "underway_no_way"
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.length === 5
+
+            },
+
+            {
+
+                nome: "CBD sem sinais facultativos",
+
+                cenario: {
+
+                    embarcacao: "restrita-calado",
+
+                    comprimento: 200,
+
+                    exibirFacultativas: false
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.length === 5
+
+            },
+
+            {
+
+                nome: "CBD com sinais facultativos",
+
+                cenario: {
+
+                    embarcacao: "restrita-calado",
+
+                    comprimento: 200,
+
+                    exibirFacultativas: true
+
+                },
+
+                verificar: r =>
+
+                    r.luzesExibidas.length === 8
+
+            }
+
+        ];
+
+
+        const resultados = casos.map(caso => {
+
+            try {
+
+                const resultado = calcularCenario({
+
+                    ...criarEstadoInicial(),
+
+                    ...caso.cenario
+
+                });
+
+
+                return {
+
+                    nome: caso.nome,
+
+                    aprovado:
+
+                        resultado.valido &&
+
+                        caso.verificar(resultado),
+
+                    erros: resultado.erros
+
+                };
+
+            } catch (erro) {
+
+                return {
+
+                    nome: caso.nome,
+
+                    aprovado: false,
+
+                    erros: [erro.message]
+
+                };
+
+            }
+
+        });
+
+
+        return {
+
+            total: resultados.length,
+
+            aprovados:
+
+                resultados.filter(
+
+                    item => item.aprovado
+
+                ).length,
+
+            reprovados:
+
+                resultados.filter(
+
+                    item => !item.aprovado
+
+                ).length,
+
+            resultados
+
+        };
+
+    }
+
+
+    // =================================================
+    // FIM DA PARTE 2
+    //
+    // Inserir a Parte 3 imediatamente abaixo.
+    //
+    // NÃO ENCERRAR A FUNÇÃO PRINCIPAL.
+    // =================================================
