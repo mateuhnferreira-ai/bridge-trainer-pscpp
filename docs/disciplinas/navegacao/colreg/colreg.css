@@ -3194,3 +3194,886 @@
    Disciplina: navegacao
    Aula: colreg
 ===================================================== */
+/* =====================================================
+   38 — CAMADA DE COMPATIBILIDADE VISUAL
+
+   COLREG.CSS — ATUALIZAÇÃO 3.1
+
+   Compatibilidade entre o HTML atual
+   e os seletores das versões anteriores.
+
+   Não altera:
+   - Identificadores permanentes
+   - Sistema de progresso
+   - Pomodoro
+   - Controladores JavaScript
+   - Navegação modular
+   - Conteúdo normativo
+===================================================== */
+
+
+/* =====================================================
+   38.1 — BOTÕES SECUNDÁRIOS INDEPENDENTES
+===================================================== */
+
+.colreg-page .colreg-button-secondary,
+.colreg-page #colreg-rule-search-clear,
+.colreg-page #pomodoro-btn-pause,
+.colreg-page #pomodoro-btn-pause:disabled,
+.colreg-page #pomodoro-btn-zerar,
+.colreg-page #pomodoro-btn-reset,
+.colreg-page #colreg-pomodoro button,
+.colreg-page #colreg-progresso button,
+.colreg-page .colreg-module-footer a,
+.colreg-page #colreg-rule-prev,
+.colreg-page #colreg-rule-next {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    min-height: 46px;
+
+    margin: 0;
+    padding: 12px 18px;
+
+    border: 1px solid #c6dce7;
+    border-radius: 10px;
+
+    background: var(--cr-primary-light);
+    color: var(--cr-primary);
+
+    font-size: 0.88rem;
+    font-weight: 700;
+    line-height: 1.4;
+
+    text-align: center;
+    text-decoration: none;
+
+    white-space: normal;
+
+    box-shadow: none;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+
+}
+
+
+.colreg-page .colreg-button-secondary:hover:not(:disabled),
+.colreg-page #colreg-rule-search-clear:hover,
+.colreg-page #colreg-pomodoro button:hover:not(:disabled),
+.colreg-page #colreg-progresso button:hover:not(:disabled),
+.colreg-page .colreg-module-footer a:hover,
+.colreg-page #colreg-rule-prev:hover:not(:disabled),
+.colreg-page #colreg-rule-next:hover:not(:disabled) {
+
+    background: var(--cr-primary);
+    border-color: var(--cr-primary);
+
+    color: #ffffff;
+
+}
+
+
+/* Botões de ação principal */
+
+.colreg-page #pomodoro-btn-start,
+.colreg-page #colreg-progresso button {
+
+    background: var(--cr-primary);
+    border-color: var(--cr-primary);
+
+    color: #ffffff;
+
+}
+
+
+.colreg-page #pomodoro-btn-start:hover:not(:disabled),
+.colreg-page #colreg-progresso button:hover:not(:disabled) {
+
+    background: var(--cr-primary-hover);
+
+}
+
+
+/* Botões desabilitados */
+
+.colreg-page #colreg-pomodoro button:disabled,
+.colreg-page #colreg-progresso button:disabled,
+.colreg-page #colreg-rule-prev:disabled,
+.colreg-page #colreg-rule-next:disabled {
+
+    background: #e8eef2;
+    border-color: #d8e1e7;
+
+    color: #657985;
+
+    cursor: not-allowed;
+
+    box-shadow: none;
+
+}
+
+
+/* =====================================================
+   38.2 — IDENTIFICAÇÃO DA AULA
+===================================================== */
+
+.colreg-page #colreg-identificacao dl {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 8px 20px;
+
+    margin: 20px 0 0;
+    padding: 20px;
+
+    border: 1px solid var(--cr-border);
+    border-radius: 12px;
+
+    background: var(--cr-surface-soft);
+
+}
+
+
+.colreg-page #colreg-identificacao dt {
+
+    margin: 0;
+    padding: 10px 0;
+
+    color: var(--cr-primary);
+
+    font-size: 0.9rem;
+    font-weight: 750;
+
+    border-bottom: 1px solid var(--cr-border);
+
+}
+
+
+.colreg-page #colreg-identificacao dd {
+
+    min-width: 0;
+
+    margin: 0;
+    padding: 10px 0;
+
+    color: var(--cr-text);
+
+    font-size: 0.9rem;
+    line-height: 1.6;
+
+    border-bottom: 1px solid var(--cr-border);
+
+}
+
+
+.colreg-page #colreg-identificacao dt:last-of-type,
+.colreg-page #colreg-identificacao dd:last-of-type {
+
+    border-bottom: 0;
+
+}
+
+
+/* Compatibilidade com identificação em cartões */
+
+.colreg-page #colreg-identificacao .colreg-identificacao-grid,
+.colreg-page #colreg-identificacao .colreg-identification-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+
+    margin-top: 20px;
+
+}
+
+
+.colreg-page #colreg-identificacao .colreg-identificacao-grid > div,
+.colreg-page #colreg-identificacao .colreg-identification-grid > div {
+
+    min-width: 0;
+
+    padding: 16px;
+
+    border: 1px solid var(--cr-border);
+    border-radius: 10px;
+
+    background: var(--cr-surface-soft);
+
+}
+
+
+/* =====================================================
+   38.3 — POMODORO
+===================================================== */
+
+.colreg-page #colreg-pomodoro .pomodoro-controles,
+.colreg-page #colreg-pomodoro .pomodoro-botoes,
+.colreg-page #colreg-pomodoro .pomodoro-actions {
+
+    display: flex;
+
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 20px;
+
+}
+
+
+.colreg-page #colreg-pomodoro button {
+
+    min-width: 100px;
+
+    margin: 4px 6px 4px 0;
+
+}
+
+
+.colreg-page #pomodoro-restante {
+
+    color: var(--cr-primary);
+
+    font-variant-numeric: tabular-nums;
+
+    font-weight: 650;
+
+}
+
+
+/* =====================================================
+   38.4 — PAINEL DE PESQUISA
+
+   Compatibilidade:
+   colreg-search
+   colreg-search-panel
+===================================================== */
+
+.colreg-page .colreg-search {
+
+    display: block;
+
+    width: 100%;
+    min-width: 0;
+
+    margin: 20px 0;
+    padding: 22px;
+
+    border: 1px solid var(--cr-border);
+    border-radius: 14px;
+
+    background: var(--cr-surface-soft);
+    color: var(--cr-text);
+
+}
+
+
+.colreg-page .colreg-search label {
+
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: var(--cr-navy);
+
+    font-size: 0.9rem;
+    font-weight: 700;
+
+}
+
+
+.colreg-page .colreg-search-row {
+
+    display: flex;
+
+    align-items: stretch;
+
+    gap: 10px;
+
+    width: 100%;
+    min-width: 0;
+
+}
+
+
+.colreg-page .colreg-search-row #colreg-rule-search {
+
+    flex: 1;
+
+    min-width: 0;
+    width: 100%;
+
+}
+
+
+.colreg-page #colreg-rule-search-clear {
+
+    flex-shrink: 0;
+
+}
+
+
+.colreg-page #colreg-rule-search-status {
+
+    margin: 12px 0;
+
+    color: var(--cr-muted);
+
+    font-size: 0.85rem;
+
+}
+
+
+/* =====================================================
+   38.5 — FILTROS NORMATIVOS
+
+   Compatibilidade:
+   colreg-filters
+   colreg-filter
+===================================================== */
+
+.colreg-page .colreg-filters {
+
+    display: flex;
+
+    flex-wrap: wrap;
+    align-items: center;
+
+    gap: 8px;
+
+    margin: 18px 0 22px;
+
+}
+
+
+.colreg-page .colreg-filter,
+.colreg-page #colreg-regras button[data-colreg-filter] {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 44px;
+
+    margin: 0;
+    padding: 10px 15px;
+
+    border: 1px solid #c8dbe5;
+    border-radius: 9px;
+
+    background: #ffffff;
+    color: var(--cr-primary);
+
+    font-size: 0.82rem;
+    font-weight: 700;
+    line-height: 1.4;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+
+}
+
+
+.colreg-page .colreg-filter:hover,
+.colreg-page #colreg-regras button[data-colreg-filter]:hover {
+
+    background: var(--cr-primary-light);
+    border-color: #86b0c4;
+
+}
+
+
+.colreg-page .colreg-filter.active,
+.colreg-page .colreg-filter.ativo,
+.colreg-page .colreg-filter[aria-pressed="true"],
+.colreg-page #colreg-regras button[data-colreg-filter].active,
+.colreg-page #colreg-regras button[data-colreg-filter].ativo,
+.colreg-page #colreg-regras button[data-colreg-filter][aria-pressed="true"] {
+
+    background: var(--cr-primary);
+    border-color: var(--cr-primary);
+
+    color: #ffffff;
+
+}
+
+
+/* =====================================================
+   38.6 — ÍNDICE DA BIBLIOTECA NORMATIVA
+===================================================== */
+
+.colreg-page .colreg-library-sidebar {
+
+    display: block;
+
+    width: 100%;
+    min-width: 0;
+
+    margin: 0;
+    padding: 18px;
+
+    border: 1px solid var(--cr-border);
+    border-radius: 14px;
+
+    background: var(--cr-surface-soft);
+    color: var(--cr-text);
+
+}
+
+
+.colreg-page .colreg-sidebar-header {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12px;
+
+    padding-bottom: 14px;
+
+    border-bottom: 1px solid var(--cr-border);
+
+}
+
+
+.colreg-page .colreg-sidebar-header h3,
+.colreg-page .colreg-sidebar-header h4 {
+
+    margin: 0;
+
+    color: var(--cr-navy);
+
+    font-size: 1rem;
+
+}
+
+
+.colreg-page #colreg-rule-count {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 42px;
+    min-height: 28px;
+
+}
+
+
+/* =====================================================
+   38.7 — CABEÇALHO DA REGRA SELECIONADA
+===================================================== */
+
+.colreg-page .colreg-rule-header {
+
+    margin-bottom: 18px;
+    padding-bottom: 18px;
+
+    border-bottom: 1px solid var(--cr-border);
+
+}
+
+
+.colreg-page #colreg-rule-part {
+
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: var(--cr-primary);
+
+    font-size: 0.75rem;
+    font-weight: 800;
+
+    letter-spacing: 1.2px;
+
+}
+
+
+/* =====================================================
+   38.8 — SELETOR DE IDIOMAS
+===================================================== */
+
+.colreg-page .colreg-language-selector {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 6px;
+
+    margin: 20px 0;
+    padding: 6px;
+
+    border: 1px solid var(--cr-border);
+    border-radius: 12px;
+
+    background: #edf3f7;
+
+}
+
+
+.colreg-page .colreg-language-selector button {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+
+    padding: 10px 6px;
+
+    border: 1px solid transparent;
+    border-radius: 8px;
+
+    background: transparent;
+    color: var(--cr-primary);
+
+    font-size: 0.85rem;
+    font-weight: 700;
+
+}
+
+
+.colreg-page .colreg-language-selector button:hover {
+
+    background: #dbe9f1;
+
+}
+
+
+.colreg-page .colreg-language-selector button.active,
+.colreg-page .colreg-language-selector button.ativo,
+.colreg-page .colreg-language-selector button[aria-pressed="true"] {
+
+    background: var(--cr-primary);
+    color: #ffffff;
+
+    box-shadow:
+        0 2px 6px rgba(15, 48, 67, 0.12);
+
+}
+
+
+/* =====================================================
+   38.9 — PAINÉIS COMPLEMENTARES DA BIBLIOTECA
+===================================================== */
+
+.colreg-page #colreg-rule-viewer .colreg-analysis,
+.colreg-page #colreg-rule-viewer .colreg-application,
+.colreg-page #colreg-rule-viewer .colreg-related,
+.colreg-page #colreg-rule-viewer .colreg-reference {
+
+    min-width: 0;
+
+    margin-top: 18px;
+    padding: 20px;
+
+    border: 1px solid var(--cr-border);
+    border-radius: 12px;
+
+    background: var(--cr-surface-soft);
+    color: var(--cr-text);
+
+}
+
+
+.colreg-page #colreg-rule-viewer .colreg-analysis {
+
+    border-left: 4px solid var(--cr-primary);
+
+}
+
+
+.colreg-page #colreg-rule-viewer .colreg-application {
+
+    background: #edf7f1;
+
+    border-color: #cce4d5;
+    border-left: 4px solid var(--cr-success);
+
+    color: #214b35;
+
+}
+
+
+.colreg-page #colreg-rule-viewer .colreg-reference {
+
+    background: #f4f1e9;
+
+    border-color: #e2d8bd;
+    border-left: 4px solid var(--cr-gold);
+
+    color: #54451f;
+
+}
+
+
+.colreg-page #colreg-rule-viewer .colreg-analysis h4,
+.colreg-page #colreg-rule-viewer .colreg-application h4,
+.colreg-page #colreg-rule-viewer .colreg-related h4,
+.colreg-page #colreg-rule-viewer .colreg-reference h4 {
+
+    margin: 0 0 12px;
+
+    font-size: 1rem;
+
+}
+
+
+/* =====================================================
+   38.10 — ORGANIZAÇÃO DOS MÓDULOS
+===================================================== */
+
+.colreg-page .colreg-module-card .colreg-module-icon {
+
+    flex-shrink: 0;
+
+}
+
+
+.colreg-page .colreg-module-card .colreg-module-number {
+
+    display: block;
+
+    margin: 4px 0;
+
+    color: var(--cr-gold);
+
+    font-size: 0.85rem;
+    font-weight: 800;
+
+}
+
+
+/* =====================================================
+   38.11 — RESPONSIVIDADE DA BIBLIOTECA
+
+   Mantém duas colunas quando houver
+   espaço suficiente no tablet.
+===================================================== */
+
+@media (min-width: 851px) {
+
+    .colreg-page .colreg-library-layout {
+
+        grid-template-columns:
+            minmax(240px, 0.85fr)
+            minmax(0, 2fr);
+
+        gap: 18px;
+
+    }
+
+}
+
+
+@media (min-width: 701px) and (max-width: 850px) {
+
+    .colreg-page .colreg-library-layout {
+
+        grid-template-columns:
+            minmax(200px, 0.85fr)
+            minmax(0, 1.6fr);
+
+        gap: 12px;
+
+    }
+
+
+    .colreg-page .colreg-library-sidebar {
+
+        padding: 12px;
+
+    }
+
+
+    .colreg-page .colreg-rule-viewer {
+
+        padding: 16px;
+
+    }
+
+
+    .colreg-page .colreg-rule-list {
+
+        max-height: 65vh;
+
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .colreg-page .colreg-library-layout {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .colreg-page .colreg-library-sidebar {
+
+        padding: 14px;
+
+    }
+
+
+    .colreg-page .colreg-rule-list {
+
+        max-height: 300px;
+
+    }
+
+}
+
+
+/* =====================================================
+   38.12 — AJUSTES PARA SMARTPHONES
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .colreg-page .colreg-search {
+
+        padding: 14px;
+
+    }
+
+
+    .colreg-page .colreg-search-row {
+
+        flex-wrap: wrap;
+
+    }
+
+
+    .colreg-page #colreg-rule-search-clear {
+
+        width: 100%;
+
+    }
+
+
+    .colreg-page .colreg-filters {
+
+        gap: 6px;
+
+    }
+
+
+    .colreg-page .colreg-filter,
+    .colreg-page #colreg-regras button[data-colreg-filter] {
+
+        flex-grow: 1;
+
+        padding: 10px 12px;
+
+        font-size: 0.78rem;
+
+    }
+
+
+    .colreg-page #colreg-identificacao dl {
+
+        grid-template-columns: 1fr;
+
+        gap: 0;
+
+        padding: 14px;
+
+    }
+
+
+    .colreg-page #colreg-identificacao dt {
+
+        padding-bottom: 4px;
+
+        border-bottom: 0;
+
+    }
+
+
+    .colreg-page #colreg-identificacao dd {
+
+        padding-top: 0;
+        padding-bottom: 14px;
+
+    }
+
+
+    .colreg-page #colreg-identificacao .colreg-identificacao-grid,
+    .colreg-page #colreg-identificacao .colreg-identification-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .colreg-page #colreg-pomodoro button {
+
+        min-width: 80px;
+
+        padding: 10px 14px;
+
+        font-size: 0.8rem;
+
+    }
+
+
+    .colreg-page .colreg-module-footer a {
+
+        width: 100%;
+
+    }
+
+
+    .colreg-page .colreg-language-selector button {
+
+        font-size: 0.78rem;
+
+    }
+
+}
+
+
+/* =====================================================
+   FIM DA ATUALIZAÇÃO 3.1
+
+   CAMADA DE COMPATIBILIDADE VISUAL
+
+   BRIDGE TRAINER PSCPP
+   RIPEAM INTERACTIVE TRAINER
+===================================================== */
