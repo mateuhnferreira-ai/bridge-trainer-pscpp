@@ -8938,26 +8938,2881 @@
     // =================================================
     // 120 — MONTAGEM DA INTERFACE
     // =================================================
+       /* =================================================
+       PARTE 3 — MOTOR DE REPRESENTAÇÃO GRÁFICA
+
+       BRIDGE TRAINER PSCPP
+       RIPEAM INTERACTIVE TRAINER
+
+       Renderização SVG independente.
+       Sem imagens ou bibliotecas externas.
+    ================================================= */
+
+
     // =================================================
-    // COMPLEMENTO — CATÁLOGO DE MARCAS DIURNAS
+    // 52 — CONFIGURAÇÃO GRÁFICA
+    //
+    // Dimensões exclusivamente didáticas.
+    // Não representam medidas do Anexo I.
     // =================================================
 
-    function renderizarCatalogoMarcas() {
+    const GRAFICOS = Object.freeze({
 
-        const marcas = Object.values(
+        largura: 720,
 
-            DADOS.marcas || {}
+        altura: 400,
+
+        centroX: 360,
+
+        linhaAgua: 302,
+
+        escalaLongitudinal: 2.6,
+
+        escalaTransversal: 2.1,
+
+        escalaVertical: 1.8,
+
+        raioLuz: 5.5,
+
+        raioMarca: 10,
+
+        centroSetoresX: 200,
+
+        centroSetoresY: 200,
+
+        raioSetores: 145
+
+    });
+
+
+    // =================================================
+    // 53 — SISTEMA DE COORDENADAS DA EMBARCAÇÃO
+    //
+    // x positivo = vante
+    // y positivo = boreste
+    // z positivo = acima da linha d'água
+    //
+    // Sistema esquemático, sem escala física.
+    // =================================================
+
+    const POSICOES_GRAFICAS = Object.freeze({
+
+        mastro_vante: {
+
+            x: 60, y: 0, z: 92
+
+        },
+
+        mastro_re: {
+
+            x: -58, y: 0, z: 116
+
+        },
+
+        mastro: {
+
+            x: 0, y: 0, z: 104
+
+        },
+
+        topo_mastro: {
+
+            x: 0, y: 0, z: 115
+
+        },
+
+        topo_mastro_vante: {
+
+            x: 60, y: 0, z: 112
+
+        },
+
+        grupo_reboque: {
+
+            x: 60, y: 0, z: 80
+
+        },
+
+        sinais_centrais: {
+
+            x: 0, y: 0, z: 100
+
+        },
+
+        proa: {
+
+            x: 95, y: 0, z: 48
+
+        },
+
+        popa: {
+
+            x: -98, y: 0, z: 29
+
+        },
+
+        boreste: {
+
+            x: 35, y: 20, z: 35
+
+        },
+
+        bombordo: {
+
+            x: 35, y: -20, z: 35
+
+        },
+
+        proa_boreste: {
+
+            x: 90, y: 20, z: 35
+
+        },
+
+        proa_bombordo: {
+
+            x: 90, y: -20, z: 35
+
+        },
+
+        melhor_visibilidade: {
+
+            x: 0, y: 0, z: 105
+
+        },
+
+        direcao_aparelho_pesca: {
+
+            x: -45, y: 35, z: 65
+
+        },
+
+        obstrucao_boreste: {
+
+            x: 0, y: 42, z: 65
+
+        },
+
+        obstrucao_bombordo: {
+
+            x: 0, y: -42, z: 65
+
+        },
+
+        passagem_boreste: {
+
+            x: 0, y: 42, z: 65
+
+        },
+
+        passagem_bombordo: {
+
+            x: 0, y: -42, z: 65
+
+        },
+
+        extremidade_verga_boreste: {
+
+            x: 60, y: 38, z: 88
+
+        },
+
+        extremidade_verga_bombordo: {
+
+            x: 60, y: -38, z: 88
+
+        }
+
+    });
+
+
+    // =================================================
+    // 54 — CLASSES VISUAIS DAS CORES
+    // =================================================
+
+    const CLASSES_CORES = Object.freeze({
+
+        branca: "white",
+
+        vermelha: "red",
+
+        verde: "green",
+
+        amarela: "yellow"
+
+    });
+
+
+    // =================================================
+    // 55 — PROJEÇÃO DA EMBARCAÇÃO
+    //
+    // Projeção ortográfica horizontal.
+    //
+    // Não simula perspectiva, distância,
+    // ocultação real ou movimento do mar.
+    // =================================================
+
+    function projetarPonto(
+
+        x,
+
+        y,
+
+        z,
+
+        angulo
+
+    ) {
+
+        const a = grausParaRadianos(
+
+            normalizarAngulo(angulo) ?? 0
 
         );
 
 
-        if (!marcas.length) {
+        const longitudinal =
+
+            x * GRAFICOS.escalaLongitudinal;
+
+
+        const transversal =
+
+            y * GRAFICOS.escalaTransversal;
+
+
+        return {
+
+            x:
+
+                GRAFICOS.centroX +
+
+                longitudinal * Math.sin(a) -
+
+                transversal * Math.cos(a),
+
+
+            y:
+
+                GRAFICOS.linhaAgua -
+
+                z * GRAFICOS.escalaVertical,
+
+
+            profundidade:
+
+                x * Math.cos(a) +
+
+                y * Math.sin(a)
+
+        };
+
+    }
+
+
+    function formatarCoordenada(valor) {
+
+        return Number(valor.toFixed(2));
+
+    }
+
+
+    function projetarPoligono(pontos, angulo) {
+
+        return pontos.map(ponto => {
+
+            const p = projetarPonto(
+
+                ponto[0],
+
+                ponto[1],
+
+                ponto[2],
+
+                angulo
+
+            );
+
+
+            return [
+
+                formatarCoordenada(p.x),
+
+                formatarCoordenada(p.y)
+
+            ].join(",");
+
+        }).join(" ");
+
+    }
+
+
+    // =================================================
+    // 56 — LINHAS E POLÍGONOS SVG
+    // =================================================
+
+    function criarLinhaSVG(
+
+        pontoA,
+
+        pontoB,
+
+        angulo,
+
+        classe = "lm-mast"
+
+    ) {
+
+        const a = projetarPonto(
+
+            ...pontoA,
+
+            angulo
+
+        );
+
+
+        const b = projetarPonto(
+
+            ...pontoB,
+
+            angulo
+
+        );
+
+
+        return `
+
+            <line
+
+                x1="${formatarCoordenada(a.x)}"
+
+                y1="${formatarCoordenada(a.y)}"
+
+                x2="${formatarCoordenada(b.x)}"
+
+                y2="${formatarCoordenada(b.y)}"
+
+                class="${classe}"
+
+            />
+
+        `;
+
+    }
+
+
+    function criarPoligonoSVG(
+
+        pontos,
+
+        angulo,
+
+        classe
+
+    ) {
+
+        return `
+
+            <polygon
+
+                points="${projetarPoligono(
+
+                    pontos,
+
+                    angulo
+
+                )}"
+
+                class="${classe}"
+
+            />
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 57 — MODELO GEOMÉTRICO DO CASCO
+    // =================================================
+
+    function obterGeometriaCasco() {
+
+        const secoes = [
+
+            { x: -100, boca: 15 },
+
+            { x: -80, boca: 23 },
+
+            { x: 0, boca: 25 },
+
+            { x: 65, boca: 21 },
+
+            { x: 90, boca: 12 },
+
+            { x: 105, boca: 0 }
+
+        ];
+
+
+        const faces = [];
+
+
+        for (
+
+            let i = 0;
+
+            i < secoes.length - 1;
+
+            i++
+
+        ) {
+
+            const a = secoes[i];
+
+            const b = secoes[i + 1];
+
+
+            for (const lado of [-1, 1]) {
+
+                faces.push([
+
+                    [a.x, lado * a.boca, 23],
+
+                    [b.x, lado * b.boca, 23],
+
+                    [b.x, lado * b.boca * 0.8, 0],
+
+                    [a.x, lado * a.boca * 0.8, 0]
+
+                ]);
+
+            }
+
+        }
+
+
+        // Espelho de popa.
+
+        faces.push([
+
+            [-100, -15, 23],
+
+            [-100, 15, 23],
+
+            [-100, 12, 0],
+
+            [-100, -12, 0]
+
+        ]);
+
+
+        return faces;
+
+    }
+
+
+    // =================================================
+    // 58 — GEOMETRIA DA SUPERESTRUTURA
+    // =================================================
+
+    function criarBlocoGeometrico(
+
+        xMin,
+
+        xMax,
+
+        yMin,
+
+        yMax,
+
+        zMin,
+
+        zMax
+
+    ) {
+
+        return [
+
+            [
+
+                [xMin, yMin, zMin],
+
+                [xMax, yMin, zMin],
+
+                [xMax, yMin, zMax],
+
+                [xMin, yMin, zMax]
+
+            ],
+
+            [
+
+                [xMin, yMax, zMin],
+
+                [xMax, yMax, zMin],
+
+                [xMax, yMax, zMax],
+
+                [xMin, yMax, zMax]
+
+            ],
+
+            [
+
+                [xMin, yMin, zMin],
+
+                [xMin, yMax, zMin],
+
+                [xMin, yMax, zMax],
+
+                [xMin, yMin, zMax]
+
+            ],
+
+            [
+
+                [xMax, yMin, zMin],
+
+                [xMax, yMax, zMin],
+
+                [xMax, yMax, zMax],
+
+                [xMax, yMin, zMax]
+
+            ]
+
+        ];
+
+    }
+
+
+    function obterGeometriaSuperestrutura() {
+
+        return [
+
+            ...criarBlocoGeometrico(
+
+                -82, -28,
+
+                -19, 19,
+
+                23, 45
+
+            ),
+
+            ...criarBlocoGeometrico(
+
+                -75, -35,
+
+                -17, 17,
+
+                45, 58
+
+            ),
+
+            ...criarBlocoGeometrico(
+
+                -66, -48,
+
+                -8, 8,
+
+                58, 72
+
+            )
+
+        ];
+
+    }
+
+
+    // =================================================
+    // 59 — PROFUNDIDADE DAS FACES
+    // =================================================
+
+    function calcularProfundidadeFace(
+
+        pontos,
+
+        angulo
+
+    ) {
+
+        const total = pontos.reduce(
+
+            (soma, ponto) =>
+
+                soma +
+
+                projetarPonto(
+
+                    ...ponto,
+
+                    angulo
+
+                ).profundidade,
+
+            0
+
+        );
+
+
+        return total / pontos.length;
+
+    }
+
+
+    // =================================================
+    // 60 — RENDERIZAÇÃO DO CASCO
+    // =================================================
+
+    function renderizarCascoSVG(angulo) {
+
+        const faces = obterGeometriaCasco();
+
+
+        return faces.sort(
+
+            (a, b) =>
+
+                calcularProfundidadeFace(a, angulo) -
+
+                calcularProfundidadeFace(b, angulo)
+
+        ).map(
+
+            face => criarPoligonoSVG(
+
+                face,
+
+                angulo,
+
+                "lm-hull"
+
+            )
+
+        ).join("");
+
+    }
+
+
+    // =================================================
+    // 61 — RENDERIZAÇÃO DA SUPERESTRUTURA
+    // =================================================
+
+    function renderizarSuperestruturaSVG(angulo) {
+
+        const faces =
+
+            obterGeometriaSuperestrutura();
+
+
+        return faces.sort(
+
+            (a, b) =>
+
+                calcularProfundidadeFace(a, angulo) -
+
+                calcularProfundidadeFace(b, angulo)
+
+        ).map(
+
+            face => criarPoligonoSVG(
+
+                face,
+
+                angulo,
+
+                "lm-superstructure"
+
+            )
+
+        ).join("");
+
+    }
+
+
+    // =================================================
+    // 62 — RENDERIZAÇÃO DOS MASTROS
+    // =================================================
+
+    function renderizarMastrosSVG(angulo) {
+
+        return [
+
+            criarLinhaSVG(
+
+                [60, 0, 23],
+
+                [60, 0, 105],
+
+                angulo
+
+            ),
+
+            criarLinhaSVG(
+
+                [-58, 0, 72],
+
+                [-58, 0, 125],
+
+                angulo
+
+            ),
+
+            criarLinhaSVG(
+
+                [0, 0, 23],
+
+                [0, 0, 120],
+
+                angulo
+
+            )
+
+        ].join("");
+
+    }
+
+
+    // =================================================
+    // 63 — POSICIONAMENTO DOS SINAIS
+    //
+    // Ordem 1 = elemento inferior.
+    //
+    // Os espaçamentos são gráficos e não
+    // correspondem às dimensões do Anexo I.
+    // =================================================
+
+    function obterPosicaoGrafica(sinal) {
+
+        const id =
+
+            sinal.posicaoResolvida ||
+
+            sinal.posicao;
+
+
+        const base = POSICOES_GRAFICAS[id];
+
+
+        if (!base) {
+
+            registrarAviso(
+
+                "Posição gráfica não implementada: " +
+
+                id
+
+            );
+
+            return null;
+
+        }
+
+
+        const posicao = { ...base };
+
+
+        const espacamento =
+
+            sinal.natureza === "marca"
+
+                ? 14
+
+                : 11;
+
+
+        const gruposVerticais = [
+
+            "grupo_reboque",
+
+            "sinais_centrais",
+
+            "topo_mastro",
+
+            "popa",
+
+            "obstrucao_boreste",
+
+            "obstrucao_bombordo",
+
+            "passagem_boreste",
+
+            "passagem_bombordo"
+
+        ];
+
+
+        if (gruposVerticais.includes(id)) {
+
+            posicao.z +=
+
+                (sinal.ordem - 1) *
+
+                espacamento;
+
+        }
+
+
+        // ---------------------------------------------
+        // Fundeio:
+        // a luz de vante permanece mais alta.
+        // ---------------------------------------------
+
+        if (
+
+            sinal.conjunto === "fundeio_duas_luzes"
+
+        ) {
+
+            posicao.z =
+
+                sinal.posicao === "proa"
+
+                    ? 70
+
+                    : 45;
+
+        }
+
+
+        // ---------------------------------------------
+        // Luz de mastro a ré:
+        // posição mais elevada.
+        // ---------------------------------------------
+
+        if (id === "mastro_re") {
+
+            posicao.z = 116;
+
+        }
+
+
+        return posicao;
+
+    }
+
+
+    // =================================================
+    // 64 — PROJEÇÃO DOS SINAIS
+    // =================================================
+
+    function projetarSinal(sinal, angulo) {
+
+        const posicao = obterPosicaoGrafica(sinal);
+
+
+        if (!posicao) {
+
+            return null;
+
+        }
+
+
+        return projetarPonto(
+
+            posicao.x,
+
+            posicao.y,
+
+            posicao.z,
+
+            angulo
+
+        );
+
+    }
+
+
+    // =================================================
+    // 65 — REPRESENTAÇÃO DE UMA LUZ
+    // =================================================
+
+    function renderizarLuzSVG(sinal, angulo) {
+
+        if (!sinal.visivel) {
+
+            return "";
+
+        }
+
+
+        const p = projetarSinal(sinal, angulo);
+
+
+        if (!p) {
+
+            return "";
+
+        }
+
+
+        const cor =
+
+            CLASSES_CORES[sinal.cor] || "white";
+
+
+        const x = formatarCoordenada(p.x);
+
+        const y = formatarCoordenada(p.y);
+
+
+        const descricao = escaparHTML(
+
+            sinal.nomePt +
+
+            " — " +
+
+            (sinal.referencia || "")
+
+        );
+
+
+        return `
+
+            <g
+
+                class="lm-light"
+
+                data-lm-flashing="${
+
+                    sinal.intermitente ? "true" : "false"
+
+                }"
+
+                data-lm-frequency="${
+
+                    sinal.frequenciaMinima || 0
+
+                }"
+
+            >
+
+                <title>${descricao}</title>
+
+
+                <circle
+
+                    cx="${x}"
+
+                    cy="${y}"
+
+                    r="13"
+
+                    class="lm-light-${cor}"
+
+                    opacity="0.10"
+
+                />
+
+
+                <circle
+
+                    cx="${x}"
+
+                    cy="${y}"
+
+                    r="9"
+
+                    class="lm-light-${cor}"
+
+                    opacity="0.22"
+
+                />
+
+
+                <circle
+
+                    cx="${x}"
+
+                    cy="${y}"
+
+                    r="${GRAFICOS.raioLuz}"
+
+                    class="lm-light-${cor} lm-light-glow"
+
+                />
+
+            </g>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 66 — GEOMETRIA DAS MARCAS DIURNAS
+    // =================================================
+
+    function criarFormaMarcaSVG(
+
+        geometria,
+
+        x,
+
+        y,
+
+        raio = GRAFICOS.raioMarca
+
+    ) {
+
+        switch (geometria) {
+
+            // -----------------------------------------
+            // Esfera
+            // -----------------------------------------
+
+            case "circulo":
+
+                return `
+
+                    <circle
+
+                        cx="${x}"
+
+                        cy="${y}"
+
+                        r="${raio}"
+
+                        class="lm-day-shape"
+
+                    />
+
+                `;
+
+
+            // -----------------------------------------
+            // Cone com vértice para cima
+            // -----------------------------------------
+
+            case "triangulo-cima":
+
+                return `
+
+                    <polygon
+
+                        points="
+
+                            ${x},${y - raio}
+
+                            ${x + raio},${y + raio}
+
+                            ${x - raio},${y + raio}
+
+                        "
+
+                        class="lm-day-shape"
+
+                    />
+
+                `;
+
+
+            // -----------------------------------------
+            // Cone com vértice para baixo
+            // -----------------------------------------
+
+            case "triangulo-baixo":
+
+                return `
+
+                    <polygon
+
+                        points="
+
+                            ${x - raio},${y - raio}
+
+                            ${x + raio},${y - raio}
+
+                            ${x},${y + raio}
+
+                        "
+
+                        class="lm-day-shape"
+
+                    />
+
+                `;
+
+
+            // -----------------------------------------
+            // Losango
+            // -----------------------------------------
+
+            case "losango":
+
+                return `
+
+                    <polygon
+
+                        points="
+
+                            ${x},${y - raio * 1.25}
+
+                            ${x + raio},${y}
+
+                            ${x},${y + raio * 1.25}
+
+                            ${x - raio},${y}
+
+                        "
+
+                        class="lm-day-shape"
+
+                    />
+
+                `;
+
+
+            // -----------------------------------------
+            // Cilindro
+            // -----------------------------------------
+
+            case "retangulo":
+
+                return `
+
+                    <rect
+
+                        x="${x - raio * 0.75}"
+
+                        y="${y - raio * 1.5}"
+
+                        width="${raio * 1.5}"
+
+                        height="${raio * 3}"
+
+                        class="lm-day-shape"
+
+                    />
+
+                `;
+
+
+            // -----------------------------------------
+            // Dois cones unidos pelos vértices
+            // -----------------------------------------
+
+            case "ampulheta":
+
+                return `
+
+                    <polygon
+
+                        points="
+
+                            ${x - raio},${y - raio * 1.5}
+
+                            ${x + raio},${y - raio * 1.5}
+
+                            ${x},${y}
+
+                        "
+
+                        class="lm-day-shape"
+
+                    />
+
+
+                    <polygon
+
+                        points="
+
+                            ${x},${y}
+
+                            ${x + raio},${y + raio * 1.5}
+
+                            ${x - raio},${y + raio * 1.5}
+
+                        "
+
+                        class="lm-day-shape"
+
+                    />
+
+                `;
+
+
+            // -----------------------------------------
+            // Bandeira Alfa
+            // -----------------------------------------
+
+            case "bandeira-alfa":
+
+                return `
+
+                    <g>
+
+                        <rect
+
+                            x="${x - raio * 1.5}"
+
+                            y="${y - raio}"
+
+                            width="${raio * 1.5}"
+
+                            height="${raio * 2}"
+
+                            fill="#ffffff"
+
+                            stroke="#17354a"
+
+                            stroke-width="0.8"
+
+                        />
+
+
+                        <polygon
+
+                            points="
+
+                                ${x},${y - raio}
+
+                                ${x + raio * 1.5},${y - raio}
+
+                                ${x + raio * 0.8},${y}
+
+                                ${x + raio * 1.5},${y + raio}
+
+                                ${x},${y + raio}
+
+                            "
+
+                            fill="#1458a0"
+
+                            stroke="#17354a"
+
+                            stroke-width="0.8"
+
+                        />
+
+                    </g>
+
+                `;
+
+
+            default:
+
+                return "";
+
+        }
+
+    }
+
+
+    // =================================================
+    // 67 — RENDERIZAÇÃO DE UMA MARCA
+    // =================================================
+
+    function renderizarMarcaSVG(sinal, angulo) {
+
+        if (!sinal.exibida) {
+
+            return "";
+
+        }
+
+
+        const p = projetarSinal(sinal, angulo);
+
+
+        if (!p) {
+
+            return "";
+
+        }
+
+
+        const descricao = escaparHTML(
+
+            sinal.nomePt +
+
+            " — " +
+
+            (sinal.referencia || "")
+
+        );
+
+
+        return `
+
+            <g>
+
+                <title>${descricao}</title>
+
+                ${criarFormaMarcaSVG(
+
+                    sinal.geometria,
+
+                    formatarCoordenada(p.x),
+
+                    formatarCoordenada(p.y)
+
+                )}
+
+            </g>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 68 — SUPORTES DAS MARCAS E LUZES
+    // =================================================
+
+    function renderizarSuportesSVG(resultado) {
+
+        const angulo = resultado.cenario.angulo;
+
+
+        const sinais = [
+
+            ...resultado.luzesExibidas,
+
+            ...resultado.marcasExibidas
+
+        ];
+
+
+        const suportes = new Map();
+
+
+        for (const sinal of sinais) {
+
+            const p = obterPosicaoGrafica(sinal);
+
+
+            if (!p) {
+
+                continue;
+
+            }
+
+
+            if (p.z <= 35) {
+
+                continue;
+
+            }
+
+
+            const chave = p.x + "|" + p.y;
+
+
+            if (
+
+                !suportes.has(chave) ||
+
+                suportes.get(chave).z < p.z
+
+            ) {
+
+                suportes.set(chave, p);
+
+            }
+
+        }
+
+
+        return [...suportes.values()].map(
+
+            p => criarLinhaSVG(
+
+                [p.x, p.y, 23],
+
+                [p.x, p.y, p.z + 5],
+
+                angulo,
+
+                "lm-mast"
+
+            )
+
+        ).join("");
+
+    }
+
+
+    // =================================================
+    // 69 — ILUMINAÇÃO ESQUEMÁTICA DO CONVÉS
+    // =================================================
+
+    function renderizarIluminacaoConvesSVG(resultado) {
+
+        if (!resultado.iluminacaoConves?.exibida) {
+
+            return "";
+
+        }
+
+
+        const angulo = resultado.cenario.angulo;
+
+
+        const pontos = [
+
+            [-75, -10, 24],
+
+            [-30, 10, 24],
+
+            [20, -10, 24],
+
+            [65, 10, 24]
+
+        ];
+
+
+        return pontos.map(ponto => {
+
+            const p = projetarPonto(
+
+                ...ponto,
+
+                angulo
+
+            );
+
+
+            return `
+
+                <ellipse
+
+                    cx="${p.x}"
+
+                    cy="${p.y}"
+
+                    rx="24"
+
+                    ry="5"
+
+                    fill="#ffe8a3"
+
+                    opacity="0.22"
+
+                />
+
+            `;
+
+        }).join("");
+
+    }
+
+
+    // =================================================
+    // 70 — CENÁRIO MARÍTIMO
+    // =================================================
+
+    function renderizarMarSVG() {
+
+        return `
+
+            <g class="lm-waterline">
+
+                <path d="M0 302 H720"/>
+
+                <path d="M40 326 H220"/>
+
+                <path d="M280 338 H440"/>
+
+                <path d="M510 325 H680"/>
+
+                <path d="M90 362 H310"/>
+
+                <path d="M410 370 H640"/>
+
+            </g>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 71 — CENÁRIO COMPLETO DA EMBARCAÇÃO
+    // =================================================
+
+    function renderizarEmbarcacaoSVG(
+
+        resultado,
+
+        opcoes = {}
+
+    ) {
+
+        if (!resultado?.valido) {
 
             return `
 
                 <div class="lm-empty-state">
 
-                    Nenhuma marca diurna disponível.
+                    Configure um cenário válido.
+
+                </div>
+
+            `;
+
+        }
+
+
+        const angulo = resultado.cenario.angulo;
+
+
+        const descricao = opcoes.ocultarIdentificacao
+
+            ? "Embarcação para reconhecimento"
+
+            : obterNome(resultado.embarcacao);
+
+
+        const luzes = resultado.luzesVisiveis.map(
+
+            sinal => renderizarLuzSVG(
+
+                sinal,
+
+                angulo
+
+            )
+
+        ).join("");
+
+
+        const marcas = resultado.marcasExibidas.map(
+
+            sinal => renderizarMarcaSVG(
+
+                sinal,
+
+                angulo
+
+            )
+
+        ).join("");
+
+
+        return `
+
+            <svg
+
+                xmlns="http://www.w3.org/2000/svg"
+
+                viewBox="0 0 720 400"
+
+                class="lm-vessel-svg"
+
+                role="img"
+
+                aria-label="${escaparHTML(descricao)}"
+
+            >
+
+                <title>
+
+                    ${escaparHTML(descricao)}
+
+                </title>
+
+
+                ${renderizarMarSVG()}
+
+
+                ${renderizarCascoSVG(angulo)}
+
+
+                ${renderizarSuperestruturaSVG(angulo)}
+
+
+                ${renderizarMastrosSVG(angulo)}
+
+
+                ${renderizarSuportesSVG(resultado)}
+
+
+                ${renderizarIluminacaoConvesSVG(resultado)}
+
+
+                ${luzes}
+
+
+                ${marcas}
+
+
+            </svg>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 72 — CONFIGURAÇÃO VISUAL DO CENÁRIO
+    // =================================================
+
+    function configurarCena(elemento, resultado) {
+
+        if (!elemento || !resultado) {
+
+            return;
+
+        }
+
+
+        elemento.dataset.mode =
+
+            observacaoDiurna(
+
+                resultado.cenario.observacao
+
+            )
+
+                ? "dia"
+
+                : "noite";
+
+
+        elemento.dataset.visibility =
+
+            visibilidadeRestrita(
+
+                resultado.cenario.observacao
+
+            )
+
+                ? "restricted"
+
+                : "normal";
+
+
+        elemento.innerHTML =
+
+            renderizarEmbarcacaoSVG(resultado);
+
+    }
+
+
+    // =================================================
+    // 73 — LUZES INTERMITENTES
+    //
+    // Frequência mínima proveniente do banco.
+    //
+    // O ciclo claro/escuro de 50% é uma
+    // escolha didática, não uma prescrição.
+    //
+    // Animação desativada quando o usuário
+    // solicita redução de movimento.
+    // =================================================
+
+    function ativarLuzesIntermitentes(elemento) {
+
+        if (!elemento) {
+
+            return;
+
+        }
+
+
+        const reduzirMovimento =
+
+            typeof window.matchMedia === "function" &&
+
+            window.matchMedia(
+
+                "(prefers-reduced-motion: reduce)"
+
+            ).matches;
+
+
+        const luzes = elemento.querySelectorAll(
+
+            '[data-lm-flashing="true"]'
+
+        );
+
+
+        for (const luz of luzes) {
+
+            const frequencia = Number(
+
+                luz.dataset.lmFrequency
+
+            );
+
+
+            if (
+
+                reduzirMovimento ||
+
+                !Number.isFinite(frequencia) ||
+
+                frequencia <= 0 ||
+
+                typeof luz.animate !== "function"
+
+            ) {
+
+                continue;
+
+            }
+
+
+            const periodo = 60000 / frequencia;
+
+
+            luz.animate(
+
+                [
+
+                    { opacity: 1, offset: 0 },
+
+                    { opacity: 1, offset: 0.49 },
+
+                    { opacity: 0, offset: 0.5 },
+
+                    { opacity: 0, offset: 1 }
+
+                ],
+
+                {
+
+                    duration: periodo,
+
+                    iterations: Infinity
+
+                }
+
+            );
+
+        }
+
+    }
+
+
+    // =================================================
+    // 74 — GRADE DO DIAGRAMA ANGULAR
+    // =================================================
+
+    function renderizarGradeSetoresSVG() {
+
+        const centro = 200;
+
+
+        const circulos = [45, 90, 145].map(
+
+            raio => `
+
+                <circle
+
+                    cx="${centro}"
+
+                    cy="${centro}"
+
+                    r="${raio}"
+
+                    class="lm-sector-grid"
+
+                />
+
+            `
+
+        ).join("");
+
+
+        const eixos = [
+
+            0, 45, 90, 135,
+
+            180, 225, 270, 315
+
+        ].map(angulo => {
+
+            const p = coordenadaPolar(
+
+                centro,
+
+                centro,
+
+                145,
+
+                angulo
+
+            );
+
+
+            return `
+
+                <line
+
+                    x1="${centro}"
+
+                    y1="${centro}"
+
+                    x2="${p.x}"
+
+                    y2="${p.y}"
+
+                    class="lm-sector-axis"
+
+                />
+
+            `;
+
+        }).join("");
+
+
+        return circulos + eixos;
+
+    }
+
+
+    // =================================================
+    // 75 — ESCALA ANGULAR DO DIAGRAMA
+    // =================================================
+
+    function renderizarEscalaSetoresSVG() {
+
+        const marcas = [
+
+            { angulo: 0, texto: "000°" },
+
+            { angulo: 45, texto: "045°" },
+
+            { angulo: 90, texto: "090°" },
+
+            { angulo: 112.5, texto: "112,5°" },
+
+            { angulo: 135, texto: "135°" },
+
+            { angulo: 180, texto: "180°" },
+
+            { angulo: 225, texto: "225°" },
+
+            { angulo: 247.5, texto: "247,5°" },
+
+            { angulo: 270, texto: "270°" },
+
+            { angulo: 315, texto: "315°" }
+
+        ];
+
+
+        return marcas.map(marca => {
+
+            const p = coordenadaPolar(
+
+                200,
+
+                200,
+
+                171,
+
+                marca.angulo
+
+            );
+
+
+            return `
+
+                <text
+
+                    x="${p.x}"
+
+                    y="${p.y + 4}"
+
+                    text-anchor="middle"
+
+                    class="lm-sector-label"
+
+                >
+
+                    ${marca.texto}
+
+                </text>
+
+            `;
+
+        }).join("");
+
+    }
+
+
+    // =================================================
+    // 76 — AGRUPAMENTO DOS SETORES
+    //
+    // Luzes do mesmo tipo não precisam
+    // sobrepor repetidamente o mesmo setor.
+    // =================================================
+
+    function obterTiposSetores(resultado) {
+
+        const mapa = new Map();
+
+
+        for (const sinal of resultado.luzesExibidas) {
+
+            if (!mapa.has(sinal.tipo)) {
+
+                mapa.set(sinal.tipo, {
+
+                    ...sinal,
+
+                    quantidade: 1
+
+                });
+
+            } else {
+
+                mapa.get(sinal.tipo).quantidade++;
+
+            }
+
+        }
+
+
+        return [...mapa.values()];
+
+    }
+
+
+    // =================================================
+    // 77 — RENDERIZAÇÃO DOS SETORES LUMINOSOS
+    // =================================================
+
+    function renderizarSetoresLuzesSVG(resultado) {
+
+        const tipos = obterTiposSetores(resultado);
+
+
+        const direcionais = tipos.filter(
+
+            tipo => !tipo.circular
+
+        );
+
+
+        const circulares = tipos.filter(
+
+            tipo => tipo.circular
+
+        );
+
+
+        let svg = "";
+
+
+        // ---------------------------------------------
+        // Luzes direcionais.
+        // ---------------------------------------------
+
+        for (const tipo of direcionais) {
+
+            const cor =
+
+                CLASSES_CORES[tipo.cor] || "white";
+
+
+            const raio =
+
+                tipo.tipo === "mastro"
+
+                    ? 105
+
+                    : tipo.tipo === "reboque"
+
+                        ? 125
+
+                        : 145;
+
+
+            for (const setor of tipo.setores) {
+
+                const caminho = criarCaminhoSetorSVG(
+
+                    200,
+
+                    200,
+
+                    raio,
+
+                    setor[0],
+
+                    setor[1]
+
+                );
+
+
+                svg += `
+
+                    <path
+
+                        d="${caminho}"
+
+                        class="lm-sector-${cor}"
+
+                    >
+
+                        <title>
+
+                            ${escaparHTML(tipo.nomePt)}
+
+                            — ${tipo.abertura}°
+
+                        </title>
+
+                    </path>
+
+                `;
+
+            }
+
+        }
+
+
+        // ---------------------------------------------
+        // Luzes circulares.
+        //
+        // Representadas por anéis concêntricos
+        // para evitar ocultação dos demais setores.
+        // ---------------------------------------------
+
+        circulares.forEach((tipo, indice) => {
+
+            const cor =
+
+                DADOS.cores[tipo.cor]?.cor ||
+
+                "#ffffff";
+
+
+            const raio = 145 - indice * 9;
+
+
+            svg += `
+
+                <circle
+
+                    cx="200"
+
+                    cy="200"
+
+                    r="${raio}"
+
+                    fill="none"
+
+                    stroke="${cor}"
+
+                    stroke-width="4"
+
+                    stroke-opacity="0.8"
+
+                >
+
+                    <title>
+
+                        ${escaparHTML(tipo.nomePt)}
+
+                        — 360°
+
+                    </title>
+
+                </circle>
+
+            `;
+
+        });
+
+
+        return svg;
+
+    }
+
+
+    // =================================================
+    // 78 — EMBARCAÇÃO EM VISTA SUPERIOR
+    // =================================================
+
+    function renderizarVistaSuperiorSVG() {
+
+        return `
+
+            <g>
+
+                <path
+
+                    d="
+
+                        M200 155
+
+                        Q218 171 218 190
+
+                        L218 237
+
+                        Q200 245 182 237
+
+                        L182 190
+
+                        Q182 171 200 155
+
+                        Z
+
+                    "
+
+                    fill="#405f72"
+
+                    stroke="#a3bfce"
+
+                    stroke-width="1.5"
+
+                />
+
+
+                <rect
+
+                    x="188"
+
+                    y="211"
+
+                    width="24"
+
+                    height="20"
+
+                    rx="2"
+
+                    fill="#9db4c2"
+
+                    stroke="#d6e5ed"
+
+                />
+
+
+                <path
+
+                    d="M200 176 V207"
+
+                    stroke="#d6e5ed"
+
+                    stroke-width="1"
+
+                />
+
+
+                <path
+
+                    d="M195 183 L200 174 L205 183"
+
+                    fill="none"
+
+                    stroke="#d6e5ed"
+
+                    stroke-width="1.5"
+
+                />
+
+            </g>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 79 — POSIÇÃO DO OBSERVADOR
+    // =================================================
+
+    function renderizarObservadorSVG(angulo) {
+
+        const p = coordenadaPolar(
+
+            200,
+
+            200,
+
+            145,
+
+            angulo
+
+        );
+
+
+        if (!p) {
+
+            return "";
+
+        }
+
+
+        return `
+
+            <g>
+
+                <line
+
+                    x1="200"
+
+                    y1="200"
+
+                    x2="${p.x}"
+
+                    y2="${p.y}"
+
+                    class="lm-observer-line"
+
+                />
+
+
+                <circle
+
+                    cx="${p.x}"
+
+                    cy="${p.y}"
+
+                    r="7"
+
+                    class="lm-observer-marker"
+
+                >
+
+                    <title>
+
+                        Observador:
+
+                        ${formatarAngulo(angulo)}
+
+                    </title>
+
+                </circle>
+
+            </g>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 80 — DIAGRAMA COMPLETO DOS SETORES
+    // =================================================
+
+    function renderizarDiagramaSetoresSVG(resultado) {
+
+        if (!resultado?.valido) {
+
+            return "";
+
+        }
+
+
+        return `
+
+            <svg
+
+                xmlns="http://www.w3.org/2000/svg"
+
+                viewBox="0 0 400 400"
+
+                role="img"
+
+                aria-label="Diagrama dos setores luminosos"
+
+            >
+
+                ${renderizarGradeSetoresSVG()}
+
+
+                ${renderizarSetoresLuzesSVG(resultado)}
+
+
+                ${renderizarEscalaSetoresSVG()}
+
+
+                ${renderizarVistaSuperiorSVG()}
+
+
+                ${renderizarObservadorSVG(
+
+                    resultado.cenario.angulo
+
+                )}
+
+
+            </svg>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 81 — LEGENDA DOS SETORES
+    // =================================================
+
+    function renderizarLegendaSetores(resultado) {
+
+        if (!resultado?.valido) {
+
+            return "";
+
+        }
+
+
+        const tipos = obterTiposSetores(resultado);
+
+
+        if (!tipos.length) {
+
+            return `
+
+                <span class="lm-sector-legend-item">
+
+                    Nenhuma luz exibida neste cenário.
+
+                </span>
+
+            `;
+
+        }
+
+
+        return tipos.map(tipo => {
+
+            const cor =
+
+                CLASSES_CORES[tipo.cor] || "white";
+
+
+            return `
+
+                <span class="lm-sector-legend-item">
+
+                    <span
+
+                        class="lm-color-dot lm-dot-${cor}"
+
+                    ></span>
+
+
+                    ${escaparHTML(obterNome(tipo))}
+
+
+                    — ${formatarNumero(tipo.abertura)}°
+
+
+                    ${tipo.quantidade > 1
+
+                        ? `(${tipo.quantidade} luzes)`
+
+                        : ""
+
+                    }
+
+                </span>
+
+            `;
+
+        }).join("");
+
+    }
+
+
+    // =================================================
+    // 82 — CLASSIFICAÇÃO VISUAL DO SINAL
+    // =================================================
+
+    function obterClassificacaoSinal(sinal) {
+
+        if (sinal.dispensada) {
+
+            return {
+
+                texto: "Dispensada",
+
+                classe: "lm-badge-optional"
+
+            };
+
+        }
+
+
+        if (
+
+            sinal.obrigatoriedade === "facultativa"
+
+        ) {
+
+            return {
+
+                texto: "Facultativa",
+
+                classe: "lm-badge-optional"
+
+            };
+
+        }
+
+
+        if (
+
+            sinal.obrigatoriedade === "se_praticavel"
+
+        ) {
+
+            return {
+
+                texto: "Se praticável",
+
+                classe: "lm-badge-conditional"
+
+            };
+
+        }
+
+
+        return {
+
+            texto: "Obrigatória",
+
+            classe: "lm-badge-required"
+
+        };
+
+    }
+
+
+    // =================================================
+    // 83 — NOMES DAS POSIÇÕES
+    // =================================================
+
+    function obterNomePosicao(id) {
+
+        const nomes = {
+
+            mastro_vante: "Mastro de vante",
+
+            mastro_re: "Mastro de ré",
+
+            mastro: "Mastro",
+
+            topo_mastro: "Topo do mastro",
+
+            topo_mastro_vante: "Topo do mastro de vante",
+
+            grupo_reboque: "Grupo vertical de reboque",
+
+            sinais_centrais: "Grupo vertical de sinais",
+
+            proa: "Proa",
+
+            popa: "Popa",
+
+            boreste: "Boreste",
+
+            bombordo: "Bombordo",
+
+            proa_boreste: "Proa — boreste",
+
+            proa_bombordo: "Proa — bombordo",
+
+            melhor_visibilidade: "Onde melhor possa ser vista",
+
+            direcao_aparelho_pesca: "Direção do aparelho de pesca",
+
+            obstrucao_boreste: "Obstrução a boreste",
+
+            obstrucao_bombordo: "Obstrução a bombordo",
+
+            passagem_boreste: "Passagem a boreste",
+
+            passagem_bombordo: "Passagem a bombordo",
+
+            extremidade_verga_boreste:
+
+                "Extremidade da verga de boreste",
+
+            extremidade_verga_bombordo:
+
+                "Extremidade da verga de bombordo"
+
+        };
+
+
+        return nomes[id] ||
+
+            id.replace(/_/g, " ");
+
+    }
+
+
+    // =================================================
+    // 84 — CARTÃO INDIVIDUAL DE LUZ
+    // =================================================
+
+    function renderizarItemLuz(sinal) {
+
+        const cor =
+
+            CLASSES_CORES[sinal.cor] || "white";
+
+
+        const classificacao =
+
+            obterClassificacaoSinal(sinal);
+
+
+        const alcance =
+
+            sinal.alcanceMinimo !== null
+
+                ? formatarNumero(sinal.alcanceMinimo) +
+
+                    " MN"
+
+                : "Não definido no banco";
+
+
+        let situacao;
+
+
+        if (!sinal.exibida) {
+
+            situacao = "Não exibida";
+
+        } else if (sinal.visivel) {
+
+            situacao = "Visível pelo setor nominal";
+
+        } else {
+
+            situacao = "Fora do setor de observação";
+
+        }
+
+
+        return `
+
+            <li
+
+                class="lm-signal-item"
+
+                data-visible="${sinal.visivel}"
+
+            >
+
+                <div class="lm-signal-icon">
+
+                    <span
+
+                        class="lm-color-dot lm-dot-${cor}"
+
+                    ></span>
+
+                </div>
+
+
+                <div class="lm-signal-info">
+
+                    <strong>
+
+                        ${escaparHTML(sinal.nomePt)}
+
+                    </strong>
+
+
+                    <small>
+
+                        ${escaparHTML(sinal.nomeEn)}
+
+                    </small>
+
+
+                    <p>
+
+                        ${escaparHTML(
+
+                            obterNomePosicao(
+
+                                sinal.posicaoResolvida
+
+                            )
+
+                        )}
+
+                    </p>
+
+
+                    <p>
+
+                        Setor:
+
+                        ${formatarNumero(sinal.abertura)}°
+
+                        · Alcance mínimo:
+
+                        ${alcance}
+
+                    </p>
+
+
+                    ${sinal.intermitente
+
+                        ? `
+
+                            <p>
+
+                                Frequência mínima:
+
+                                ${sinal.frequenciaMinima}
+
+                                lampejos/min
+
+                            </p>
+
+                        `
+
+                        : ""
+
+                    }
+
+
+                    <small>
+
+                        ${escaparHTML(
+
+                            sinal.referencia || ""
+
+                        )}
+
+                    </small>
+
+
+                    <div class="lm-signal-meta">
+
+                        <span
+
+                            class="lm-badge ${
+
+                                classificacao.classe
+
+                            }"
+
+                        >
+
+                            ${classificacao.texto}
+
+                        </span>
+
+
+                        <span
+
+                            class="lm-badge ${
+
+                                sinal.visivel
+
+                                    ? "lm-badge-visible"
+
+                                    : "lm-badge-not-visible"
+
+                            }"
+
+                        >
+
+                            ${situacao}
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </li>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 85 — CARTÃO INDIVIDUAL DE MARCA
+    // =================================================
+
+    function renderizarItemMarca(sinal) {
+
+        const classificacao =
+
+            obterClassificacaoSinal(sinal);
+
+
+        return `
+
+            <li
+
+                class="lm-signal-item"
+
+                data-visible="${sinal.exibida}"
+
+            >
+
+                <div
+
+                    class="lm-signal-icon"
+
+                    style="background:#dcebf3"
+
+                >
+
+                    <svg
+
+                        viewBox="0 0 40 40"
+
+                        width="32"
+
+                        height="32"
+
+                        aria-hidden="true"
+
+                    >
+
+                        ${criarFormaMarcaSVG(
+
+                            sinal.geometria,
+
+                            20,
+
+                            20,
+
+                            9
+
+                        )}
+
+                    </svg>
+
+                </div>
+
+
+                <div class="lm-signal-info">
+
+                    <strong>
+
+                        ${escaparHTML(sinal.nomePt)}
+
+                    </strong>
+
+
+                    <small>
+
+                        ${escaparHTML(sinal.nomeEn)}
+
+                    </small>
+
+
+                    <p>
+
+                        ${escaparHTML(
+
+                            obterNomePosicao(
+
+                                sinal.posicaoResolvida
+
+                            )
+
+                        )}
+
+                    </p>
+
+
+                    <small>
+
+                        ${escaparHTML(
+
+                            sinal.referencia || ""
+
+                        )}
+
+                    </small>
+
+
+                    <div class="lm-signal-meta">
+
+                        <span
+
+                            class="lm-badge ${
+
+                                classificacao.classe
+
+                            }"
+
+                        >
+
+                            ${classificacao.texto}
+
+                        </span>
+
+
+                        <span
+
+                            class="lm-badge ${
+
+                                sinal.exibida
+
+                                    ? "lm-badge-visible"
+
+                                    : "lm-badge-not-visible"
+
+                            }"
+
+                        >
+
+                            ${sinal.exibida
+
+                                ? "Exibida"
+
+                                : "Não exibida"
+
+                            }
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </li>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 86 — LISTA COMPLETA DAS LUZES
+    // =================================================
+
+    function renderizarListaLuzes(resultado) {
+
+        if (!resultado?.valido) {
+
+            return "";
+
+        }
+
+
+        const lista =
+
+            resultado.cenario.exibirSinaisNaoVisiveis
+
+                ? resultado.luzes
+
+                : resultado.luzesVisiveis;
+
+
+        if (!lista.length) {
+
+            return `
+
+                <div class="lm-empty-state">
+
+                    Nenhuma luz para exibir nesta seleção.
 
                 </div>
 
@@ -8968,86 +11823,152 @@
 
         return `
 
-            <div class="lm-config-grid">
+            <ul class="lm-signal-list">
 
-                ${marcas.map(marca => {
+                ${lista.map(
 
-                    const figura =
+                    renderizarItemLuz
 
-                        criarFiguraMarcaTreinamentoLM(
+                ).join("")}
 
-                            marca.id
+            </ul>
 
-                        );
+        `;
 
-
-                    return `
-
-                        <article class="lm-config-card">
+    }
 
 
-                            <div class="lm-config-preview">
+    // =================================================
+    // 87 — LISTA COMPLETA DAS MARCAS
+    // =================================================
 
-                                ${figura || ""}
+    function renderizarListaMarcas(resultado) {
 
-                            </div>
+        if (!resultado?.valido) {
 
+            return "";
 
-                            <h3>
-
-                                ${escaparHTML(
-
-                                    marca.nomePt || marca.id
-
-                                )}
-
-                            </h3>
+        }
 
 
-                            <p>
+        const lista =
 
-                                <strong>
+            resultado.cenario.exibirSinaisNaoVisiveis
 
-                                    ${escaparHTML(
+                ? resultado.marcas
 
-                                        marca.nomeEn || ""
-
-                                    )}
-
-                                </strong>
-
-                            </p>
+                : resultado.marcasExibidas;
 
 
-                            <p>
+        if (!lista.length) {
 
-                                ${escaparHTML(
+            return `
 
-                                    marca.descricao || ""
+                <div class="lm-empty-state">
 
-                                )}
+                    Nenhuma marca diurna nesta seleção.
 
-                            </p>
+                </div>
 
+            `;
 
-                            <div class="lm-reference">
-
-                                ${escaparHTML(
-
-                                    marca.referencia ||
-
-                                    "COLREG — Parte C e Anexo I"
-
-                                )}
-
-                            </div>
+        }
 
 
-                        </article>
+        return `
 
-                    `;
+            <ul class="lm-signal-list">
 
-                }).join("")}
+                ${lista.map(
+
+                    renderizarItemMarca
+
+                ).join("")}
+
+            </ul>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 88 — INDICADORES OPERACIONAIS
+    // =================================================
+
+    function renderizarIndicadores(resultado) {
+
+        if (!resultado?.valido) {
+
+            return "";
+
+        }
+
+
+        const dados = resultado.estatisticas;
+
+
+        return `
+
+            <div class="lm-status-grid">
+
+
+                <div class="lm-status-card">
+
+                    <span>Luzes exibidas</span>
+
+                    <strong>
+
+                        ${dados.luzesExibidas}
+
+                    </strong>
+
+                    <small>
+
+                        Configuração selecionada
+
+                    </small>
+
+                </div>
+
+
+                <div class="lm-status-card">
+
+                    <span>Luzes visíveis</span>
+
+                    <strong>
+
+                        ${dados.luzesVisiveis}
+
+                    </strong>
+
+                    <small>
+
+                        Setor angular nominal
+
+                    </small>
+
+                </div>
+
+
+                <div class="lm-status-card">
+
+                    <span>Marcas exibidas</span>
+
+                    <strong>
+
+                        ${dados.marcasExibidas}
+
+                    </strong>
+
+                    <small>
+
+                        Condição de observação
+
+                    </small>
+
+                </div>
+
 
             </div>
 
@@ -9055,6 +11976,704 @@
 
     }
 
+
+    // =================================================
+    // 89 — OBSERVAÇÕES E DISPENSAS
+    // =================================================
+
+    function renderizarObservacoes(resultado) {
+
+        if (!resultado?.valido) {
+
+            return "";
+
+        }
+
+
+        const observacoes = [
+
+            ...resultado.observacoes,
+
+            ...resultado.avisos
+
+        ];
+
+
+        const dispensas = resultado.dispensas.map(
+
+            item => `
+
+                <li>
+
+                    <strong>
+
+                        ${escaparHTML(item.referencia)}
+
+                    </strong>
+
+                    — ${escaparHTML(item.descricao)}
+
+                </li>
+
+            `
+
+        ).join("");
+
+
+        return `
+
+            <div class="lm-analysis">
+
+                <h4>Interpretação técnica</h4>
+
+
+                <ul>
+
+                    ${observacoes.map(
+
+                        texto => `
+
+                            <li>
+
+                                ${escaparHTML(texto)}
+
+                            </li>
+
+                        `
+
+                    ).join("")}
+
+                </ul>
+
+
+                ${dispensas
+
+                    ? `
+
+                        <h4>Dispensas aplicáveis</h4>
+
+                        <ul>${dispensas}</ul>
+
+                    `
+
+                    : ""
+
+                }
+
+            </div>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 90 — REFERÊNCIAS NORMATIVAS DO CENÁRIO
+    // =================================================
+
+    function renderizarReferencias(resultado) {
+
+        if (!resultado?.valido) {
+
+            return "";
+
+        }
+
+
+        return `
+
+            <div class="lm-reference">
+
+                <h4>Referências normativas</h4>
+
+
+                <p>
+
+                    ${escaparHTML(
+
+                        DADOS.metadados.referencia
+
+                    )}
+
+                </p>
+
+
+                <p>
+
+                    Parte C — Luzes e Marcas.
+
+                </p>
+
+
+                ${resultado.referencias.map(
+
+                    referencia => `
+
+                        <p>
+
+                            ${escaparHTML(referencia)}
+
+                        </p>
+
+                    `
+
+                ).join("")}
+
+
+                <p>
+
+                    Conteúdo programático:
+
+                    39.1.3.
+
+                </p>
+
+
+                <p>
+
+                    <a href="#colreg-regras">
+
+                        Consultar Biblioteca Normativa
+
+                    </a>
+
+                </p>
+
+            </div>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 91 — TABELA DE ALCANCES LUMINOSOS
+    //
+    // Gerada diretamente do banco de dados.
+    // =================================================
+
+    function renderizarTabelaAlcances(
+
+        comprimento = estado.comprimento
+
+    ) {
+
+        const faixaAtual =
+
+            obterFaixaAlcance(comprimento);
+
+
+        const linhas = DADOS.alcances.map(faixa => {
+
+            let descricao;
+
+
+            if (
+
+                faixa.comprimentoMaximoExclusivo === null
+
+            ) {
+
+                descricao =
+
+                    faixa.comprimentoMinimo +
+
+                    " m ou mais";
+
+            } else if (
+
+                faixa.comprimentoMinimo === 0
+
+            ) {
+
+                descricao =
+
+                    "Menor que " +
+
+                    faixa.comprimentoMaximoExclusivo +
+
+                    " m";
+
+            } else {
+
+                descricao =
+
+                    faixa.comprimentoMinimo +
+
+                    " m a menos de " +
+
+                    faixa.comprimentoMaximoExclusivo +
+
+                    " m";
+
+            }
+
+
+            return `
+
+                <tr class="${
+
+                    faixaAtual?.id === faixa.id
+
+                        ? "linha-ativa"
+
+                        : ""
+
+                }">
+
+                    <td>${descricao}</td>
+
+                    <td>${faixa.mastro}</td>
+
+                    <td>${faixa.bordo}</td>
+
+                    <td>${faixa.alcancado}</td>
+
+                    <td>${faixa.reboque}</td>
+
+                    <td>${faixa.circular}</td>
+
+                </tr>
+
+            `;
+
+        }).join("");
+
+
+        return `
+
+            <div class="lm-table-wrapper">
+
+                <table class="lm-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Comprimento</th>
+
+                            <th>Mastro</th>
+
+                            <th>Bordo</th>
+
+                            <th>Alcançado</th>
+
+                            <th>Reboque</th>
+
+                            <th>Circular</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        ${linhas}
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <p class="lm-control-help">
+
+                Alcances mínimos em milhas náuticas.
+
+                Referência: COLREG, Regra 22.
+
+                Não representam garantia de detecção
+
+                em condições meteorológicas reais.
+
+            </p>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 92 — CATÁLOGO DE MARCAS DIURNAS
+    // =================================================
+
+    function renderizarCatalogoMarcas() {
+
+        return `
+
+            <div class="lm-config-grid">
+
+                ${Object.values(DADOS.marcas).map(
+
+                    marca => `
+
+                        <article class="lm-config-card">
+
+
+                            <div class="lm-shape-preview">
+
+                                <svg
+
+                                    viewBox="0 0 120 100"
+
+                                    role="img"
+
+                                    aria-label="${
+
+                                        escaparHTML(
+
+                                            marca.nomePt
+
+                                        )
+
+                                    }"
+
+                                >
+
+                                    <line
+
+                                        x1="60"
+
+                                        y1="5"
+
+                                        x2="60"
+
+                                        y2="95"
+
+                                        class="lm-shape-support"
+
+                                    />
+
+
+                                    ${criarFormaMarcaSVG(
+
+                                        marca.geometria,
+
+                                        60,
+
+                                        50,
+
+                                        20
+
+                                    )}
+
+                                </svg>
+
+                            </div>
+
+
+                            <h4>
+
+                                ${escaparHTML(marca.nomePt)}
+
+                            </h4>
+
+
+                            <p>
+
+                                ${escaparHTML(marca.nomeEn)}
+
+                            </p>
+
+
+                            ${marca.referencia
+
+                                ? `
+
+                                    <small>
+
+                                        ${escaparHTML(
+
+                                            marca.referencia
+
+                                        )}
+
+                                    </small>
+
+                                `
+
+                                : ""
+
+                            }
+
+
+                        </article>
+
+                    `
+
+                ).join("")}
+
+            </div>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 93 — MENSAGENS DE ERRO DO CENÁRIO
+    // =================================================
+
+    function renderizarErrosCenario(resultado) {
+
+        if (resultado?.valido) {
+
+            return "";
+
+        }
+
+
+        return `
+
+            <div
+
+                class="lm-error-state"
+
+                role="alert"
+
+            >
+
+                <strong>
+
+                    Configuração inválida ou incompleta.
+
+                </strong>
+
+
+                <ul>
+
+                    ${(resultado?.erros || []).map(
+
+                        erro => `
+
+                            <li>
+
+                                ${escaparHTML(erro)}
+
+                            </li>
+
+                        `
+
+                    ).join("")}
+
+                </ul>
+
+            </div>
+
+        `;
+
+    }
+
+
+    // =================================================
+    // 94 — ATUALIZAÇÃO GRÁFICA CENTRAL
+    //
+    // Os elementos serão vinculados à
+    // interface na Parte 4.
+    // =================================================
+
+    function atualizarRepresentacaoGrafica(
+
+        resultado = resultadoAtual
+
+    ) {
+
+        if (!resultado) {
+
+            return;
+
+        }
+
+
+        if (elementos.erros) {
+
+            elementos.erros.hidden = resultado.valido;
+
+            elementos.erros.innerHTML =
+
+                renderizarErrosCenario(resultado);
+
+        }
+
+
+        if (elementos.cena) {
+
+            configurarCena(
+
+                elementos.cena,
+
+                resultado
+
+            );
+
+
+            if (resultado.valido) {
+
+                ativarLuzesIntermitentes(
+
+                    elementos.cena
+
+                );
+
+            }
+
+        }
+
+
+        if (elementos.diagramaSetores) {
+
+            elementos.diagramaSetores.innerHTML =
+
+                renderizarDiagramaSetoresSVG(resultado);
+
+        }
+
+
+        if (elementos.legendaSetores) {
+
+            elementos.legendaSetores.innerHTML =
+
+                renderizarLegendaSetores(resultado);
+
+        }
+
+
+        if (elementos.listaLuzes) {
+
+            elementos.listaLuzes.innerHTML =
+
+                renderizarListaLuzes(resultado);
+
+        }
+
+
+        if (elementos.listaMarcas) {
+
+            elementos.listaMarcas.innerHTML =
+
+                renderizarListaMarcas(resultado);
+
+        }
+
+
+        if (elementos.indicadores) {
+
+            elementos.indicadores.innerHTML =
+
+                renderizarIndicadores(resultado);
+
+        }
+
+
+        if (elementos.observacoes) {
+
+            elementos.observacoes.innerHTML =
+
+                renderizarObservacoes(resultado);
+
+        }
+
+
+        if (elementos.referencias) {
+
+            elementos.referencias.innerHTML =
+
+                renderizarReferencias(resultado);
+
+        }
+
+
+        if (elementos.tabelaAlcances) {
+
+            elementos.tabelaAlcances.innerHTML =
+
+                renderizarTabelaAlcances(
+
+                    resultado.cenario.comprimento
+
+                );
+
+        }
+
+
+        if (elementos.valorAngulo) {
+
+            elementos.valorAngulo.textContent =
+
+                formatarAngulo(
+
+                    resultado.cenario.angulo
+
+                );
+
+        }
+
+
+        if (elementos.descricaoAngulo) {
+
+            const descricao = descreverAngulo(
+
+                resultado.cenario.angulo
+
+            );
+
+
+            elementos.descricaoAngulo.textContent =
+
+                estado.idioma === "en"
+
+                    ? descricao.en
+
+                    : descricao.pt;
+
+        }
+
+
+        if (elementos.nomeEmbarcacao) {
+
+            elementos.nomeEmbarcacao.textContent =
+
+                obterNome(resultado.embarcacao);
+
+        }
+
+
+        if (elementos.condicaoAtual) {
+
+            elementos.condicaoAtual.textContent =
+
+                obterNomeCondicao(
+
+                    resultado.cenario.condicao
+
+                );
+
+        }
+
+
+        if (elementos.painelSetores) {
+
+            elementos.painelSetores.hidden =
+
+                !estado.exibirSetores;
+
+        }
+
+    }
+
+
+    // =================================================
+    // FIM DA PARTE 3
+    //
+    // PRÓXIMA ETAPA:
+    //
+    // PARTE 4 — INTERFACE INTERATIVA
+    // E INTEGRAÇÃO VISUAL
+    //
+    // NÃO ENCERRAR A FUNÇÃO PRINCIPAL.
+    // =================================================
 
     // =================================================
     // FIM DO COMPLEMENTO
