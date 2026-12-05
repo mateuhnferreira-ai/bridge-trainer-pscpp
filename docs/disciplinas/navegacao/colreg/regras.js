@@ -12343,7 +12343,7 @@ if (
 // =====================================================
 
 
-window.COLREG_REGRAS.push(
+
 // =====================================================
 // BRIDGE TRAINER PSCPP
 // RIPEAM INTERACTIVE TRAINER
