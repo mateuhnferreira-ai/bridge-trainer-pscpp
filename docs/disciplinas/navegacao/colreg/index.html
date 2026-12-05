@@ -14,7 +14,7 @@
 
 <meta
     name="description"
-    content="RIPEAM Interactive Trainer — Plataforma interativa de treinamento em regras de governo e navegação, prevenção de abalroamentos, luzes, marcas e sinais marítimos."
+    content="RIPEAM Interactive Trainer — Plataforma interativa de estudo normativo e treinamento em prevenção de abalroamentos."
 >
 
 <title>
@@ -45,7 +45,6 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
     href="luzes-marcas.css?v=1.0"
 >
 
-
 </head>
 
 
@@ -60,12 +59,12 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
      RIPEAM INTERACTIVE TRAINER
      BRIDGE TRAINER PSCPP
 
-     INDEX.HTML — VERSÃO 3.0
+     INDEX.HTML — VERSÃO 4.0
 
      Disciplina: navegacao
      Aula: colreg
 
-     IDENTIFICADORES PERMANENTES
+     PROGRESSO INDIVIDUAL POR REGISTRO NORMATIVO
 ===================================================== -->
 
 
@@ -77,17 +76,9 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
 
     <div class="logo">
 
-        <h1>
+        <h1>⚓ Bridge Trainer PSCPP</h1>
 
-            ⚓ Bridge Trainer PSCPP
-
-        </h1>
-
-        <p>
-
-            Navegação em Águas Restritas
-
-        </p>
+        <p>Navegação em Águas Restritas</p>
 
     </div>
 
@@ -104,51 +95,31 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
         type="button"
         onclick="voltarPagina()"
     >
-
         ⬅ Voltar
-
     </button>
 
-
     <a href="../../../index.html">
-
         🏠 Início
-
     </a>
-
 
     <a href="../../../guia-estudos/index.html">
-
         📚 Guia de Estudos
-
     </a>
-
 
     <a href="../index.html">
-
         🧭 Navegação
-
     </a>
-
 
     <a href="#colreg-progresso">
-
         📊 Progresso
-
     </a>
-
 
     <a href="#colreg-central">
-
         🎯 Treinamento
-
     </a>
 
-
     <a href="#colreg-questoes">
-
         📝 Simulados
-
     </a>
 
 </nav>
@@ -157,8 +128,8 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
 <!-- =====================================================
      CONTEÚDO PRINCIPAL
 
-     Todos os módulos independentes deverão ser
-     filhos diretos de colreg-main.
+     Os módulos independentes devem permanecer
+     como filhos diretos de colreg-main.
 ===================================================== -->
 
 <main class="colreg-main">
@@ -173,42 +144,26 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
     class="dashboard colreg-hero"
 >
 
-
     <div class="colreg-hero-content">
 
         <span class="colreg-section-tag">
-
             BRIDGE TRAINER PSCPP
-
         </span>
 
-
         <h2>
-
             RIPEAM Interactive Trainer
-
         </h2>
 
-
         <p>
-
             International Regulations for Preventing
-
             Collisions at Sea
-
         </p>
-
 
         <p>
-
             Plataforma de estudo e treinamento
-
             das regras internacionais e nacionais
-
             para prevenção de abalroamentos.
-
         </p>
-
 
         <div class="colreg-button-group">
 
@@ -216,20 +171,15 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
                 href="#colreg-central"
                 class="colreg-button"
             >
-
                 Iniciar treinamento
-
             </a>
-
 
             <a
                 href="#colreg-regras"
                 class="colreg-button-secondary"
                 data-colreg-module="regras"
             >
-
                 Biblioteca de Regras
-
             </a>
 
         </div>
@@ -237,86 +187,53 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
     </div>
 
 
-    <!-- =========================================
-         REPRESENTAÇÃO GRÁFICA
-    ========================================= -->
+    <!-- REPRESENTAÇÃO GRÁFICA -->
 
     <div class="colreg-hero-visual">
 
         <svg
-
             viewBox="0 0 420 300"
-
             xmlns="http://www.w3.org/2000/svg"
-
             role="img"
-
             aria-label="Representação esquemática de embarcações em uma tela radar"
-
         >
 
             <rect
-
                 x="10"
-
                 y="10"
-
                 width="400"
-
                 height="280"
-
                 rx="20"
-
                 fill="#091b29"
-
             />
 
-
             <g
-
                 fill="none"
-
                 stroke="#31566a"
-
                 stroke-width="1"
-
             >
 
                 <circle cx="210" cy="150" r="35"/>
-
                 <circle cx="210" cy="150" r="70"/>
-
                 <circle cx="210" cy="150" r="105"/>
-
                 <circle cx="210" cy="150" r="130"/>
 
                 <path d="M80 150 H340"/>
-
                 <path d="M210 20 V280"/>
-
                 <path d="M118 58 L302 242"/>
-
                 <path d="M118 242 L302 58"/>
 
             </g>
 
-
             <g
-
                 fill="#a4c3d4"
-
                 font-size="11"
-
                 text-anchor="middle"
-
             >
 
                 <text x="210" y="17">000°</text>
-
                 <text x="356" y="154">090°</text>
-
                 <text x="210" y="287">180°</text>
-
                 <text x="64" y="154">270°</text>
 
             </g>
@@ -325,37 +242,22 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
             <!-- NAVIO PRÓPRIO -->
 
             <path
-
                 d="M210 126 L222 167 L210 160 L198 167 Z"
-
                 fill="#e5eef5"
-
             />
 
-
             <circle
-
                 cx="201"
-
                 cy="148"
-
                 r="4"
-
                 fill="#ff4141"
-
             />
 
-
             <circle
-
                 cx="219"
-
                 cy="148"
-
                 r="4"
-
                 fill="#35e88b"
-
             />
 
 
@@ -364,97 +266,68 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
             <g fill="#64d6b0">
 
                 <path d="M126 70 L133 88 L119 88 Z"/>
-
                 <path d="M299 101 L306 119 L292 119 Z"/>
-
                 <path d="M145 218 L152 236 L138 236 Z"/>
 
             </g>
 
-
             <g
-
                 stroke="#64d6b0"
-
                 stroke-width="1.5"
-
                 stroke-dasharray="5 4"
-
                 fill="none"
-
             >
 
                 <path d="M126 88 L177 129"/>
-
                 <path d="M299 119 L248 150"/>
-
                 <path d="M145 218 L181 183"/>
 
             </g>
 
-
             <path
-
                 d="M210 150 L307 64 A130 130 0 0 1 336 118 Z"
-
                 fill="#64d6b0"
-
                 opacity="0.12"
-
             />
 
         </svg>
 
     </div>
 
-
 </section>
 
 
 <!-- =====================================================
      PROGRESSO DA AULA
+
+     Integração com progresso.js
+     e colreg-progresso.js.
 ===================================================== -->
 
 <section
-
     id="colreg-progresso"
-
     class="widget colreg-panel"
-
 >
-
 
     <div class="colreg-section-header">
 
         <span class="colreg-section-tag">
-
             ACOMPANHAMENTO
-
         </span>
 
-        <h2>
-
-            Progresso da aula
-
-        </h2>
+        <h2>Progresso da aula</h2>
 
     </div>
-
 
     <div class="barra-progresso">
 
         <div
-
             id="barra-progresso-aula"
-
             class="barra-progresso-preenchimento"
-
             style="width: 0%;"
-
         ></div>
 
     </div>
-
 
     <p id="texto-progresso-aula">
 
@@ -462,21 +335,15 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
 
     </p>
 
-
     <button
-
         type="button"
-
+        id="colreg-continuar-estudo"
         class="colreg-button-secondary"
-
-        onclick="irParaOndeParei()"
-
     >
 
         Continuar de onde parei
 
     </button>
-
 
 </section>
 
@@ -486,35 +353,26 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
 ===================================================== -->
 
 <section
-
     id="colreg-identificacao"
-
     class="widget colreg-panel"
-
 >
-
 
     <div class="colreg-section-header">
 
         <span class="colreg-section-tag">
-
             IDENTIFICAÇÃO
-
         </span>
 
         <h2>
 
             Regulamento Internacional para Evitar
-
             Abalroamentos no Mar
 
         </h2>
 
     </div>
 
-
     <div class="colreg-info-grid">
-
 
         <div class="colreg-info-card">
 
@@ -524,7 +382,6 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
 
         </div>
 
-
         <div class="colreg-info-card">
 
             <h3>Assunto</h3>
@@ -532,7 +389,6 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
             <p>RIPEAM / COLREG</p>
 
         </div>
-
 
         <div class="colreg-info-card">
 
@@ -542,7 +398,6 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
 
         </div>
 
-
         <div class="colreg-info-card">
 
             <h3>Modalidade</h3>
@@ -551,111 +406,22 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
 
         </div>
 
-
     </div>
-
 
 </section>
 
 
 <!-- =====================================================
-     POMODORO — PADRÃO 1
-===================================================== -->
-
-<section
-
-    id="colreg-pomodoro"
-
-    class="widget colreg-panel"
-
->
-
-
-    <div class="colreg-section-header">
-
-        <span class="colreg-section-tag">
-
-            GESTÃO DO ESTUDO
-
-        </span>
-
-        <h2>
-
-            ⏱ Pomodoro
-
-        </h2>
-
-    </div>
-
-
-    <div class="pomodoro-container">
-
-
-        <p id="pomodoro-fase">
-
-            Foco
-
-        </p>
-
-
-        <div
-
-            id="pomodoro-restante"
-
-            class="pomodoro-tempo"
-
-        >
-
-            25:00
-
-        </div>
-
-
-        <div class="pomodoro-informacoes">
-
-            <p>
-
-                Sessão:
-
-                <strong id="pomodoro-sessao">
-
-                    1
-
-                </strong>
-
-            </p>
-
-
-            <p>
-
-                Tempo acumulado:
-
-                <strong id="pomodoro-cumulativo">
-
-                    00:00:00
-
-                </strong>
-
-            </p>
-
-        </div>
-
-
-        <div class="colreg-button-group">
-
-
-            <button
-
-                type="button"
-
-                id="pomodoro-btn-start"
-<!-- =====================================================
      CRONÔMETRO DE ESTUDO — POMODORO
+
      PADRÃO 1 OFICIAL
 
      Integração:
+
      progresso.js v4.2
      pomodoro.js v3.1
+
+     NÃO DUPLICAR OS IDENTIFICADORES.
 ===================================================== -->
 
 <section
@@ -663,178 +429,156 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
     class="secao-pomodoro"
 >
 
-<h2>⏱ Cronômetro de Estudo</h2>
+    <h2>⏱ Cronômetro de Estudo</h2>
 
-<div class="widget pomodoro-widget">
-
-
-<div class="pomodoro-cabecalho">
-
-<div class="pomodoro-icone">
-⏱
-</div>
-
-<div>
-
-<span class="pomodoro-rotulo">
-Fase atual
-</span>
-
-<h3 id="pomodoro-fase">
-📖 Estudo
-</h3>
-
-</div>
-
-</div>
+    <div class="widget pomodoro-widget">
 
 
-<div class="pomodoro-tempo-principal">
+        <div class="pomodoro-cabecalho">
 
-<span class="pomodoro-tempo-label">
-Tempo restante
-</span>
+            <div class="pomodoro-icone">
+                ⏱
+            </div>
 
-<strong id="pomodoro-restante">
-30:00
-</strong>
+            <div>
 
-</div>
+                <span class="pomodoro-rotulo">
+                    Fase atual
+                </span>
 
+                <h3 id="pomodoro-fase">
+                    📖 Estudo
+                </h3>
 
-<div class="pomodoro-informacoes">
+            </div>
 
-
-<div class="pomodoro-caixa">
-
-<span class="pomodoro-caixa-icone">
-🎯
-</span>
-
-<div>
-
-<span class="pomodoro-caixa-titulo">
-Sessão atual
-</span>
-
-<strong id="pomodoro-sessao">
-00:00
-</strong>
-
-</div>
-
-</div>
+        </div>
 
 
-<div class="pomodoro-caixa">
+        <div class="pomodoro-tempo-principal">
 
-<span class="pomodoro-caixa-icone">
-📚
-</span>
+            <span class="pomodoro-tempo-label">
+                Tempo restante
+            </span>
 
-<div>
+            <strong id="pomodoro-restante">
+                30:00
+            </strong>
 
-<span class="pomodoro-caixa-titulo">
-Total na disciplina
-</span>
-
-<strong id="pomodoro-cumulativo">
-00:00
-</strong>
-
-</div>
-
-</div>
+        </div>
 
 
-</div>
+        <div class="pomodoro-informacoes">
 
 
-<div class="pomodoro-controles">
+            <div class="pomodoro-caixa">
 
-<button
-    type="button"
-    class="botao pomodoro-botao pomodoro-botao-iniciar"
-    id="pomodoro-btn-start"
-    onclick="iniciarPomodoro()"
->
-▶ Iniciar
-</button>
+                <span class="pomodoro-caixa-icone">
+                    🎯
+                </span>
 
+                <div>
 
-<button
-    type="button"
-    class="botao pomodoro-botao"
-    id="pomodoro-btn-pause"
-    onclick="pausarPomodoro()"
-    disabled
->
-⏸ Pausar
-</button>
+                    <span class="pomodoro-caixa-titulo">
+                        Sessão atual
+                    </span>
+
+                    <strong id="pomodoro-sessao">
+                        00:00
+                    </strong>
+
+                </div>
+
+            </div>
 
 
-<button
-    type="button"
-    class="botao pomodoro-botao"
-    onclick="zerarPomodoro()"
->
-↺ Zerar ciclo
-</button>
+            <div class="pomodoro-caixa">
 
-</div>
+                <span class="pomodoro-caixa-icone">
+                    📚
+                </span>
+
+                <div>
+
+                    <span class="pomodoro-caixa-titulo">
+                        Total na disciplina
+                    </span>
+
+                    <strong id="pomodoro-cumulativo">
+                        00:00
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
 
 
-<p class="pomodoro-orientacao">
+        <div class="pomodoro-controles">
 
-Estude com concentração durante o ciclo
-e utilize a pausa antes de iniciar
-uma nova sessão.
+            <button
+                type="button"
+                class="botao pomodoro-botao pomodoro-botao-iniciar"
+                id="pomodoro-btn-start"
+                onclick="iniciarPomodoro()"
+            >
+                ▶ Iniciar
+            </button>
 
-</p>
+            <button
+                type="button"
+                class="botao pomodoro-botao"
+                id="pomodoro-btn-pause"
+                onclick="pausarPomodoro()"
+                disabled
+            >
+                ⏸ Pausar
+            </button>
 
-</div>
+            <button
+                type="button"
+                class="botao pomodoro-botao"
+                onclick="zerarPomodoro()"
+            >
+                ↺ Zerar ciclo
+            </button>
 
-                </section>
+        </div>
+
+
+        <p class="pomodoro-orientacao">
+
+            Estude com concentração durante o ciclo
+            e utilize a pausa antes de iniciar
+            uma nova sessão.
+
+        </p>
+
+    </div>
+
+</section>
 
 
 <!-- =====================================================
      CENTRAL DE TREINAMENTO
-
-     Cada cartão abre exclusivamente o módulo
-     correspondente.
-
-     A navegação é controlada pelo arquivo:
-
-     colreg-navigation.js
 ===================================================== -->
 
 <section
-
     id="colreg-central"
-
     class="widget colreg-panel"
-
 >
-
 
     <div class="colreg-section-header">
 
         <span class="colreg-section-tag">
-
             INTERACTIVE TRAINING CENTER
-
         </span>
 
-        <h2>
-
-            Central de Treinamento
-
-        </h2>
+        <h2>Central de Treinamento</h2>
 
         <p>
-
             Selecione o módulo que deseja estudar.
-
         </p>
 
     </div>
@@ -843,796 +587,490 @@ uma nova sessão.
     <div class="colreg-module-grid">
 
 
-        <!-- =====================================
-             MÓDULO 01
-        ===================================== -->
+        <!-- MÓDULO 01 -->
 
         <a
-
             href="#colreg-regras"
-
             data-colreg-module="regras"
-
             class="colreg-module-card"
-
         >
 
             <span class="colreg-module-icon">
-
                 📚
-
             </span>
 
-
             <span class="colreg-module-number">
-
                 MÓDULO 01
-
             </span>
 
-
-            <h3>
-
-                Biblioteca de Regras
-
-            </h3>
-
+            <h3>Biblioteca de Regras</h3>
 
             <p>
-
                 COLREG, RIPEAM, anexos e regras
-
                 especiais da navegação interior.
-
             </p>
 
-
             <span class="colreg-module-status">
-
                 Disponível
-
             </span>
 
         </a>
 
 
-        <!-- =====================================
-             MÓDULO 02
-        ===================================== -->
+        <!-- MÓDULO 02 -->
 
         <a
-
             href="#colreg-luzes-marcas"
-
             data-colreg-module="luzes-marcas"
-
             class="colreg-module-card"
-
         >
 
             <span class="colreg-module-icon">
-
                 🚢
-
             </span>
 
-
             <span class="colreg-module-number">
-
                 MÓDULO 02
-
             </span>
 
-
-            <h3>
-
-                Luzes e Marcas
-
-            </h3>
-
+            <h3>Luzes e Marcas</h3>
 
             <p>
-
                 Navigation Lights and Shapes.
-
                 Simulador de configurações luminosas,
-
                 setores de visibilidade, alcances
-
                 e marcas diurnas.
-
             </p>
 
-
             <span class="colreg-module-status">
-
                 Disponível para testes
-
             </span>
 
         </a>
 
 
-        <!-- =====================================
-             MÓDULO 03
-        ===================================== -->
+        <!-- MÓDULO 03 -->
 
         <a
-
             href="#colreg-sinais-sonoros"
-
             data-colreg-module="sinais-sonoros"
-
             class="colreg-module-card"
-
         >
 
             <span class="colreg-module-icon">
-
                 🔊
-
             </span>
 
-
             <span class="colreg-module-number">
-
                 MÓDULO 03
-
             </span>
 
-
-            <h3>
-
-                Sinais Sonoros
-
-            </h3>
-
+            <h3>Sinais Sonoros</h3>
 
             <p>
-
                 Sound Signals.
-
                 Sinais de manobra, advertência
-
                 e visibilidade restrita.
-
             </p>
 
-
             <span class="colreg-module-status">
-
                 Em desenvolvimento
-
             </span>
 
         </a>
 
 
-        <!-- =====================================
-             MÓDULO 04
-        ===================================== -->
+        <!-- MÓDULO 04 -->
 
         <a
-
             href="#colreg-sinais-luminosos"
-
             data-colreg-module="sinais-luminosos"
-
             class="colreg-module-card"
-
         >
 
             <span class="colreg-module-icon">
-
                 💡
-
             </span>
 
-
             <span class="colreg-module-number">
-
                 MÓDULO 04
-
             </span>
 
-
-            <h3>
-
-                Sinais Luminosos
-
-            </h3>
-
+            <h3>Sinais Luminosos</h3>
 
             <p>
-
                 Light Signals.
-
                 Sinais luminosos de manobra,
-
                 advertência e chamada de atenção.
-
             </p>
 
-
             <span class="colreg-module-status">
-
                 Em desenvolvimento
-
             </span>
 
         </a>
 
 
-        <!-- =====================================
-             MÓDULO 05
-        ===================================== -->
+        <!-- MÓDULO 05 -->
 
         <a
-
             href="#colreg-encontros"
-
             data-colreg-module="encontros"
-
             class="colreg-module-card"
-
         >
 
             <span class="colreg-module-icon">
-
                 ⚓
-
             </span>
 
-
             <span class="colreg-module-number">
-
                 MÓDULO 05
-
             </span>
 
-
-            <h3>
-
-                Situações de Encontro
-
-            </h3>
-
+            <h3>Situações de Encontro</h3>
 
             <p>
-
                 Head-on, Crossing e Overtaking.
-
                 Identificação das responsabilidades
-
                 e aplicação das regras de governo.
-
             </p>
 
-
             <span class="colreg-module-status">
-
                 Em desenvolvimento
-
             </span>
 
         </a>
 
 
-        <!-- =====================================
-             MÓDULO 06
-        ===================================== -->
+        <!-- MÓDULO 06 -->
 
         <a
-
             href="#colreg-radar"
-
             data-colreg-module="radar"
-
             class="colreg-module-card"
-
         >
 
             <span class="colreg-module-icon">
-
                 📡
-
             </span>
 
-
             <span class="colreg-module-number">
-
                 MÓDULO 06
-
             </span>
 
-
-            <h3>
-
-                Radar e Risco de Abalroamento
-
-            </h3>
-
+            <h3>Radar e Risco de Abalroamento</h3>
 
             <p>
-
                 Avaliação do risco de abalroamento,
-
                 CPA, TCPA e interpretação das
-
                 informações radar.
-
             </p>
 
-
             <span class="colreg-module-status">
-
                 Em desenvolvimento
-
             </span>
 
         </a>
 
 
-        <!-- =====================================
-             MÓDULO 07
-        ===================================== -->
+        <!-- MÓDULO 07 -->
 
         <a
-
             href="#colreg-tss"
-
             data-colreg-module="tss"
-
             class="colreg-module-card"
-
         >
 
             <span class="colreg-module-icon">
-
                 ↔️
-
             </span>
 
-
             <span class="colreg-module-number">
-
                 MÓDULO 07
-
             </span>
 
-
-            <h3>
-
-                Esquemas de Separação de Tráfego
-
-            </h3>
-
+            <h3>Esquemas de Separação de Tráfego</h3>
 
             <p>
-
                 Traffic Separation Schemes — TSS.
-
                 Aplicação operacional da Regra 10.
-
             </p>
 
-
             <span class="colreg-module-status">
-
                 Em desenvolvimento
-
             </span>
 
         </a>
 
 
-        <!-- =====================================
-             MÓDULO 08
-        ===================================== -->
+        <!-- MÓDULO 08 -->
 
         <a
-
             href="#colreg-canais"
-
             data-colreg-module="canais"
-
             class="colreg-module-card"
-
         >
 
             <span class="colreg-module-icon">
-
                 🧭
-
             </span>
 
-
             <span class="colreg-module-number">
-
                 MÓDULO 08
-
             </span>
 
-
-            <h3>
-
-                Canais Estreitos
-
-            </h3>
-
+            <h3>Canais Estreitos</h3>
 
             <p>
-
                 Narrow Channels.
-
                 Aplicação operacional da Regra 9
-
                 e regras pertinentes à navegação interior.
-
             </p>
 
-
             <span class="colreg-module-status">
-
                 Em desenvolvimento
-
             </span>
 
         </a>
 
 
-        <!-- =====================================
-             MÓDULO 09
-        ===================================== -->
+        <!-- MÓDULO 09 -->
 
         <a
-
             href="#colreg-treinamento"
-
             data-colreg-module="treinamento"
-
             class="colreg-module-card"
-
         >
 
             <span class="colreg-module-icon">
-
                 🎯
-
             </span>
-
 
             <span class="colreg-module-number">
-
                 MÓDULO 09
-
             </span>
 
-
-            <h3>
-
-                Treinamento Operacional
-
-            </h3>
-
+            <h3>Treinamento Operacional</h3>
 
             <p>
-
                 Cenários integrados de navegação,
-
                 interpretação normativa e tomada
-
                 de decisão.
-
             </p>
 
-
             <span class="colreg-module-status">
-
                 Em desenvolvimento
-
             </span>
 
         </a>
 
 
-        <!-- =====================================
-             MÓDULO 10
-        ===================================== -->
+        <!-- MÓDULO 10 -->
 
         <a
-
             href="#colreg-questoes"
-
             data-colreg-module="questoes"
-
             class="colreg-module-card"
-
         >
 
             <span class="colreg-module-icon">
-
                 📝
-
             </span>
-
 
             <span class="colreg-module-number">
-
                 MÓDULO 10
-
             </span>
 
-
-            <h3>
-
-                Questões e Simulados
-
-            </h3>
-
+            <h3>Questões e Simulados</h3>
 
             <p>
-
                 Questões objetivas, interpretação
-
                 normativa e exercícios no padrão PSCPP.
-
             </p>
 
-
             <span class="colreg-module-status">
-
                 Em desenvolvimento
-
             </span>
 
         </a>
-
 
     </div>
-
 
 </section>
 
 
 <!-- =====================================================
      CONTEÚDO PROGRAMÁTICO
+
+     Os indicadores são calculados a partir
+     dos registros normativos individuais.
+
+     data-colreg-assunto NÃO cria um novo
+     tópico no sistema global de progresso.
 ===================================================== -->
 
 <section
-
     id="colreg-conteudo-programatico"
-
     class="widget colreg-panel"
-
 >
-
 
     <div class="colreg-section-header">
 
         <span class="colreg-section-tag">
-
             EDITAL PSCPP
-
         </span>
 
-        <h2>
-
-            Conteúdo Programático
-
-        </h2>
+        <h2>Conteúdo Programático</h2>
 
     </div>
 
-
     <h3>
-
         III — Navegação em Águas Restritas
-
     </h3>
 
-
     <h4>
-
         39 — Regulamento Internacional para Evitar
-
         Abalroamentos no Mar
-
     </h4>
 
-
-    <h4>
-
-        39.1 — RIPEAM
-
-    </h4>
+    <h4>39.1 — RIPEAM</h4>
 
 
     <ul class="colreg-program-list">
 
-
-        <li data-progresso-topico="generalidades">
+        <li data-colreg-assunto="generalidades">
 
             <a href="#generalidades">
-
                 39.1.1 — Generalidades
-
             </a>
 
         </li>
 
 
-        <li data-progresso-topico="governo-navegacao">
+        <li data-colreg-assunto="governo-navegacao">
 
             <a href="#governo-navegacao">
-
                 39.1.2 — Regras de governo e navegação
-
             </a>
 
         </li>
 
 
-        <li data-progresso-topico="luzes-marcas">
+        <li data-colreg-assunto="luzes-marcas">
 
             <a
-
                 href="#colreg-luzes-marcas"
-
                 data-colreg-module="luzes-marcas"
-
             >
-
                 39.1.3 — Luzes e marcas
-
             </a>
 
         </li>
 
 
-        <li data-progresso-topico="sinais-sonoros">
+        <li data-colreg-assunto="sinais-sonoros">
 
             <a
-
                 href="#colreg-sinais-sonoros"
-
                 data-colreg-module="sinais-sonoros"
-
             >
-
                 39.1.4 — Sinais sonoros
-
             </a>
 
         </li>
 
 
-        <li data-progresso-topico="sinais-luminosos">
+        <li data-colreg-assunto="sinais-luminosos">
 
             <a
-
                 href="#colreg-sinais-luminosos"
-
                 data-colreg-module="sinais-luminosos"
-
             >
-
                 39.1.4 — Sinais luminosos
-
             </a>
 
         </li>
 
 
-        <li data-progresso-topico="isencoes">
+        <li data-colreg-assunto="isencoes">
 
             <a href="#isencoes">
-
                 39.1.5 — Isenções
-
             </a>
 
         </li>
 
 
-        <li data-progresso-topico="anexo-1">
+        <li data-colreg-assunto="anexo-1">
 
             <a href="#anexo-1">
-
                 39.1.6 — Anexo I
-
             </a>
 
         </li>
 
 
-        <li data-progresso-topico="anexo-2">
+        <li data-colreg-assunto="anexo-2">
 
             <a href="#anexo-2">
-
                 39.1.7 — Anexo II
-
             </a>
 
         </li>
 
 
-        <li data-progresso-topico="anexo-3">
+        <li data-colreg-assunto="anexo-3">
 
             <a href="#anexo-3">
-
                 39.1.8 — Anexo III
-
             </a>
 
         </li>
 
 
-        <li data-progresso-topico="anexo-4">
+        <li data-colreg-assunto="anexo-4">
 
             <a href="#anexo-4">
-
                 39.1.9 — Anexo IV
-
             </a>
 
         </li>
-
 
     </ul>
 
 
-    <h4>
-
-        39.2 — Navegação interior
-
-    </h4>
-
+    <h4>39.2 — Navegação interior</h4>
 
     <ul class="colreg-program-list">
 
-
-        <li data-progresso-topico="regras-especiais">
+        <li data-colreg-assunto="regras-especiais">
 
             <a href="#regras-especiais">
 
                 39.2.1 — Regras especiais
-
                 para a navegação interior
 
             </a>
 
         </li>
 
-
     </ul>
 
 
-    <h3>
-
-        IV — Legislação e Regulamentação
-
-    </h3>
-
+    <h3>IV — Legislação e Regulamentação</h3>
 
     <ul>
 
         <li>
-
             Item 5 — Regulamentação internacional.
-
         </li>
 
         <li>
-
             Item 6 — Regulamentação aplicável
-
             às Águas Jurisdicionais Brasileiras.
-
         </li>
 
     </ul>
-
 
 </section>
 
@@ -1642,27 +1080,17 @@ uma nova sessão.
 ===================================================== -->
 
 <section
-
     id="colreg-publicacoes"
-
     class="widget colreg-panel"
-
 >
-
 
     <div class="colreg-section-header">
 
         <span class="colreg-section-tag">
-
             BIBLIOGRAFIA
-
         </span>
 
-        <h2>
-
-            Publicações de Referência
-
-        </h2>
+        <h2>Publicações de Referência</h2>
 
     </div>
 
@@ -1675,29 +1103,18 @@ uma nova sessão.
         <article class="colreg-reference-card">
 
             <h3>
-
                 COLREG — Consolidated Edition 2018
-
             </h3>
 
-
             <p>
-
                 International Regulations for
-
                 Preventing Collisions at Sea.
-
             </p>
-
 
             <p>
-
                 Referência bibliográfica:
-
                 publicação 16.
-
             </p>
-
 
             <ul>
 
@@ -1715,28 +1132,17 @@ uma nova sessão.
 
             </ul>
 
-
             <p>
-
                 A Parte F está disponível na biblioteca
-
                 como conteúdo complementar.
-
             </p>
 
-
             <a
-
                 href="#colreg-regras"
-
                 class="colreg-button-secondary"
-
                 data-colreg-module="regras"
-
             >
-
                 Consultar regras
-
             </a>
 
         </article>
@@ -1746,124 +1152,73 @@ uma nova sessão.
 
         <article class="colreg-reference-card">
 
-            <h3>
-
-                NORMAM-202/DPC
-
-            </h3>
-
+            <h3>NORMAM-202/DPC</h3>
 
             <p>
-
                 Normas da Autoridade Marítima
-
                 para Embarcações Empregadas
-
                 na Navegação Interior.
-
             </p>
 
-
             <p>
-
                 Referência bibliográfica:
-
                 publicação 7.
-
             </p>
 
-
             <p>
-
                 Capítulo 11 — Regras especiais
-
                 para evitar abalroamentos
-
                 na navegação interior.
-
             </p>
-
 
             <p>
-
                 Artigos 11.1 a 11.66.
-
             </p>
-
 
             <a
-
                 href="#regras-especiais"
-
                 class="colreg-button-secondary"
-
             >
-
                 Consultar regras especiais
-
             </a>
 
         </article>
-
 
     </div>
 
 
     <div class="colreg-reference-card">
 
-        <h3>
-
-            Publicações complementares
-
-        </h3>
-
+        <h3>Publicações complementares</h3>
 
         <ul>
 
             <li>
-
                 Bridge Team Management.
-
             </li>
 
-
             <li>
-
                 Bridge Procedures Guide — ICS.
-
             </li>
 
-
             <li>
-
                 IMO Resolution MSC.192(79) —
-
                 Radar Equipment.
-
             </li>
 
-
             <li>
-
                 IMO Resolution A.1106(29) —
-
                 Operational Use of Shipborne AIS.
-
             </li>
 
-
             <li>
-
                 SOLAS — Chapter V —
-
                 Safety of Navigation.
-
             </li>
 
         </ul>
 
     </div>
-
 
 </section>
 
@@ -1875,66 +1230,44 @@ uma nova sessão.
 
      regras.js
      colreg-app.js
+     colreg-progresso.js
 
      NÃO ALTERAR OS IDENTIFICADORES.
 ===================================================== -->
 
 <section
-
     id="colreg-regras"
-
     class="abertura-parte widget colreg-panel colreg-module-section"
-
     hidden
-
 >
 
 
-    <!-- =========================================
-         NAVEGAÇÃO SUPERIOR
-    ========================================= -->
+    <!-- NAVEGAÇÃO SUPERIOR -->
 
     <div class="colreg-module-footer">
 
         <a
-
             href="#colreg-central"
-
             class="colreg-button-secondary"
-
         >
-
             ⬅ Voltar à Central de Treinamento
-
         </a>
 
     </div>
 
 
-    <!-- =========================================
-         CABEÇALHO DA BIBLIOTECA
-    ========================================= -->
+    <!-- CABEÇALHO DA BIBLIOTECA -->
 
     <div class="colreg-section-header">
 
         <span class="colreg-section-tag">
-
             MÓDULO 01
-
         </span>
 
-
-        <h2>
-
-            Biblioteca Normativa
-
-        </h2>
-
+        <h2>Biblioteca Normativa</h2>
 
         <p>
-
             International and National Regulations
-
         </p>
 
     </div>
@@ -1942,51 +1275,72 @@ uma nova sessão.
 
     <div class="colreg-library-header">
 
-
         <div>
 
-            <h3>
-
-                COLREG / RIPEAM
-
-            </h3>
-
+            <h3>COLREG / RIPEAM</h3>
 
             <p>
-
                 COLREG 1972 —
-
                 Consolidated Edition 2018.
-
             </p>
 
-
             <p>
-
                 NORMAM-202/DPC — Capítulo 11.
-
             </p>
 
         </div>
-
 
         <div class="colreg-library-counter">
 
             <strong id="colreg-library-total">
-
                 —
-
             </strong>
 
-
             <span>
-
                 Registros normativos
-
             </span>
 
         </div>
 
+    </div>
+
+
+    <!-- =========================================
+         PROGRESSO DA BIBLIOTECA
+
+         Atualização automática pelo
+         colreg-progresso.js.
+    ========================================= -->
+
+    <div class="widget colreg-painel-progresso">
+
+        <h3>Acompanhamento do estudo</h3>
+
+        <p
+            id="colreg-resumo-estudo"
+            role="status"
+            aria-live="polite"
+        >
+
+            Carregando registros estudados...
+
+        </p>
+
+        <div class="barra-progresso">
+
+            <div
+                id="colreg-barra-estudo"
+                class="barra-progresso-preenchimento"
+                style="width: 0%;"
+            ></div>
+
+        </div>
+
+        <p
+            id="colreg-aviso-cobertura"
+            class="colreg-aviso-cobertura"
+            hidden
+        ></p>
 
     </div>
 
@@ -1997,56 +1351,35 @@ uma nova sessão.
 
     <div class="colreg-search">
 
-
         <label for="colreg-rule-search">
 
             Pesquisar na biblioteca
 
         </label>
 
-
         <div class="colreg-search-row">
 
-
             <input
-
                 type="search"
-
                 id="colreg-rule-search"
-
                 placeholder="Ex.: Regra 19, Rule 10, Anexo I, 11.63..."
-
                 autocomplete="off"
-
             >
-
 
             <button
-
                 type="button"
-
                 id="colreg-rule-search-clear"
-
                 class="colreg-button-secondary"
-
             >
-
                 Limpar
-
             </button>
-
 
         </div>
 
-
         <p
-
             id="colreg-rule-search-status"
-
             role="status"
-
         ></p>
-
 
     </div>
 
@@ -2056,166 +1389,90 @@ uma nova sessão.
     ========================================= -->
 
     <div
-
         class="colreg-filters"
-
         aria-label="Filtros da biblioteca"
-
     >
 
-
         <button
-
             type="button"
-
             class="colreg-filter active"
-
             data-colreg-filter="all"
-
             aria-pressed="true"
-
         >
-
             Todas
-
         </button>
 
-
         <button
-
             type="button"
-
             class="colreg-filter"
-
             data-colreg-filter="A"
-
             aria-pressed="false"
-
         >
-
             Parte A
-
         </button>
 
-
         <button
-
             type="button"
-
             class="colreg-filter"
-
             data-colreg-filter="B"
-
             aria-pressed="false"
-
         >
-
             Parte B
-
         </button>
 
-
         <button
-
             type="button"
-
             class="colreg-filter"
-
             data-colreg-filter="C"
-
             aria-pressed="false"
-
         >
-
             Parte C
-
         </button>
 
-
         <button
-
             type="button"
-
             class="colreg-filter"
-
             data-colreg-filter="D"
-
             aria-pressed="false"
-
         >
-
             Parte D
-
         </button>
 
-
         <button
-
             type="button"
-
             class="colreg-filter"
-
             data-colreg-filter="E"
-
             aria-pressed="false"
-
         >
-
             Parte E
-
         </button>
 
-
         <button
-
             type="button"
-
             class="colreg-filter"
-
             data-colreg-filter="F"
-
             aria-pressed="false"
-
         >
-
             Parte F
-
         </button>
 
-
         <button
-
             type="button"
-
             class="colreg-filter"
-
             data-colreg-filter="annexes"
-
             aria-pressed="false"
-
         >
-
             Anexos
-
         </button>
-
 
         <button
-
             type="button"
-
             class="colreg-filter"
-
             data-colreg-filter="national"
-
             aria-pressed="false"
-
         >
-
             NORMAM-202
-
         </button>
-
 
     </div>
 
@@ -2227,47 +1484,30 @@ uma nova sessão.
     <div class="colreg-library-layout">
 
 
-        <!-- =====================================
-             LISTA DE REGRAS
-        ===================================== -->
+        <!-- LISTA DE REGRAS -->
 
         <aside class="colreg-library-sidebar">
 
-
             <div class="colreg-sidebar-header">
 
-                <h3>
-
-                    Regras e artigos
-
-                </h3>
-
+                <h3>Regras e artigos</h3>
 
                 <span id="colreg-rule-count">
-
                     —
-
                 </span>
 
             </div>
 
-
             <div
-
                 id="colreg-rule-list"
-
                 class="colreg-rule-list"
-
             >
 
                 <p>
-
                     Carregando biblioteca normativa...
-
                 </p>
 
             </div>
-
 
         </aside>
 
@@ -2277,25 +1517,17 @@ uma nova sessão.
         ===================================== -->
 
         <article
-
             id="colreg-rule-viewer"
-
             class="colreg-rule-viewer"
-
         >
 
 
             <div class="colreg-rule-header">
 
-
                 <span
-
                     id="colreg-rule-part"
-
                     class="colreg-section-tag"
-
                 ></span>
-
 
                 <h3 id="colreg-rule-title">
 
@@ -2303,289 +1535,204 @@ uma nova sessão.
 
                 </h3>
 
-
                 <p
-
                     id="colreg-rule-title-en"
-
                     class="colreg-rule-title-en"
-
                 ></p>
 
-
             </div>
 
 
-            <!-- =================================
-                 SELEÇÃO DE IDIOMA
-            ================================= -->
+            <!-- SELEÇÃO DE IDIOMA -->
 
             <div
-
                 class="colreg-language-selector"
-
                 aria-label="Idioma do texto normativo"
-
             >
 
-
                 <button
-
                     type="button"
-
                     class="colreg-language-button active"
-
                     data-colreg-language="pt"
-
                     aria-pressed="true"
-
                 >
-
                     Português
-
                 </button>
 
-
                 <button
-
                     type="button"
-
                     class="colreg-language-button"
-
                     data-colreg-language="en"
-
                     aria-pressed="false"
-
                 >
-
                     English
-
                 </button>
-
 
                 <button
-
                     type="button"
-
                     class="colreg-language-button"
-
                     data-colreg-language="both"
-
                     aria-pressed="false"
-
                 >
-
                     Bilíngue
-
                 </button>
-
 
             </div>
 
 
-            <!-- =================================
-                 TEXTO NORMATIVO
-            ================================= -->
+            <!-- TEXTO NORMATIVO -->
 
             <div
-
                 id="colreg-rule-content"
-
                 class="colreg-rule-content"
-
             ></div>
 
 
-            <!-- =================================
-                 ANÁLISE TÉCNICA
-            ================================= -->
+            <!-- ANÁLISE TÉCNICA -->
 
             <section
-
                 id="colreg-rule-analysis"
-
                 class="colreg-analysis"
-
                 hidden
-
             >
 
-                <h3>
-
-                    Análise Técnica
-
-                </h3>
-
+                <h3>Análise Técnica</h3>
 
                 <div
-
                     id="colreg-rule-analysis-content"
-
                 ></div>
 
             </section>
 
 
-            <!-- =================================
-                 ATENÇÃO DO PRÁTICO
-            ================================= -->
+            <!-- ATENÇÃO DO PRÁTICO -->
 
             <section
-
                 id="colreg-rule-attention"
-
                 class="atencao-pratico colreg-attention"
-
                 hidden
-
             >
 
-                <h3>
-
-                    Atenção do Prático
-
-                </h3>
-
+                <h3>Atenção do Prático</h3>
 
                 <div
-
                     id="colreg-rule-attention-content"
-
                 ></div>
 
             </section>
 
 
-            <!-- =================================
-                 TERMINOLOGIA MARÍTIMA
-            ================================= -->
+            <!-- TERMINOLOGIA MARÍTIMA -->
 
             <section
-
                 id="colreg-rule-terms"
-
                 class="termos-tecnicos colreg-terms"
-
                 hidden
-
             >
 
-                <h3>
-
-                    Terminologia Técnica
-
-                </h3>
-
+                <h3>Terminologia Técnica</h3>
 
                 <div
-
                     id="colreg-rule-terms-content"
-
                 ></div>
 
             </section>
 
 
-            <!-- =================================
-                 REPRESENTAÇÃO GRÁFICA
-            ================================= -->
+            <!-- REPRESENTAÇÃO GRÁFICA -->
 
             <div
-
                 id="colreg-rule-figure"
-
                 class="figura-aula colreg-rule-figure"
-
                 hidden
-
             ></div>
 
 
-            <!-- =================================
-                 APLICAÇÃO OPERACIONAL
-            ================================= -->
+            <!-- APLICAÇÃO OPERACIONAL -->
 
             <section
-
                 id="colreg-rule-application"
-
                 class="destaque colreg-application"
-
                 hidden
-
             >
 
-                <h3>
-
-                    Aplicação Operacional
-
-                </h3>
-
+                <h3>Aplicação Operacional</h3>
 
                 <div
-
                     id="colreg-rule-application-content"
-
                 ></div>
 
             </section>
 
 
-            <!-- =================================
-                 REGRAS RELACIONADAS
-            ================================= -->
+            <!-- REGRAS RELACIONADAS -->
 
             <section
-
                 id="colreg-rule-related"
-
                 class="colreg-related"
-
                 hidden
-
             >
 
-                <h3>
-
-                    Regras Relacionadas
-
-                </h3>
-
+                <h3>Regras Relacionadas</h3>
 
                 <div
-
                     id="colreg-rule-related-links"
+                ></div>
 
+            </section>
+
+
+            <!-- REFERÊNCIA NORMATIVA -->
+
+            <section
+                id="colreg-rule-reference"
+                class="colreg-reference"
+                hidden
+            >
+
+                <h3>Referência Normativa</h3>
+
+                <div
+                    id="colreg-rule-reference-text"
                 ></div>
 
             </section>
 
 
             <!-- =================================
-                 REFERÊNCIA NORMATIVA
+                 CONTROLE INDIVIDUAL DE ESTUDO
+
+                 O botão é criado dinamicamente
+                 pelo sistema de progresso.
+
+                 Cada regra possui seu próprio
+                 identificador permanente.
+
+                 NÃO inserir a classe topico-aula
+                 neste painel.
             ================================= -->
 
             <section
-
-                id="colreg-rule-reference"
-
-                class="colreg-reference"
-
+                id="colreg-controle-regra-estudada"
+                class="widget colreg-painel-progresso colreg-controle-regra"
                 hidden
-
             >
 
                 <h3>
-
-                    Referência Normativa
-
+                    Acompanhamento do estudo
                 </h3>
 
+                <p
+                    id="colreg-titulo-regra-estudada"
+                ></p>
+
+                <p>
+                    Marque este conteúdo após concluir
+                    seu estudo.
+                </p>
 
                 <div
-
-                    id="colreg-rule-reference-text"
-
+                    id="colreg-botao-regra-estudada"
                 ></div>
 
             </section>
@@ -2597,49 +1744,29 @@ uma nova sessão.
 
             <div class="colreg-rule-navigation">
 
-
                 <button
-
                     type="button"
-
                     id="colreg-rule-prev"
-
                     class="colreg-button-secondary"
-
                 >
-
                     ⬅ Anterior
-
                 </button>
-
 
                 <span
-
                     id="colreg-rule-position"
-
                 ></span>
 
-
                 <button
-
                     type="button"
-
                     id="colreg-rule-next"
-
                     class="colreg-button-secondary"
-
                 >
-
                     Próxima ➡
-
                 </button>
-
 
             </div>
 
-
         </article>
-
 
     </div>
 
@@ -2650,79 +1777,48 @@ uma nova sessão.
 
     <div class="colreg-reference">
 
-
         <h3>
-
             Nota sobre os textos normativos
-
         </h3>
 
-
         <p>
-
             O texto de referência internacional
-
             do COLREG é apresentado em inglês.
-
         </p>
 
-
         <p>
-
             Para a NORMAM-202/DPC, o texto
-
             normativo de referência é o original
-
             em português.
-
         </p>
 
-
         <p>
-
             As traduções disponibilizadas para
-
             fins didáticos não possuem caráter
-
             de tradução oficial.
-
         </p>
-
 
         <p>
-
             As análises técnicas e aplicações
-
             operacionais são apresentadas
-
             separadamente do texto normativo.
-
         </p>
-
 
     </div>
 
 
-    <!-- =========================================
-         NAVEGAÇÃO INFERIOR
-    ========================================= -->
+    <!-- NAVEGAÇÃO INFERIOR -->
 
     <div class="colreg-module-footer">
 
         <a
-
             href="#colreg-central"
-
             class="colreg-button-secondary"
-
         >
-
             ⬅ Voltar à Central de Treinamento
-
         </a>
 
     </div>
-
 
 </section>
 
@@ -2754,75 +1850,45 @@ uma nova sessão.
 ===================================================== -->
 
 <section
-
     id="colreg-luzes-marcas"
-
     class="abertura-parte widget colreg-panel colreg-module-section"
-
     hidden
-
 >
 
 
-    <!-- =========================================
-         NAVEGAÇÃO SUPERIOR
-    ========================================= -->
+    <!-- NAVEGAÇÃO SUPERIOR -->
 
     <div class="colreg-module-footer">
 
         <a
-
             href="#colreg-central"
-
             class="colreg-button-secondary"
-
         >
-
             ⬅ Voltar à Central de Treinamento
-
         </a>
 
     </div>
 
 
-    <!-- =========================================
-         CABEÇALHO DO MÓDULO
-    ========================================= -->
+    <!-- CABEÇALHO DO MÓDULO -->
 
     <div class="colreg-section-header">
 
-
         <span class="colreg-section-tag">
-
             MÓDULO 02
-
         </span>
 
-
-        <h2>
-
-            Luzes e Marcas
-
-        </h2>
-
+        <h2>Luzes e Marcas</h2>
 
         <p>
-
             Navigation Lights and Shapes
-
         </p>
-
 
         <p>
-
             Simulador interativo de reconhecimento
-
             e interpretação dos sinais visuais
-
             das embarcações.
-
         </p>
-
 
     </div>
 
@@ -2830,58 +1896,37 @@ uma nova sessão.
     <!-- =========================================
          INTERFACE DINÂMICA DO SIMULADOR
 
-         O conteúdo deste elemento será gerado
-
-         automaticamente pelo luzes-marcas.js.
-
          NÃO ALTERAR O ID.
     ========================================= -->
 
     <div id="lm-app">
 
-
         <div
-
             class="lm-loading"
-
             role="status"
-
         >
 
-
             <span
-
                 class="lm-spinner"
-
                 aria-hidden="true"
-
             ></span>
 
-
             <p>
-
                 Carregando simulador de Luzes e Marcas...
-
             </p>
-
 
         </div>
 
-
         <noscript>
-
 
             <div class="lm-error-state">
 
                 O simulador necessita de JavaScript
-
                 habilitado para funcionar.
 
             </div>
 
-
         </noscript>
-
 
     </div>
 
@@ -2892,204 +1937,116 @@ uma nova sessão.
 
     <div class="lm-reference">
 
-
-        <h3>
-
-            Referências Normativas
-
-        </h3>
-
+        <h3>Referências Normativas</h3>
 
         <p>
-
             International Regulations for
-
             Preventing Collisions at Sea —
-
             COLREG 1972.
-
         </p>
-
 
         <p>
-
             Consolidated Edition 2018.
-
         </p>
-
 
         <ul>
 
-
             <li>
-
                 Parte C — Regras 20 a 31.
-
             </li>
 
-
             <li>
-
                 Anexo I — Positioning and Technical
-
                 Details of Lights and Shapes.
-
             </li>
 
-
             <li>
-
                 Anexo II — Additional Signals for
-
                 Fishing Vessels Fishing in Close Proximity.
-
             </li>
-
 
             <li>
-
                 NORMAM-202/DPC — Capítulo 11.
-
             </li>
-
 
         </ul>
 
-
-        <h4>
-
-            Conteúdo Programático
-
-        </h4>
-
+        <h4>Conteúdo Programático</h4>
 
         <ul>
 
-
             <li>
-
                 39.1.3 — Luzes e marcas.
-
             </li>
 
-
             <li>
-
                 39.1.6 — Anexo I.
-
             </li>
 
-
             <li>
-
                 39.1.7 — Anexo II.
-
             </li>
-
 
             <li>
-
                 39.2.1 — Regras especiais.
-
             </li>
-
 
         </ul>
 
 
         <div class="lm-attention">
 
-
-            <h4>
-
-                Cobertura Normativa
-
-            </h4>
-
+            <h4>Cobertura Normativa</h4>
 
             <p>
-
                 O simulador encontra-se em fase
-
                 de validação técnica e funcional.
-
             </p>
 
-
             <p>
-
                 As representações gráficas são
-
                 esquemáticas e destinam-se ao
-
                 treinamento didático.
-
             </p>
 
-
             <p>
-
                 A implementação integral dos
-
                 Anexos I e II e das regras especiais
-
                 da NORMAM-202 permanece pendente
-
                 de complementação.
-
             </p>
-
 
             <p>
-
                 Para consulta ao texto normativo,
-
                 utilize a Biblioteca de Regras.
-
             </p>
-
 
         </div>
 
 
         <a
-
             href="#colreg-regras"
-
             data-colreg-module="regras"
-
             class="colreg-button-secondary"
-
         >
-
             📚 Consultar Biblioteca de Regras
-
         </a>
-
 
     </div>
 
 
-    <!-- =========================================
-         NAVEGAÇÃO INFERIOR
-    ========================================= -->
+    <!-- NAVEGAÇÃO INFERIOR -->
 
     <div class="colreg-module-footer">
 
         <a
-
             href="#colreg-central"
-
             class="colreg-button-secondary"
-
         >
-
             ⬅ Voltar à Central de Treinamento
-
         </a>
 
     </div>
-
 
 </section>
 
@@ -3103,129 +2060,89 @@ uma nova sessão.
 <!-- =====================================================
      MÓDULO 03 — SINAIS SONOROS
 
-     IDENTIFICADOR RESERVADO:
+     ID: colreg-sinais-sonoros
 
-     colreg-sinais-sonoros
-
-     Arquivo:
-
-     sinais-sonoros.js
+     Arquivo: sinais-sonoros.js
 
      Implementação futura.
 ===================================================== -->
-
 
 
 <!-- =====================================================
      MÓDULO 04 — SINAIS LUMINOSOS
 
-     IDENTIFICADOR RESERVADO:
+     ID: colreg-sinais-luminosos
 
-     colreg-sinais-luminosos
-
-     Arquivo:
-
-     sinais-luminosos.js
+     Arquivo: sinais-luminosos.js
 
      Implementação futura.
 ===================================================== -->
-
 
 
 <!-- =====================================================
      MÓDULO 05 — SITUAÇÕES DE ENCONTRO
 
-     IDENTIFICADOR RESERVADO:
+     ID: colreg-encontros
 
-     colreg-encontros
-
-     Arquivo:
-
-     simulador-encontros.js
+     Arquivo: simulador-encontros.js
 
      Implementação futura.
 ===================================================== -->
-
 
 
 <!-- =====================================================
      MÓDULO 06 — RADAR E RISCO DE ABALROAMENTO
 
-     IDENTIFICADOR RESERVADO:
+     ID: colreg-radar
 
-     colreg-radar
-
-     Arquivo:
-
-     simulador-radar.js
+     Arquivo: simulador-radar.js
 
      Implementação futura.
 ===================================================== -->
-
 
 
 <!-- =====================================================
      MÓDULO 07 — ESQUEMAS DE SEPARAÇÃO DE TRÁFEGO
 
-     IDENTIFICADOR RESERVADO:
+     ID: colreg-tss
 
-     colreg-tss
-
-     Arquivo:
-
-     simulador-tss.js
+     Arquivo: simulador-tss.js
 
      Implementação futura.
 ===================================================== -->
-
 
 
 <!-- =====================================================
      MÓDULO 08 — CANAIS ESTREITOS
 
-     IDENTIFICADOR RESERVADO:
+     ID: colreg-canais
 
-     colreg-canais
-
-     Arquivo:
-
-     simulador-canais.js
+     Arquivo: simulador-canais.js
 
      Implementação futura.
 ===================================================== -->
-
 
 
 <!-- =====================================================
      MÓDULO 09 — TREINAMENTO OPERACIONAL
 
-     IDENTIFICADOR RESERVADO:
+     ID: colreg-treinamento
 
-     colreg-treinamento
-
-     Arquivo:
-
-     treinamento.js
+     Arquivo: treinamento.js
 
      Implementação futura.
 ===================================================== -->
-
 
 
 <!-- =====================================================
      MÓDULO 10 — QUESTÕES E SIMULADOS
 
-     IDENTIFICADOR RESERVADO:
+     ID: colreg-questoes
 
-     colreg-questoes
-
-     Arquivo:
-
-     questoes.js
+     Arquivo: questoes.js
 
      Implementação futura.
 ===================================================== -->
-
 
 
 <!-- =====================================================
@@ -3235,6 +2152,31 @@ uma nova sessão.
 </main>
 
 
+<!-- =====================================================
+     REGISTRO INTERNO DOS TÓPICOS NORMATIVOS
+
+     Gerado automaticamente pelo:
+
+     colreg-progresso.js
+
+     Cada regra, artigo ou registro de anexo
+     receberá um elemento topico-aula.
+
+     O progresso.js reconhecerá esses elementos
+     e os integrará ao sistema global.
+
+     Este container não é um módulo visual.
+
+     Deve permanecer fora de colreg-main para
+     não sofrer interferência da navegação.
+===================================================== -->
+
+<div
+    id="colreg-registro-topicos"
+    hidden
+    aria-hidden="true"
+></div>
+
 
 <!-- =====================================================
      RODAPÉ
@@ -3242,48 +2184,32 @@ uma nova sessão.
 
 <footer class="rodape colreg-footer">
 
-
     <p>
-
         ⚓ Bridge Trainer PSCPP
-
     </p>
 
-
     <p>
-
         RIPEAM Interactive Trainer
-
     </p>
 
-
     <p>
-
         Plataforma de preparação para o Processo
-
         Seletivo de Praticante de Prático.
-
     </p>
-
 
     <p>
-
         Material destinado ao estudo e treinamento.
-
         Não substitui as publicações oficiais.
-
     </p>
-
 
 </footer>
 
 
-
 <!-- =====================================================
-     CONTROLE DE VISIBILIDADE DOS MÓDULOS
+     CONTROLE DE VISIBILIDADE
 
-     Impede que regras do CSS global anulem
-     o atributo hidden utilizado pela navegação.
+     Preserva a navegação modular e impede
+     a exibição do registro interno de tópicos.
 ===================================================== -->
 
 <style>
@@ -3294,8 +2220,13 @@ uma nova sessão.
 
     }
 
-</style>
+    #colreg-registro-topicos {
 
+        display: none !important;
+
+    }
+
+</style>
 
 
 <!-- =====================================================
@@ -3305,6 +2236,7 @@ uma nova sessão.
 <script src="../../../js/navigation.js"></script>
 
 <script src="../../../js/progresso.js"></script>
+
 <script src="../../../js/pomodoro.js"></script>
 
 <script src="../../../js/exercicios.js"></script>
@@ -3313,7 +2245,7 @@ uma nova sessão.
 <!-- =====================================================
      MÓDULO 01 — BIBLIOTECA NORMATIVA
 
-     Ordem de carregamento:
+     Ordem obrigatória:
 
      1. Banco de regras
      2. Motor da biblioteca
@@ -3324,13 +2256,30 @@ uma nova sessão.
 <script src="colreg-app.js?v=2.0"></script>
 
 
-
 <!-- =====================================================
      SISTEMA DE NAVEGAÇÃO MODULAR
 ===================================================== -->
 
 <script src="colreg-navigation.js?v=1.0"></script>
 
+
+<!-- =====================================================
+     INTEGRAÇÃO DE PROGRESSO INDIVIDUAL
+
+     Deve ser carregado após:
+
+     progresso.js
+     regras.js
+     colreg-app.js
+     colreg-navigation.js
+
+     A preparação dos tópicos ocorre antes
+     do evento DOMContentLoaded.
+
+     NÃO utilizar async neste script.
+===================================================== -->
+
+<script src="colreg-progresso.js?v=2.0"></script>
 
 
 <!-- =====================================================
@@ -3340,18 +2289,6 @@ uma nova sessão.
 
      1. Banco de dados normativo
      2. Motor do simulador
-
-     O arquivo luzes-marcas.js contém:
-
-     Parte 1 — Infraestrutura e geometria
-
-     Parte 2 — Motor de interpretação normativa
-
-     Parte 3 — Representação gráfica SVG
-
-     Parte 4 — Interface interativa
-
-     Parte 5 — Treinamento e inicialização
 ===================================================== -->
 
 <script src="luzes-marcas-dados.js?v=1.0"></script>
@@ -3359,12 +2296,8 @@ uma nova sessão.
 <script src="luzes-marcas.js?v=1.0"></script>
 
 
-
 <!-- =====================================================
      SCRIPTS DOS MÓDULOS FUTUROS
-
-     Serão vinculados após o desenvolvimento
-     de cada módulo correspondente.
 
      sinais-sonoros.js
      sinais-luminosos.js
@@ -3374,8 +2307,10 @@ uma nova sessão.
      simulador-canais.js
      treinamento.js
      questoes.js
-===================================================== -->
 
+     Serão vinculados após a implementação
+     de cada módulo.
+===================================================== -->
 
 
 <!-- =====================================================
@@ -3385,7 +2320,7 @@ uma nova sessão.
 
      BRIDGE TRAINER PSCPP
 
-     VERSÃO 3.0
+     VERSÃO 4.0
 ===================================================== -->
 
 </body>
