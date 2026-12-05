@@ -1,28 +1,31 @@
 /* =====================================================
    BRIDGE TRAINER PSCPP
 
-   COLREG-PROGRESSO.JS v1.0
+   COLREG-PROGRESSO.JS v2.0
+
+   CONTROLE INDIVIDUAL POR REGISTRO NORMATIVO
 
    Integração:
 
    - progresso.js v4.2
    - pomodoro.js v3.1
-   - colreg-navigation.js
    - colreg-app.js
+   - colreg-navigation.js
+   - regras.js
 
    Disciplina: navegacao
    Aula: colreg
 
    PRINCÍPIOS:
 
-   - preservar os identificadores permanentes;
-   - utilizar o sistema global de progresso;
-   - não criar armazenamento paralelo;
+   - utilizar os IDs originais das regras;
+   - preservar o armazenamento global;
    - não duplicar tópicos;
-   - não concluir conteúdos automaticamente;
-   - preservar a navegação modular.
+   - não atribuir horas automaticamente;
+   - não concluir regras automaticamente;
+   - preservar o histórico de estudo;
+   - manter a navegação modular.
 ===================================================== */
-
 
 (function () {
 
@@ -35,92 +38,49 @@
 
     const CONFIG = {
 
-        versao: "1.0",
+        versao: "2.0",
 
         disciplina: "navegacao",
 
-        aula: "colreg"
+        aula: "colreg",
+
+        totalPrevisto: 130
 
     };
 
 
+    let registros = [];
+
+    let observador = null;
+
+    let inicializado = false;
+
+    let sincronizacaoPendente = false;
+
+
     // =====================================
-    // IDENTIFICADORES PERMANENTES
+    // IDENTIFICADORES ANTERIORES
     // =====================================
 
-    const TOPICOS = [
+    const TOPICOS_ANTERIORES = [
 
-        {
-            id: "generalidades",
-            titulo: "Generalidades",
-            modulo: "regras"
-        },
-
-        {
-            id: "governo-navegacao",
-            titulo: "Regras de governo e navegação",
-            modulo: "regras"
-        },
-
-        {
-            id: "luzes-marcas",
-            titulo: "Luzes e marcas",
-            modulo: "luzes-marcas"
-        },
-
-        {
-            id: "sinais-sonoros",
-            titulo: "Sinais sonoros",
-            modulo: "sinais-sonoros"
-        },
-
-        {
-            id: "sinais-luminosos",
-            titulo: "Sinais luminosos",
-            modulo: "sinais-luminosos"
-        },
-
-        {
-            id: "isencoes",
-            titulo: "Isenções",
-            modulo: "regras"
-        },
-
-        {
-            id: "anexo-1",
-            titulo: "Anexo I",
-            modulo: "regras"
-        },
-
-        {
-            id: "anexo-2",
-            titulo: "Anexo II",
-            modulo: "regras"
-        },
-
-        {
-            id: "anexo-3",
-            titulo: "Anexo III",
-            modulo: "regras"
-        },
-
-        {
-            id: "anexo-4",
-            titulo: "Anexo IV",
-            modulo: "regras"
-        },
-
-        {
-            id: "regras-especiais",
-            titulo: "Regras especiais",
-            modulo: "regras"
-        }
+        "generalidades",
+        "governo-navegacao",
+        "luzes-marcas",
+        "sinais-sonoros",
+        "sinais-luminosos",
+        "isencoes",
+        "anexo-1",
+        "anexo-2",
+        "anexo-3",
+        "anexo-4",
+        "regras-especiais"
 
     ];
 
 
     // =====================================
-    // VERIFICAR CONTEXTO DA AULA
+    // VERIFICAR CONTEXTO
     // =====================================
 
     function verificarContexto() {
@@ -128,8 +88,10 @@
         return (
 
             document.body &&
+
             document.body.dataset.disciplina ===
                 CONFIG.disciplina &&
+
             document.body.dataset.aula ===
                 CONFIG.aula
 
@@ -139,67 +101,251 @@
 
 
     // =====================================
-    // LOCALIZAR ITEM DO EDITAL
+    // NORMALIZAR IDENTIFICADOR
     // =====================================
 
-    function localizarItemEdital(idTopico) {
+    function normalizarId(valor) {
 
-        return document.querySelector(
+        if (!valor) {
 
-            '#colreg-conteudo-programatico ' +
-            '[data-progresso-topico="' +
-            idTopico +
-            '"]'
+            return "";
 
-        );
+        }
+
+        if (
+            typeof normalizarIdentificador ===
+            "function"
+        ) {
+
+            return normalizarIdentificador(valor);
+
+        }
+
+        return String(valor)
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "")
+            .toLowerCase()
+            .trim()
+            .replace(/[^a-z0-9]+/g, "-")
+            .replace(/^-+|-+$/g, "");
 
     }
 
 
     // =====================================
-    // REGISTRAR ESTRUTURA DOS TÓPICOS
-    // =====================================
-    //
-    // Cada tópico será identificado pelo
-    // progresso.js através da classe:
-    //
-    // topico-aula
-    //
-    // Os botões serão criados exclusivamente
-    // pelas funções do sistema global.
+    // OBTER REGISTROS NORMATIVOS
     // =====================================
 
-    function prepararTopicos() {
+    function obterRegistros() {
 
-        TOPICOS.forEach(function (topico) {
+        const banco = window.COLREG_REGRAS;
 
-            const item =
-                localizarItemEdital(topico.id);
+        if (!Array.isArray(banco)) {
 
+            console.error(
+                "COLREG: banco normativo indisponível."
+            );
 
-            if (!item) {
+            return [];
+
+        }
+
+        const encontrados = new Map();
+
+        banco.forEach(function (regra) {
+
+            if (!regra || !regra.id) {
+
+                return;
+
+            }
+
+            const id = normalizarId(regra.id);
+
+            if (!id) {
+
+                return;
+
+            }
+
+            if (encontrados.has(id)) {
 
                 console.warn(
-
-                    "COLREG: tópico não localizado:",
-
-                    topico.id
-
+                    "COLREG: ID normativo duplicado:",
+                    id
                 );
 
                 return;
 
             }
 
+            encontrados.set(id, {
+
+                id: id,
+
+                idOriginal: regra.id,
+
+                titulo:
+                    regra.tituloPt ||
+                    regra.tituloEn ||
+                    regra.id,
+
+                numero: regra.numero,
+
+                parte: regra.parte,
+
+                dados: regra
+
+            });
+
+        });
+
+        return Array.from(
+            encontrados.values()
+        );
+
+    }
+
+
+    // =====================================
+    // OBTER DADOS GLOBAIS DA AULA
+    // =====================================
+
+    function obterDadosAula() {
+
+        if (
+
+            typeof dadosProgresso ===
+                "undefined" ||
+
+            !dadosProgresso
+
+        ) {
+
+            return null;
+
+        }
+
+        return dadosProgresso
+            .disciplinas
+            ?.[CONFIG.disciplina]
+            ?.aulas
+            ?.[CONFIG.aula] || null;
+
+    }
+
+
+    // =====================================
+    // PREPARAR REGISTROS PARA PROGRESSO.JS
+    // =====================================
+    //
+    // Cada registro possui um único elemento
+    // permanente com a classe topico-aula.
+    //
+    // Esses elementos não são apresentados
+    // como uma lista extensa na interface.
+    //
+    // O visualizador apresenta somente o
+    // controle da regra selecionada.
+    // =====================================
+
+    function prepararTopicos() {
+
+        const container = document.getElementById(
+            "colreg-registro-topicos"
+        );
+
+        if (!container) {
+
+            console.error(
+                "COLREG: registro de tópicos ausente."
+            );
+
+            return false;
+
+        }
+
+        registros = obterRegistros();
+
+        if (!registros.length) {
+
+            return false;
+
+        }
+
+        const fragmento =
+            document.createDocumentFragment();
+
+        registros.forEach(function (registro) {
+
+            const elemento =
+                document.createElement("div");
+
+            elemento.className =
+                "topico-aula";
+
+            elemento.dataset.topicoId =
+                registro.id;
+
+            const titulo =
+                document.createElement("h3");
+
+            titulo.textContent =
+                registro.titulo;
+
+            elemento.appendChild(titulo);
+
+            fragmento.appendChild(elemento);
+
+        });
+
+        container.replaceChildren(fragmento);
+
+        return true;
+
+    }
+
+
+    // =====================================
+    // MIGRAR TÓPICOS DA VERSÃO ANTERIOR
+    // =====================================
+    //
+    // Preserva os registros antigos dentro
+    // dos dados da própria aula.
+    //
+    // Não transforma um assunto concluído
+    // em várias regras concluídas.
+    // =====================================
+
+    function migrarTopicosAnteriores() {
+
+        const aula = obterDadosAula();
+
+        if (!aula || !aula.topicos) {
+
+            return;
+
+        }
+
+        const idsAtuais = new Set(
+
+            registros.map(
+                registro => registro.id
+            )
+
+        );
+
+        let alterado = false;
+
+        TOPICOS_ANTERIORES.forEach(function (id) {
 
             if (
 
-                item.querySelector(
+                idsAtuais.has(id) ||
 
-                    '.topico-aula[data-topico-id="' +
-                    topico.id +
-                    '"]'
-
+                !Object.prototype.hasOwnProperty.call(
+                    aula.topicos,
+                    id
                 )
 
             ) {
@@ -208,213 +354,26 @@
 
             }
 
+            if (!aula.historicoTopicosColreg) {
 
-            const elemento =
-                document.createElement("div");
+                aula.historicoTopicosColreg = {};
 
+            }
 
-            elemento.className =
-                "topico-aula colreg-topico-progresso";
+            aula.historicoTopicosColreg[id] =
+                aula.topicos[id];
 
+            delete aula.topicos[id];
 
-            elemento.dataset.topicoId =
-                topico.id;
-
-
-            item.appendChild(elemento);
+            alterado = true;
 
         });
 
-    }
+        if (alterado) {
 
-
-    // =====================================
-    // CRIAR CONTROLE ESPELHADO
-    // =====================================
-    //
-    // Os controles dos módulos utilizam
-    // a mesma função global de criação.
-    //
-    // IMPORTANTE:
-    //
-    // Estes elementos NÃO recebem a classe
-    // topico-aula.
-    //
-    // Dessa maneira, não aumentam o número
-    // de tópicos registrados na aula.
-    // =====================================
-
-    function criarControleEspelhado(
-
-        container,
-
-        topico
-
-    ) {
-
-        if (
-
-            typeof criarControleDoTopico !==
-            "function"
-
-        ) {
-
-            return;
-
-        }
-
-
-        const elemento =
-            document.createElement("div");
-
-
-        elemento.className =
-            "colreg-controle-espelhado";
-
-
-        elemento.dataset.colregTopico =
-            topico.id;
-
-
-        const titulo =
-            document.createElement("h4");
-
-
-        titulo.textContent =
-            topico.titulo;
-
-
-        elemento.appendChild(titulo);
-
-
-        criarControleDoTopico(
-
-            elemento,
-
-            topico.id
-
-        );
-
-
-        container.appendChild(elemento);
-
-    }
-
-
-    // =====================================
-    // CRIAR PAINEL DE PROGRESSO DO MÓDULO
-    // =====================================
-
-    function criarPainelModulo(
-
-        idModulo,
-
-        topicos
-
-    ) {
-
-        const modulo =
-            document.getElementById(
-
-                "colreg-" + idModulo
-
+            console.log(
+                "COLREG: tópicos anteriores preservados."
             );
-
-
-        if (!modulo || !topicos.length) {
-
-            return;
-
-        }
-
-
-        const idPainel =
-            "colreg-progresso-modulo-" +
-            idModulo;
-
-
-        if (document.getElementById(idPainel)) {
-
-            return;
-
-        }
-
-
-        const painel =
-            document.createElement("div");
-
-
-        painel.id =
-            idPainel;
-
-
-        painel.className =
-            "widget colreg-painel-progresso";
-
-
-        const titulo =
-            document.createElement("h3");
-
-
-        titulo.textContent =
-            "Acompanhamento do estudo";
-
-
-        painel.appendChild(titulo);
-
-
-        const orientacao =
-            document.createElement("p");
-
-
-        orientacao.textContent =
-
-            "Marque o tópico somente após concluir " +
-            "o estudo do conteúdo normativo correspondente.";
-
-
-        painel.appendChild(orientacao);
-
-
-        topicos.forEach(function (topico) {
-
-            criarControleEspelhado(
-
-                painel,
-
-                topico
-
-            );
-
-        });
-
-
-        const rodapes =
-            modulo.querySelectorAll(
-
-                ":scope > .colreg-module-footer"
-
-            );
-
-
-        const ultimoRodape =
-            rodapes[rodapes.length - 1];
-
-
-        if (ultimoRodape) {
-
-            modulo.insertBefore(
-
-                painel,
-
-                ultimoRodape
-
-            );
-
-        }
-        else {
-
-            modulo.appendChild(painel);
 
         }
 
@@ -422,23 +381,18 @@
 
 
     // =====================================
-    // INTEGRAR BIBLIOTECA NORMATIVA
-    // =====================================
-    //
-    // A biblioteca permite estudar todos
-    // os assuntos normativos.
-    //
-    // Por isso, disponibiliza os controles
-    // dos 11 tópicos permanentes.
+    // VERIFICAR CONCLUSÃO DE REGISTRO
     // =====================================
 
-    function prepararBiblioteca() {
+    function registroEstudado(id) {
 
-        criarPainelModulo(
+        const aula = obterDadosAula();
 
-            "regras",
+        return Boolean(
 
-            TOPICOS
+            aula?.topicos?.[
+                normalizarId(id)
+            ]?.concluido
 
         );
 
@@ -446,79 +400,19 @@
 
 
     // =====================================
-    // INTEGRAR SIMULADORES
+    // OBTER REGRA SELECIONADA
     // =====================================
 
-    function prepararSimuladores() {
+    function obterRegraAtual() {
 
-        const modulos = [
-
-            "luzes-marcas",
-
-            "sinais-sonoros",
-
-            "sinais-luminosos"
-
-        ];
-
-
-        modulos.forEach(function (modulo) {
-
-            const topicos =
-                TOPICOS.filter(
-
-                    topico =>
-                        topico.modulo === modulo
-
-                );
-
-
-            criarPainelModulo(
-
-                modulo,
-
-                topicos
-
-            );
-
-        });
-
-    }
-
-
-    // =====================================
-    // SINCRONIZAR CONTROLES
-    // =====================================
-
-    function sincronizarProgresso() {
+        const app = window.COLREG_APP;
 
         if (
 
-            typeof atualizarInterfaceAula !==
-            "function"
+            !app ||
 
-        ) {
-
-            return;
-
-        }
-
-
-        atualizarInterfaceAula();
-
-    }
-
-
-    // =====================================
-    // LOCALIZAR PRIMEIRO TÓPICO PENDENTE
-    // =====================================
-
-    function obterPrimeiroPendente() {
-
-        if (
-
-            typeof topicoFoiEstudado !==
-            "function"
+            typeof app.obterEstado !==
+                "function"
 
         ) {
 
@@ -526,62 +420,598 @@
 
         }
 
+        const estado = app.obterEstado();
 
-        return TOPICOS.find(function (topico) {
+        const atual = estado?.regraAtual;
 
-            return !topicoFoiEstudado(
+        if (!atual) {
 
-                CONFIG.disciplina,
+            return null;
 
-                CONFIG.aula,
+        }
 
-                topico.id
+        const id = normalizarId(
 
-            );
+            typeof atual === "object"
+                ? atual.id
+                : atual
 
-        }) || null;
+        );
+
+        return registros.find(
+
+            registro => registro.id === id
+
+        ) || null;
 
     }
 
 
     // =====================================
-    // ABRIR BIBLIOTECA POR FILTRO
+    // OBTER PROGRESSO GERAL
     // =====================================
 
-    function abrirBibliotecaPorFiltro(filtro) {
+    function obterProgressoGeral() {
+
+        const total = registros.length;
+
+        const estudados = registros.filter(
+
+            registro =>
+                registroEstudado(registro.id)
+
+        ).length;
+
+        return {
+
+            total: total,
+
+            estudados: estudados,
+
+            pendentes: total - estudados,
+
+            percentual:
+
+                total > 0
+                    ? estudados / total * 100
+                    : 0
+
+        };
+
+    }
+
+
+    // =====================================
+    // IDENTIFICAR PARTE NORMATIVA
+    // =====================================
+
+    function obterParte(registro) {
+
+        return String(
+            registro.parte || ""
+        ).toLowerCase().trim();
+
+    }
+
+
+    // =====================================
+    // IDENTIFICAR ANEXO
+    // =====================================
+
+    function pertenceAoAnexo(registro, numero) {
+
+        const app = window.COLREG_APP;
 
         if (
 
-            !window.COLREG_NAVIGATION ||
-            typeof window.COLREG_NAVIGATION
-                .abrirModulo !== "function"
+            app &&
+
+            typeof app.obterAnexo ===
+                "function"
 
         ) {
 
-            return false;
+            const dados = app.obterAnexo(numero);
+
+            if (Array.isArray(dados)) {
+
+                return dados.some(
+
+                    item =>
+
+                        normalizarId(item.id) ===
+                        registro.id
+
+                );
+
+            }
 
         }
 
+        return false;
 
-        window.COLREG_NAVIGATION
-            .abrirModulo("regras");
+    }
 
 
-        if (
+    // =====================================
+    // RELACIONAR REGISTROS AO EDITAL
+    // =====================================
 
-            window.COLREG_APP &&
-            typeof window.COLREG_APP
-                .selecionarFiltro === "function"
+    function obterRegistrosDoAssunto(id) {
 
-        ) {
+        return registros.filter(function (registro) {
 
-            window.COLREG_APP
-                .selecionarFiltro(filtro);
+            const parte = obterParte(registro);
+
+            const numero = Number(registro.numero);
+
+            switch (id) {
+
+                case "generalidades":
+
+                    return parte === "a";
+
+
+                case "governo-navegacao":
+
+                    return parte === "b";
+
+
+                case "luzes-marcas":
+
+                    return parte === "c";
+
+
+                case "sinais-sonoros":
+
+                case "sinais-luminosos":
+
+                    return parte === "d";
+
+
+                case "isencoes":
+
+                    return parte === "e";
+
+
+                case "anexo-1":
+
+                    return pertenceAoAnexo(
+                        registro, 1
+                    );
+
+
+                case "anexo-2":
+
+                    return pertenceAoAnexo(
+                        registro, 2
+                    );
+
+
+                case "anexo-3":
+
+                    return pertenceAoAnexo(
+                        registro, 3
+                    );
+
+
+                case "anexo-4":
+
+                    return pertenceAoAnexo(
+                        registro, 4
+                    );
+
+
+                case "regras-especiais":
+
+                    return parte === "national";
+
+
+                default:
+
+                    return false;
+
+            }
+
+        });
+
+    }
+
+
+    // =====================================
+    // ATUALIZAR INDICADORES DO EDITAL
+    // =====================================
+
+    function atualizarIndicadoresEdital() {
+
+        const itens = document.querySelectorAll(
+
+            "#colreg-conteudo-programatico " +
+            "[data-colreg-assunto]"
+
+        );
+
+        itens.forEach(function (item) {
+
+            const id =
+                item.dataset.colregAssunto;
+
+            const relacionados =
+                obterRegistrosDoAssunto(id);
+
+            const total =
+                relacionados.length;
+
+            const estudados =
+                relacionados.filter(
+
+                    registro =>
+                        registroEstudado(registro.id)
+
+                ).length;
+
+            let indicador = item.querySelector(
+
+                ".colreg-indicador-assunto"
+
+            );
+
+            if (!indicador) {
+
+                indicador =
+                    document.createElement("span");
+
+                indicador.className =
+                    "colreg-indicador-assunto";
+
+                item.appendChild(indicador);
+
+            }
+
+            if (!total) {
+
+                indicador.textContent =
+                    "Não disponível";
+
+                indicador.dataset.concluido =
+                    "false";
+
+                return;
+
+            }
+
+            const concluido =
+                estudados === total;
+
+            indicador.textContent =
+
+                (concluido ? "✓ " : "") +
+
+                estudados +
+
+                " / " +
+
+                total +
+
+                " registros";
+
+            indicador.dataset.concluido =
+                String(concluido);
+
+        });
+
+    }
+
+
+    // =====================================
+    // ATUALIZAR RESUMO DA BIBLIOTECA
+    // =====================================
+
+    function atualizarResumoBiblioteca() {
+
+        const resumo = document.getElementById(
+
+            "colreg-resumo-estudo"
+
+        );
+
+        if (!resumo) {
+
+            return;
 
         }
 
+        const progresso = obterProgressoGeral();
 
-        return true;
+        resumo.textContent =
+
+            progresso.estudados +
+
+            " de " +
+
+            progresso.total +
+
+            " registros estudados — " +
+
+            progresso.percentual.toFixed(1)
+                .replace(".", ",") +
+
+            "%";
+
+        const barra = document.getElementById(
+
+            "colreg-barra-estudo"
+
+        );
+
+        if (barra) {
+
+            barra.style.width =
+
+                progresso.percentual + "%";
+
+        }
+
+        const aviso = document.getElementById(
+
+            "colreg-aviso-cobertura"
+
+        );
+
+        if (aviso) {
+
+            aviso.hidden =
+
+                progresso.total ===
+                CONFIG.totalPrevisto;
+
+            aviso.textContent =
+
+                "Cobertura da biblioteca: " +
+
+                progresso.total +
+
+                " registros disponíveis de " +
+
+                CONFIG.totalPrevisto +
+
+                " previstos. Conferência pendente.";
+
+        }
+
+    }
+
+
+    // =====================================
+    // ATUALIZAR CONTROLE DA REGRA ATUAL
+    // =====================================
+
+    function atualizarControleRegra() {
+
+        const painel = document.getElementById(
+
+            "colreg-controle-regra-estudada"
+
+        );
+
+        const destino = document.getElementById(
+
+            "colreg-botao-regra-estudada"
+
+        );
+
+        const titulo = document.getElementById(
+
+            "colreg-titulo-regra-estudada"
+
+        );
+
+        if (!painel || !destino || !titulo) {
+
+            return;
+
+        }
+
+        const regra = obterRegraAtual();
+
+        if (!regra || !obterDadosAula()) {
+
+            painel.hidden = true;
+
+            return;
+
+        }
+
+        painel.hidden = false;
+
+        titulo.textContent = regra.titulo;
+
+        const idAnterior =
+            destino.dataset.regraAtual;
+
+        if (idAnterior !== regra.id) {
+
+            destino.replaceChildren();
+
+            destino.dataset.regraAtual =
+                regra.id;
+
+            const elemento =
+                document.createElement("div");
+
+            elemento.dataset.topicoId =
+                regra.id;
+
+            destino.appendChild(elemento);
+
+            if (
+
+                typeof criarControleDoTopico ===
+                "function"
+
+            ) {
+
+                criarControleDoTopico(
+
+                    elemento,
+
+                    regra.id
+
+                );
+
+            }
+
+        }
+
+        const botao = destino.querySelector(
+
+            ".botao-topico-estudado"
+
+        );
+
+        if (botao) {
+
+            const concluido =
+                registroEstudado(regra.id);
+
+            botao.textContent =
+
+                concluido
+
+                    ? "✓ Conteúdo estudado"
+
+                    : "Marcar conteúdo como estudado";
+
+            botao.classList.toggle(
+
+                "topico-concluido",
+
+                concluido
+
+            );
+
+            botao.setAttribute(
+
+                "aria-pressed",
+
+                String(concluido)
+
+            );
+
+        }
+
+    }
+
+
+    // =====================================
+    // SINCRONIZAR INTERFACE
+    // =====================================
+
+    function sincronizarProgresso() {
+
+        if (!obterDadosAula()) {
+
+            return;
+
+        }
+
+        atualizarResumoBiblioteca();
+
+        atualizarIndicadoresEdital();
+
+        atualizarControleRegra();
+
+    }
+
+
+    // =====================================
+    // AGENDAR SINCRONIZAÇÃO
+    // =====================================
+
+    function agendarSincronizacao() {
+
+        if (sincronizacaoPendente) {
+
+            return;
+
+        }
+
+        sincronizacaoPendente = true;
+
+        requestAnimationFrame(function () {
+
+            sincronizacaoPendente = false;
+
+            sincronizarProgresso();
+
+        });
+
+    }
+
+
+    // =====================================
+    // OBSERVAR MUDANÇAS DE REGRA
+    // =====================================
+
+    function observarBiblioteca() {
+
+        const titulo = document.getElementById(
+
+            "colreg-rule-title"
+
+        );
+
+        const conteudo = document.getElementById(
+
+            "colreg-rule-content"
+
+        );
+
+        if (!titulo || !conteudo) {
+
+            return;
+
+        }
+
+        observador = new MutationObserver(
+
+            agendarSincronizacao
+
+        );
+
+        observador.observe(titulo, {
+
+            childList: true,
+
+            subtree: true,
+
+            characterData: true
+
+        });
+
+        observador.observe(conteudo, {
+
+            childList: true,
+
+            subtree: true
+
+        });
+
+    }
+
+
+    // =====================================
+    // PRIMEIRO REGISTRO PENDENTE
+    // =====================================
+
+    function obterPrimeiroPendente() {
+
+        return registros.find(
+
+            registro =>
+                !registroEstudado(registro.id)
+
+        ) || null;
 
     }
 
@@ -592,34 +1022,26 @@
 
     function continuarEstudo() {
 
-        if (
+        if (!obterDadosAula()) {
 
-            typeof dadosProgresso === "undefined" ||
-            !dadosProgresso
-
-        ) {
-
-            window.alert(
-
+            alert(
                 "Aguarde o carregamento do progresso."
-
             );
 
             return;
 
         }
 
-
-        const topico =
+        const registro =
             obterPrimeiroPendente();
 
+        if (!registro) {
 
-        if (!topico) {
+            alert(
 
-            window.alert(
+                "Todos os registros atualmente " +
 
-                "Todos os tópicos desta aula " +
-                "já foram estudados."
+                "disponíveis foram estudados."
 
             );
 
@@ -627,62 +1049,43 @@
 
         }
 
+        const navegacao =
+            window.COLREG_NAVIGATION;
 
-        // =================================
-        // SINAIS SONOROS E LUMINOSOS
-        //
-        // Enquanto os simuladores não
-        // estiverem implementados, abre
-        // a Parte D da biblioteca.
-        // =================================
+        const app =
+            window.COLREG_APP;
 
         if (
 
-            topico.id === "sinais-sonoros" ||
-            topico.id === "sinais-luminosos"
+            !navegacao ||
+
+            !app ||
+
+            typeof navegacao.abrirModulo !==
+                "function" ||
+
+            typeof app.selecionarRegra !==
+                "function"
 
         ) {
 
-            const modulo =
-                document.getElementById(
+            console.error(
+                "COLREG: navegação indisponível."
+            );
 
-                    "colreg-" + topico.modulo
-
-                );
-
-
-            if (!modulo) {
-
-                if (abrirBibliotecaPorFiltro("D")) {
-
-                    return;
-
-                }
-
-            }
+            return;
 
         }
 
+        navegacao.abrirModulo("regras");
 
-        // =================================
-        // UTILIZAR NAVEGAÇÃO EXISTENTE
-        // =================================
+        app.selecionarRegra(
 
-        const item =
-            localizarItemEdital(topico.id);
+            registro.idOriginal
 
+        );
 
-        const link =
-            item
-                ? item.querySelector("a")
-                : null;
-
-
-        if (link) {
-
-            link.click();
-
-        }
+        agendarSincronizacao();
 
     }
 
@@ -693,89 +1096,25 @@
 
     function integrarBotaoContinuar() {
 
-        const botao =
-            document.querySelector(
+        const botao = document.getElementById(
 
-                '#colreg-progresso ' +
-                'button[onclick="irParaOndeParei()"]'
-
-            );
-
-
-        if (!botao) {
-
-            return;
-
-        }
-
-
-        botao.removeAttribute("onclick");
-
-
-        botao.addEventListener(
-
-            "click",
-
-            continuarEstudo
+            "colreg-continuar-estudo"
 
         );
 
+        if (botao) {
+
+            botao.addEventListener(
+
+                "click",
+
+                continuarEstudo
+
+            );
+
+        }
+
     }
-
-
-    // =====================================
-    // EVENTO GLOBAL DE PROGRESSO
-    // =====================================
-
-    document.addEventListener(
-
-        "progressoPSCPPAtualizado",
-
-        function (evento) {
-
-            const dados =
-                evento.detail || {};
-
-
-            if (
-
-                dados.disciplina !==
-                    CONFIG.disciplina ||
-
-                dados.aula !==
-                    CONFIG.aula
-
-            ) {
-
-                return;
-
-            }
-
-
-            sincronizarProgresso();
-
-        }
-
-    );
-
-
-    // =====================================
-    // EVENTO DE ABERTURA DE MÓDULO
-    // =====================================
-
-    document.addEventListener(
-
-        "colreg:module-open",
-
-        function () {
-
-            prepararSimuladores();
-
-            sincronizarProgresso();
-
-        }
-
-    );
 
 
     // =====================================
@@ -784,75 +1123,55 @@
 
     function diagnosticar() {
 
+        const progresso =
+            obterProgressoGeral();
+
         const elementos =
-            Array.from(
+            document.querySelectorAll(
 
-                document.querySelectorAll(
-
-                    ".topico-aula"
-
-                )
+                "#colreg-registro-topicos " +
+                ".topico-aula"
 
             );
-
-
-        const ids =
-            elementos.map(
-
-                elemento =>
-                    elemento.dataset.topicoId
-
-            );
-
-
-        const duplicados =
-            ids.filter(
-
-                (id, indice) =>
-                    ids.indexOf(id) !== indice
-
-            );
-
-
-        const ausentes =
-            TOPICOS.filter(
-
-                topico =>
-                    !ids.includes(topico.id)
-
-            ).map(
-
-                topico =>
-                    topico.id
-
-            );
-
 
         return {
 
             versao: CONFIG.versao,
 
+            inicializado: inicializado,
+
             disciplina: CONFIG.disciplina,
 
             aula: CONFIG.aula,
 
-            totalEsperado: TOPICOS.length,
+            registrosPrevistos:
+                CONFIG.totalPrevisto,
 
-            totalEncontrado: elementos.length,
+            registrosDisponiveis:
+                registros.length,
 
-            ids: ids,
+            topicosRegistrados:
+                elementos.length,
 
-            duplicados: duplicados,
+            estudados:
+                progresso.estudados,
 
-            ausentes: ausentes,
+            pendentes:
+                progresso.pendentes,
 
-            valido:
+            percentual:
+                progresso.percentual,
 
-                elementos.length === TOPICOS.length &&
+            regraAtual:
+                obterRegraAtual()?.id || null,
 
-                duplicados.length === 0 &&
+            progressoGlobalDisponivel:
+                Boolean(obterDadosAula()),
 
-                ausentes.length === 0
+            coberturaCompleta:
+
+                registros.length ===
+                CONFIG.totalPrevisto
 
         };
 
@@ -862,12 +1181,131 @@
     // =====================================
     // INICIALIZAÇÃO
     // =====================================
-    //
-    // Executada antes do DOMContentLoaded.
-    //
-    // Assim, o progresso.js encontrará
-    // os 11 tópicos quando executar sua
-    // inicialização automática.
+
+    async function inicializar() {
+
+        if (inicializado) {
+
+            return;
+
+        }
+
+        if (
+
+            typeof carregarDadosProgresso !==
+                "function"
+
+        ) {
+
+            console.error(
+                "COLREG: progresso.js indisponível."
+            );
+
+            return;
+
+        }
+
+        if (
+
+            typeof dadosProgresso ===
+                "undefined" ||
+
+            !dadosProgresso
+
+        ) {
+
+            await carregarDadosProgresso();
+
+        }
+
+        if (!obterDadosAula()) {
+
+            console.error(
+                "COLREG: dados da aula indisponíveis."
+            );
+
+            return;
+
+        }
+
+        migrarTopicosAnteriores();
+
+        if (
+
+            typeof registrarTopicosDaAula ===
+            "function"
+
+        ) {
+
+            registrarTopicosDaAula();
+
+        }
+
+        if (
+
+            typeof atualizarProgressoCompleto ===
+            "function"
+
+        ) {
+
+            atualizarProgressoCompleto();
+
+        }
+
+        if (
+
+            typeof salvarDadosProgresso ===
+            "function"
+
+        ) {
+
+            salvarDadosProgresso();
+
+        }
+
+        observarBiblioteca();
+
+        integrarBotaoContinuar();
+
+        inicializado = true;
+
+        sincronizarProgresso();
+
+        console.log(
+
+            "COLREG-PROGRESSO v2.0:",
+
+            diagnosticar()
+
+        );
+
+    }
+
+
+    // =====================================
+    // EVENTOS
+    // =====================================
+
+    document.addEventListener(
+
+        "progressoPSCPPAtualizado",
+
+        agendarSincronizacao
+
+    );
+
+
+    document.addEventListener(
+
+        "colreg:module-open",
+
+        agendarSincronizacao
+
+    );
+
+
+    // =====================================
+    // PREPARAÇÃO ANTES DO DOMCONTENTLOADED
     // =====================================
 
     if (!verificarContexto()) {
@@ -876,17 +1314,11 @@
 
     }
 
+    if (!prepararTopicos()) {
 
-    prepararTopicos();
+        return;
 
-
-    prepararBiblioteca();
-
-
-    prepararSimuladores();
-
-
-    integrarBotaoContinuar();
+    }
 
 
     // =====================================
@@ -902,29 +1334,48 @@
         obterPrimeiroPendente:
             obterPrimeiroPendente,
 
-        sincronizar: sincronizarProgresso,
+        obterProgressoGeral:
+            obterProgressoGeral,
 
-        diagnosticar: diagnosticar
+        registroEstudado:
+            registroEstudado,
+
+        sincronizar:
+            sincronizarProgresso,
+
+        diagnosticar:
+            diagnosticar
 
     });
 
 
     // =====================================
-    // VERIFICAÇÃO INICIAL
+    // CARREGAMENTO FINAL
     // =====================================
 
-    console.log(
+    if (document.readyState === "complete") {
 
-        "COLREG — Integração de progresso:",
+        inicializar();
 
-        diagnosticar()
+    }
+    else {
 
-    );
+        window.addEventListener(
+
+            "load",
+
+            inicializar,
+
+            { once: true }
+
+        );
+
+    }
 
 
 })();
 
 
 /* =====================================================
-   FIM DO COLREG-PROGRESSO.JS v1.0
+   FIM DO COLREG-PROGRESSO.JS v2.0
 ===================================================== */
