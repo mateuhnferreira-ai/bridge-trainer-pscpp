@@ -45964,3 +45964,1282 @@ if (
 // FIM DA INCLUSÃO DO CONTEÚDO NORMATIVO
 // =====================================================
 
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// BLOCO 36 — COMPLEMENTO NORMATIVO
+//
+// NORMAM-202/DPC
+// CAPÍTULO 11
+// SEÇÃO I — GENERALIDADES
+//
+// ARTIGOS 11.1, 11.2 E 11.3
+//
+// Português: texto normativo original.
+// Inglês: tradução técnica não oficial.
+//
+// Conteúdo programático PSCPP: 39.2.1
+// =====================================================
+
+
+window.COLREG_REGRAS.push(
+
+
+    // =================================================
+    // 11.1 — ÂMBITO DE APLICAÇÃO
+    // REGRA ESPECIAL 1
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-1",
+
+        numero: 65,
+
+        parte: "national",
+
+        tituloPt:
+            "11.1 — Âmbito de aplicação (Regra Especial 1)",
+
+        tituloEn:
+            "Special Rule 1 — Scope of Application",
+
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "As presentes regras especiais são complementares, no âmbito da navegação interior, às regras estabelecidas no Regulamento Internacional para Evitar Abalroamentos no Mar - Londres, 1972 - (RIPEAM 72)."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "O RIPEAM 72, bem como estas regras especiais são aplicadas a todas as embarcações empregadas na Navegação Interior. Aplica-se às embarcações que operam em águas internacionais da Hidrovia Paraguai - Paraná, o Regulamento para Prevenir Abalroamento na Hidrovia Paraguai-Paraná."
+            }
+
+        ],
+
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "These special rules supplement, within the scope of inland navigation, the rules established in the International Regulations for Preventing Collisions at Sea — London, 1972 — (COLREG 72)."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "COLREG 72, as well as these special rules, apply to all vessels engaged in inland navigation. The Regulations for Preventing Collisions on the Paraguay-Paraná Waterway apply to vessels operating in the international waters of the Paraguay-Paraná Waterway."
+            }
+
+        ],
+
+
+        // =============================================
+        // ANÁLISE TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Caráter complementar",
+
+                texto:
+                    "As regras especiais da NORMAM-202/DPC complementam o RIPEAM 72 no âmbito da navegação interior. Não constituem uma substituição integral do regulamento internacional."
+            },
+
+            {
+                titulo: "Abrangência",
+
+                texto:
+                    "A alínea b estabelece a aplicação do RIPEAM 72 e das regras especiais a todas as embarcações empregadas na Navegação Interior."
+            },
+
+            {
+                titulo: "Hidrovia Paraguai-Paraná",
+
+                texto:
+                    "O artigo estabelece expressamente a aplicação de regulamentação específica às embarcações que operam nas águas internacionais da Hidrovia Paraguai-Paraná."
+            },
+
+            {
+                titulo: "Relação entre as disposições",
+
+                texto:
+                    "A interpretação das regras especiais exige a identificação das disposições internacionais que são mantidas, complementadas ou modificadas no âmbito da navegação interior."
+            },
+
+            {
+                titulo: "Referência internacional",
+
+                texto:
+                    "A Regra 1(b) do RIPEAM 72 prevê a possibilidade de estabelecimento de regras especiais pela autoridade competente para determinadas águas."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO DO PRÁTICO
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Complementação e não substituição",
+
+                texto:
+                    "É incorreto afirmar que a aplicação das regras especiais elimina integralmente a aplicação do RIPEAM 72."
+            },
+
+            {
+                titulo: "Todas as embarcações",
+
+                texto:
+                    "A redação da alínea b não restringe o âmbito de aplicação às embarcações de propulsão mecânica."
+            },
+
+            {
+                titulo: "Águas internacionais",
+
+                texto:
+                    "A disposição específica relativa à Hidrovia Paraguai-Paraná menciona expressamente suas águas internacionais."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA TÉCNICA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Scope of application",
+
+                pt: "Âmbito de aplicação",
+
+                significado:
+                    "Delimitação das situações e embarcações abrangidas pelas disposições normativas."
+            },
+
+            {
+                en: "Special rules",
+
+                pt: "Regras especiais",
+
+                significado:
+                    "Disposições complementares aplicáveis à navegação interior."
+            },
+
+            {
+                en: "Inland navigation",
+
+                pt: "Navegação interior",
+
+                significado:
+                    "Navegação abrangida pelas disposições específicas do Capítulo 11 da NORMAM-202/DPC."
+            },
+
+            {
+                en: "Inland waterway",
+
+                pt: "Via navegável interior",
+
+                significado:
+                    "Via aquática interior utilizada para navegação."
+            },
+
+            {
+                en: "International waters",
+
+                pt: "Águas internacionais",
+
+                significado:
+                    "Expressão empregada no artigo em relação à aplicação da regulamentação específica da Hidrovia Paraguai-Paraná."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Navegação em águas interiores brasileiras",
+
+                texto:
+                    "Na avaliação de uma situação de encontro entre embarcações, deverão ser consideradas as disposições do RIPEAM 72 e as regras especiais aplicáveis."
+            },
+
+            {
+                titulo: "Operação na Hidrovia Paraguai-Paraná",
+
+                texto:
+                    "Quando a operação ocorrer nas águas internacionais dessa hidrovia, deverá ser observada a regulamentação específica mencionada na alínea b."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Biblioteca normativa",
+
+                href: "#colreg-regras"
+            },
+
+            {
+                titulo: "Simulador de canais estreitos",
+
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção I, artigo 11.1, página 11-1, REV.1. Referência cruzada: RIPEAM 72, Regra 1. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.2 — RESPONSABILIDADE
+    // REGRA ESPECIAL 2
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-2",
+
+        numero: 66,
+
+        parte: "national",
+
+        tituloPt:
+            "11.2 — Responsabilidade (Regra Especial 2)",
+
+        tituloEn:
+            "Special Rule 2 — Responsibility",
+
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Conforme disposto na Regra 2 do RIPEAM 72."
+            }
+
+        ],
+
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "As provided in Rule 2 of COLREG 72."
+            }
+
+        ],
+
+
+        // =============================================
+        // ANÁLISE TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Remissão normativa",
+
+                texto:
+                    "A Regra Especial 2 remete diretamente à Regra 2 do RIPEAM 72, sem estabelecer acréscimos ou modificações em sua redação."
+            },
+
+            {
+                titulo: "Responsabilidade",
+
+                texto:
+                    "O conteúdo normativo relativo à responsabilidade deverá ser estudado diretamente na Regra 2 do RIPEAM 72."
+            },
+
+            {
+                titulo: "Precauções exigidas",
+
+                texto:
+                    "A Regra 2(a) do RIPEAM 72 trata, entre outros aspectos, das consequências da negligência no cumprimento das regras e das precauções exigidas pela prática ordinária dos marítimos ou pelas circunstâncias especiais do caso."
+            },
+
+            {
+                titulo: "Circunstâncias especiais",
+
+                texto:
+                    "A Regra 2(b) do RIPEAM 72 determina que sejam considerados os perigos da navegação e de abalroamento, bem como as circunstâncias especiais, incluindo as limitações das embarcações envolvidas."
+            },
+
+            {
+                titulo: "Perigo imediato",
+
+                texto:
+                    "A possibilidade de afastamento das regras, prevista na Regra 2(b), está relacionada à necessidade de evitar um perigo imediato."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO DO PRÁTICO
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Ausência de alteração nacional",
+
+                texto:
+                    "A Regra Especial 2 não apresenta uma definição autônoma de responsabilidade."
+            },
+
+            {
+                titulo: "Aplicação da Regra 2",
+
+                texto:
+                    "O estudo da responsabilidade na navegação interior exige o conhecimento integral da Regra 2 do RIPEAM 72."
+            },
+
+            {
+                titulo: "Perigo imediato",
+
+                texto:
+                    "A Regra 2(b) não estabelece uma autorização genérica para desconsiderar as regras de governo e navegação."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA TÉCNICA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Responsibility",
+
+                pt: "Responsabilidade",
+
+                significado:
+                    "Matéria disciplinada pela Regra 2 do RIPEAM 72."
+            },
+
+            {
+                en: "Ordinary practice of seamen",
+
+                pt: "Prática ordinária dos marítimos",
+
+                significado:
+                    "Referência às precauções exigidas pela prática marítima, conforme a Regra 2(a)."
+            },
+
+            {
+                en: "Special circumstances",
+
+                pt: "Circunstâncias especiais",
+
+                significado:
+                    "Circunstâncias que deverão ser consideradas na aplicação das regras."
+            },
+
+            {
+                en: "Immediate danger",
+
+                pt: "Perigo imediato",
+
+                significado:
+                    "Condição relacionada à necessidade de afastamento das regras prevista na Regra 2(b)."
+            },
+
+            {
+                en: "Limitations of the vessels involved",
+
+                pt: "Limitações das embarcações envolvidas",
+
+                significado:
+                    "Aspecto expressamente considerado na Regra 2(b) do RIPEAM 72."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Manobra em águas restritas",
+
+                texto:
+                    "Na aplicação das regras especiais, deverão ser consideradas as limitações das embarcações envolvidas e as circunstâncias da navegação, conforme a Regra 2 do RIPEAM 72."
+            },
+
+            {
+                titulo: "Avaliação de uma situação de perigo",
+
+                texto:
+                    "A interpretação das obrigações regulamentares deverá observar os requisitos estabelecidos nas alíneas a e b da Regra 2 do RIPEAM 72."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Biblioteca normativa",
+
+                href: "#colreg-regras"
+            },
+
+            {
+                titulo: "Situações de encontro",
+
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Treinamento operacional",
+
+                href: "#colreg-treinamento"
+            }
+
+        ],
+
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção I, artigo 11.2, página 11-1, REV.1. Referência cruzada: RIPEAM 72, Regra 2. Conteúdo programático PSCPP: 39.2.1."
+
+    },
+
+
+    // =================================================
+    // 11.3 — DEFINIÇÕES GERAIS
+    // REGRA ESPECIAL 3
+    // =================================================
+
+    {
+
+        id: "normam-202-regra-especial-3",
+
+        numero: 67,
+
+        parte: "national",
+
+        tituloPt:
+            "11.3 — Definições gerais (Regra Especial 3)",
+
+        tituloEn:
+            "Special Rule 3 — General Definitions",
+
+
+        // =============================================
+        // TEXTO NORMATIVO ORIGINAL
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo:
+                    "Texto normativo original — NORMAM-202/DPC"
+            },
+
+            {
+                texto:
+                    "Para o propósito destas regras, exceto onde o texto o indique de modo diferente, e em acréscimo ao disposto na Regra 3 do RIPEAM 72:"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "O termo “unidade integrada” caracteriza um grupo de embarcações que navegam rigidamente integradas, formando uma só embarcação."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "O termo “comboio” caracteriza um grupo de embarcações que navegam de forma integrada mas não de forma rígida."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    'O termo "embarcação com capacidade de manobra restrita" compreende, mas não se limita aos seguintes casos:',
+
+                itens: [
+
+                    "I) as embarcações restritas em decorrência de seu comprimento ou boca;",
+
+                    "II) as embarcações transportando, rebocando ou empurrando carga explosiva ou inflamável."
+
+                ]
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    'As palavras "comprimento" e "boca" designam, respectivamente, o comprimento total da embarcação e ou comboio e sua largura máxima.'
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "O termo “eclusa” caracteriza uma instalação que permite a embarcação vencer o desnível de uma barragem no leito do curso d’água."
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "Por “calado leve” se entende o calado da embarcação na sua condição sem carga."
+            },
+
+            {
+                titulo: "(g)",
+
+                texto:
+                    "Por “calado máximo” se entende o calado da embarcação na sua condição de plena carga."
+            },
+
+            {
+                titulo: "(h)",
+
+                texto:
+                    "Entende-se por “águas interiores brasileiras” todas as vias navegáveis interiores como rios, lagos, lagoas e canais sob jurisdição nacional."
+            },
+
+            {
+                titulo: "(i)",
+
+                texto:
+                    'O termo “embarcação restrita ao seu comprimento e boca" designa uma embarcação com propulsão mecânica que, devido a seu comprimento e boca em relação à área de manobra disponível, está com severas restrições.'
+            },
+
+            {
+                titulo: "(j)",
+
+                texto:
+                    "As palavras “banzeiro” e “mareta” significam ondas provocadas pelo deslocamento de uma embarcação."
+            },
+
+            {
+                titulo: "(k)",
+
+                texto:
+                    "A palavra “jangada” designa vários toros de madeira amarrados entre si."
+            },
+
+            {
+                titulo: "(l)",
+
+                texto:
+                    'O termo "altura acima do casco" significa a altura acima do convés corrido superior. Essa altura deverá ser medida na vertical, a partir da posição da luz.'
+            },
+
+            {
+                titulo: "(m)",
+
+                texto:
+                    "O “tráfego de embarcações” compreende a movimentação e a parada de embarcações nos portos e fundeadouros."
+            }
+
+        ],
+
+
+        // =============================================
+        // TRADUÇÃO TÉCNICA NÃO OFICIAL
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                titulo:
+                    "Unofficial technical translation"
+            },
+
+            {
+                texto:
+                    "For the purposes of these rules, except where the context otherwise requires, and in addition to the provisions of Rule 3 of COLREG 72:"
+            },
+
+            {
+                titulo: "(a)",
+
+                texto:
+                    "The term 'integrated unit' describes a group of vessels navigating rigidly connected, forming a single vessel."
+            },
+
+            {
+                titulo: "(b)",
+
+                texto:
+                    "The term 'convoy' describes a group of vessels navigating as an integrated but not rigidly connected group."
+            },
+
+            {
+                titulo: "(c)",
+
+                texto:
+                    "The term 'vessel restricted in her ability to manoeuvre' includes but is not limited to the following cases:",
+
+                itens: [
+
+                    "I) vessels restricted as a result of their length or breadth;",
+
+                    "II) vessels carrying, towing or pushing explosive or flammable cargo."
+
+                ]
+            },
+
+            {
+                titulo: "(d)",
+
+                texto:
+                    "The words 'length' and 'breadth' mean, respectively, the overall length of the vessel and/or convoy and its greatest breadth."
+            },
+
+            {
+                titulo: "(e)",
+
+                texto:
+                    "The term 'navigation lock' describes an installation that enables a vessel to overcome the difference in water level caused by a dam in the bed of a watercourse."
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "The term 'light draught' means the draught of a vessel in her unloaded condition."
+            },
+
+            {
+                titulo: "(g)",
+
+                texto:
+                    "The term 'maximum draught' means the draught of a vessel in her fully loaded condition."
+            },
+
+            {
+                titulo: "(h)",
+
+                texto:
+                    "The term 'Brazilian inland waters' means all inland navigable waterways, such as rivers, lakes, lagoons and canals under national jurisdiction."
+            },
+
+            {
+                titulo: "(i)",
+
+                texto:
+                    "The term 'vessel restricted by her length and breadth' describes a power-driven vessel that, owing to her length and breadth in relation to the available manoeuvring area, is severely restricted."
+            },
+
+            {
+                titulo: "(j)",
+
+                texto:
+                    "The words 'banzeiro' and 'mareta' mean waves generated by the movement of a vessel."
+            },
+
+            {
+                titulo: "(k)",
+
+                texto:
+                    "The word 'raft' describes several timber logs secured together."
+            },
+
+            {
+                titulo: "(l)",
+
+                texto:
+                    "The term 'height above the hull' means the height above the uppermost continuous deck. This height shall be measured vertically from the position of the light."
+            },
+
+            {
+                titulo: "(m)",
+
+                texto:
+                    "'Vessel traffic' comprises the movement and stopping of vessels in ports and anchorages."
+            }
+
+        ],
+
+
+        // =============================================
+        // ANÁLISE TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Caráter complementar das definições",
+
+                texto:
+                    "As definições da Regra Especial 3 são apresentadas em acréscimo às definições gerais da Regra 3 do RIPEAM 72."
+            },
+
+            {
+                titulo: "Unidade integrada e comboio",
+
+                texto:
+                    "A distinção normativa fundamental está na rigidez da integração entre as embarcações.",
+
+                itens: [
+
+                    "Unidade integrada: embarcações rigidamente integradas, formando uma só embarcação.",
+
+                    "Comboio: embarcações integradas, mas não de forma rígida."
+
+                ]
+            },
+
+            {
+                titulo: "Capacidade de manobra restrita",
+
+                texto:
+                    "A alínea c acrescenta situações específicas à definição de embarcação com capacidade de manobra restrita no âmbito das regras especiais.",
+
+                itens: [
+
+                    "Restrições decorrentes do comprimento ou da boca.",
+
+                    "Transporte, reboque ou empurra de carga explosiva ou inflamável.",
+
+                    "A enumeração não é exaustiva."
+
+                ]
+            },
+
+            {
+                titulo: "Comprimento e boca",
+
+                texto:
+                    "A alínea d contempla expressamente as dimensões totais da embarcação e ou comboio, considerando o comprimento total e a largura máxima."
+            },
+
+            {
+                titulo: "Eclusas",
+
+                texto:
+                    "A eclusa é definida pela sua função de permitir que a embarcação vença o desnível associado a uma barragem."
+            },
+
+            {
+                titulo: "Calado leve e calado máximo",
+
+                texto:
+                    "Para os efeitos destas regras especiais, as definições relacionam o calado à condição de carregamento.",
+
+                itens: [
+
+                    "Calado leve: condição sem carga.",
+
+                    "Calado máximo: condição de plena carga."
+
+                ]
+            },
+
+            {
+                titulo: "Águas interiores brasileiras",
+
+                texto:
+                    "A definição abrange as vias navegáveis interiores sob jurisdição nacional, incluindo rios, lagos, lagoas e canais."
+            },
+
+            {
+                titulo: "Embarcação restrita ao seu comprimento e boca",
+
+                texto:
+                    "A alínea i estabelece uma definição específica que relaciona as dimensões de uma embarcação de propulsão mecânica à área de manobra disponível."
+            },
+
+            {
+                titulo: "Dimensões relativas à área disponível",
+
+                texto:
+                    "A definição não estabelece um comprimento ou uma boca mínimos em metros. O elemento determinante é a existência de severas restrições em razão da relação entre as dimensões da embarcação e a área de manobra disponível."
+            },
+
+            {
+                titulo: "Banzeiro e mareta",
+
+                texto:
+                    "As duas expressões são definidas como ondas provocadas pelo deslocamento de uma embarcação."
+            },
+
+            {
+                titulo: "Jangada",
+
+                texto:
+                    "A definição normativa da alínea k refere-se especificamente a vários toros de madeira amarrados entre si."
+            },
+
+            {
+                titulo: "Altura acima do casco",
+
+                texto:
+                    "A referência vertical estabelecida pela alínea l é o convés corrido superior, e não a linha-d'água."
+            },
+
+            {
+                titulo: "Tráfego de embarcações",
+
+                texto:
+                    "A definição abrange tanto a movimentação quanto a parada de embarcações nos portos e fundeadouros."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO DO PRÁTICO
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Unidade integrada não é sinônimo de comboio",
+
+                texto:
+                    "A rigidez da integração constitui o elemento distintivo entre as definições das alíneas a e b."
+            },
+
+            {
+                titulo: "Comprimento ou boca",
+
+                texto:
+                    "Observe que a alínea c, inciso I, utiliza a expressão comprimento ou boca."
+            },
+
+            {
+                titulo: "Comprimento e boca",
+
+                texto:
+                    "A alínea i utiliza a expressão comprimento e boca em relação à área de manobra disponível."
+            },
+
+            {
+                titulo: "Enumeração não exaustiva",
+
+                texto:
+                    "A expressão compreende, mas não se limita aos seguintes casos indica que as situações enumeradas na alínea c não constituem uma lista fechada."
+            },
+
+            {
+                titulo: "Carga explosiva ou inflamável",
+
+                texto:
+                    "A alínea c, inciso II, contempla expressamente as embarcações transportando, rebocando ou empurrando essas cargas."
+            },
+
+            {
+                titulo: "Restrição dimensional e restrição pelo calado",
+
+                texto:
+                    "A definição nacional da alínea i não deve ser confundida com a definição de embarcação restrita devido ao seu calado, estabelecida na Regra 3(h) do RIPEAM 72."
+            },
+
+            {
+                titulo: "Altura acima do casco",
+
+                texto:
+                    "A altura é medida verticalmente a partir da posição da luz, tendo como referência o convés corrido superior."
+            },
+
+            {
+                titulo: "Tráfego não significa apenas movimentação",
+
+                texto:
+                    "A definição da alínea m também inclui a parada de embarcações nos portos e fundeadouros."
+            },
+
+            {
+                titulo: "Calado máximo",
+
+                texto:
+                    "Para os efeitos específicos desta definição normativa, calado máximo corresponde ao calado na condição de plena carga."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA TÉCNICA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Integrated unit",
+
+                pt: "Unidade integrada",
+
+                significado:
+                    "Grupo de embarcações rigidamente integradas, formando uma só embarcação."
+            },
+
+            {
+                en: "Convoy",
+
+                pt: "Comboio",
+
+                significado:
+                    "Grupo de embarcações integrado de forma não rígida."
+            },
+
+            {
+                en: "Vessel restricted in her ability to manoeuvre",
+
+                pt: "Embarcação com capacidade de manobra restrita",
+
+                significado:
+                    "Categoria cuja definição recebe acréscimos específicos na alínea c."
+            },
+
+            {
+                en: "Length overall (LOA)",
+
+                pt: "Comprimento total",
+
+                significado:
+                    "Dimensão longitudinal total da embarcação ou comboio."
+            },
+
+            {
+                en: "Greatest breadth",
+
+                pt: "Largura máxima",
+
+                significado:
+                    "Dimensão transversal máxima considerada na definição normativa."
+            },
+
+            {
+                en: "Navigation lock",
+
+                pt: "Eclusa",
+
+                significado:
+                    "Instalação destinada a permitir que a embarcação vença o desnível associado a uma barragem."
+            },
+
+            {
+                en: "Light draught",
+
+                pt: "Calado leve",
+
+                significado:
+                    "Calado da embarcação na condição sem carga."
+            },
+
+            {
+                en: "Maximum draught",
+
+                pt: "Calado máximo",
+
+                significado:
+                    "Calado da embarcação na condição de plena carga, conforme a definição deste artigo."
+            },
+
+            {
+                en: "Brazilian inland waters",
+
+                pt: "Águas interiores brasileiras",
+
+                significado:
+                    "Vias navegáveis interiores sob jurisdição nacional."
+            },
+
+            {
+                en: "Available manoeuvring area",
+
+                pt: "Área de manobra disponível",
+
+                significado:
+                    "Espaço considerado na avaliação da restrição dimensional prevista na alínea i."
+            },
+
+            {
+                en: "Vessel-generated waves",
+
+                pt: "Banzeiro e mareta",
+
+                significado:
+                    "Ondas provocadas pelo deslocamento de uma embarcação."
+            },
+
+            {
+                en: "Timber raft",
+
+                pt: "Jangada",
+
+                significado:
+                    "Conjunto de toros de madeira amarrados entre si."
+            },
+
+            {
+                en: "Height above the hull",
+
+                pt: "Altura acima do casco",
+
+                significado:
+                    "Altura vertical acima do convés corrido superior, conforme a alínea l."
+            },
+
+            {
+                en: "Uppermost continuous deck",
+
+                pt: "Convés corrido superior",
+
+                significado:
+                    "Referência vertical empregada na definição de altura acima do casco."
+            },
+
+            {
+                en: "Vessel traffic",
+
+                pt: "Tráfego de embarcações",
+
+                significado:
+                    "Movimentação e parada de embarcações nos portos e fundeadouros."
+            },
+
+            {
+                en: "Explosive cargo",
+
+                pt: "Carga explosiva",
+
+                significado:
+                    "Uma das categorias de carga expressamente mencionadas na alínea c, inciso II."
+            },
+
+            {
+                en: "Flammable cargo",
+
+                pt: "Carga inflamável",
+
+                significado:
+                    "Categoria de carga expressamente mencionada na alínea c, inciso II."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Empurrador e barcaças",
+
+                texto:
+                    "A classificação do conjunto como unidade integrada ou comboio exige a verificação da rigidez da integração entre as embarcações."
+            },
+
+            {
+                titulo: "Situação 2 — Comboio em canal estreito",
+
+                texto:
+                    "Na avaliação das dimensões do conjunto, deverão ser considerados o comprimento total e a largura máxima, conforme a alínea d."
+            },
+
+            {
+                titulo: "Situação 3 — Restrição dimensional",
+
+                texto:
+                    "Uma embarcação de propulsão mecânica poderá enquadrar-se na definição da alínea i quando seu comprimento e boca, em relação à área de manobra disponível, produzirem severas restrições."
+            },
+
+            {
+                titulo: "Situação 4 — Transporte de carga inflamável",
+
+                texto:
+                    "A classificação normativa deverá considerar o acréscimo estabelecido na alínea c, inciso II, relativo às embarcações transportando, rebocando ou empurrando carga explosiva ou inflamável."
+            },
+
+            {
+                titulo: "Situação 5 — Ondas geradas pela embarcação",
+
+                texto:
+                    "As ondas produzidas pelo deslocamento de uma embarcação enquadram-se nas definições de banzeiro e mareta estabelecidas na alínea j."
+            },
+
+            {
+                titulo: "Situação 6 — Instalação de luzes",
+
+                texto:
+                    "Quando uma disposição utilizar a expressão altura acima do casco, a referência deverá ser o convés corrido superior, conforme a definição da alínea l."
+            },
+
+            {
+                titulo: "Situação 7 — Embarcações em fundeadouros",
+
+                texto:
+                    "A análise do tráfego de embarcações deverá considerar também as embarcações paradas nos fundeadouros, conforme a alínea m."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Biblioteca normativa",
+
+                href: "#colreg-regras"
+            },
+
+            {
+                titulo: "Luzes e marcas",
+
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Canais estreitos",
+
+                href: "#colreg-canais"
+            },
+
+            {
+                titulo: "Situações de encontro",
+
+                href: "#colreg-encontros"
+            },
+
+            {
+                titulo: "Treinamento operacional",
+
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "NORMAM-202/DPC — Capítulo 11, Seção I, artigo 11.3, alíneas a a m, páginas 11-1 e 11-2, REV.1. Referência cruzada: RIPEAM 72, Regra 3. Conteúdo programático PSCPP: 39.2.1."
+
+    }
+
+);
+
+
+// =====================================================
+// ATUALIZAÇÃO DA BIBLIOTECA NORMATIVA
+// =====================================================
+
+if (
+
+    window.COLREG_APP &&
+
+    typeof window.COLREG_APP.carregarRegras === "function"
+
+) {
+
+    window.COLREG_APP.carregarRegras(
+
+        window.COLREG_REGRAS
+
+    );
+
+}
+
+
+// =====================================================
+// FIM DO BLOCO 36
+//
+// NORMAM-202/DPC
+// CAPÍTULO 11
+//
+// SEÇÃO I — GENERALIDADES
+//
+// ARTIGOS 11.1 A 11.3 — COMPLETOS
+//
+// =====================================================
+// COBERTURA QUANTITATIVA PREVISTA
+//
+// COLREG — PARTES A A F: 41 REGISTROS
+// COLREG — ANEXOS I A IV: 23 REGISTROS
+// NORMAM-202/DPC: 66 REGISTROS
+//
+// TOTAL PREVISTO: 130 REGISTROS
+// =====================================================
