@@ -649,57 +649,152 @@ RIPEAM Interactive Trainer - Bridge Trainer PSCPP
                 type="button"
 
                 id="pomodoro-btn-start"
+<!-- =====================================================
+     CRONÔMETRO DE ESTUDO — POMODORO
+     PADRÃO 1 OFICIAL
 
-                class="colreg-button"
+     Integração:
+     progresso.js v4.2
+     pomodoro.js v3.1
+===================================================== -->
 
-                onclick="iniciarPomodoro()"
+<section
+    id="colreg-pomodoro"
+    class="secao-pomodoro"
+>
 
-            >
+<h2>⏱ Cronômetro de Estudo</h2>
 
-                Iniciar
-
-            </button>
-
-
-            <button
-
-                type="button"
-
-                id="pomodoro-btn-pause"
-
-                class="colreg-button-secondary"
-
-                onclick="pausarPomodoro()"
-
-            >
-
-                Pausar
-
-            </button>
+<div class="widget pomodoro-widget">
 
 
-            <button
+<div class="pomodoro-cabecalho">
 
-                type="button"
+<div class="pomodoro-icone">
+⏱
+</div>
 
-                class="colreg-button-secondary"
+<div>
 
-                onclick="zerarPomodoro()"
+<span class="pomodoro-rotulo">
+Fase atual
+</span>
 
-            >
+<h3 id="pomodoro-fase">
+📖 Estudo
+</h3>
 
-                Zerar
+</div>
 
-            </button>
-
-
-        </div>
-
-
-    </div>
+</div>
 
 
-</section>
+<div class="pomodoro-tempo-principal">
+
+<span class="pomodoro-tempo-label">
+Tempo restante
+</span>
+
+<strong id="pomodoro-restante">
+30:00
+</strong>
+
+</div>
+
+
+<div class="pomodoro-informacoes">
+
+
+<div class="pomodoro-caixa">
+
+<span class="pomodoro-caixa-icone">
+🎯
+</span>
+
+<div>
+
+<span class="pomodoro-caixa-titulo">
+Sessão atual
+</span>
+
+<strong id="pomodoro-sessao">
+00:00
+</strong>
+
+</div>
+
+</div>
+
+
+<div class="pomodoro-caixa">
+
+<span class="pomodoro-caixa-icone">
+📚
+</span>
+
+<div>
+
+<span class="pomodoro-caixa-titulo">
+Total na disciplina
+</span>
+
+<strong id="pomodoro-cumulativo">
+00:00
+</strong>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<div class="pomodoro-controles">
+
+<button
+    type="button"
+    class="botao pomodoro-botao pomodoro-botao-iniciar"
+    id="pomodoro-btn-start"
+    onclick="iniciarPomodoro()"
+>
+▶ Iniciar
+</button>
+
+
+<button
+    type="button"
+    class="botao pomodoro-botao"
+    id="pomodoro-btn-pause"
+    onclick="pausarPomodoro()"
+    disabled
+>
+⏸ Pausar
+</button>
+
+
+<button
+    type="button"
+    class="botao pomodoro-botao"
+    onclick="zerarPomodoro()"
+>
+↺ Zerar ciclo
+</button>
+
+</div>
+
+
+<p class="pomodoro-orientacao">
+
+Estude com concentração durante o ciclo
+e utilize a pausa antes de iniciar
+uma nova sessão.
+
+</p>
+
+</div>
+
+                </section>
 
 
 <!-- =====================================================
