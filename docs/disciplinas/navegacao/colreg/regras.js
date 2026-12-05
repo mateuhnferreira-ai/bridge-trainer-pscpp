@@ -12344,26 +12344,44 @@ if (
 
 
 window.COLREG_REGRAS.push(
+// =====================================================
+// BRIDGE TRAINER PSCPP
+// RIPEAM INTERACTIVE TRAINER
+//
+// PART C — LIGHTS AND SHAPES
+//
+// BLOCO 7 — REGRAS 20, 21 E 22
+//
+// Referência:
+// IMO — COLREG 1972
+// Consolidated Edition 2018
+//
+// Inglês: texto da publicação fornecida.
+// Português: tradução técnica não oficial.
+//
+// Conteúdo programático PSCPP: 39.1.3
+// =====================================================
+
+
+window.COLREG_REGRAS.push(
 
 
     // =================================================
-    // REGRA 18 — RESPONSABILIDADES ENTRE EMBARCAÇÕES
-    // RULE 18 — RESPONSIBILITIES BETWEEN VESSELS
-    //
-    // PART B — SECTION II
+    // REGRA 20 — APLICAÇÃO
+    // RULE 20 — APPLICATION
     // =================================================
 
     {
 
-        id: "regra-18",
+        id: "regra-20",
 
-        numero: 18,
+        numero: 20,
 
-        parte: "B",
+        parte: "C",
 
-        tituloPt: "Regra 18 — Responsabilidades entre embarcações",
+        tituloPt: "Regra 20 — Aplicação",
 
-        tituloEn: "Rule 18 — Responsibilities between Vessels",
+        tituloEn: "Rule 20 — Application",
 
 
         // =============================================
@@ -12377,95 +12395,38 @@ window.COLREG_REGRAS.push(
             },
 
             {
-                texto:
-                    "(O novo parágrafo (f) entrará em vigor em 29 de novembro de 2003, conforme alterado pela Resolução A.919(22))"
-            },
-
-            {
-                texto:
-                    "Exceto quando as Regras 9, 10 e 13 exigirem de outra forma:"
-            },
-
-            {
                 titulo: "(a)",
 
                 texto:
-                    "Uma embarcação de propulsão mecânica em movimento deverá manter-se fora do caminho de:",
-
-                itens: [
-
-                    "(i) uma embarcação sem governo;",
-
-                    "(ii) uma embarcação com capacidade de manobra restrita;",
-
-                    "(iii) uma embarcação engajada na pesca;",
-
-                    "(iv) uma embarcação a vela."
-
-                ]
+                    "As regras desta Parte deverão ser cumpridas em quaisquer condições meteorológicas."
             },
 
             {
                 titulo: "(b)",
 
                 texto:
-                    "Uma embarcação a vela em movimento deverá manter-se fora do caminho de:",
-
-                itens: [
-
-                    "(i) uma embarcação sem governo;",
-
-                    "(ii) uma embarcação com capacidade de manobra restrita;",
-
-                    "(iii) uma embarcação engajada na pesca."
-
-                ]
+                    "As regras relativas às luzes deverão ser cumpridas do pôr ao nascer do sol e, durante esse período, nenhuma outra luz deverá ser exibida, exceto aquelas que não possam ser confundidas com as luzes especificadas nestas Regras, que não prejudiquem sua visibilidade ou seu caráter distintivo, nem interfiram na manutenção de uma vigilância apropriada."
             },
 
             {
                 titulo: "(c)",
 
                 texto:
-                    "Uma embarcação engajada na pesca, quando em movimento, deverá, tanto quanto possível, manter-se fora do caminho de:",
-
-                itens: [
-
-                    "(i) uma embarcação sem governo;",
-
-                    "(ii) uma embarcação com capacidade de manobra restrita."
-
-                ]
+                    "As luzes prescritas nestas Regras deverão, se instaladas, ser também exibidas do nascer ao pôr do sol em condições de visibilidade restrita e poderão ser exibidas em quaisquer outras circunstâncias quando isso for considerado necessário."
             },
 
             {
                 titulo: "(d)",
 
-                itens: [
-
-                    "(i) Qualquer embarcação, exceto uma embarcação sem governo ou uma embarcação com capacidade de manobra restrita, deverá, se as circunstâncias do caso permitirem, evitar impedir a passagem segura de uma embarcação restrita devido ao seu calado, exibindo os sinais da Regra 28.",
-
-                    "(ii) Uma embarcação restrita devido ao seu calado deverá navegar com particular cautela, levando plenamente em consideração sua condição especial."
-
-                ]
+                texto:
+                    "As regras relativas às marcas deverão ser cumpridas durante o dia."
             },
 
             {
                 titulo: "(e)",
 
                 texto:
-                    "Um hidroavião sobre a água deverá, em geral, manter-se bem afastado de todas as embarcações e evitar impedir sua navegação. Entretanto, nas circunstâncias em que exista risco de abalroamento, deverá cumprir as Regras desta Parte."
-            },
-
-            {
-                titulo: "(f)",
-
-                itens: [
-
-                    "(i) Uma embarcação WIG deverá, durante a decolagem, o pouso e o voo próximo à superfície, manter-se bem afastada de todas as outras embarcações e evitar impedir sua navegação;",
-
-                    "(ii) uma embarcação WIG operando sobre a superfície da água deverá cumprir as Regras desta Parte como uma embarcação de propulsão mecânica."
-
-                ]
+                    "As luzes e marcas especificadas nestas Regras deverão estar em conformidade com as disposições do Anexo I deste Regulamento."
             }
 
         ],
@@ -12473,101 +12434,43 @@ window.COLREG_REGRAS.push(
 
         // =============================================
         // TEXTO ORIGINAL — INGLÊS
-        // COLREG — Consolidated Edition 2018
         // =============================================
 
         conteudoEn: [
 
             {
-                texto:
-                    "(The new paragraph (f) shall enter into force on 29 November 2003, as amended by Resolution A.919(22))"
-            },
-
-            {
-                texto:
-                    "Except where Rules 9, 10 and 13 otherwise require:"
-            },
-
-            {
                 titulo: "(a)",
 
                 texto:
-                    "A power-driven vessel underway shall keep out of the way of:",
-
-                itens: [
-
-                    "(i) a vessel not under command;",
-
-                    "(ii) a vessel restricted in her ability to manoeuvre;",
-
-                    "(iii) a vessel engaged in fishing;",
-
-                    "(iv) a sailing vessel."
-
-                ]
+                    "Rules in this Part shall be complied with in all weathers."
             },
 
             {
                 titulo: "(b)",
 
                 texto:
-                    "A sailing vessel underway shall keep out of the way of:",
-
-                itens: [
-
-                    "(i) a vessel not under command;",
-
-                    "(ii) a vessel restricted in her ability to manoeuvre;",
-
-                    "(iii) a vessel engaged in fishing."
-
-                ]
+                    "The Rules concerning lights shall be complied with from sunset to sunrise, and during such times no other lights shall be exhibited, except such lights as cannot be mistaken for the lights specified in these Rules or do not impair their visibility or distinctive character, or interfere with the keeping of a proper look-out."
             },
 
             {
                 titulo: "(c)",
 
                 texto:
-                    "A vessel engaged in fishing when underway shall, so far as possible, keep out of the way of:",
-
-                itens: [
-
-                    "(i) a vessel not under command;",
-
-                    "(ii) a vessel restricted in her ability to manoeuvre."
-
-                ]
+                    "The lights prescribed by these Rules shall, if carried, also be exhibited from sunrise to sunset in restricted visibility and may be exhibited in all other circumstances when it is deemed necessary."
             },
 
             {
                 titulo: "(d)",
 
-                itens: [
-
-                    "(i) Any vessel other than a vessel not under command or a vessel restricted in her ability to manoeuvre shall, if the circumstances of the case admit, avoid impeding the safe passage of a vessel constrained by her draught, exhibiting the signals in Rule 28.",
-
-                    "(ii) A vessel constrained by her draught shall navigate with particular caution having full regard to her special condition."
-
-                ]
+                texto:
+                    "The Rules concerning shapes shall be complied with by day."
             },
 
             {
                 titulo: "(e)",
 
                 texto:
-                    "A seaplane on the water shall, in general, keep well clear of all vessels and avoid impeding their navigation. In circumstances, however, where risk of collision exists, she shall comply with the Rules of this Part."
-            },
-
-            {
-                titulo: "(f)",
-
-                itens: [
-
-                    "(i) A WIG craft shall, when taking off, landing and in flight near the surface, keep well clear of all other vessels and avoid impeding their navigation;",
-
-                    "(ii) a WIG craft operating on the water surface shall comply with the Rules of this Part as a power-driven vessel."
-
-                ]
+                    "The lights and shapes specified in these Rules shall comply with the provisions of Annex I to these Regulations."
             }
 
         ],
@@ -12583,573 +12486,156 @@ window.COLREG_REGRAS.push(
                 titulo: "Campo de aplicação",
 
                 texto:
-                    "A Regra 18 integra a Seção II da Parte B. Sua aplicação deverá observar a Regra 11, relativa às embarcações à vista umas das outras."
+                    "A Regra 20 estabelece as condições gerais de aplicação das Regras 20 a 31, integrantes da Parte C do COLREG."
             },
 
             {
-                titulo: "Precedência das Regras 9, 10 e 13",
+                titulo: "Condições meteorológicas",
 
                 texto:
-                    "A frase introdutória da Regra 18 estabelece expressamente que suas disposições se aplicam exceto quando as Regras 9, 10 e 13 exigirem de outra forma.",
-
-                itens: [
-
-                    "Rule 9 — Narrow Channels.",
-
-                    "Rule 10 — Traffic Separation Schemes.",
-
-                    "Rule 13 — Overtaking."
-
-                ]
+                    "A expressão in all weathers determina que as disposições desta Parte não estão limitadas a condições meteorológicas favoráveis."
             },
 
             {
-                titulo: "Ausência de uma hierarquia absoluta",
+                titulo: "Período obrigatório de exibição das luzes",
 
                 texto:
-                    "A Regra 18 não estabelece uma ordem universal e incondicional de preferência entre todas as categorias de embarcações. Cada obrigação deverá ser interpretada considerando sua redação, suas condições e as demais regras aplicáveis."
+                    "O intervalo normativo é definido pelo pôr e pelo nascer do sol, e não por horários fixos do relógio."
             },
 
             {
-                titulo: "Regra 18(a) — Power-driven vessel",
+                titulo: "Outras luzes existentes a bordo",
 
                 texto:
-                    "Uma embarcação de propulsão mecânica em movimento deverá manter-se fora do caminho das quatro categorias expressamente relacionadas na alínea (a).",
-
-                itens: [
-
-                    "NUC — Vessel not under command.",
-
-                    "RAM — Vessel restricted in her ability to manoeuvre.",
-
-                    "Vessel engaged in fishing.",
-
-                    "Sailing vessel."
-
-                ]
+                    "A iluminação de convés, de trabalho e outras fontes luminosas devem ser avaliadas considerando sua possível interferência na identificação das luzes regulamentares e na manutenção da vigilância."
             },
 
             {
-                titulo: "Regra 18(b) — Sailing vessel",
+                titulo: "Visibilidade restrita durante o dia",
 
                 texto:
-                    "Uma embarcação a vela em movimento deverá manter-se fora do caminho das embarcações sem governo, com capacidade de manobra restrita e engajadas na pesca."
+                    "A obrigação prevista na alínea (c) estende a exibição das luzes prescritas ao período diurno quando houver visibilidade restrita, observada a expressão if carried."
             },
 
             {
-                titulo: "Regra 18(c) — Vessel engaged in fishing",
+                titulo: "Exibição facultativa durante o dia",
 
                 texto:
-                    "Uma embarcação engajada na pesca, quando em movimento, deverá, tanto quanto possível, manter-se fora do caminho das embarcações sem governo e com capacidade de manobra restrita."
+                    "Em outras circunstâncias, as luzes poderão ser exibidas durante o dia quando isso for considerado necessário."
             },
 
             {
-                titulo: "So far as possible",
+                titulo: "Exibição das marcas",
 
                 texto:
-                    "A expressão tanto quanto possível está expressamente presente na alínea (c). Ela não aparece nas obrigações correspondentes das alíneas (a) e (b)."
+                    "As marcas regulamentares devem ser exibidas durante o dia. A utilização das luzes em visibilidade restrita diurna não elimina essa obrigação."
             },
 
             {
-                titulo: "Embarcação sem governo — NUC",
+                titulo: "Relação com o Anexo I",
 
                 texto:
-                    "A classificação deverá observar a Regra 3(f). A condição decorre de uma circunstância excepcional que impossibilita a embarcação de manobrar conforme exigido pelas regras e, consequentemente, de manter-se fora do caminho de outra embarcação."
-            },
-
-            {
-                titulo: "Embarcação com capacidade de manobra restrita — RAM",
-
-                texto:
-                    "A classificação deverá observar a Regra 3(g). A restrição decorre da natureza do trabalho executado pela embarcação, limitando sua capacidade de manobrar conforme exigido pelas regras."
-            },
-
-            {
-                titulo: "Diferença entre NUC e RAM",
-
-                itens: [
-
-                    "NUC: incapacidade de manobrar conforme as regras devido a uma circunstância excepcional.",
-
-                    "RAM: capacidade de manobra restringida pela natureza do trabalho executado."
-
-                ]
-            },
-
-            {
-                titulo: "Responsabilidade entre NUC e RAM",
-
-                texto:
-                    "A Regra 18 não estabelece expressamente uma ordem geral de preferência entre uma embarcação sem governo e uma embarcação com capacidade de manobra restrita."
-            },
-
-            {
-                titulo: "Vessel engaged in fishing",
-
-                texto:
-                    "A classificação depende da definição da Regra 3(d). Não basta que a embarcação seja destinada comercialmente à pesca."
-            },
-
-            {
-                titulo: "Restrição decorrente dos aparelhos de pesca",
-
-                texto:
-                    "Para os fins do COLREG, os aparelhos empregados deverão restringir a capacidade de manobra da embarcação, conforme a definição normativa."
-            },
-
-            {
-                titulo: "Sailing vessel",
-
-                texto:
-                    "A definição da Regra 3(c) exige que a maquinaria propulsora, caso instalada, não esteja sendo utilizada."
-            },
-
-            {
-                titulo: "Underway",
-
-                texto:
-                    "A expressão em movimento possui significado normativo próprio na Regra 3(i). Não deve ser confundida com a condição de possuir seguimento através da água."
-            },
-
-            {
-                titulo: "Regra 18(d)(i) — Constrained by her draught",
-
-                texto:
-                    "A obrigação relativa à embarcação restrita devido ao seu calado possui redação diferente das obrigações das alíneas anteriores."
-            },
-
-            {
-                titulo: "Condições da Regra 18(d)(i)",
-
-                itens: [
-
-                    "A embarcação beneficiada enquadra-se na definição da Regra 3(h).",
-
-                    "A embarcação restrita devido ao seu calado está exibindo os sinais da Regra 28.",
-
-                    "A obrigação aplica-se às demais embarcações, exceto NUC e RAM.",
-
-                    "A obrigação é condicionada à expressão if the circumstances of the case admit."
-
-                ]
-            },
-
-            {
-                titulo: "Keep out of the way",
-
-                texto:
-                    "Expressão utilizada nas alíneas (a), (b) e (c) para estabelecer a obrigação de manter-se fora do caminho de outra embarcação."
-            },
-
-            {
-                titulo: "Avoid impeding the safe passage",
-
-                texto:
-                    "Expressão utilizada na Regra 18(d)(i), estabelecendo a obrigação condicionada de evitar impedir a passagem segura da embarcação restrita devido ao seu calado."
-            },
-
-            {
-                titulo: "Distinção normativa fundamental",
-
-                texto:
-                    "Keep out of the way e avoid impeding the safe passage não devem ser tratados como expressões normativas equivalentes."
-            },
-
-            {
-                titulo: "Relação com a Regra 8(f)(i)",
-
-                texto:
-                    "Uma embarcação obrigada a não impedir a passagem ou a passagem segura de outra deverá, quando exigido pelas circunstâncias, tomar ação antecipada para proporcionar espaço suficiente para a passagem segura."
-            },
-
-            {
-                titulo: "Relação com a Regra 8(f)(ii)",
-
-                texto:
-                    "A embarcação obrigada a não impedir a passagem não fica dispensada dessa obrigação quando a aproximação evolui de modo a envolver risco de abalroamento."
-            },
-
-            {
-                titulo: "Relação com a Regra 8(f)(iii)",
-
-                texto:
-                    "A embarcação cuja passagem não deverá ser impedida permanece plenamente obrigada a cumprir as regras aplicáveis quando as embarcações estiverem se aproximando de modo a envolver risco de abalroamento."
-            },
-
-            {
-                titulo: "Regra 18(d)(ii) — Particular caution",
-
-                texto:
-                    "A embarcação restrita devido ao seu calado deverá navegar com particular cautela, levando plenamente em consideração sua condição especial."
-            },
-
-            {
-                titulo: "Classificação da embarcação restrita devido ao calado",
-
-                texto:
-                    "A definição da Regra 3(h) relaciona o calado da embarcação à profundidade e à largura disponíveis da água navegável, resultando em severa restrição de sua capacidade de desviar-se do rumo que está seguindo."
-            },
-
-            {
-                titulo: "Calado elevado não é suficiente",
-
-                texto:
-                    "Um navio não se torna automaticamente uma embarcação restrita devido ao seu calado apenas por possuir grandes dimensões ou elevado calado absoluto."
-            },
-
-            {
-                titulo: "Relação com a Regra 28",
-
-                texto:
-                    "A Regra 28 disciplina as luzes e a marca que uma embarcação restrita devido ao seu calado pode exibir. A Regra 18(d)(i) refere-se expressamente à embarcação que esteja exibindo esses sinais."
-            },
-
-            {
-                titulo: "Regra 18(e) — Seaplane",
-
-                texto:
-                    "O hidroavião sobre a água deverá, em geral, manter-se bem afastado de todas as embarcações e evitar impedir sua navegação."
-            },
-
-            {
-                titulo: "Hidroavião e risco de abalroamento",
-
-                texto:
-                    "Quando existir risco de abalroamento, o hidroavião deverá cumprir as regras da Parte B."
-            },
-
-            {
-                titulo: "Regra 18(f) — WIG craft",
-
-                texto:
-                    "A regra diferencia as obrigações da embarcação WIG conforme sua condição operacional."
-            },
-
-            {
-                titulo: "WIG craft — Decolagem, pouso e voo próximo à superfície",
-
-                texto:
-                    "Nessas condições, deverá manter-se bem afastada de todas as outras embarcações e evitar impedir sua navegação."
-            },
-
-            {
-                titulo: "WIG craft — Operação sobre a superfície da água",
-
-                texto:
-                    "Quando operando sobre a superfície da água, deverá cumprir as regras da Parte B como uma embarcação de propulsão mecânica."
-            },
-
-            {
-                titulo: "Relação com a Regra 13",
-
-                texto:
-                    "Uma embarcação pertencente a uma categoria normalmente beneficiada pela Regra 18 permanece sujeita à obrigação de manter-se fora do caminho quando estiver ultrapassando outra embarcação, conforme a Regra 13."
-            },
-
-            {
-                titulo: "Relação com a Regra 9",
-
-                texto:
-                    "Em canais estreitos, deverão ser consideradas as obrigações específicas de não impedir a passagem estabelecidas pela Regra 9."
-            },
-
-            {
-                titulo: "Relação com a Regra 10",
-
-                texto:
-                    "Em esquemas de separação de tráfego, deverão ser observadas as disposições específicas da Regra 10, incluindo as obrigações de não impedir a passagem previstas em suas alíneas."
+                    "A conformidade normativa não depende apenas da quantidade e das cores das luzes e marcas. Também deverão ser observados os requisitos técnicos aplicáveis do Anexo I."
             }
 
         ],
 
 
         // =============================================
-        // ATENÇÃO PSCPP
+        // ATENÇÃO DO PRÁTICO
         // =============================================
 
         atencao: [
 
             {
-                titulo: "Except where Rules 9, 10 and 13 otherwise require",
+                titulo: "Shall e may",
 
                 texto:
-                    "A frase introdutória é parte integrante da Regra 18. Não interprete as responsabilidades entre embarcações desconsiderando essa ressalva."
+                    "A alínea (c) diferencia a obrigação de exibir as luzes em visibilidade restrita da faculdade de exibi-las em outras circunstâncias durante o dia."
             },
 
             {
-                titulo: "NUC versus RAM",
+                titulo: "If carried",
 
                 texto:
-                    "A Regra 18 não estabelece expressamente que uma NUC possui preferência geral sobre uma RAM, nem o contrário."
+                    "A expressão se instaladas deve ser preservada na interpretação da alínea (c)."
             },
 
             {
-                titulo: "Power-driven vessel",
+                titulo: "Luzes e marcas simultâneas",
 
                 texto:
-                    "A alínea (a) relaciona quatro categorias: NUC, RAM, embarcação engajada na pesca e embarcação a vela."
+                    "Durante o dia, em visibilidade restrita, podem ser exigidas simultaneamente as luzes e as marcas correspondentes à condição da embarcação."
             },
 
             {
-                titulo: "Sailing vessel",
+                titulo: "Iluminação de trabalho",
 
                 texto:
-                    "A alínea (b) relaciona três categorias: NUC, RAM e embarcação engajada na pesca."
-            },
-
-            {
-                titulo: "Fishing vessel",
-
-                texto:
-                    "A alínea (c) relaciona duas categorias: NUC e RAM."
-            },
-
-            {
-                titulo: "So far as possible",
-
-                texto:
-                    "Essa expressão qualifica a obrigação da embarcação engajada na pesca na alínea (c)."
-            },
-
-            {
-                titulo: "Underway versus making way",
-
-                texto:
-                    "A expressão underway não significa necessariamente que a embarcação esteja com seguimento através da água."
-            },
-
-            {
-                titulo: "Embarcação restrita devido ao calado",
-
-                texto:
-                    "A Regra 18(d)(i) utiliza avoid impeding the safe passage, e não keep out of the way."
-            },
-
-            {
-                titulo: "Exceções da Regra 18(d)(i)",
-
-                texto:
-                    "As embarcações NUC e RAM estão expressamente excluídas da obrigação estabelecida nessa alínea."
-            },
-
-            {
-                titulo: "If the circumstances of the case admit",
-
-                texto:
-                    "A obrigação de evitar impedir a passagem segura da embarcação restrita devido ao seu calado contém essa condição expressa."
-            },
-
-            {
-                titulo: "Exhibiting the signals in Rule 28",
-
-                texto:
-                    "A exibição dos sinais da Regra 28 integra expressamente a redação da Regra 18(d)(i)."
-            },
-
-            {
-                titulo: "Particular caution",
-
-                texto:
-                    "A embarcação restrita devido ao seu calado possui obrigação própria de navegar com particular cautela."
-            },
-
-            {
-                titulo: "Seaplane",
-
-                texto:
-                    "A expressão in general deve ser preservada. Existindo risco de abalroamento, o hidroavião deverá cumprir as regras da Parte B."
-            },
-
-            {
-                titulo: "WIG craft",
-
-                texto:
-                    "Diferencie as condições de decolagem, pouso e voo próximo à superfície da operação sobre a superfície da água."
-            },
-
-            {
-                titulo: "Ultrapassagem",
-
-                texto:
-                    "Uma embarcação a vela que ultrapassa uma embarcação de propulsão mecânica deverá manter-se fora do caminho desta, conforme a Regra 13."
-            },
-
-            {
-                titulo: "Visibilidade restrita",
-
-                texto:
-                    "A Regra 18 pertence à Seção II. Não se deve transportar automaticamente suas responsabilidades para encontros exclusivamente radar disciplinados pela Regra 19."
+                    "A iluminação de trabalho não deverá comprometer a identificação das luzes regulamentares nem interferir na manutenção de uma vigilância apropriada."
             }
 
         ],
 
 
         // =============================================
-        // TERMINOLOGIA MARÍTIMA
+        // TERMINOLOGIA TÉCNICA
         // =============================================
 
         termos: [
 
             {
-                en: "Responsibilities between vessels",
+                en: "Lights and shapes",
 
-                pt: "Responsabilidades entre embarcações",
+                pt: "Luzes e marcas",
 
                 significado:
-                    "Conjunto de obrigações estabelecidas pela Regra 18."
+                    "Sinais visuais regulamentares utilizados para indicar características e condições das embarcações."
             },
 
             {
-                en: "Power-driven vessel — PDV",
+                en: "Sunset",
 
-                pt: "Embarcação de propulsão mecânica",
+                pt: "Pôr do sol",
 
                 significado:
-                    "Categoria definida na Regra 3(b)."
+                    "Limite inicial do período obrigatório de exibição das luzes previsto na Regra 20(b)."
             },
 
             {
-                en: "Not under command — NUC",
+                en: "Sunrise",
 
-                pt: "Embarcação sem governo",
+                pt: "Nascer do sol",
 
                 significado:
-                    "Categoria definida na Regra 3(f)."
+                    "Limite final do período estabelecido na Regra 20(b)."
             },
 
             {
-                en: "Restricted in her ability to manoeuvre — RAM",
+                en: "Restricted visibility",
 
-                pt: "Embarcação com capacidade de manobra restrita",
+                pt: "Visibilidade restrita",
 
                 significado:
-                    "Categoria definida na Regra 3(g)."
+                    "Condição definida na Regra 3(l) do COLREG."
             },
 
             {
-                en: "Constrained by her draught — CBD",
+                en: "Proper look-out",
 
-                pt: "Embarcação restrita devido ao seu calado",
+                pt: "Vigilância apropriada",
 
                 significado:
-                    "Categoria definida na Regra 3(h)."
+                    "Obrigação de vigilância estabelecida na Regra 5."
             },
 
             {
-                en: "Vessel engaged in fishing",
+                en: "Distinctive character",
 
-                pt: "Embarcação engajada na pesca",
-
-                significado:
-                    "Categoria definida na Regra 3(d), considerando a restrição de manobra decorrente dos aparelhos empregados."
-            },
-
-            {
-                en: "Sailing vessel",
-
-                pt: "Embarcação a vela",
+                pt: "Caráter distintivo",
 
                 significado:
-                    "Categoria definida na Regra 3(c)."
-            },
-
-            {
-                en: "Underway",
-
-                pt: "Em movimento",
-
-                significado:
-                    "Condição de uma embarcação que não está fundeada, amarrada à terra ou encalhada."
-            },
-
-            {
-                en: "Making way through the water",
-
-                pt: "Com seguimento através da água",
-
-                significado:
-                    "Condição de deslocamento da embarcação em relação à água."
-            },
-
-            {
-                en: "Keep out of the way",
-
-                pt: "Manter-se fora do caminho",
-
-                significado:
-                    "Obrigação de manter-se fora do caminho de outra embarcação."
-            },
-
-            {
-                en: "Avoid impeding",
-
-                pt: "Evitar impedir",
-
-                significado:
-                    "Obrigação distinta daquela expressa por keep out of the way."
-            },
-
-            {
-                en: "Safe passage",
-
-                pt: "Passagem segura",
-
-                significado:
-                    "Passagem cuja segurança deverá ser preservada conforme as disposições aplicáveis."
-            },
-
-            {
-                en: "Particular caution",
-
-                pt: "Particular cautela",
-
-                significado:
-                    "Condição de cautela expressamente exigida pela Regra 18(d)(ii)."
-            },
-
-            {
-                en: "Seaplane",
-
-                pt: "Hidroavião",
-
-                significado:
-                    "Categoria definida na Regra 3(e)."
-            },
-
-            {
-                en: "Wing-in-Ground craft — WIG",
-
-                pt: "Embarcação de efeito de superfície",
-
-                significado:
-                    "Embarcação definida na Regra 3(m), cujo modo operacional principal utiliza o efeito de superfície."
-            },
-
-            {
-                en: "Taking off",
-
-                pt: "Decolando",
-
-                significado:
-                    "Uma das condições operacionais mencionadas na Regra 18(f)(i)."
-            },
-
-            {
-                en: "Landing",
-
-                pt: "Pousando",
-
-                significado:
-                    "Uma das condições operacionais mencionadas na Regra 18(f)(i)."
-            },
-
-            {
-                en: "In flight near the surface",
-
-                pt: "Em voo próximo à superfície",
-
-                significado:
-                    "Condição operacional disciplinada pela Regra 18(f)(i)."
+                    "Características que permitem distinguir e identificar as luzes regulamentares."
             }
 
         ],
@@ -13162,115 +12648,24 @@ window.COLREG_REGRAS.push(
         aplicacao: [
 
             {
-                titulo: "Situação 1 — Navio mercante e embarcação a vela",
+                titulo: "Situação 1 — Navegação noturna",
 
                 texto:
-                    "Um navio de propulsão mecânica em movimento aproxima-se de uma embarcação a vela, à vista, envolvendo risco de abalroamento, sem que as Regras 9, 10 ou 13 exijam de outra forma."
+                    "Durante uma manobra portuária após o pôr do sol, deverão ser exibidas as luzes correspondentes à condição normativa da embarcação."
             },
 
             {
-                titulo: "Avaliação normativa",
+                titulo: "Situação 2 — Nevoeiro durante o dia",
 
                 texto:
-                    "O navio de propulsão mecânica deverá manter-se fora do caminho da embarcação a vela, conforme a Regra 18(a)(iv)."
+                    "Uma embarcação navegando durante o dia em visibilidade restrita deverá exibir as luzes prescritas, se instaladas, sem deixar de cumprir as disposições relativas às marcas."
             },
 
             {
-                titulo: "Situação 2 — Veleiro ultrapassando navio mercante",
+                titulo: "Situação 3 — Iluminação de convés",
 
                 texto:
-                    "Uma embarcação a vela alcança um navio de propulsão mecânica em uma situação caracterizada como ultrapassagem."
-            },
-
-            {
-                titulo: "Avaliação normativa",
-
-                texto:
-                    "A embarcação a vela deverá manter-se fora do caminho do navio ultrapassado, conforme a Regra 13 e a ressalva introdutória da Regra 18."
-            },
-
-            {
-                titulo: "Situação 3 — Embarcação engajada na pesca e RAM",
-
-                texto:
-                    "Uma embarcação engajada na pesca, em movimento, aproxima-se de uma embarcação com capacidade de manobra restrita."
-            },
-
-            {
-                titulo: "Avaliação normativa",
-
-                texto:
-                    "Observadas as demais condições de aplicação, a embarcação engajada na pesca deverá, tanto quanto possível, manter-se fora do caminho da RAM, conforme a Regra 18(c)(ii)."
-            },
-
-            {
-                titulo: "Situação 4 — Navio de grande calado",
-
-                texto:
-                    "Um navio de grande calado navega em águas profundas e suficientemente largas, sem apresentar severa restrição de sua capacidade de desviar-se do rumo seguido."
-            },
-
-            {
-                titulo: "Avaliação normativa",
-
-                texto:
-                    "O elevado calado absoluto não é suficiente para caracterizar a condição prevista na Regra 3(h)."
-            },
-
-            {
-                titulo: "Situação 5 — Embarcação CBD exibindo os sinais da Regra 28",
-
-                texto:
-                    "Uma embarcação restrita devido ao seu calado navega exibindo os sinais previstos na Regra 28. Outra embarcação, que não é NUC nem RAM, aproxima-se."
-            },
-
-            {
-                titulo: "Avaliação normativa",
-
-                texto:
-                    "Se as circunstâncias permitirem, a outra embarcação deverá evitar impedir a passagem segura da CBD, conforme a Regra 18(d)(i), observando também a Regra 8(f)."
-            },
-
-            {
-                titulo: "Situação 6 — CBD e risco de abalroamento",
-
-                texto:
-                    "Uma embarcação restrita devido ao seu calado encontra-se em uma aproximação envolvendo risco de abalroamento."
-            },
-
-            {
-                titulo: "Avaliação normativa",
-
-                texto:
-                    "Sua condição especial não a dispensa das obrigações aplicáveis. Deverá navegar com particular cautela e observar as disposições pertinentes das Regras 8 e 18."
-            },
-
-            {
-                titulo: "Situação 7 — WIG sobre a água",
-
-                texto:
-                    "Uma embarcação WIG encontra-se operando sobre a superfície da água."
-            },
-
-            {
-                titulo: "Avaliação normativa",
-
-                texto:
-                    "Deverá cumprir as regras da Parte B como uma embarcação de propulsão mecânica, conforme a Regra 18(f)(ii)."
-            },
-
-            {
-                titulo: "Situação 8 — WIG em voo próximo à superfície",
-
-                texto:
-                    "Uma embarcação WIG encontra-se em voo próximo à superfície, nas proximidades de outras embarcações."
-            },
-
-            {
-                titulo: "Avaliação normativa",
-
-                texto:
-                    "Deverá manter-se bem afastada de todas as outras embarcações e evitar impedir sua navegação, conforme a Regra 18(f)(i)."
+                    "Durante uma manobra noturna, a iluminação de trabalho deverá ser avaliada quanto à possibilidade de confusão com as luzes regulamentares e de prejuízo à vigilância."
             }
 
         ],
@@ -13279,65 +12674,48 @@ window.COLREG_REGRAS.push(
         relacionados: [
 
             {
-                titulo: "Encontros e manobras",
-
-                href: "#colreg-encontros"
-            },
-
-            {
-                titulo: "Luzes e marcas",
+                titulo: "Simulador de Luzes e Marcas",
 
                 href: "#colreg-luzes-marcas"
             },
 
             {
-                titulo: "Canais estreitos",
+                titulo: "Visibilidade restrita e radar",
 
-                href: "#colreg-canais"
+                href: "#colreg-radar"
             },
 
             {
-                titulo: "Separação de tráfego",
+                titulo: "Questões PSCPP",
 
-                href: "#colreg-tss"
-            },
-
-            {
-                titulo: "Treinamento interativo",
-
-                href: "#colreg-treinamento"
+                href: "#colreg-questoes"
             }
 
         ],
 
 
         referencia:
-            "IMO — COLREG 1972, Consolidated Edition 2018. Part B — Section II, Rule 18, paragraphs (a) to (f). Referências cruzadas: Rules 3, 8(f), 9, 10, 11, 13, 16, 17, 26, 27 and 28. Conteúdo programático PSCPP: 39.1.2.2."
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part C — Rule 20, paragraphs (a) to (e). Referências cruzadas: Rules 3(l), 5, 19 and Annex I. Conteúdo programático PSCPP: 39.1.3 e 39.1.6."
 
     },
 
 
     // =================================================
-    // REGRA 19 — CONDUÇÃO DE EMBARCAÇÕES
-    // EM VISIBILIDADE RESTRITA
-    //
-    // RULE 19 — CONDUCT OF VESSELS
-    // IN RESTRICTED VISIBILITY
-    //
-    // PART B — SECTION III
+    // REGRA 21 — DEFINIÇÕES
+    // RULE 21 — DEFINITIONS
     // =================================================
 
     {
 
-        id: "regra-19",
+        id: "regra-21",
 
-        numero: 19,
+        numero: 21,
 
-        parte: "B",
+        parte: "C",
 
-        tituloPt: "Regra 19 — Condução de embarcações em visibilidade restrita",
+        tituloPt: "Regra 21 — Definições",
 
-        tituloEn: "Rule 19 — Conduct of Vessels in Restricted Visibility",
+        tituloEn: "Rule 21 — Definitions",
 
 
         // =============================================
@@ -13351,46 +12729,45 @@ window.COLREG_REGRAS.push(
             },
 
             {
-                titulo: "(a)",
+                titulo: "(a) — Luz de mastro",
 
                 texto:
-                    "Esta Regra aplica-se às embarcações que não estejam à vista umas das outras quando navegando dentro ou próximo de uma área de visibilidade restrita."
+                    "Luz de mastro significa uma luz branca colocada sobre a linha de centro longitudinal da embarcação, exibindo uma luz contínua sobre um arco do horizonte de 225 graus e fixada de modo a mostrar a luz desde diretamente pela proa até 22,5 graus por ante-a-ré do través em ambos os bordos da embarcação."
             },
 
             {
-                titulo: "(b)",
+                titulo: "(b) — Luzes de bordos",
 
                 texto:
-                    "Toda embarcação deverá prosseguir a uma velocidade de segurança adaptada às circunstâncias e condições predominantes de visibilidade restrita. Uma embarcação de propulsão mecânica deverá manter suas máquinas prontas para manobra imediata."
+                    "Luzes de bordos significam uma luz verde a boreste e uma luz encarnada a bombordo, cada uma exibindo uma luz contínua sobre um arco do horizonte de 112,5 graus e fixada de modo a mostrar a luz desde diretamente pela proa até 22,5 graus por ante-a-ré do través do respectivo bordo. Em uma embarcação de comprimento inferior a 20 metros, as luzes de bordos poderão ser combinadas em uma única lanterna instalada sobre a linha de centro longitudinal da embarcação."
             },
 
             {
-                titulo: "(c)",
+                titulo: "(c) — Luz de alcançado",
 
                 texto:
-                    "Toda embarcação deverá levar devidamente em consideração as circunstâncias e condições predominantes de visibilidade restrita ao cumprir as Regras da Seção I desta Parte."
+                    "Luz de alcançado significa uma luz branca colocada tão próximo da popa quanto praticável, exibindo uma luz contínua sobre um arco do horizonte de 135 graus e fixada de modo a mostrar a luz desde diretamente pela popa até 67,5 graus para cada bordo da embarcação."
             },
 
             {
-                titulo: "(d)",
+                titulo: "(d) — Luz de reboque",
 
                 texto:
-                    "Uma embarcação que detecte exclusivamente por radar a presença de outra embarcação deverá determinar se uma situação de excessiva aproximação está se desenvolvendo e/ou se existe risco de abalroamento. Em caso afirmativo, deverá tomar ação para evitá-los com ampla antecedência, desde que, quando tal ação consistir em uma alteração de rumo, tanto quanto possível, sejam evitadas as seguintes ações:",
-
-                itens: [
-
-                    "(i) uma alteração de rumo para bombordo para uma embarcação situada por ante-a-vante do través, exceto para uma embarcação que esteja sendo ultrapassada;",
-
-                    "(ii) uma alteração de rumo em direção a uma embarcação situada pelo través ou por ante-a-ré do través."
-
-                ]
+                    "Luz de reboque significa uma luz amarela com as mesmas características da luz de alcançado definida na alínea (c) desta Regra."
             },
 
             {
-                titulo: "(e)",
+                titulo: "(e) — Luz circular",
 
                 texto:
-                    "Exceto quando tiver sido determinado que não existe risco de abalroamento, toda embarcação que ouvir, aparentemente por ante-a-vante de seu través, o sinal de nevoeiro de outra embarcação, ou que não puder evitar uma situação de excessiva aproximação com outra embarcação situada por ante-a-vante de seu través, deverá reduzir sua velocidade ao mínimo com o qual possa manter-se em seu rumo. Deverá, se necessário, retirar todo o seu seguimento e, em qualquer caso, navegar com extrema cautela até que tenha passado o perigo de abalroamento."
+                    "Luz circular significa uma luz que exibe uma luz contínua sobre um arco do horizonte de 360 graus."
+            },
+
+            {
+                titulo: "(f) — Luz intermitente",
+
+                texto:
+                    "Luz intermitente significa uma luz que emite lampejos a intervalos regulares, com frequência de 120 lampejos ou mais por minuto."
             }
 
         ],
@@ -13398,7 +12775,6 @@ window.COLREG_REGRAS.push(
 
         // =============================================
         // TEXTO ORIGINAL — INGLÊS
-        // COLREG — Consolidated Edition 2018
         // =============================================
 
         conteudoEn: [
@@ -13407,43 +12783,42 @@ window.COLREG_REGRAS.push(
                 titulo: "(a)",
 
                 texto:
-                    "This Rule applies to vessels not in sight of one another when navigating in or near an area of restricted visibility."
+                    "'Masthead light' means a white light placed over the fore and aft centerline of the vessel showing an unbroken light over an arc of the horizon of 225 degrees and so fixed as to show the light from right ahead to 22.5 degrees abaft the beam on either side of the vessel."
             },
 
             {
                 titulo: "(b)",
 
                 texto:
-                    "Every vessel shall proceed at a safe speed adapted to the prevailing circumstances and conditions of restricted visibility. A power-driven vessel shall have engines ready for immediate manoeuvre."
+                    "'Sidelights' means a green light on the starboard side and a red light on the port side each showing an unbroken light over an arc of the horizon of 112.5 degrees and so fixed as to show the light from right ahead to 22.5 degrees abaft the beam on its respective side. In a vessel of less than 20 meters in length the sidelights may be combined in one lantern carried on the fore and aft centreline of the vessel."
             },
 
             {
                 titulo: "(c)",
 
                 texto:
-                    "Every vessel shall have due regard to the prevailing circumstances and conditions of restricted visibility when complying with the Rules of Section I of this Part."
+                    "'Sternlight' means a white light placed as nearly as practicable at the stern showing an unbroken light over an arc of the horizon of 135 degrees and so fixed as to show the light 67.5 degrees from right aft on each side of the vessel."
             },
 
             {
                 titulo: "(d)",
 
                 texto:
-                    "A vessel which detects by radar alone the presence of another vessel shall determine if a close-quarters situation is developing and/or risk of collision exists. If so, she shall take avoiding action in ample time, provided that when such action consists of an alteration of course, so far as possible the following shall be avoided:",
-
-                itens: [
-
-                    "(i) an alteration of course to port for a vessel forward of the beam, other than for a vessel being overtaken;",
-
-                    "(ii) an alteration of course towards a vessel abeam or abaft the beam."
-
-                ]
+                    "'Towing light' means a yellow light having the same characteristics as the 'sternlight' defined in paragraph(c) of this Rule."
             },
 
             {
                 titulo: "(e)",
 
                 texto:
-                    "Except where it has been determined that a risk of collision does not exist, every vessel which hears apparently forward of her beam the fog signal of another vessel, or which cannot avoid a close quarters situation with another vessel forward of her beam, shall reduce her speed to the minimum at which she can be kept on her course. She shall if necessary take all her way off and in any event navigate with extreme caution until danger of collision is over."
+                    "'All round light' means a light showing an unbroken light over an arc of the horizon of 360 degrees."
+            },
+
+            {
+                titulo: "(f)",
+
+                texto:
+                    "'Flashing light' means a light flashing at regular intervals at a frequency of 120 flashes or more per minute."
             }
 
         ],
@@ -13456,683 +12831,259 @@ window.COLREG_REGRAS.push(
         analise: [
 
             {
-                titulo: "Posição normativa da Regra 19",
+                titulo: "Características das luzes regulamentares",
 
                 texto:
-                    "A Regra 19 constitui a totalidade da Seção III da Parte B do COLREG."
+                    "A Regra 21 define as características das luzes empregadas nas demais disposições da Parte C, incluindo cores, setores horizontais e, quando especificado, posicionamento e frequência de lampejos."
             },
 
             {
-                titulo: "Regra 19(a) — Campo de aplicação",
-
-                texto:
-                    "A aplicação da regra exige que as embarcações não estejam à vista umas das outras e estejam navegando dentro ou próximo de uma área de visibilidade restrita."
-            },
-
-            {
-                titulo: "In or near",
-
-                texto:
-                    "A regra não se limita às embarcações situadas no interior de uma área de visibilidade restrita. Também contempla embarcações navegando próximo dessa área, observada a condição de ausência de contato visual."
-            },
-
-            {
-                titulo: "Restricted visibility",
-
-                texto:
-                    "A definição normativa encontra-se na Regra 3(l), abrangendo condições em que a visibilidade esteja restringida por nevoeiro, névoa, neve, fortes tempestades de chuva, tempestades de areia ou outras causas semelhantes."
-            },
-
-            {
-                titulo: "Not in sight of one another",
-
-                texto:
-                    "A detecção por radar ou AIS não caracteriza, isoladamente, a condição de embarcações à vista umas das outras, conforme a Regra 3(k)."
-            },
-
-            {
-                titulo: "Contato visual em área de visibilidade restrita",
-
-                texto:
-                    "A presença de nevoeiro não determina automaticamente que todas as situações de encontro sejam disciplinadas pela Regra 19. Deve-se verificar a condição de observação visual entre as embarcações envolvidas."
-            },
-
-            {
-                titulo: "Ausência de classificação automática como give-way e stand-on",
-
-                texto:
-                    "A Regra 19 não estabelece a mesma distribuição de responsabilidades entre give-way vessel e stand-on vessel encontrada nas Regras 15 a 17."
-            },
-
-            {
-                titulo: "Responsabilidade de cada embarcação",
-
-                texto:
-                    "Cada embarcação deverá avaliar a situação e cumprir as obrigações aplicáveis da Regra 19. A posição relativa de um alvo radar por bombordo não autoriza presumir uma obrigação de manter rumo e velocidade equivalente à Regra 17(a)(i)."
-            },
-
-            {
-                titulo: "Regra 19(b) — Safe speed",
-
-                texto:
-                    "Toda embarcação deverá prosseguir a uma velocidade de segurança adaptada às circunstâncias e condições predominantes de visibilidade restrita."
-            },
-
-            {
-                titulo: "Relação com a Regra 6",
-
-                texto:
-                    "A velocidade de segurança deverá ser avaliada considerando os fatores estabelecidos pela Regra 6, inclusive os fatores adicionais aplicáveis às embarcações com radar operacional."
-            },
-
-            {
-                titulo: "Velocidade de segurança não é um valor fixo",
-
-                texto:
-                    "A Regra 19(b) não estabelece um limite universal de velocidade em nós. A velocidade deverá ser adaptada às condições predominantes."
-            },
-
-            {
-                titulo: "Engines ready for immediate manoeuvre",
-
-                texto:
-                    "Uma embarcação de propulsão mecânica deverá manter suas máquinas prontas para manobra imediata."
-            },
-
-            {
-                titulo: "Regra 19(c) — Aplicação da Seção I",
-
-                texto:
-                    "Toda embarcação deverá considerar devidamente as circunstâncias e condições predominantes de visibilidade restrita ao cumprir as regras da Seção I."
-            },
-
-            {
-                titulo: "Regras da Seção I",
+                titulo: "Masthead light — 225 graus",
 
                 itens: [
 
-                    "Rule 4 — Application.",
+                    "Cor branca.",
 
-                    "Rule 5 — Look-out.",
+                    "Instalada sobre a linha de centro longitudinal.",
 
-                    "Rule 6 — Safe Speed.",
+                    "Setor nominal de 112,5 graus para cada bordo, contado a partir da proa.",
 
-                    "Rule 7 — Risk of Collision.",
+                    "Arco horizontal total de 225 graus.",
 
-                    "Rule 8 — Action to Avoid Collision.",
-
-                    "Rule 9 — Narrow Channels.",
-
-                    "Rule 10 — Traffic Separation Schemes."
+                    "Limite de 22,5 graus por ante-a-ré do través em ambos os bordos."
 
                 ]
             },
 
             {
-                titulo: "Regra 19(d) — Radar alone",
-
-                texto:
-                    "A alínea (d) disciplina expressamente a situação de uma embarcação que detecta exclusivamente por radar a presença de outra embarcação."
-            },
-
-            {
-                titulo: "Avaliação exigida pela Regra 19(d)",
-
-                texto:
-                    "A embarcação deverá determinar se uma situação de excessiva aproximação está se desenvolvendo e/ou se existe risco de abalroamento."
-            },
-
-            {
-                titulo: "Close-quarters situation",
-
-                texto:
-                    "A situação de excessiva aproximação não possui um limite numérico universal estabelecido pela Regra 19. Sua avaliação depende das circunstâncias concretas do encontro."
-            },
-
-            {
-                titulo: "Risk of collision",
-
-                texto:
-                    "O risco de abalroamento deverá ser avaliado conforme as disposições aplicáveis da Regra 7."
-            },
-
-            {
-                titulo: "And/or",
-
-                texto:
-                    "A Regra 19(d) utiliza a expressão and/or. A ação não depende necessariamente da ocorrência simultânea de uma situação de excessiva aproximação e de risco de abalroamento."
-            },
-
-            {
-                titulo: "Avoiding action in ample time",
-
-                texto:
-                    "Identificada uma das condições previstas na alínea (d), a embarcação deverá tomar ação para evitá-la com ampla antecedência."
-            },
-
-            {
-                titulo: "Alteration of course",
-
-                texto:
-                    "As restrições específicas das subalíneas (d)(i) e (d)(ii) referem-se à situação em que a ação para evitar a aproximação ou o abalroamento consiste em uma alteração de rumo."
-            },
-
-            {
-                titulo: "So far as possible",
-
-                texto:
-                    "As alterações de rumo descritas nas subalíneas (d)(i) e (d)(ii) deverão ser evitadas tanto quanto possível. A expressão não estabelece uma proibição absoluta independente das circunstâncias."
-            },
-
-            {
-                titulo: "Regra 19(d)(i) — Embarcação por ante-a-vante do través",
-
-                texto:
-                    "Deverá ser evitada, tanto quanto possível, uma alteração de rumo para bombordo para uma embarcação situada por ante-a-vante do través, exceto para uma embarcação que esteja sendo ultrapassada."
-            },
-
-            {
-                titulo: "Referência angular da Regra 19(d)(i)",
-
-                texto:
-                    "A posição do alvo é avaliada em relação ao través da própria embarcação que considera a alteração de rumo."
-            },
-
-            {
-                titulo: "Forward of the beam",
-
-                texto:
-                    "Corresponde às direções situadas por ante-a-vante dos través da própria embarcação, abrangendo a região de proa."
-            },
-
-            {
-                titulo: "Other than for a vessel being overtaken",
-
-                texto:
-                    "A Regra 19(d)(i) estabelece uma exceção expressa para a embarcação que esteja sendo ultrapassada."
-            },
-
-            {
-                titulo: "Alcance da exceção",
-
-                texto:
-                    "A exceção não constitui uma determinação para alterar o rumo para bombordo. Apenas exclui essa situação da restrição específica estabelecida na subalínea (d)(i)."
-            },
-
-            {
-                titulo: "Regra 19(d)(ii) — Embarcação pelo través ou por ante-a-ré",
-
-                texto:
-                    "Deverá ser evitada, tanto quanto possível, uma alteração de rumo em direção a uma embarcação situada pelo través ou por ante-a-ré do través."
-            },
-
-            {
-                titulo: "Alteration of course towards",
-
-                texto:
-                    "A restrição da subalínea (d)(ii) está relacionada à direção da alteração de rumo em relação ao alvo, e não a um bordo universalmente proibido."
-            },
-
-            {
-                titulo: "Alvo pelo través de boreste",
-
-                texto:
-                    "Uma alteração de rumo em direção a esse alvo deverá ser evitada tanto quanto possível, conforme a Regra 19(d)(ii)."
-            },
-
-            {
-                titulo: "Alvo pelo través de bombordo",
-
-                texto:
-                    "A mesma disposição deverá ser observada quando a alteração de rumo for em direção a um alvo situado pelo través de bombordo."
-            },
-
-            {
-                titulo: "Abeam or abaft the beam",
-
-                texto:
-                    "A Regra 19(d)(ii) inclui expressamente as embarcações situadas pelo través, além daquelas situadas por ante-a-ré do través."
-            },
-
-            {
-                titulo: "Distinção entre as subalíneas",
+                titulo: "Sidelights — 112,5 graus",
 
                 itens: [
 
-                    "Regra 19(d)(i): evitar alteração para bombordo para uma embarcação por ante-a-vante do través, ressalvada a exceção de ultrapassagem.",
+                    "Boreste: luz verde.",
 
-                    "Regra 19(d)(ii): evitar alteração em direção a uma embarcação pelo través ou por ante-a-ré do través."
+                    "Bombordo: luz encarnada.",
+
+                    "Cada luz possui arco horizontal nominal de 112,5 graus.",
+
+                    "O setor inicia-se diretamente pela proa.",
+
+                    "O setor termina 22,5 graus por ante-a-ré do través do respectivo bordo."
 
                 ]
             },
 
             {
-                titulo: "Alteração para boreste não é solução universal",
+                titulo: "Sternlight — 135 graus",
 
-                texto:
-                    "A Regra 19 não determina que toda ação de manobra em visibilidade restrita consista em uma alteração para boreste. A adequação da ação depende da posição dos alvos, das circunstâncias e das demais regras aplicáveis."
+                itens: [
+
+                    "Cor branca.",
+
+                    "Instalada tão próximo da popa quanto praticável.",
+
+                    "Setor de 67,5 graus para cada bordo, contado a partir da popa.",
+
+                    "Arco horizontal total de 135 graus."
+
+                ]
             },
 
             {
-                titulo: "Alteração de velocidade",
+                titulo: "Towing light — 135 graus",
 
                 texto:
-                    "A ação para evitar uma situação de excessiva aproximação ou risco de abalroamento poderá envolver alterações de velocidade, observadas as disposições aplicáveis das Regras 8 e 19."
+                    "A luz de reboque possui as mesmas características da luz de alcançado, distinguindo-se pela cor amarela."
             },
 
             {
-                titulo: "Regra 19(e) — Condição de exceção",
+                titulo: "All-round light — 360 graus",
 
                 texto:
-                    "A alínea (e) inicia-se estabelecendo uma exceção para os casos em que tenha sido determinado que não existe risco de abalroamento."
+                    "A definição de luz circular estabelece um arco horizontal de 360 graus. Sua cor dependerá da disposição normativa que determinar sua utilização."
             },
 
             {
-                titulo: "Primeira condição da Regra 19(e)",
+                titulo: "Flashing light — frequência",
 
                 texto:
-                    "Ouvir, aparentemente por ante-a-vante do próprio través, o sinal de nevoeiro de outra embarcação."
+                    "A frequência mínima é de 120 lampejos por minuto, equivalente a dois lampejos por segundo. A definição também exige intervalos regulares."
             },
 
             {
-                titulo: "Segunda condição da Regra 19(e)",
+                titulo: "Lanterna combinada",
 
                 texto:
-                    "Não conseguir evitar uma situação de excessiva aproximação com outra embarcação situada por ante-a-vante do próprio través."
+                    "A combinação das luzes de bordos em uma única lanterna é admitida pela Regra 21(b) para embarcações de comprimento inferior a 20 metros."
             },
 
             {
-                titulo: "Conjunção OR",
+                titulo: "Representação angular dos setores",
 
                 texto:
-                    "As duas condições são alternativas. Não é necessário ouvir um sinal de nevoeiro e simultaneamente estar impossibilitado de evitar uma situação de excessiva aproximação."
+                    "Adotando-se a proa como 000 graus e a contagem angular no sentido horário, os setores nominais podem ser representados pelas seguintes marcações relativas:",
+
+                itens: [
+
+                    "Mastro: 247,5 a 360 graus e 000 a 112,5 graus.",
+
+                    "Boreste: 000 a 112,5 graus.",
+
+                    "Bombordo: 247,5 a 360 graus.",
+
+                    "Alcançado: 112,5 a 247,5 graus.",
+
+                    "Reboque: 112,5 a 247,5 graus.",
+
+                    "Circular: 360 graus."
+
+                ]
             },
 
             {
-                titulo: "Apparently forward of her beam",
+                titulo: "Setores nominais e requisitos técnicos",
 
                 texto:
-                    "A redação considera a direção aparente do sinal de nevoeiro. Não exige que a posição da embarcação emissora tenha sido determinada com precisão."
-            },
-
-            {
-                titulo: "Primeira obrigação — Redução de velocidade",
-
-                texto:
-                    "Satisfeitas as condições de aplicação da alínea (e), a embarcação deverá reduzir sua velocidade ao mínimo com o qual possa manter-se em seu rumo."
-            },
-
-            {
-                titulo: "Minimum at which she can be kept on her course",
-
-                texto:
-                    "A referência normativa é a velocidade mínima com a qual a embarcação pode manter-se em seu rumo, e não um valor fixo de velocidade ou uma ordem específica de máquina."
-            },
-
-            {
-                titulo: "Segunda obrigação — Retirar todo o seguimento",
-
-                texto:
-                    "Se necessário, a embarcação deverá retirar todo o seu seguimento."
-            },
-
-            {
-                titulo: "Take all her way off",
-
-                texto:
-                    "A expressão refere-se à eliminação do seguimento da embarcação. Não deve ser interpretada simplesmente como uma ordem de parar a máquina, pois o navio pode continuar com seguimento após a interrupção da propulsão."
-            },
-
-            {
-                titulo: "Terceira obrigação — Extreme caution",
-
-                texto:
-                    "Em qualquer caso abrangido pela alínea (e), a embarcação deverá navegar com extrema cautela até que tenha passado o perigo de abalroamento."
-            },
-
-            {
-                titulo: "If necessary versus in any event",
-
-                texto:
-                    "A retirada de todo o seguimento está condicionada à necessidade. A navegação com extrema cautela é exigida em qualquer caso abrangido pela disposição."
-            },
-
-            {
-                titulo: "Relação com a Regra 35",
-
-                texto:
-                    "A Regra 35 estabelece os sinais sonoros aplicáveis em áreas de visibilidade restrita ou próximo delas, durante o dia ou à noite."
-            },
-
-            {
-                titulo: "Relação com a Regra 20(c)",
-
-                texto:
-                    "As luzes prescritas pelo regulamento, quando instaladas, também deverão ser exibidas do nascer ao pôr do sol em condições de visibilidade restrita."
-            },
-
-            {
-                titulo: "Relação com a Regra 7(b)",
-
-                texto:
-                    "Quando houver radar instalado e operacional, deverá ser feito uso adequado desse equipamento, incluindo a exploração a longa distância e a plotagem radar ou observação sistemática equivalente dos objetos detectados."
-            },
-
-            {
-                titulo: "Relação com a Regra 7(c)",
-
-                texto:
-                    "Não deverão ser feitas suposições com base em informações insuficientes, especialmente informações radar insuficientes."
-            },
-
-            {
-                titulo: "Relação com a Regra 8(d)",
-
-                texto:
-                    "A eficácia da ação deverá ser cuidadosamente verificada até que a outra embarcação tenha finalmente passado e esteja safa."
+                    "A representação geométrica dos setores definidos na Regra 21 não substitui os requisitos técnicos do Anexo I, especialmente aqueles relativos aos setores horizontais, à intensidade luminosa e ao posicionamento."
             }
 
         ],
 
 
         // =============================================
-        // ATENÇÃO PSCPP
+        // ATENÇÃO DO PRÁTICO
         // =============================================
 
         atencao: [
 
             {
-                titulo: "Not in sight of one another",
+                titulo: "225 graus não correspondem a 180 graus",
 
                 texto:
-                    "A ausência de contato visual integra o campo de aplicação da Regra 19."
+                    "A luz de mastro ultrapassa o través em 22,5 graus para cada bordo."
             },
 
             {
-                titulo: "In OR near",
+                titulo: "112,5 graus não correspondem a 90 graus",
 
                 texto:
-                    "A regra contempla embarcações navegando dentro ou próximo de uma área de visibilidade restrita."
+                    "As luzes de bordos também se estendem até 22,5 graus por ante-a-ré do respectivo través."
             },
 
             {
-                titulo: "Every vessel",
+                titulo: "Luz de reboque e luz de alcançado",
 
                 texto:
-                    "A obrigação de prosseguir a uma velocidade de segurança adaptada às condições aplica-se a toda embarcação abrangida pela regra."
+                    "Ambas possuem arco horizontal de 135 graus. A diferença de cor é fundamental: amarela para reboque e branca para alcançado."
             },
 
             {
-                titulo: "Power-driven vessel",
+                titulo: "Limite de 20 metros",
 
                 texto:
-                    "A obrigação específica de manter as máquinas prontas para manobra imediata é atribuída à embarcação de propulsão mecânica."
+                    "A faculdade de combinar as luzes de bordos em uma única lanterna aplica-se a embarcações de comprimento inferior a 20 metros, não incluindo aquelas com exatamente 20 metros."
             },
 
             {
-                titulo: "Section I",
+                titulo: "Luz circular não é necessariamente branca",
 
                 texto:
-                    "A Regra 19(c) refere-se expressamente às regras da Seção I da Parte B."
+                    "A definição da alínea (e) não estabelece uma cor específica."
             },
 
             {
-                titulo: "Radar alone",
+                titulo: "Frequência mínima",
 
                 texto:
-                    "Preserve a expressão exclusivamente por radar na interpretação da Regra 19(d)."
+                    "A expressão 120 flashes or more per minute estabelece um limite mínimo, e não uma frequência obrigatoriamente igual a 120 lampejos por minuto."
             },
 
             {
-                titulo: "Close-quarters situation AND/OR risk of collision",
+                titulo: "Navegação interior",
 
                 texto:
-                    "Não substitua a expressão and/or por uma exigência de ocorrência simultânea das duas condições."
-            },
-
-            {
-                titulo: "In ample time",
-
-                texto:
-                    "A ação prevista na Regra 19(d) deverá ser tomada com ampla antecedência."
-            },
-
-            {
-                titulo: "So far as possible",
-
-                texto:
-                    "As restrições às alterações de rumo da Regra 19(d) são qualificadas por essa expressão."
-            },
-
-            {
-                titulo: "Regra 19(d)(i)",
-
-                texto:
-                    "Evitar alteração de rumo para bombordo para uma embarcação situada por ante-a-vante do través."
-            },
-
-            {
-                titulo: "Exceção de ultrapassagem",
-
-                texto:
-                    "A restrição da Regra 19(d)(i) contém a exceção other than for a vessel being overtaken."
-            },
-
-            {
-                titulo: "Regra 19(d)(ii)",
-
-                texto:
-                    "Evitar alteração de rumo em direção a uma embarcação situada pelo través ou por ante-a-ré do través."
-            },
-
-            {
-                titulo: "Abeam",
-
-                texto:
-                    "O alvo situado exatamente pelo través está expressamente incluído na Regra 19(d)(ii)."
-            },
-
-            {
-                titulo: "Boreste não é sempre a resposta correta",
-
-                texto:
-                    "Uma alteração para boreste poderá contrariar a Regra 19(d)(ii) quando representar uma alteração em direção a uma embarcação situada pelo través ou por ante-a-ré do través."
-            },
-
-            {
-                titulo: "Regra 19(e) — Exceção inicial",
-
-                texto:
-                    "O dispositivo inicia-se com a ressalva relativa à determinação de que não existe risco de abalroamento."
-            },
-
-            {
-                titulo: "Apparently",
-
-                texto:
-                    "O sinal de nevoeiro deverá ser ouvido aparentemente por ante-a-vante do través. Não é exigida uma marcação precisa da embarcação emissora."
-            },
-
-            {
-                titulo: "OR",
-
-                texto:
-                    "Ouvir o sinal de nevoeiro nas condições descritas ou não conseguir evitar a situação de excessiva aproximação são condições alternativas."
-            },
-
-            {
-                titulo: "Minimum speed",
-
-                texto:
-                    "A velocidade deverá ser reduzida ao mínimo com o qual a embarcação possa manter-se em seu rumo."
-            },
-
-            {
-                titulo: "If necessary",
-
-                texto:
-                    "A retirada de todo o seguimento é exigida se necessária."
-            },
-
-            {
-                titulo: "In any event",
-
-                texto:
-                    "A navegação com extrema cautela é exigida em qualquer caso abrangido pela alínea (e)."
-            },
-
-            {
-                titulo: "Until danger of collision is over",
-
-                texto:
-                    "A extrema cautela deverá ser mantida até que tenha passado o perigo de abalroamento."
-            },
-
-            {
-                titulo: "Máquina parada versus seguimento nulo",
-
-                texto:
-                    "Parar a máquina não significa necessariamente retirar todo o seguimento da embarcação."
-            },
-
-            {
-                titulo: "Stand-on vessel",
-
-                texto:
-                    "A Regra 19 não estabelece uma obrigação de manter rumo e velocidade equivalente à Regra 17(a)(i) simplesmente em razão da posição relativa de outra embarcação."
-            },
-
-            {
-                titulo: "CPA e TCPA",
-
-                texto:
-                    "A Regra 19 não estabelece valores universais de CPA ou TCPA para caracterizar excessiva aproximação ou determinar o instante da manobra."
+                    "Para a aplicação das regras especiais nacionais, consultar também o artigo 11.21 da NORMAM-202/DPC, que apresenta disposição específica relativa à definição da luz de mastro."
             }
 
         ],
 
 
         // =============================================
-        // TERMINOLOGIA MARÍTIMA
+        // TERMINOLOGIA TÉCNICA
         // =============================================
 
         termos: [
 
             {
-                en: "Restricted visibility",
+                en: "Masthead light",
 
-                pt: "Visibilidade restrita",
+                pt: "Luz de mastro",
 
                 significado:
-                    "Condição definida pela Regra 3(l)."
+                    "Luz branca com arco horizontal nominal de 225 graus."
             },
 
             {
-                en: "Not in sight of one another",
+                en: "Sidelights",
 
-                pt: "Não estando à vista umas das outras",
+                pt: "Luzes de bordos",
 
                 significado:
-                    "Condição integrante do campo de aplicação da Regra 19."
+                    "Luzes verde e encarnada, cada uma com arco horizontal nominal de 112,5 graus."
             },
 
             {
-                en: "Prevailing circumstances",
+                en: "Starboard",
 
-                pt: "Circunstâncias predominantes",
+                pt: "Boreste",
 
                 significado:
-                    "Circunstâncias existentes que deverão ser consideradas na condução da embarcação."
+                    "Bordo direito da embarcação, considerando a orientação para a proa."
             },
 
             {
-                en: "Safe speed",
+                en: "Port",
 
-                pt: "Velocidade de segurança",
+                pt: "Bombordo",
 
                 significado:
-                    "Velocidade determinada conforme as disposições aplicáveis das Regras 6 e 19."
+                    "Bordo esquerdo da embarcação, considerando a orientação para a proa."
             },
 
             {
-                en: "Immediate manoeuvre",
+                en: "Sternlight",
 
-                pt: "Manobra imediata",
+                pt: "Luz de alcançado",
 
                 significado:
-                    "Condição de prontidão exigida das máquinas pela Regra 19(b)."
+                    "Luz branca com arco horizontal nominal de 135 graus voltado para a popa."
             },
 
             {
-                en: "Due regard",
+                en: "Towing light",
 
-                pt: "Devida consideração",
+                pt: "Luz de reboque",
 
                 significado:
-                    "Consideração exigida pela Regra 19(c) em relação às condições predominantes."
+                    "Luz amarela com as características da luz de alcançado."
             },
 
             {
-                en: "Radar alone",
+                en: "All-round light",
 
-                pt: "Exclusivamente por radar",
+                pt: "Luz circular",
 
                 significado:
-                    "Condição de detecção expressamente mencionada na Regra 19(d)."
+                    "Luz contínua com arco horizontal de 360 graus."
             },
 
             {
-                en: "Close-quarters situation",
+                en: "Flashing light",
 
-                pt: "Situação de excessiva aproximação",
-
-                significado:
-                    "Situação de proximidade entre embarcações que deverá ser avaliada considerando as circunstâncias concretas."
-            },
-
-            {
-                en: "Risk of collision",
-
-                pt: "Risco de abalroamento",
+                pt: "Luz intermitente",
 
                 significado:
-                    "Condição cuja avaliação é disciplinada pela Regra 7."
-            },
-
-            {
-                en: "Avoiding action",
-
-                pt: "Ação para evitar a aproximação ou o abalroamento",
-
-                significado:
-                    "Ação exigida quando satisfeitas as condições da Regra 19(d)."
-            },
-
-            {
-                en: "In ample time",
-
-                pt: "Com ampla antecedência",
-
-                significado:
-                    "Característica temporal da ação prevista na Regra 19(d)."
-            },
-
-            {
-                en: "Forward of the beam",
-
-                pt: "Por ante-a-vante do través",
-
-                significado:
-                    "Direção situada adiante da linha transversal da própria embarcação."
-            },
-
-            {
-                en: "Abeam",
-
-                pt: "Pelo través",
-
-                significado:
-                    "Direção transversal à linha longitudinal da embarcação."
+                    "Luz que emite lampejos regulares com frequência igual ou superior a 120 por minuto."
             },
 
             {
@@ -14141,61 +13092,43 @@ window.COLREG_REGRAS.push(
                 pt: "Por ante-a-ré do través",
 
                 significado:
-                    "Direção situada atrás da linha transversal da embarcação."
+                    "Posição angular situada para ré da direção transversal da embarcação."
             },
 
             {
-                en: "Alteration of course towards",
+                en: "Fore and aft centreline",
 
-                pt: "Alteração de rumo em direção a",
+                pt: "Linha de centro longitudinal",
 
                 significado:
-                    "Alteração de rumo sujeita à restrição específica da Regra 19(d)(ii)."
+                    "Linha de referência longitudinal da embarcação."
             },
 
             {
-                en: "Vessel being overtaken",
+                en: "Right ahead",
 
-                pt: "Embarcação que está sendo ultrapassada",
+                pt: "Diretamente pela proa",
 
                 significado:
-                    "Condição mencionada na exceção da Regra 19(d)(i)."
+                    "Direção correspondente à marcação relativa de 000 graus."
             },
 
             {
-                en: "Fog signal",
+                en: "Right aft",
 
-                pt: "Sinal de nevoeiro",
+                pt: "Diretamente pela popa",
 
                 significado:
-                    "Sinal sonoro associado à navegação em condições de visibilidade restrita."
+                    "Direção correspondente à marcação relativa de 180 graus."
             },
 
             {
-                en: "Take all her way off",
+                en: "Unbroken light",
 
-                pt: "Retirar todo o seguimento",
-
-                significado:
-                    "Eliminar o seguimento da embarcação quando necessário."
-            },
-
-            {
-                en: "Extreme caution",
-
-                pt: "Extrema cautela",
+                pt: "Luz contínua",
 
                 significado:
-                    "Condição de condução expressamente exigida pela Regra 19(e)."
-            },
-
-            {
-                en: "Danger of collision",
-
-                pt: "Perigo de abalroamento",
-
-                significado:
-                    "Perigo cuja superação determina o término da exigência específica de extrema cautela da Regra 19(e)."
+                    "Luz sem interrupção, conforme a característica estabelecida nas definições aplicáveis."
             }
 
         ],
@@ -14208,157 +13141,45 @@ window.COLREG_REGRAS.push(
         aplicacao: [
 
             {
-                titulo: "Situação 1 — Aproximação exclusivamente radar",
+                titulo: "Situação 1 — Observação pelo setor de boreste",
 
                 texto:
-                    "Dois navios navegam em uma área de nevoeiro e não estão à vista um do outro. Um deles detecta o outro exclusivamente por radar."
+                    "Um observador situado na marcação relativa de 045 graus de uma embarcação encontra-se dentro dos setores nominais da luz de mastro e da luz verde de boreste, caso essas luzes sejam exibidas."
             },
 
             {
-                titulo: "Avaliação normativa",
+                titulo: "Situação 2 — Observação pelo setor de bombordo",
 
                 texto:
-                    "Deverá determinar se uma situação de excessiva aproximação está se desenvolvendo e/ou se existe risco de abalroamento, conforme a Regra 19(d)."
+                    "Um observador situado na marcação relativa de 315 graus encontra-se dentro dos setores nominais da luz de mastro e da luz encarnada de bombordo, caso essas luzes sejam exibidas."
             },
 
             {
-                titulo: "Situação 2 — Alvo por ante-a-vante do través de boreste",
+                titulo: "Situação 3 — Observação diretamente pela popa",
 
                 texto:
-                    "Um alvo radar encontra-se na marcação relativa de 040 graus. A avaliação indica risco de abalroamento, e não se trata de uma embarcação que esteja sendo ultrapassada."
+                    "Um observador situado na marcação relativa de 180 graus encontra-se dentro do setor nominal da luz de alcançado e, quando aplicável, da luz de reboque."
             },
 
             {
-                titulo: "Avaliação normativa",
+                titulo: "Situação 4 — Observação pelo través",
 
                 texto:
-                    "Caso a ação consista em uma alteração de rumo, deverá ser evitada, tanto quanto possível, uma alteração para bombordo, conforme a Regra 19(d)(i)."
+                    "Um observador situado na marcação relativa de 090 graus ainda se encontra dentro do setor nominal da luz de mastro e da luz de boreste."
             },
 
             {
-                titulo: "Situação 3 — Alvo por ante-a-vante do través de bombordo",
+                titulo: "Situação 5 — Lanterna combinada",
 
                 texto:
-                    "Um alvo radar encontra-se na marcação relativa de 320 graus, envolvendo risco de abalroamento, sem caracterizar uma embarcação que esteja sendo ultrapassada."
+                    "Uma embarcação de 19 metros poderá utilizar uma única lanterna combinando as luzes de bordos, conforme a faculdade estabelecida na Regra 21(b)."
             },
 
             {
-                titulo: "Avaliação normativa",
+                titulo: "Situação 6 — Identificação de luz circular",
 
                 texto:
-                    "A restrição da Regra 19(d)(i) permanece aplicável. A posição do alvo por bombordo não estabelece uma obrigação de manter rumo e velocidade."
-            },
-
-            {
-                titulo: "Situação 4 — Alvo por ante-a-ré do través de boreste",
-
-                texto:
-                    "Uma embarcação detecta um alvo radar na marcação relativa de 120 graus, apresentando uma situação de excessiva aproximação."
-            },
-
-            {
-                titulo: "Avaliação normativa",
-
-                texto:
-                    "Deverá ser evitada, tanto quanto possível, uma alteração de rumo em direção ao alvo, conforme a Regra 19(d)(ii)."
-            },
-
-            {
-                titulo: "Situação 5 — Alvo pelo través de bombordo",
-
-                texto:
-                    "Uma embarcação detecta um alvo radar na marcação relativa de 270 graus, envolvendo risco de abalroamento."
-            },
-
-            {
-                titulo: "Avaliação normativa",
-
-                texto:
-                    "A posição exatamente pelo través está incluída na Regra 19(d)(ii). Deverá ser evitada, tanto quanto possível, uma alteração de rumo em direção ao alvo."
-            },
-
-            {
-                titulo: "Situação 6 — Embarcação sendo ultrapassada",
-
-                texto:
-                    "Uma embarcação detecta exclusivamente por radar outra embarcação situada por ante-a-vante do través, que está sendo por ela ultrapassada."
-            },
-
-            {
-                titulo: "Avaliação normativa",
-
-                texto:
-                    "A exceção da Regra 19(d)(i) deverá ser considerada. Ela não dispensa a avaliação da segurança da manobra nem as demais obrigações aplicáveis."
-            },
-
-            {
-                titulo: "Situação 7 — Sinal de nevoeiro pela proa",
-
-                texto:
-                    "Uma embarcação ouve aparentemente por ante-a-vante do través o sinal de nevoeiro de outra embarcação. Não foi determinado que inexiste risco de abalroamento."
-            },
-
-            {
-                titulo: "Avaliação normativa",
-
-                texto:
-                    "Deverá reduzir sua velocidade ao mínimo com o qual possa manter-se em seu rumo, retirar todo o seguimento se necessário e navegar com extrema cautela até que tenha passado o perigo de abalroamento."
-            },
-
-            {
-                titulo: "Situação 8 — Excessiva aproximação inevitável",
-
-                texto:
-                    "Uma embarcação não consegue evitar uma situação de excessiva aproximação com outra embarcação situada por ante-a-vante do través, embora não tenha ouvido seu sinal de nevoeiro."
-            },
-
-            {
-                titulo: "Avaliação normativa",
-
-                texto:
-                    "A ausência de sinal sonoro não impede a aplicação da Regra 19(e), desde que satisfeitas as demais condições do dispositivo."
-            },
-
-            {
-                titulo: "Situação 9 — Máquina parada com seguimento",
-
-                texto:
-                    "Um navio de grande porte interrompe a propulsão, mas continua deslocando-se através da água em razão de sua inércia."
-            },
-
-            {
-                titulo: "Avaliação operacional",
-
-                texto:
-                    "A interrupção da propulsão não demonstra, isoladamente, que todo o seguimento tenha sido retirado. A condição efetiva de movimento deverá ser avaliada."
-            },
-
-            {
-                titulo: "Situação 10 — Alvo detectado por radar e posteriormente avistado",
-
-                texto:
-                    "Duas embarcações inicialmente não estão à vista uma da outra. Durante a aproximação, passam a poder observar-se visualmente."
-            },
-
-            {
-                titulo: "Avaliação normativa",
-
-                texto:
-                    "A alteração da condição de observação exige reavaliar o campo de aplicação das regras, considerando a Seção II, as disposições da Seção I e as circunstâncias da manobra já em execução."
-            },
-
-            {
-                titulo: "Situação 11 — Navegação próxima de banco de nevoeiro",
-
-                texto:
-                    "Uma embarcação navega próximo de uma área de nevoeiro e detecta exclusivamente por radar outra embarcação que não pode observar visualmente."
-            },
-
-            {
-                titulo: "Avaliação normativa",
-
-                texto:
-                    "A expressão in or near da Regra 19(a) contempla a navegação próxima de uma área de visibilidade restrita."
+                    "A identificação de uma luz circular isolada não permite determinar necessariamente a categoria ou a condição operacional da embarcação. Deverá ser considerada a configuração regulamentar completa."
             }
 
         ],
@@ -14367,19 +13188,7 @@ window.COLREG_REGRAS.push(
         relacionados: [
 
             {
-                titulo: "Visibilidade restrita e radar",
-
-                href: "#colreg-radar"
-            },
-
-            {
-                titulo: "Sinais sonoros",
-
-                href: "#colreg-sinais-sonoros"
-            },
-
-            {
-                titulo: "Luzes e marcas",
+                titulo: "Simulador de Luzes e Marcas",
 
                 href: "#colreg-luzes-marcas"
             },
@@ -14391,31 +13200,560 @@ window.COLREG_REGRAS.push(
             },
 
             {
-                titulo: "Canais estreitos",
-
-                href: "#colreg-canais"
-            },
-
-            {
-                titulo: "Separação de tráfego",
-
-                href: "#colreg-tss"
-            },
-
-            {
                 titulo: "Treinamento interativo",
 
                 href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+
+                href: "#colreg-questoes"
             }
 
         ],
 
 
         referencia:
-            "IMO — COLREG 1972, Consolidated Edition 2018. Part B — Section III, Rule 19, paragraphs (a), (b), (c), (d)(i), (d)(ii) and (e). Referências cruzadas: Rules 3(k), 3(l), 4, 5, 6, 7, 8, 9, 10, 11, 20(c) and 35. Conteúdo programático PSCPP: 39.1.2.3."
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part C — Rule 21, paragraphs (a) to (f). Referências cruzadas: Rules 13, 20, 22, 23 to 31 and Annex I. NORMAM-202/DPC, artigo 11.21, para comparação com as regras especiais nacionais. Conteúdo programático PSCPP: 39.1.3 e 39.1.6."
+
+    },
+
+
+    // =================================================
+    // REGRA 22 — VISIBILIDADE DAS LUZES
+    // RULE 22 — VISIBILITY OF LIGHTS
+    // =================================================
+
+    {
+
+        id: "regra-22",
+
+        numero: 22,
+
+        parte: "C",
+
+        tituloPt:
+            "Regra 22 — Visibilidade das luzes",
+
+        tituloEn:
+            "Rule 22 — Visibility of Lights",
+
+
+        // =============================================
+        // TEXTO NORMATIVO — PORTUGUÊS
+        // =============================================
+
+        conteudoPt: [
+
+            {
+                titulo: "Tradução técnica não oficial"
+            },
+
+            {
+                texto:
+                    "As luzes prescritas nestas Regras deverão possuir uma intensidade conforme especificada na seção 8 do Anexo I deste Regulamento, de modo a serem visíveis nos seguintes alcances mínimos:"
+            },
+
+            {
+                titulo:
+                    "(a) — Embarcações de comprimento igual ou superior a 50 metros",
+
+                itens: [
+
+                    "Uma luz de mastro, 6 milhas;",
+
+                    "Uma luz de bordo, 3 milhas;",
+
+                    "Uma luz de alcançado, 3 milhas;",
+
+                    "Uma luz de reboque, 3 milhas;",
+
+                    "Uma luz circular branca, encarnada, verde ou amarela, 3 milhas."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "(b) — Embarcações de comprimento igual ou superior a 12 metros, mas inferior a 50 metros",
+
+                itens: [
+
+                    "Uma luz de mastro, 5 milhas; exceto quando o comprimento da embarcação for inferior a 20 metros, caso em que será de 3 milhas;",
+
+                    "Uma luz de bordo, 2 milhas;",
+
+                    "Uma luz de alcançado, 2 milhas;",
+
+                    "Uma luz de reboque, 2 milhas;",
+
+                    "Uma luz circular branca, encarnada, verde ou amarela, 2 milhas."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "(c) — Embarcações de comprimento inferior a 12 metros",
+
+                itens: [
+
+                    "Uma luz de mastro, 2 milhas;",
+
+                    "Uma luz de bordo, 1 milha;",
+
+                    "Uma luz de alcançado, 2 milhas;",
+
+                    "Uma luz de reboque, 2 milhas;",
+
+                    "Uma luz circular branca, encarnada, verde ou amarela, 2 milhas."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "(d) — Embarcações ou objetos rebocados pouco visíveis e parcialmente submersos",
+
+                itens: [
+
+                    "Uma luz circular branca, 3 milhas."
+
+                ]
+            }
+
+        ],
+
+
+        // =============================================
+        // TEXTO EM INGLÊS
+        // =============================================
+
+        conteudoEn: [
+
+            {
+                texto:
+                    "The lights prescribed in these Rules shall have an intensity as specified in Section 8 Annex I to these Regulation so as to be visible at the following minimum ranges:"
+            },
+
+            {
+                titulo:
+                    "(a) In vessels of 50 metres or more in length:",
+
+                itens: [
+
+                    "- a masthead light, 6 miles;",
+
+                    "- a sidelight, 3 miles;",
+
+                    "- a sternlight, 3 miles;",
+
+                    "- a towing light, 3 miles;",
+
+                    "- a white, red, green or yellow all-round light, 3 miles."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "(b) In vessels of 12 metres or more in length but less than 50 m in length:",
+
+                itens: [
+
+                    "- a masthead light, 5 miles; except that where the length of the vessel is less than 20 meters, 3 miles;",
+
+                    "- a sidelight, 2 miles;",
+
+                    "- a sternlight, 2 miles;",
+
+                    "- a towing light, 2 miles;",
+
+                    "- a white, red, green or yellow all-round light, 2 miles."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "(c) In vessels of less than 12 metres in length:",
+
+                itens: [
+
+                    "- a masthead light, 2 miles,",
+
+                    "- a sidelight, 1 mile,",
+
+                    "- a sternlight, 2 miles,",
+
+                    "- a towing light, 2 miles;",
+
+                    "- a white, red, green or yellow all-round light, 2 miles."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "(d) In inconspicuous, partly submerged vessels or objects being towed:",
+
+                itens: [
+
+                    "- a white all-round light, 3 miles."
+
+                ]
+            }
+
+        ],
+
+
+        // =============================================
+        // INTERPRETAÇÃO TÉCNICA
+        // =============================================
+
+        analise: [
+
+            {
+                titulo: "Alcances mínimos regulamentares",
+
+                texto:
+                    "A Regra 22 estabelece os alcances mínimos de visibilidade das luzes regulamentares em função do comprimento da embarcação e do tipo de luz."
+            },
+
+            {
+                titulo: "Embarcações de 50 metros ou mais",
+
+                itens: [
+
+                    "Mastro: 6 milhas náuticas.",
+
+                    "Bordos: 3 milhas náuticas.",
+
+                    "Alcançado: 3 milhas náuticas.",
+
+                    "Reboque: 3 milhas náuticas.",
+
+                    "Circulares: 3 milhas náuticas."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "Embarcações de 20 metros ou mais e inferiores a 50 metros",
+
+                itens: [
+
+                    "Mastro: 5 milhas náuticas.",
+
+                    "Bordos: 2 milhas náuticas.",
+
+                    "Alcançado: 2 milhas náuticas.",
+
+                    "Reboque: 2 milhas náuticas.",
+
+                    "Circulares: 2 milhas náuticas."
+
+                ]
+            },
+
+            {
+                titulo:
+                    "Embarcações de 12 metros ou mais e inferiores a 20 metros",
+
+                itens: [
+
+                    "Mastro: 3 milhas náuticas.",
+
+                    "Bordos: 2 milhas náuticas.",
+
+                    "Alcançado: 2 milhas náuticas.",
+
+                    "Reboque: 2 milhas náuticas.",
+
+                    "Circulares: 2 milhas náuticas."
+
+                ]
+            },
+
+            {
+                titulo: "Embarcações inferiores a 12 metros",
+
+                itens: [
+
+                    "Mastro: 2 milhas náuticas.",
+
+                    "Bordos: 1 milha náutica.",
+
+                    "Alcançado: 2 milhas náuticas.",
+
+                    "Reboque: 2 milhas náuticas.",
+
+                    "Circulares: 2 milhas náuticas."
+
+                ]
+            },
+
+            {
+                titulo: "Objetos parcialmente submersos",
+
+                texto:
+                    "A alínea (d) estabelece alcance mínimo de 3 milhas para a luz circular branca das embarcações ou objetos rebocados pouco visíveis e parcialmente submersos."
+            },
+
+            {
+                titulo: "Relação entre alcance e intensidade luminosa",
+
+                texto:
+                    "A intensidade das luzes deverá atender às especificações da seção 8 do Anexo I. O alcance regulamentar não constitui garantia de detecção visual em qualquer condição atmosférica."
+            },
+
+            {
+                titulo: "Alcance e setor angular",
+
+                texto:
+                    "O alcance mínimo estabelecido na Regra 22 não deve ser confundido com o arco horizontal de visibilidade definido na Regra 21."
+            },
+
+            {
+                titulo: "Alcance e obrigatoriedade de instalação",
+
+                texto:
+                    "A Regra 22 estabelece requisitos de alcance para as luzes prescritas. A determinação de quais luzes devem ser exibidas depende das demais regras aplicáveis à embarcação."
+            }
+
+        ],
+
+
+        // =============================================
+        // ATENÇÃO DO PRÁTICO
+        // =============================================
+
+        atencao: [
+
+            {
+                titulo: "Exatamente 50 metros",
+
+                texto:
+                    "Uma embarcação com exatamente 50 metros pertence à categoria da alínea (a)."
+            },
+
+            {
+                titulo: "Exatamente 20 metros",
+
+                texto:
+                    "Uma embarcação com exatamente 20 metros não está abrangida pela exceção de 3 milhas para a luz de mastro prevista na alínea (b). Seu alcance mínimo é de 5 milhas."
+            },
+
+            {
+                titulo: "Exatamente 12 metros",
+
+                texto:
+                    "Uma embarcação com exatamente 12 metros pertence à categoria da alínea (b)."
+            },
+
+            {
+                titulo: "Exceção relativa ao mastro",
+
+                texto:
+                    "A distinção entre embarcações inferiores a 20 metros e aquelas de 20 metros ou mais, dentro da alínea (b), modifica especificamente o alcance mínimo da luz de mastro."
+            },
+
+            {
+                titulo: "Luzes de bordos inferiores a 12 metros",
+
+                texto:
+                    "O alcance mínimo de 1 milha aplica-se às luzes de bordos das embarcações de comprimento inferior a 12 metros."
+            },
+
+            {
+                titulo: "Alcance mínimo não significa alcance máximo",
+
+                texto:
+                    "Os valores estabelecidos são requisitos mínimos. A norma não determina que a luz deixe necessariamente de ser visível após essa distância."
+            },
+
+            {
+                titulo: "Visibilidade atmosférica",
+
+                texto:
+                    "Nevoeiro, precipitação e outras condições podem reduzir a distância efetiva de observação das luzes."
+            },
+
+            {
+                titulo: "Objeto rebocado parcialmente submerso",
+
+                texto:
+                    "A alínea (d) contém um requisito específico de alcance de 3 milhas para a luz circular branca."
+            }
+
+        ],
+
+
+        // =============================================
+        // TERMINOLOGIA TÉCNICA
+        // =============================================
+
+        termos: [
+
+            {
+                en: "Visibility of lights",
+
+                pt: "Visibilidade das luzes",
+
+                significado:
+                    "Matéria disciplinada pela Regra 22 quanto aos alcances mínimos regulamentares."
+            },
+
+            {
+                en: "Minimum range",
+
+                pt: "Alcance mínimo",
+
+                significado:
+                    "Distância mínima de visibilidade especificada para determinada luz."
+            },
+
+            {
+                en: "Luminous intensity",
+
+                pt: "Intensidade luminosa",
+
+                significado:
+                    "Grandeza fotométrica relacionada aos requisitos técnicos da seção 8 do Anexo I."
+            },
+
+            {
+                en: "Nautical mile",
+
+                pt: "Milha náutica",
+
+                significado:
+                    "Unidade de distância equivalente a 1852 metros."
+            },
+
+            {
+                en: "Inconspicuous",
+
+                pt: "Pouco visível",
+
+                significado:
+                    "Característica dos objetos ou embarcações de difícil percepção visual considerados na alínea (d)."
+            },
+
+            {
+                en: "Partly submerged",
+
+                pt: "Parcialmente submerso",
+
+                significado:
+                    "Condição em que parte da embarcação ou objeto permanece abaixo da superfície da água."
+            },
+
+            {
+                en: "Being towed",
+
+                pt: "Sendo rebocado",
+
+                significado:
+                    "Condição operacional de embarcação ou objeto submetido a uma operação de reboque."
+            }
+
+        ],
+
+
+        // =============================================
+        // APLICAÇÃO OPERACIONAL
+        // =============================================
+
+        aplicacao: [
+
+            {
+                titulo: "Situação 1 — Navio de 180 metros",
+
+                texto:
+                    "As luzes de mastro prescritas deverão possuir alcance mínimo de 6 milhas. As luzes de bordos, alcançado, reboque e circulares, quando aplicáveis, deverão possuir alcance mínimo de 3 milhas."
+            },
+
+            {
+                titulo: "Situação 2 — Embarcação de 35 metros",
+
+                texto:
+                    "A luz de mastro deverá possuir alcance mínimo de 5 milhas. As demais luzes relacionadas na alínea (b), quando aplicáveis, deverão possuir alcance mínimo de 2 milhas."
+            },
+
+            {
+                titulo: "Situação 3 — Embarcação de 18 metros",
+
+                texto:
+                    "A luz de mastro deverá possuir alcance mínimo de 3 milhas, enquanto as demais luzes relacionadas na alínea (b), quando aplicáveis, deverão possuir alcance mínimo de 2 milhas."
+            },
+
+            {
+                titulo: "Situação 4 — Embarcação de 10 metros",
+
+                texto:
+                    "A luz de bordo deverá possuir alcance mínimo de 1 milha. As demais luzes relacionadas na alínea (c), quando aplicáveis, deverão possuir alcance mínimo de 2 milhas."
+            },
+
+            {
+                titulo: "Situação 5 — Comparação dos limites",
+
+                texto:
+                    "Uma embarcação de 19 metros e outra de exatamente 20 metros possuem requisitos distintos para o alcance mínimo da luz de mastro: respectivamente 3 e 5 milhas."
+            },
+
+            {
+                titulo: "Situação 6 — Objeto rebocado",
+
+                texto:
+                    "Um objeto rebocado pouco visível e parcialmente submerso deverá atender ao requisito de alcance mínimo de 3 milhas para a luz circular branca, considerando também as disposições aplicáveis da Regra 24."
+            },
+
+            {
+                titulo: "Situação 7 — Navegação em nevoeiro",
+
+                texto:
+                    "O atendimento aos alcances mínimos regulamentares das luzes não assegura sua observação nessas mesmas distâncias em condições de visibilidade restrita."
+            }
+
+        ],
+
+
+        relacionados: [
+
+            {
+                titulo: "Simulador de Luzes e Marcas",
+
+                href: "#colreg-luzes-marcas"
+            },
+
+            {
+                titulo: "Visibilidade restrita e radar",
+
+                href: "#colreg-radar"
+            },
+
+            {
+                titulo: "Treinamento interativo",
+
+                href: "#colreg-treinamento"
+            },
+
+            {
+                titulo: "Questões PSCPP",
+
+                href: "#colreg-questoes"
+            }
+
+        ],
+
+
+        referencia:
+            "IMO — COLREG 1972, Consolidated Edition 2018. Part C — Rule 22, paragraphs (a) to (d). Referências cruzadas: Rules 20, 21, 24 and Annex I, Section 8. Conteúdo programático PSCPP: 39.1.3 e 39.1.6."
 
     }
-
 
 );
 
@@ -14442,17 +13780,7 @@ if (
 
 
 // =====================================================
-// FIM DO BLOCO 6
-//
-// PART B — STEERING AND SAILING RULES
-//
-// SECTION I   — RULES 4 TO 10
-// SECTION II  — RULES 11 TO 18
-// SECTION III — RULE 19
-//
-// PARTE B CONCLUÍDA
-//
-// PRÓXIMO BLOCO:
+// FIM DO BLOCO 7
 //
 // PART C — LIGHTS AND SHAPES
 //
@@ -14460,9 +13788,12 @@ if (
 // RULE 21 — DEFINITIONS
 // RULE 22 — VISIBILITY OF LIGHTS
 //
-// INSERIR O PRÓXIMO BLOCO APÓS ESTA LINHA.
+// PRÓXIMO BLOCO — JÁ EXISTENTE:
+//
+// BLOCO 8 — REGRAS 23 E 24
 // =====================================================
 
+   
 
 
 // =====================================================
