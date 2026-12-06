@@ -4550,6 +4550,485 @@
         ]
 
     };
+
+       // =================================================
+    // 12-F — EXCEÇÕES E ADAPTAÇÕES NORMATIVAS
+    //
+    // COLREG — REGRAS 27(g), 27(h) E 31
+    // =================================================
+
+    const EXCECOES_ADAPTACOES_NORMATIVAS = {
+
+
+        // =============================================
+        // REGRA 27(g)
+        //
+        // EMBARCAÇÕES MENORES QUE 12 METROS
+        // =============================================
+
+        dispensaRegra27: {
+
+            referencia: "Regra 27(g)",
+
+            comprimentoMaximoExclusivo: 12,
+
+            unidade: "m",
+
+            aplicaSeA: [
+
+                "sem-governo",
+
+                "manobra-restrita",
+
+                "reboque-manobra-restrita",
+
+                "dragagem",
+
+                "varredura-minas"
+
+            ],
+
+            excecoes: {
+
+                operacoesMergulho: {
+
+                    id: "mergulho",
+
+                    dispensaAplicavel: false,
+
+                    comprimentoMinimoPrescrito: null,
+
+                    referencia: "Regra 27(g)"
+
+                }
+
+            },
+
+
+            // =========================================
+            // ESCOPO DA DISPENSA
+            // =========================================
+
+            escopo: {
+
+                regra: 27,
+
+                abrangeLuzes: true,
+
+                abrangeMarcas: true,
+
+                abrangeDemaisRegras: false,
+
+                eliminaObrigatoriedade: true,
+
+                proibeExibicao: false,
+
+                preservarOutrasRegrasAplicaveis: true
+
+            },
+
+
+            // =========================================
+            // CONDIÇÕES DE APLICAÇÃO
+            // =========================================
+
+            requisitos: {
+
+                comprimentoInferiorA12: true,
+
+                engajadaEmOperacoesMergulho: false
+
+            },
+
+            avaliarAtividadeEfetiva: true,
+
+            orientacao:
+
+                "Embarcações de comprimento inferior "
+                + "a 12 metros, exceto aquelas "
+                + "engajadas em operações de mergulho, "
+                + "não são obrigadas a exibir "
+                + "as luzes e marcas prescritas "
+                + "na Regra 27.",
+
+            atencao:
+
+                "A dispensa está limitada aos sinais "
+                + "prescritos na Regra 27. "
+                + "Não constitui dispensa geral "
+                + "dos demais sinais regulamentares."
+
+        },
+
+
+        // =============================================
+        // REGRA 27(e)
+        //
+        // CONFIGURAÇÃO ALTERNATIVA PARA MERGULHO
+        // =============================================
+
+        operacoesMergulho: {
+
+            referencia: "Regra 27(e)",
+
+            configuracaoExistente: "mergulho",
+
+            dispensaRegra27g: false,
+
+            comprimentoMaximoPrescrito: null,
+
+            requisitoAlternativa: {
+
+                dimensoesTornamImpraticavelExibir
+                    TodosSinaisRegra27d: true
+
+            },
+
+            referenciaConfiguracaoPrincipal:
+
+                "Regra 27(d)",
+
+            configuracaoAlternativa: {
+
+                conjuntos: [
+
+                    "ram_luzes"
+
+                ],
+
+                marcas: [
+
+                    marca(
+
+                        "bandeira_alfa",
+
+                        "melhor_visibilidade",
+
+                        1,
+
+                        "obrigatoria",
+
+                        "Regra 27(e)(ii)"
+
+                    )
+
+                ],
+
+                bandeiraAlfa: {
+
+                    replicaRigida: true,
+
+                    alturaMinima: 1,
+
+                    unidade: "m",
+
+                    visibilidadeEmTodasDirecoes: true,
+
+                    referencia: "Regra 27(e)(ii)"
+
+                }
+
+            },
+
+            orientacao:
+
+                "Quando as dimensões da embarcação "
+                + "engajada em operações de mergulho "
+                + "tornarem impraticável a exibição "
+                + "de todas as luzes e marcas "
+                + "prescritas na Regra 27(d), "
+                + "deverá ser utilizada a configuração "
+                + "prescrita na Regra 27(e).",
+
+            atencao:
+
+                "A configuração alternativa "
+                + "não depende de um limite fixo "
+                + "de comprimento de 12 metros, "
+                + "mas da impraticabilidade decorrente "
+                + "das dimensões da embarcação."
+
+        },
+
+
+        // =============================================
+        // REGRA 27(h)
+        //
+        // DISTINÇÃO DOS SINAIS DE SOCORRO
+        // =============================================
+
+        distincaoSinaisSocorro: {
+
+            referencia: "Regra 27(h)",
+
+            sinaisRegra27SaoSinaisSocorro: false,
+
+            referenciaSinaisSocorro: "Anexo IV",
+
+            orientacao:
+
+                "Os sinais prescritos na Regra 27 "
+                + "não são sinais de embarcações "
+                + "em perigo e necessitando "
+                + "de assistência. Esses sinais "
+                + "constam do Anexo IV."
+
+        },
+
+
+        // =============================================
+        // REGRA 31
+        //
+        // HIDROAVIÕES E WIG CRAFT
+        // =============================================
+
+        adaptacaoRegra31: {
+
+            referencia: "Regra 31",
+
+            nomePt:
+
+                "Hidroaviões e embarcações WIG",
+
+            nomeEn:
+
+                "Seaplanes and WIG craft",
+
+            aplicaSeA: [
+
+                "hidroaviao",
+
+                "wig-craft"
+
+            ],
+
+            escopo: {
+
+                parte: "C",
+
+                abrangeLuzes: true,
+
+                abrangeMarcas: true,
+
+                abrangeCaracteristicas: true,
+
+                abrangePosicionamento: true
+
+            },
+
+
+            // =========================================
+            // CONDIÇÃO PARA ADAPTAÇÃO
+            // =========================================
+
+            requisitos: {
+
+                exigeImpraticabilidade: true,
+
+                admiteImpraticabilidadeCaracteristicas:
+                    true,
+
+                admiteImpraticabilidadePosicionamento:
+                    true,
+
+                exigeImpraticabilidadeSimultanea:
+                    false
+
+            },
+
+
+            // =========================================
+            // CRITÉRIO NORMATIVO
+            // =========================================
+
+            criterioAdaptacao: {
+
+                exibicaoAlternativaObrigatoria: true,
+
+                maximaSemelhancaCaracteristicas: true,
+
+                maximaSemelhancaPosicionamento: true,
+
+                configuraSinalAlternativoUnico: false,
+
+                permiteDispensaGeral: false,
+
+                exigeAvaliacaoIndividual: true
+
+            },
+
+
+            // =========================================
+            // HIDROAVIÃO
+            // =========================================
+
+            hidroaviao: {
+
+                id: "hidroaviao",
+
+                nomePt: "Hidroavião",
+
+                nomeEn: "Seaplane",
+
+                categoria: "hidroaviao",
+
+                referencia: "Regra 31",
+
+                configuracaoAlternativaFixa: null,
+
+                exigeAvaliacaoCaracteristicas: true,
+
+                exigeAvaliacaoPosicionamento: true
+
+            },
+
+
+            // =========================================
+            // WIG CRAFT
+            // =========================================
+
+            wigCraft: {
+
+                id: "wig-craft",
+
+                nomePt: "Embarcação WIG",
+
+                nomeEn: "Wing-in-ground craft",
+
+                configuracaoExistente: "wig-craft",
+
+                referencia: "Regra 31",
+
+                referenciasComplementares: [
+
+                    "Regra 3(m)",
+
+                    "Regra 23(c)"
+
+                ],
+
+                preservarRegra23c: true,
+
+                configuracaoAlternativaFixa: null,
+
+                exigeAvaliacaoCaracteristicas: true,
+
+                exigeAvaliacaoPosicionamento: true
+
+            },
+
+
+            // =========================================
+            // TEXTO NORMATIVO
+            // =========================================
+
+            textoEn:
+
+                "Where it is impracticable for a "
+                + "seaplane or a WIG craft to exhibit "
+                + "lights and shapes of the "
+                + "characteristics or in the positions "
+                + "prescribed in the Rules of this "
+                + "Part she shall exhibit lights "
+                + "and shapes as closely similar "
+                + "in characteristics and position "
+                + "as is possible.",
+
+            textoPt:
+
+                "Quando for impraticável para um "
+                + "hidroavião ou uma embarcação WIG "
+                + "exibir luzes e marcas com as "
+                + "características ou nas posições "
+                + "prescritas nas Regras desta Parte, "
+                + "deverá exibir luzes e marcas "
+                + "tão semelhantes quanto possível "
+                + "em características e posição.",
+
+            atencao:
+
+                "A Regra 31 não estabelece "
+                + "uma configuração alternativa "
+                + "universal. A adaptação deverá "
+                + "considerar as características "
+                + "e posições dos sinais prescritos."
+
+        },
+
+
+        // =============================================
+        // TERMOS TÉCNICOS
+        // =============================================
+
+        termosTecnicos: [
+
+            {
+
+                en: "Shall not be required",
+
+                pt: "Não será obrigatório"
+
+            },
+
+            {
+
+                en: "Diving operations",
+
+                pt: "Operações de mergulho"
+
+            },
+
+            {
+
+                en: "Rigid replica",
+
+                pt: "Réplica rígida"
+
+            },
+
+            {
+
+                en: "All-round visibility",
+
+                pt: "Visibilidade em todas as direções"
+
+            },
+
+            {
+
+                en: "Seaplane",
+
+                pt: "Hidroavião"
+
+            },
+
+            {
+
+                en: "Wing-in-ground craft",
+
+                pt: "Embarcação WIG"
+
+            },
+
+            {
+
+                en: "As closely similar as is possible",
+
+                pt: "Tão semelhante quanto possível"
+
+            },
+
+            {
+
+                en: "Characteristics and position",
+
+                pt: "Características e posição"
+
+            }
+
+        ]
+
+    };
     // =================================================
     // 13 — COBERTURA NORMATIVA
     //
