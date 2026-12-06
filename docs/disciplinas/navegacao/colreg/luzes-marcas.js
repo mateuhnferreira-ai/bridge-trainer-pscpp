@@ -10651,13 +10651,7 @@
                 ${renderizarMarSVG()}
 
 
-                ${renderizarCascoSVG(angulo)}
-
-
-                ${renderizarSuperestruturaSVG(angulo)}
-
-
-                ${renderizarMastrosSVG(angulo)}
+                ${renderizarModeloEmbarcacaoSVG(resultado)}
 
 
                 ${renderizarSuportesSVG(resultado)}
