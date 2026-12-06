@@ -2992,6 +2992,359 @@
         }
 
     };
+       // =================================================
+    // 12-B — OBJETOS PARCIALMENTE SUBMERSOS
+    //
+    // COLREG — REGRAS 22(d) E 24(g)
+    //
+    // Inconspicuous, partly submerged vessels
+    // or objects being towed.
+    // =================================================
+
+    const OBJETOS_PARCIALMENTE_SUBMERSOS = {
+
+        id: "objeto-parcialmente-submerso",
+
+        nomePt:
+
+            "Embarcação ou objeto pouco visível "
+            + "e parcialmente submerso, sendo rebocado",
+
+        nomeEn:
+
+            "Inconspicuous, partly submerged "
+            + "vessel or object being towed",
+
+        categoria: "reboque",
+
+        referencia: "Regras 22(d) e 24(g)",
+
+        aplicaSeACombinacoes: true,
+
+
+        // =============================================
+        // VARIÁVEIS DIMENSIONAIS INDEPENDENTES
+        // =============================================
+
+        parametros: {
+
+            comprimentoObjeto: {
+
+                unidade: "m",
+
+                minimoExclusivo: 0
+
+            },
+
+            larguraObjeto: {
+
+                unidade: "m",
+
+                minimoExclusivo: 0
+
+            },
+
+            comprimentoReboque: {
+
+                unidade: "m",
+
+                minimoExclusivo: 0
+
+            },
+
+            dracone: {
+
+                tipo: "boolean",
+
+                valorInicial: false
+
+            }
+
+        },
+
+
+        // =============================================
+        // ALCANCE LUMINOSO
+        // REGRA 22(d)
+        // =============================================
+
+        alcanceLuminoso: {
+
+            tipo: "circular_branca",
+
+            alcance: 3,
+
+            unidade: "milha náutica",
+
+            referencia: "Regra 22(d)"
+
+        },
+
+
+        // =============================================
+        // LUZES NAS EXTREMIDADES LONGITUDINAIS
+        // REGRA 24(g)(i)
+        // =============================================
+
+        luzesLongitudinais: {
+
+            luzVante: {
+
+                tipo: "circular_branca",
+
+                posicao: "extremidade_vante",
+
+                obrigatoriedade: "obrigatoria",
+
+                dispensaDracone: true,
+
+                referencia: "Regra 24(g)(i)"
+
+            },
+
+            luzRe: {
+
+                tipo: "circular_branca",
+
+                posicao: "extremidade_re",
+
+                obrigatoriedade: "obrigatoria",
+
+                referencia: "Regra 24(g)(i)"
+
+            }
+
+        },
+
+
+        // =============================================
+        // LUZES NAS EXTREMIDADES DA LARGURA
+        // REGRA 24(g)(ii)
+        // =============================================
+
+        luzesTransversais: {
+
+            quando: {
+
+                larguraMinima: 25
+
+            },
+
+            luzes: [
+
+                luz(
+
+                    "circular_branca",
+
+                    "extremidade_largura_boreste",
+
+                    1,
+
+                    "obrigatoria",
+
+                    "Regra 24(g)(ii)"
+
+                ),
+
+                luz(
+
+                    "circular_branca",
+
+                    "extremidade_largura_bombordo",
+
+                    1,
+
+                    "obrigatoria",
+
+                    "Regra 24(g)(ii)"
+
+                )
+
+            ],
+
+            adicionaisAsLongitudinais: true
+
+        },
+
+
+        // =============================================
+        // LUZES INTERMEDIÁRIAS
+        // REGRA 24(g)(iii)
+        // =============================================
+
+        luzesIntermediarias: {
+
+            quando: {
+
+                comprimentoObjetoSuperior: 100
+
+            },
+
+            tipo: "circular_branca",
+
+            distanciaMaximaEntreLuzes: 100,
+
+            unidade: "m",
+
+            quantidadeDinamica: true,
+
+            obrigatoriedade: "obrigatoria",
+
+            considerarLuzesExistentes: true,
+
+            referencia: "Regra 24(g)(iii)"
+
+        },
+
+
+        // =============================================
+        // MARCAS DIURNAS
+        // REGRA 24(g)(iv)
+        // =============================================
+
+        marcas: [
+
+            marca(
+
+                "losango",
+
+                "extremidade_re_ultimo_objeto",
+
+                1,
+
+                "obrigatoria",
+
+                "Regra 24(g)(iv)"
+
+            )
+
+        ],
+
+        complementosMarcas: [
+
+            {
+
+                quando: {
+
+                    comprimentoReboqueSuperior: 200
+
+                },
+
+                marcas: [
+
+                    marca(
+
+                        "losango",
+
+                        "mais_a_vante_praticavel",
+
+                        1,
+
+                        "obrigatoria",
+
+                        "Regra 24(g)(iv)"
+
+                    )
+
+                ]
+
+            }
+
+        ],
+
+
+        // =============================================
+        // EXCEÇÃO RELATIVA A DRACONES
+        // =============================================
+
+        excecaoDracone: {
+
+            dispensaLuzExtremidadeVante: true,
+
+            dispensaDemaisLuzes: false,
+
+            dispensaMarcas: false,
+
+            referencia: "Regra 24(g)(i)",
+
+            atencao:
+
+                "A dispensa refere-se à luz "
+                + "situada na extremidade de vante, "
+                + "não constituindo dispensa geral "
+                + "dos demais sinais aplicáveis."
+
+        },
+
+
+        // =============================================
+        // ORIENTAÇÃO OPERACIONAL
+        // =============================================
+
+        atencao:
+
+            "Não confundir o comprimento do objeto "
+            + "rebocado com o comprimento total "
+            + "do reboque. O limite de 100 m "
+            + "refere-se ao comprimento do objeto "
+            + "ou combinação de objetos, enquanto "
+            + "o limite de 200 m determina "
+            + "a exigência do losango adicional.",
+
+
+        termosTecnicos: [
+
+            {
+
+                en: "Inconspicuous",
+
+                pt: "Pouco visível"
+
+            },
+
+            {
+
+                en: "Partly submerged",
+
+                pt: "Parcialmente submerso"
+
+            },
+
+            {
+
+                en: "Breadth",
+
+                pt: "Largura"
+
+            },
+
+            {
+
+                en: "Dracone",
+
+                pt: "Recipiente flexível rebocável"
+
+            },
+
+            {
+
+                en: "Aftermost extremity",
+
+                pt: "Extremidade mais a ré"
+
+            },
+
+            {
+
+                en: "All-round white light",
+
+                pt: "Luz circular branca"
+
+            }
+
+        ]
+
+    };
 
     // =================================================
     // 13 — COBERTURA NORMATIVA
