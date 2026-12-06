@@ -4158,6 +4158,398 @@
         ]
 
     };
+
+       // =================================================
+    // 12-E — EMBARCAÇÕES FORA DA ATIVIDADE ESPECÍFICA
+    //
+    // COLREG — REGRAS 26(e) E 29(b)
+    // =================================================
+
+    const COMPLEMENTOS_ATIVIDADE_OPERACIONAL = {
+
+
+        // =============================================
+        // REGRA 26(e)
+        //
+        // EMBARCAÇÃO NÃO ENGAJADA NA PESCA
+        // =============================================
+
+        pescaForaAtividade: {
+
+            id: "pesca-fora-atividade",
+
+            nomePt:
+
+                "Embarcação pesqueira "
+                + "não engajada na pesca",
+
+            nomeEn:
+
+                "Fishing vessel not engaged in fishing",
+
+            categoria: "pesca",
+
+            referencia: "Regra 26(e)",
+
+            engajadaNaPesca: false,
+
+            condicoes: [
+
+                "making_way",
+
+                "underway_no_way",
+
+                "at_anchor",
+
+                "aground"
+
+            ],
+
+            suprimirSinaisEspecificos: true,
+
+            referenciaSinaisSuprimidos:
+
+                "Regra 26",
+
+
+            // =========================================
+            // CONJUNTOS ESPECÍFICOS DA PESCA
+            // =========================================
+
+            conjuntosNaoAplicaveis: [
+
+                "pesca_arrasto_luzes",
+
+                "pesca_sem_arrasto_luzes",
+
+                "pesca_marcas"
+
+            ],
+
+            suprimirSinaisAparelhoPesca: true,
+
+            suprimirSinaisAdicionaisAnexoII: true,
+
+
+            // =========================================
+            // RESOLUÇÃO DA CONFIGURAÇÃO APLICÁVEL
+            // =========================================
+
+            resolverPor: [
+
+                "tipoPropulsao",
+
+                "comprimento",
+
+                "condicaoOperacional",
+
+                "demaisRegrasAplicaveis"
+
+            ],
+
+            configuracoesExemplificativas: [
+
+                {
+
+                    quando: {
+
+                        tipoPropulsao: "mecanica",
+
+                        condicao: "making_way"
+
+                    },
+
+                    incorporar: "propulsao-mecanica",
+
+                    referencia: "Regra 23"
+
+                },
+
+                {
+
+                    quando: {
+
+                        tipoPropulsao: "mecanica",
+
+                        condicao: "underway_no_way"
+
+                    },
+
+                    incorporar: "propulsao-mecanica",
+
+                    referencia: "Regra 23"
+
+                },
+
+                {
+
+                    quando: {
+
+                        condicao: "at_anchor"
+
+                    },
+
+                    incorporar: "fundeada",
+
+                    referencia: "Regra 30"
+
+                },
+
+                {
+
+                    quando: {
+
+                        condicao: "aground"
+
+                    },
+
+                    incorporar: "encalhada",
+
+                    referencia: "Regra 30"
+
+                }
+
+            ],
+
+            preservarOutrasRegrasAplicaveis: true,
+
+            orientacao:
+
+                "A embarcação, quando não engajada "
+                + "na pesca, não deverá exibir as "
+                + "luzes ou marcas prescritas na "
+                + "Regra 26, mas somente aquelas "
+                + "prescritas para uma embarcação "
+                + "de seu comprimento.",
+
+            atencao:
+
+                "A classificação habitual da "
+                + "embarcação como pesqueira não "
+                + "autoriza, por si só, a exibição "
+                + "dos sinais específicos de pesca."
+
+        },
+
+
+        // =============================================
+        // REGRA 29(b)
+        //
+        // EMBARCAÇÃO DE PRATICAGEM FORA DE SERVIÇO
+        // =============================================
+
+        praticagemForaServico: {
+
+            id: "praticagem-fora-servico",
+
+            nomePt:
+
+                "Embarcação de praticagem "
+                + "fora de serviço",
+
+            nomeEn:
+
+                "Pilot vessel not engaged "
+                + "on pilotage duty",
+
+            categoria: "servico",
+
+            referencia: "Regra 29(b)",
+
+            emServicoPraticagem: false,
+
+            condicoes: [
+
+                "making_way",
+
+                "underway_no_way",
+
+                "at_anchor",
+
+                "aground"
+
+            ],
+
+            suprimirSinaisEspecificos: true,
+
+            referenciaSinaisSuprimidos:
+
+                "Regra 29(a)(i)",
+
+            conjuntosNaoAplicaveis: [
+
+                "praticagem_luzes"
+
+            ],
+
+
+            // =========================================
+            // RESOLUÇÃO DA CONFIGURAÇÃO APLICÁVEL
+            // =========================================
+
+            resolverPor: [
+
+                "tipoPropulsao",
+
+                "comprimento",
+
+                "condicaoOperacional",
+
+                "demaisRegrasAplicaveis"
+
+            ],
+
+            configuracoesExemplificativas: [
+
+                {
+
+                    quando: {
+
+                        tipoPropulsao: "mecanica",
+
+                        condicao: "making_way"
+
+                    },
+
+                    incorporar: "propulsao-mecanica",
+
+                    referencia: "Regra 23"
+
+                },
+
+                {
+
+                    quando: {
+
+                        tipoPropulsao: "mecanica",
+
+                        condicao: "underway_no_way"
+
+                    },
+
+                    incorporar: "propulsao-mecanica",
+
+                    referencia: "Regra 23"
+
+                },
+
+                {
+
+                    quando: {
+
+                        condicao: "at_anchor"
+
+                    },
+
+                    incorporar: "fundeada",
+
+                    referencia: "Regra 30"
+
+                },
+
+                {
+
+                    quando: {
+
+                        condicao: "aground"
+
+                    },
+
+                    incorporar: "encalhada",
+
+                    referencia: "Regra 30"
+
+                }
+
+            ],
+
+            preservarOutrasRegrasAplicaveis: true,
+
+            orientacao:
+
+                "Uma embarcação de praticagem, "
+                + "quando não estiver em serviço "
+                + "de praticagem, deverá exibir "
+                + "as luzes ou marcas prescritas "
+                + "para uma embarcação semelhante "
+                + "de seu comprimento.",
+
+            atencao:
+
+                "O conjunto de luzes circulares "
+                + "branca sobre vermelha identifica "
+                + "a embarcação efetivamente "
+                + "em serviço de praticagem."
+
+        },
+
+
+        // =============================================
+        // TERMOS TÉCNICOS
+        // =============================================
+
+        termosTecnicos: [
+
+            {
+
+                en: "Engaged in fishing",
+
+                pt: "Engajada na pesca"
+
+            },
+
+            {
+
+                en: "Not engaged in fishing",
+
+                pt: "Não engajada na pesca"
+
+            },
+
+            {
+
+                en: "Pilot vessel",
+
+                pt: "Embarcação de praticagem"
+
+            },
+
+            {
+
+                en: "Engaged on pilotage duty",
+
+                pt: "Em serviço de praticagem"
+
+            },
+
+            {
+
+                en: "Not engaged on pilotage duty",
+
+                pt: "Fora de serviço de praticagem"
+
+            },
+
+            {
+
+                en: "A vessel of her length",
+
+                pt: "Uma embarcação de seu comprimento"
+
+            },
+
+            {
+
+                en: "A similar vessel of her length",
+
+                pt: "Uma embarcação semelhante "
+                    + "de seu comprimento"
+
+            }
+
+        ]
+
+    };
     // =================================================
     // 13 — COBERTURA NORMATIVA
     //
