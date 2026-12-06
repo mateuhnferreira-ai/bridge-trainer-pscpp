@@ -4679,8 +4679,11 @@
 
             requisitoAlternativa: {
 
-                dimensoesTornamImpraticavelExibir
-                    TodosSinaisRegra27d: true
+                            requisitoAlternativa: {
+
+                dimensoesTornamImpraticavelExibirTodosSinaisRegra27d: true
+
+            },
 
             },
 
