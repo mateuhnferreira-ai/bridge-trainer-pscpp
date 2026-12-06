@@ -2922,7 +2922,76 @@
         }
 
     };
+    // =================================================
+    // 12-A — POSICIONAMENTO ALTERNATIVO DAS LUZES
+    //
+    // COLREG — REGRA 23(d)(iii)
+    // =================================================
 
+    const POSICIONAMENTO_ALTERNATIVO = {
+
+        regra23diii: {
+
+            referencia: "Regra 23(d)(iii)",
+
+            comprimentoMaximoExclusivo: 12,
+
+            categoria: "propulsao",
+
+            tiposLuzesAdmitidos: [
+
+                "mastro",
+
+                "circular_branca"
+
+            ],
+
+            exigeImpraticabilidadeEixoCentral: true,
+
+            exigeLanternaCombinadaBordos: true,
+
+            permiteDeslocamentoLuzBranca: true,
+
+            posicoesLanternaCombinada: [
+
+                "eixo_longitudinal",
+
+                "mesma_linha_longitudinal_luz_branca"
+
+            ],
+
+            textoPt:
+
+                "A luz de mastro ou a luz circular branca "
+                + "de uma embarcação de propulsão mecânica "
+                + "com comprimento inferior a 12 metros "
+                + "poderá ser deslocada do eixo longitudinal "
+                + "quando sua instalação sobre esse eixo "
+                + "não for praticável, desde que as luzes "
+                + "de bordos estejam combinadas em uma "
+                + "única lanterna, instalada sobre o eixo "
+                + "longitudinal ou tão próximo quanto "
+                + "praticável da mesma linha longitudinal "
+                + "da luz de mastro ou circular branca.",
+
+            textoEn:
+
+                "The masthead light or all-round white "
+                + "light on a power-driven vessel of less "
+                + "than 12 meters in length may be displaced "
+                + "from the fore and aft centreline of "
+                + "the vessel if centreline fitting is "
+                + "not practicable, provided that the "
+                + "sidelights are combined in one lantern "
+                + "which shall be carried on the fore and "
+                + "aft centreline of the vessel or located "
+                + "as nearly as practicable in the same "
+                + "fore and aft line as the masthead light "
+                + "or the all-round white light."
+
+        }
+
+    };
 
     // =================================================
     // 13 — COBERTURA NORMATIVA
@@ -3141,6 +3210,8 @@
             embarcacoes: EMBARCACOES,
 
             limites: LIMITES,
+
+            posicionamentoAlternativo: POSICIONAMENTO_ALTERNATIVO,
 
             cobertura: COBERTURA,
 
