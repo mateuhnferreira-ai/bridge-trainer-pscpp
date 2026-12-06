@@ -12213,7 +12213,7 @@
 
                 <tr class="${
 
-                    faixaAtual?.id === faixa.id
+                    faixaAtual === faixa
 
                         ? "linha-ativa"
 
