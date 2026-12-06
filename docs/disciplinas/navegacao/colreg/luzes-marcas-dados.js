@@ -5029,6 +5029,769 @@
         ]
 
     };
+
+       // =================================================
+    // 12-G — ANEXO I
+    //
+    // BLOCO 1
+    // DEFINIÇÃO, POSICIONAMENTO VERTICAL
+    // E ESPAÇAMENTO DAS LUZES
+    //
+    // COLREG — CONSOLIDATED EDITION 2018
+    // ANNEX I — SECTIONS 1 AND 2
+    //
+    // CONTEÚDO PROGRAMÁTICO PSCPP: 39.1.6
+    // =================================================
+
+    const ANEXO_I_POSICIONAMENTO_VERTICAL = {
+
+        referencia:
+
+            "COLREG — Anexo I, seções 1 e 2",
+
+        unidadeDimensional: "m",
+
+
+        // =============================================
+        // SEÇÃO 1 — DEFINIÇÃO
+        // =============================================
+
+        definicao: {
+
+            referencia: "Anexo I, seção 1",
+
+            alturaAcimaCasco: {
+
+                nomeEn: "Height above the hull",
+
+                nomePt: "Altura acima do casco",
+
+                referenciaVertical:
+
+                    "conves_continuo_mais_elevado",
+
+                medirVerticalmenteAbaixoDaLuz: true,
+
+                textoEn:
+
+                    "The term 'height above the hull' "
+                    + "means height above the uppermost "
+                    + "continuous deck. This height "
+                    + "shall be measured from the "
+                    + "position vertically beneath "
+                    + "the location of the light.",
+
+                textoPt:
+
+                    "A expressão altura acima do "
+                    + "casco significa a altura "
+                    + "acima do convés contínuo "
+                    + "mais elevado. Essa altura "
+                    + "deverá ser medida a partir "
+                    + "da posição verticalmente "
+                    + "abaixo da localização da luz."
+
+            },
+
+            referenciasDimensionais: {
+
+                casco:
+
+                    "conves_continuo_mais_elevado",
+
+                borda:
+
+                    "gunwale",
+
+                nivelMar:
+
+                    "sea_level"
+
+            }
+
+        },
+
+
+        // =============================================
+        // SEÇÃO 2(a)(i)
+        //
+        // LUZ DE MASTRO DE VANTE
+        // PROPULSÃO MECÂNICA >= 20 M
+        // =============================================
+
+        mastroVante20OuMais: {
+
+            referencia: "Anexo I, seção 2(a)(i)",
+
+            categoria: "propulsao",
+
+            comprimentoMinimo: 20,
+
+            aplicaSeALuzUnica: true,
+
+            aplicaSeALuzVante: true,
+
+            referenciaVertical:
+
+                "conves_continuo_mais_elevado",
+
+            alturaMinimaBase: 6,
+
+            bocaLimiteBase: 6,
+
+            considerarBoca: true,
+
+            limiteSuperiorAlturaMinima: 12,
+
+            alturaMaximaPermitida: null,
+
+            formulaDidatica:
+
+                "Math.min(12, Math.max(6, boca))",
+
+            atencao:
+
+                "O valor de 12 metros limita "
+                + "a altura mínima exigida, "
+                + "não a altura máxima permitida."
+
+        },
+
+
+        // =============================================
+        // SEÇÃO 2(a)(ii)
+        //
+        // SEPARAÇÃO VERTICAL DOS MASTROS
+        // =============================================
+
+        separacaoMastros: {
+
+            referencia: "Anexo I, seção 2(a)(ii)",
+
+            categoria: "propulsao",
+
+            comprimentoMinimo: 20,
+
+            quantidadeLuzesMastro: 2,
+
+            luzSuperior: "mastro_re",
+
+            luzInferior: "mastro_vante",
+
+            separacaoVerticalMinima: 4.5
+
+        },
+
+
+        // =============================================
+        // SEÇÃO 2(b)
+        //
+        // SEPARAÇÃO VISUAL DAS LUZES DE MASTRO
+        // =============================================
+
+        separacaoVisualMastros: {
+
+            referencia: "Anexo I, seção 2(b)",
+
+            categoria: "propulsao",
+
+            distanciaObservador: 1000,
+
+            referenciaDistancia:
+
+                "roda_proa",
+
+            alturaObservador:
+
+                "nivel_mar",
+
+            considerarTrim: true,
+
+            todasCondicoesNormaisTrim: true,
+
+            luzReVisivelAcimaVante: true,
+
+            luzesVisualmenteSeparadas: true,
+
+            exigeValidacaoGeometrica: true,
+
+            atencao:
+
+                "O atendimento à separação "
+                + "vertical dimensional não "
+                + "substitui a verificação "
+                + "da separação visual exigida "
+                + "pela seção 2(b)."
+
+        },
+
+
+        // =============================================
+        // SEÇÃO 2(c)
+        //
+        // PROPULSÃO MECÂNICA
+        // DE 12 A MENOS DE 20 M
+        // =============================================
+
+        mastro12A20: {
+
+            referencia: "Anexo I, seção 2(c)",
+
+            categoria: "propulsao",
+
+            comprimentoMinimo: 12,
+
+            comprimentoMaximoExclusivo: 20,
+
+            alturaMinima: 2.5,
+
+            referenciaVertical: "borda"
+
+        },
+
+
+        // =============================================
+        // SEÇÃO 2(d)
+        //
+        // PROPULSÃO MECÂNICA MENOR QUE 12 M
+        // =============================================
+
+        mastroMenor12: {
+
+            referencia: "Anexo I, seção 2(d)",
+
+            categoria: "propulsao",
+
+            comprimentoMaximoExclusivo: 12,
+
+            permiteLuzSuperiorAbaixoDe2_5m: true,
+
+            referenciaVertical: "borda",
+
+            separacaoAcimaBordos: {
+
+                minima: 1,
+
+                configuracoes: [
+
+                    {
+
+                        luzSuperior: "mastro",
+
+                        luzesPresentes: [
+
+                            "boreste",
+
+                            "bombordo",
+
+                            "alcancado"
+
+                        ]
+
+                    },
+
+                    {
+
+                        luzSuperior: "circular_branca",
+
+                        luzesPresentes: [
+
+                            "boreste",
+
+                            "bombordo"
+
+                        ],
+
+                        referencia:
+
+                            "Regra 23(d)(i)"
+
+                    }
+
+                ]
+
+            },
+
+            notaBibliografica:
+
+                "A publicação fornecida menciona "
+                + "a Regra 23(c)(i) nesta seção. "
+                + "A disposição correspondente "
+                + "à luz circular branca encontra-se "
+                + "na Regra 23(d)(i) da estrutura "
+                + "atual da Regra 23."
+
+        },
+
+
+        // =============================================
+        // SEÇÃO 2(e)
+        //
+        // LUZES DE MASTRO DE REBOQUE E EMPURRA
+        // =============================================
+
+        mastrosReboqueEmpurra: {
+
+            referencia: "Anexo I, seção 2(e)",
+
+            aplicaSeA: [
+
+                "rebocador-popa",
+
+                "empurra-contrabordo",
+
+                "reboque-manobra-restrita"
+
+            ],
+
+            quantidadeLuzesGrupo: [
+
+                2,
+
+                3
+
+            ],
+
+            umaLuzNaPosicaoMastroConvencional: true,
+
+            posicoesAdmitidas: [
+
+                "mastro_vante",
+
+                "mastro_re"
+
+            ],
+
+            grupoNoMastroRe: {
+
+                considerarLuzMaisBaixa: true,
+
+                separacaoMinimaAcimaMastroVante: 4.5
+
+            }
+
+        },
+
+
+        // =============================================
+        // SEÇÃO 2(f)(i)
+        //
+        // POSICIONAMENTO EM RELAÇÃO
+        // ÀS DEMAIS LUZES E OBSTRUÇÕES
+        // =============================================
+
+        mastrosLivresObstrucoes: {
+
+            referencia: "Anexo I, seção 2(f)(i)",
+
+            referenciaLuzes: "Regra 23(a)",
+
+            acimaDemaisLuzes: true,
+
+            livresDemaisLuzes: true,
+
+            livresObstrucoes: true,
+
+            admiteExcecao: true,
+
+            referenciaExcecao:
+
+                "Anexo I, seção 2(f)(ii)"
+
+        },
+
+
+        // =============================================
+        // SEÇÃO 2(f)(ii)
+        //
+        // POSICIONAMENTO ALTERNATIVO RAM E CBD
+        // =============================================
+
+        posicionamentoAlternativoRamCbd: {
+
+            referencia: "Anexo I, seção 2(f)(ii)",
+
+            referenciasSinais: [
+
+                "Regra 27(b)(i)",
+
+                "Regra 28"
+
+            ],
+
+            conjuntosAplicaveis: [
+
+                "ram_luzes",
+
+                "cbd_luzes"
+
+            ],
+
+            exigeImpraticabilidadePosicaoInferior:
+                true,
+
+            alternativas: [
+
+                {
+
+                    posicao:
+
+                        "acima_mastro_re"
+
+                },
+
+                {
+
+                    posicao:
+
+                        "entre_mastros_vante_re",
+
+                    exigeCumprimentoSecao3c: true,
+
+                    referencia:
+
+                        "Anexo I, seção 3(c)"
+
+                }
+
+            ]
+
+        },
+
+
+        // =============================================
+        // SEÇÃO 2(g)
+        //
+        // ALTURA DAS LUZES DE BORDOS
+        // =============================================
+
+        alturaLuzesBordos: {
+
+            referencia: "Anexo I, seção 2(g)",
+
+            categoria: "propulsao",
+
+            tiposLuzes: [
+
+                "boreste",
+
+                "bombordo"
+
+            ],
+
+            referenciaVertical:
+
+                "conves_continuo_mais_elevado",
+
+            proporcaoMaximaAlturaMastroVante: 0.75,
+
+            alturaMinimaNumerica: null,
+
+            impedirInterferenciaLuzesConves: true,
+
+            formulaDidatica:
+
+                "alturaMastroVante * 0.75"
+
+        },
+
+
+        // =============================================
+        // SEÇÃO 2(h)
+        //
+        // LANTERNA COMBINADA DE BORDOS
+        // =============================================
+
+        lanternaCombinadaBordos: {
+
+            referencia: "Anexo I, seção 2(h)",
+
+            categoria: "propulsao",
+
+            comprimentoMaximoExclusivo: 20,
+
+            separacaoMinimaAbaixoMastro: 1
+
+        },
+
+
+        // =============================================
+        // SEÇÃO 2(i)
+        //
+        // GRUPOS DE DUAS OU TRÊS LUZES
+        // EM LINHA VERTICAL
+        // =============================================
+
+        gruposVerticais: {
+
+            referencia: "Anexo I, seção 2(i)",
+
+            quantidadesAplicaveis: [
+
+                2,
+
+                3
+
+            ],
+
+            faixas: [
+
+                {
+
+                    comprimentoMinimo: 20,
+
+                    comprimentoMaximoExclusivo: null,
+
+                    separacaoMinima: 2,
+
+                    alturaMinimaLuzInferior: 4,
+
+                    referenciaVertical:
+
+                        "conves_continuo_mais_elevado",
+
+                    excecaoAlturaMinima:
+
+                        "quando_luz_reboque_exigida",
+
+                    referencia:
+
+                        "Anexo I, seção 2(i)(i)"
+
+                },
+
+                {
+
+                    comprimentoMinimo: 0,
+
+                    comprimentoMaximoExclusivo: 20,
+
+                    separacaoMinima: 1,
+
+                    alturaMinimaLuzInferior: 2,
+
+                    referenciaVertical:
+
+                        "borda",
+
+                    excecaoAlturaMinima:
+
+                        "quando_luz_reboque_exigida",
+
+                    referencia:
+
+                        "Anexo I, seção 2(i)(ii)"
+
+                }
+
+            ],
+
+            tresLuzes: {
+
+                espacamentoIgual: true,
+
+                referencia:
+
+                    "Anexo I, seção 2(i)(iii)"
+
+            },
+
+            atencao:
+
+                "A exceção relativa à luz de "
+                + "reboque incide sobre a altura "
+                + "mínima da luz inferior, "
+                + "não sobre o espaçamento mínimo "
+                + "entre as luzes."
+
+        },
+
+
+        // =============================================
+        // SEÇÃO 2(j)
+        //
+        // LUZES CIRCULARES DE PESCA
+        // =============================================
+
+        alturaLuzesPesca: {
+
+            referencia: "Anexo I, seção 2(j)",
+
+            aplicaSeA: [
+
+                "pesca-arrasto",
+
+                "pesca-sem-arrasto"
+
+            ],
+
+            conjuntosAplicaveis: [
+
+                "pesca_arrasto_luzes",
+
+                "pesca_sem_arrasto_luzes"
+
+            ],
+
+            considerarLuzCircularInferior: true,
+
+            referenciaAltura:
+
+                "luzes_bordos",
+
+            multiplicadorMinimoEspacamento: 2,
+
+            formulaDidatica:
+
+                "2 * espacamentoLuzesPesca"
+
+        },
+
+
+        // =============================================
+        // SEÇÃO 2(k)
+        //
+        // LUZES DE FUNDEIO
+        // =============================================
+
+        alturaLuzesFundeio: {
+
+            referencia: "Anexo I, seção 2(k)",
+
+            referenciaSinais: "Regra 30(a)(i)",
+
+            configuracao: "fundeada",
+
+            quandoDuasLuzes: {
+
+                luzSuperior: "fundeio_vante",
+
+                luzInferior: "fundeio_re",
+
+                separacaoVerticalMinima: 4.5
+
+            },
+
+            embarcacoes50OuMais: {
+
+                comprimentoMinimo: 50,
+
+                alturaMinimaLuzVante: 6,
+
+                referenciaVertical:
+
+                    "conves_continuo_mais_elevado"
+
+            }
+
+        },
+
+
+        // =============================================
+        // TERMOS TÉCNICOS
+        // =============================================
+
+        termosTecnicos: [
+
+            {
+
+                en: "Height above the hull",
+
+                pt: "Altura acima do casco"
+
+            },
+
+            {
+
+                en: "Uppermost continuous deck",
+
+                pt: "Convés contínuo mais elevado"
+
+            },
+
+            {
+
+                en: "Gunwale",
+
+                pt: "Borda"
+
+            },
+
+            {
+
+                en: "Breadth",
+
+                pt: "Boca"
+
+            },
+
+            {
+
+                en: "Forward masthead light",
+
+                pt: "Luz de mastro de vante"
+
+            },
+
+            {
+
+                en: "After masthead light",
+
+                pt: "Luz de mastro de ré"
+
+            },
+
+            {
+
+                en: "Vertical separation",
+
+                pt: "Separação vertical"
+
+            },
+
+            {
+
+                en: "Trim",
+
+                pt: "Trim ou compasso"
+
+            },
+
+            {
+
+                en: "Stem",
+
+                pt: "Roda de proa"
+
+            },
+
+            {
+
+                en: "Sea level",
+
+                pt: "Nível do mar"
+
+            },
+
+            {
+
+                en: "Deck lights",
+
+                pt: "Luzes de convés"
+
+            },
+
+            {
+
+                en: "Equally spaced",
+
+                pt: "Igualmente espaçadas"
+
+            }
+
+        ]
+
+    };
     // =================================================
     // 13 — COBERTURA NORMATIVA
     //
