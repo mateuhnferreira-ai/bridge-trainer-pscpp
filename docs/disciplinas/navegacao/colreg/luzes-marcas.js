@@ -9675,7 +9675,139 @@
 
     }
 
+    // =================================================
+    // 62-A — MODELOS GRÁFICOS INDIVIDUALIZADOS
+    //
+    // Integração com luzes-marcas-embarcacoes.js
+    // =================================================
 
+    function renderizarModeloEmbarcacaoSVG(resultado) {
+
+        const angulo = resultado.cenario.angulo;
+
+        const biblioteca =
+            window.COLREG_LUZES_EMBARCACOES;
+
+
+        // Modelo original de segurança.
+
+        if (!biblioteca) {
+
+            return [
+
+                renderizarCascoSVG(angulo),
+
+                renderizarSuperestruturaSVG(angulo),
+
+                renderizarMastrosSVG(angulo)
+
+            ].join("");
+
+        }
+
+
+        // Seleção do modelo gráfico.
+
+        const modelo = biblioteca.obterModelo(
+
+            resultado.cenario.embarcacao,
+
+            resultado.cenario.comprimento
+
+        );
+
+
+        // Renderização das faces.
+
+        function renderizarFaces(faces, classe) {
+
+            return faces.sort(
+
+                (a, b) =>
+
+                    calcularProfundidadeFace(a, angulo) -
+
+                    calcularProfundidadeFace(b, angulo)
+
+            ).map(
+
+                face => criarPoligonoSVG(
+
+                    face,
+
+                    angulo,
+
+                    classe
+
+                )
+
+            ).join("");
+
+        }
+
+
+        // Casco.
+
+        const casco = renderizarFaces(
+
+            biblioteca.obterCasco(modelo),
+
+            "lm-hull"
+
+        );
+
+
+        // Superestrutura.
+
+        const superestrutura = renderizarFaces(
+
+            biblioteca.obterSuperestrutura(modelo),
+
+            "lm-superstructure"
+
+        );
+
+
+        // Mastros e estruturas auxiliares.
+
+        const mastros = biblioteca.obterMastros(
+
+            modelo
+
+        ).map(
+
+            ([inicio, fim]) => criarLinhaSVG(
+
+                inicio,
+
+                fim,
+
+                angulo,
+
+                "lm-mast"
+
+            )
+
+        ).join("");
+
+
+        // Composição gráfica final.
+
+        return `
+
+            <g class="lm-vessel-model">
+
+                ${casco}
+
+                ${superestrutura}
+
+                ${mastros}
+
+            </g>
+
+        `;
+
+    }
     // =================================================
     // 63 — POSICIONAMENTO DOS SINAIS
     //
