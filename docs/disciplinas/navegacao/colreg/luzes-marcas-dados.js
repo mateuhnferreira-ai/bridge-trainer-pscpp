@@ -3345,6 +3345,463 @@
         ]
 
     };
+       // =================================================
+    // 12-C — COMPLEMENTAÇÃO DAS OPERAÇÕES DE REBOQUE
+    //
+    // COLREG — REGRA 24(f), (h) E (i)
+    // =================================================
+
+    const COMPLEMENTOS_REBOQUE = {
+
+
+        // =============================================
+        // REGRA 24(f)
+        // GRUPOS DE EMBARCAÇÕES
+        // =============================================
+
+        grupos: {
+
+            referencia: "Regra 24(f)",
+
+            nomePt:
+
+                "Grupos de embarcações rebocadas "
+                + "ou empurradas",
+
+            nomeEn:
+
+                "Vessels towed alongside "
+                + "or pushed in a group",
+
+            sinalizarComoUmaEmbarcacao: true,
+
+            quantidadeDinamica: true,
+
+            repetirSinaisPorEmbarcacao: false,
+
+            configuracoes: {
+
+
+                // =====================================
+                // GRUPO EMPURRADO
+                // REGRA 24(f)(i)
+                // =====================================
+
+                grupoEmpurrado: {
+
+                    id: "grupo-embarcacoes-empurradas",
+
+                    nomePt:
+
+                        "Grupo de embarcações empurradas",
+
+                    nomeEn:
+
+                        "Group of vessels being pushed",
+
+                    categoria: "reboque",
+
+                    referencia: "Regra 24(f)(i)",
+
+                    unidadeComposta: false,
+
+                    luzes: [
+
+                        luz(
+
+                            "boreste",
+
+                            "extremidade_vante_boreste",
+
+                            1,
+
+                            "obrigatoria",
+
+                            "Regra 24(f)(i)"
+
+                        ),
+
+                        luz(
+
+                            "bombordo",
+
+                            "extremidade_vante_bombordo",
+
+                            1,
+
+                            "obrigatoria",
+
+                            "Regra 24(f)(i)"
+
+                        )
+
+                    ],
+
+                    marcas: [],
+
+                    atencao:
+
+                        "O grupo empurrado deve ser "
+                        + "iluminado como uma única "
+                        + "embarcação, com luzes de "
+                        + "bordos na extremidade de vante."
+
+                },
+
+
+                // =====================================
+                // GRUPO REBOCADO A CONTRABORDO
+                // REGRA 24(f)(ii)
+                // =====================================
+
+                grupoContrabordo: {
+
+                    id: "grupo-rebocado-contrabordo",
+
+                    nomePt:
+
+                        "Grupo de embarcações "
+                        + "rebocadas a contrabordo",
+
+                    nomeEn:
+
+                        "Group of vessels "
+                        + "being towed alongside",
+
+                    categoria: "reboque",
+
+                    referencia: "Regra 24(f)(ii)",
+
+                    luzes: [
+
+                        luz(
+
+                            "boreste",
+
+                            "extremidade_vante_boreste",
+
+                            1,
+
+                            "obrigatoria",
+
+                            "Regra 24(f)(ii)"
+
+                        ),
+
+                        luz(
+
+                            "bombordo",
+
+                            "extremidade_vante_bombordo",
+
+                            1,
+
+                            "obrigatoria",
+
+                            "Regra 24(f)(ii)"
+
+                        ),
+
+                        luz(
+
+                            "alcancado",
+
+                            "extremidade_re",
+
+                            1,
+
+                            "obrigatoria",
+
+                            "Regra 24(f)(ii)"
+
+                        )
+
+                    ],
+
+                    marcas: [],
+
+                    atencao:
+
+                        "O grupo deve exibir luzes "
+                        + "de bordos na extremidade "
+                        + "de vante e luz de alcançado."
+
+                }
+
+            },
+
+            atencao:
+
+                "A sinalização do grupo não elimina "
+                + "os sinais próprios da embarcação "
+                + "responsável pela operação de reboque "
+                + "ou empurra."
+
+        },
+
+
+        // =============================================
+        // REGRA 24(h)
+        //
+        // IMPRATICABILIDADE DE EXIBIÇÃO
+        // DOS SINAIS PELO REBOCADO
+        // =============================================
+
+        impraticabilidadeRebocado: {
+
+            referencia: "Regra 24(h)",
+
+            nomePt:
+
+                "Impraticabilidade de exibição "
+                + "dos sinais pelo rebocado",
+
+            nomeEn:
+
+                "Impracticability of exhibiting "
+                + "prescribed towing signals",
+
+            aplicaSeA: [
+
+                "embarcacao-rebocada",
+
+                "objeto-parcialmente-submerso"
+
+            ],
+
+            referenciasSinaisPrescritos: [
+
+                "Regra 24(e)",
+
+                "Regra 24(g)"
+
+            ],
+
+            requisitos: {
+
+                causaSuficiente: true,
+
+                impraticabilidadeExibicao: true
+
+            },
+
+            medidasObrigatorias: {
+
+                tomarTodasMedidasPossiveis: true,
+
+                iluminarRebocado: true,
+
+                indicarPresencaComoMinimo: true
+
+            },
+
+            configuraSinalPadronizado: false,
+
+            permiteDispensaIrrestrita: false,
+
+            exigeAvaliacaoOperacional: true,
+
+            orientacao:
+
+                "Quando, por causa suficiente, "
+                + "for impraticável exibir as luzes "
+                + "ou marcas prescritas na Regra "
+                + "24(e) ou (g), deverão ser tomadas "
+                + "todas as medidas possíveis para "
+                + "iluminar a embarcação ou objeto "
+                + "rebocado ou, pelo menos, indicar "
+                + "sua presença.",
+
+            atencao:
+
+                "A Regra 24(h) não estabelece "
+                + "uma configuração luminosa "
+                + "alternativa única e padronizada."
+
+        },
+
+
+        // =============================================
+        // REGRA 24(i)
+        //
+        // REBOQUE EVENTUAL DE ASSISTÊNCIA
+        // =============================================
+
+        reboqueAssistencia: {
+
+            referencia: "Regra 24(i)",
+
+            nomePt:
+
+                "Reboque eventual de assistência",
+
+            nomeEn:
+
+                "Towing a vessel in distress "
+                + "or in need of assistance",
+
+            referenciasSinaisPrescritos: [
+
+                "Regra 24(a)",
+
+                "Regra 24(c)"
+
+            ],
+
+            requisitos: {
+
+                naoHabitualmenteEmpregadaEmReboque:
+                    true,
+
+                causaSuficiente:
+                    true,
+
+                impraticabilidadeExibicao:
+                    true,
+
+                situacoesAdmitidas: [
+
+                    "embarcacao_em_perigo",
+
+                    "embarcacao_necessitando_assistencia"
+
+                ]
+
+            },
+
+            dispensaCondicionada: {
+
+                aplicavel: true,
+
+                referencias: [
+
+                    "Regra 24(a)",
+
+                    "Regra 24(c)"
+
+                ],
+
+                exigeTodosRequisitos: true,
+
+                dispensaGeralDemaisRegras: false
+
+            },
+
+            medidasObrigatorias: {
+
+                tomarTodasMedidasPossiveis: true,
+
+                indicarRelacaoEntreEmbarcacoes: true,
+
+                referencia: "Regra 36",
+
+                medidaParticular:
+
+                    "Iluminação do cabo de reboque"
+
+            },
+
+            configuraSinalPadronizado: false,
+
+            exigeAvaliacaoOperacional: true,
+
+            orientacao:
+
+                "A dispensa aplica-se à embarcação "
+                + "não habitualmente empregada em "
+                + "operações de reboque quando, "
+                + "por causa suficiente, for "
+                + "impraticável exibir as luzes "
+                + "prescritas na Regra 24(a) ou (c), "
+                + "estando empenhada no reboque "
+                + "de outra embarcação em perigo "
+                + "ou necessitando de assistência.",
+
+            atencao:
+
+                "Devem ser tomadas todas as medidas "
+                + "possíveis para indicar a natureza "
+                + "da relação entre o rebocador "
+                + "e o rebocado, conforme autorizado "
+                + "pela Regra 36, particularmente "
+                + "pela iluminação do cabo de reboque."
+
+        },
+
+
+        // =============================================
+        // TERMOS TÉCNICOS
+        // =============================================
+
+        termosTecnicos: [
+
+            {
+
+                en: "Towed alongside",
+
+                pt: "Rebocado a contrabordo"
+
+            },
+
+            {
+
+                en: "Pushed ahead",
+
+                pt: "Empurrado pela proa"
+
+            },
+
+            {
+
+                en: "Composite unit",
+
+                pt: "Unidade composta"
+
+            },
+
+            {
+
+                en: "Forward end",
+
+                pt: "Extremidade de vante"
+
+            },
+
+            {
+
+                en: "Sufficient cause",
+
+                pt: "Causa suficiente"
+
+            },
+
+            {
+
+                en: "Impracticable",
+
+                pt: "Impraticável"
+
+            },
+
+            {
+
+                en: "Vessel in distress",
+
+                pt: "Embarcação em perigo"
+
+            },
+
+            {
+
+                en: "Towline",
+
+                pt: "Cabo de reboque"
+
+            }
+
+        ]
+
+    };
 
     // =================================================
     // 13 — COBERTURA NORMATIVA
