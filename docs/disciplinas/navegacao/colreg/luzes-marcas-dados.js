@@ -6008,9 +6008,28 @@
 
             embarcacoes: EMBARCACOES,
 
-            limites: LIMITES,
+                        limites: LIMITES,
 
-            posicionamentoAlternativo: POSICIONAMENTO_ALTERNATIVO,
+            posicionamentoAlternativo:
+                POSICIONAMENTO_ALTERNATIVO,
+
+            objetosParcialmenteSubmersos:
+                OBJETOS_PARCIALMENTE_SUBMERSOS,
+
+            complementosReboque:
+                COMPLEMENTOS_REBOQUE,
+
+            complementosVelaRemo:
+                COMPLEMENTOS_VELA_REMO,
+
+            complementosAtividadeOperacional:
+                COMPLEMENTOS_ATIVIDADE_OPERACIONAL,
+
+            excecoesAdaptacoesNormativas:
+                EXCECOES_ADAPTACOES_NORMATIVAS,
+
+            anexoIPosicionamentoVertical:
+                ANEXO_I_POSICIONAMENTO_VERTICAL,
 
             cobertura: COBERTURA,
 
