@@ -3802,7 +3802,362 @@
         ]
 
     };
+    // =================================================
+    // 12-D — VELEIROS MENORES QUE 7 M
+    // E EMBARCAÇÕES A REMO
+    //
+    // COLREG — REGRA 25(d)(i) E (ii)
+    // =================================================
 
+    const COMPLEMENTOS_VELA_REMO = {
+
+
+        // =============================================
+        // SINAL ALTERNATIVO COMUM
+        //
+        // Não corresponde automaticamente
+        // a uma luz circular da Regra 21(e).
+        // =============================================
+
+        sinalAlternativo: {
+
+            id: "lanterna-branca-manual",
+
+            nomePt:
+
+                "Lanterna mostrando luz branca",
+
+            nomeEn:
+
+                "Electric torch or lighted lantern "
+                + "showing a white light",
+
+            cor: "branca",
+
+            dispositivosAdmitidos: [
+
+                "lanterna_eletrica",
+
+                "lanterna_acesa"
+
+            ],
+
+            manterProntaParaUso: true,
+
+            exibicaoPermanenteObrigatoria: false,
+
+            exibicaoEmTempoSuficiente: true,
+
+            finalidade:
+
+                "Evitar abalroamento",
+
+            aberturaAngularPrescrita: null,
+
+            alcanceMinimoPrescrito: null,
+
+            posicaoFixaPrescrita: null,
+
+            tipoLuzRegra21: null,
+
+            acionamentoManual: true,
+
+            referencia: "Regra 25(d)",
+
+            atencao:
+
+                "A Regra 25(d) não determina "
+                + "para essa lanterna um setor "
+                + "angular, alcance luminoso ou "
+                + "posição fixa de instalação."
+
+        },
+
+
+        // =============================================
+        // REGRA 25(d)(i)
+        // VELEIRO MENOR QUE 7 M
+        // =============================================
+
+        veleiroMenor7: {
+
+            id: "vela-menor-7",
+
+            nomePt:
+
+                "Embarcação a vela menor que 7 m",
+
+            nomeEn:
+
+                "Sailing vessel of less than "
+                + "7 metres in length",
+
+            categoria: "vela",
+
+            referencia: "Regra 25(d)(i)",
+
+            comprimentoMaximoExclusivo: 7,
+
+            condicoes: [
+
+                "making_way",
+
+                "underway_no_way"
+
+            ],
+
+            sinalizacaoConvencional: {
+
+                obrigatoriedade: "se_praticavel",
+
+                configuracoesAdmitidas: [
+
+                    "vela",
+
+                    "vela-lanterna-combinada"
+
+                ],
+
+                referencia: "Regra 25(d)(i)"
+
+            },
+
+            alternativa: {
+
+                quando: {
+
+                    exibicaoLuzesConvencionaisPraticavel:
+                        false
+
+                },
+
+                sinal: "lanterna-branca-manual",
+
+                obrigatoriedade: "obrigatoria",
+
+                manterProntaParaUso: true,
+
+                exibirEmTempoSuficiente: true
+
+            },
+
+            marcas: [],
+
+            orientacao:
+
+                "Uma embarcação a vela de "
+                + "comprimento inferior a 7 m "
+                + "deve, se praticável, exibir "
+                + "as luzes prescritas nos "
+                + "parágrafos (a) ou (b) "
+                + "da Regra 25.",
+
+            atencao:
+
+                "Se não o fizer, deverá manter "
+                + "pronta para uso uma lanterna "
+                + "elétrica ou lanterna acesa "
+                + "mostrando luz branca, que "
+                + "deverá ser exibida a tempo "
+                + "de evitar abalroamento."
+
+        },
+
+
+        // =============================================
+        // REGRA 25(d)(ii)
+        // EMBARCAÇÃO A REMO
+        // =============================================
+
+        embarcacaoRemo: {
+
+            id: "embarcacao-remo",
+
+            nomePt: "Embarcação a remo",
+
+            nomeEn: "Vessel under oars",
+
+            categoria: "remo",
+
+            referencia: "Regra 25(d)(ii)",
+
+            comprimentoMinimoPrescrito: null,
+
+            comprimentoMaximoPrescrito: null,
+
+            condicoes: [
+
+                "making_way",
+
+                "underway_no_way"
+
+            ],
+
+            sinalizacaoConvencional: {
+
+                obrigatoriedade: "facultativa",
+
+                configuracoesAdmitidas: [
+
+                    "vela",
+
+                    "vela-lanterna-combinada"
+
+                ],
+
+                respeitarLimitesDasConfiguracoes:
+                    true,
+
+                referencia: "Regra 25(d)(ii)"
+
+            },
+
+            alternativa: {
+
+                quando: {
+
+                    exibeLuzesConvencionais: false
+
+                },
+
+                sinal: "lanterna-branca-manual",
+
+                obrigatoriedade: "obrigatoria",
+
+                manterProntaParaUso: true,
+
+                exibirEmTempoSuficiente: true
+
+            },
+
+            marcas: [],
+
+            orientacao:
+
+                "Uma embarcação a remo pode "
+                + "exibir as luzes prescritas "
+                + "na Regra 25 para embarcações "
+                + "a vela.",
+
+            atencao:
+
+                "Caso não exiba essas luzes, "
+                + "deverá manter pronta para "
+                + "uso uma lanterna elétrica "
+                + "ou lanterna acesa mostrando "
+                + "luz branca, que deverá ser "
+                + "exibida a tempo de evitar "
+                + "abalroamento."
+
+        },
+
+
+        // =============================================
+        // LIMITES E DISTINÇÕES NORMATIVAS
+        // =============================================
+
+        limites: {
+
+            veleiroMenor7: {
+
+                valor: 7,
+
+                unidade: "m",
+
+                operador: "<",
+
+                referencia: "Regra 25(d)(i)"
+
+            },
+
+            lanternaCombinada: {
+
+                valor: 20,
+
+                unidade: "m",
+
+                operador: "<",
+
+                referencia: "Regra 25(b)"
+
+            },
+
+            embarcacaoRemo: {
+
+                limiteComprimentoEspecifico: null,
+
+                referencia: "Regra 25(d)(ii)"
+
+            }
+
+        },
+
+
+        // =============================================
+        // TERMOS TÉCNICOS
+        // =============================================
+
+        termosTecnicos: [
+
+            {
+
+                en: "Vessel under oars",
+
+                pt: "Embarcação a remo"
+
+            },
+
+            {
+
+                en: "If practicable",
+
+                pt: "Se praticável"
+
+            },
+
+            {
+
+                en: "Electric torch",
+
+                pt: "Lanterna elétrica"
+
+            },
+
+            {
+
+                en: "Lighted lantern",
+
+                pt: "Lanterna acesa"
+
+            },
+
+            {
+
+                en: "Ready at hand",
+
+                pt: "Pronta para uso"
+
+            },
+
+            {
+
+                en: "In sufficient time",
+
+                pt: "Em tempo suficiente"
+
+            },
+
+            {
+
+                en: "To prevent collision",
+
+                pt: "Para evitar abalroamento"
+
+            }
+
+        ]
+
+    };
     // =================================================
     // 13 — COBERTURA NORMATIVA
     //
