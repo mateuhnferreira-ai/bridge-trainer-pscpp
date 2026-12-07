@@ -14736,9 +14736,12 @@
                 gerarQuestoesMarcasLM,
 
             reconhecimento:
+  
+               gerarQuestoesReconhecimentoLM,
 
-                gerarQuestoesReconhecimentoLM
+            embarcacoes:
 
+              gerarQuestoesEmbarcacoesLM
         };
 
 
