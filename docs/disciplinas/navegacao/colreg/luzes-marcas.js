@@ -12945,13 +12945,14 @@
                 nome: "Marcas diurnas"
 
             },
+            {
+                id: "reconhecimento",
+                nome: "Reconhecimento de luzes"
+            },
 
             {
-
-                id: "reconhecimento",
-
-                nome: "Reconhecimento de luzes"
-
+                id: "embarcacoes",
+                nome: "Reconhecimento de embarcações"
             }
 
         ]
