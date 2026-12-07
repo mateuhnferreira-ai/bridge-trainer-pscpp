@@ -14344,7 +14344,377 @@
 
     }
 
+    // =================================================
+    // 131-A — RECONHECIMENTO DE EMBARCAÇÕES
+    //
+    // Utiliza o motor normativo existente.
+    // Não altera as configurações do simulador.
+    // =================================================
 
+    function gerarQuestoesEmbarcacoesLM() {
+
+        const questoes = [];
+
+        const configuracoes = [
+
+            ["propulsao-mecanica", "making_way"],
+
+            ["rebocador-popa", "making_way"],
+
+            ["vela", "making_way"],
+
+            ["pesca-arrasto", "making_way"],
+
+            ["pesca-sem-arrasto", "making_way"],
+
+            ["sem-governo", "underway_no_way"],
+
+            ["manobra-restrita", "making_way"],
+
+            ["praticagem", "making_way"],
+
+            ["fundeada", "at_anchor"],
+
+            ["encalhada", "aground"]
+
+        ];
+
+
+        // Ângulos afastados dos limites dos setores.
+
+        const angulos = [
+
+            30, 60, 90,
+
+            270, 300, 330
+
+        ];
+
+
+        for (const [id, condicao] of configuracoes) {
+
+            const embarcacao = obterEmbarcacao(id);
+
+            if (!embarcacao) {
+
+                continue;
+
+            }
+
+
+            for (const angulo of angulos) {
+
+                const resultado = calcularCenario({
+
+                    ...criarEstadoInicial(),
+
+                    embarcacao: id,
+
+                    comprimento: 60,
+
+                    condicao,
+
+                    observacao: "noite",
+
+                    angulo,
+
+                    comprimentoReboque: 250,
+
+                    exibirFacultativas: false
+
+                });
+
+
+                if (
+
+                    !resultado.valido ||
+
+                    !resultado.luzesVisiveis.length
+
+                ) {
+
+                    continue;
+
+                }
+
+
+                // =====================================
+                // FIGURA DO CENÁRIO
+                // =====================================
+
+                const figura = `
+
+                    <div
+
+                        class="lm-scene"
+
+                        data-mode="noite"
+
+                        data-visibility="normal"
+
+                    >
+
+                        ${renderizarEmbarcacaoSVG(
+
+                            resultado,
+
+                            {
+
+                                ocultarIdentificacao: true
+
+                            }
+
+                        )}
+
+                    </div>
+
+                `;
+
+
+                const nome = embarcacao.nomePt;
+
+                const totalLuzes =
+
+                    resultado.luzesVisiveis.length;
+
+
+                const referencia = String(
+
+                    embarcacao.referencia ||
+
+                    "COLREG — Parte C"
+
+                );
+
+
+                // =====================================
+                // QUESTÃO 1 — QUANTIDADE DE LUZES
+                // =====================================
+
+                const questaoLuzes = criarQuestaoLM({
+
+                    id:
+
+                        "emb-luzes-" + id + "-" + angulo,
+
+                    categoria: "embarcacoes",
+
+                    enunciado:
+
+                        "Quantas luzes regulamentares " +
+
+                        "estão representadas como visíveis " +
+
+                        "neste cenário?",
+
+                    resposta: String(totalLuzes),
+
+                    distratores: [
+
+                        totalLuzes + 1,
+
+                        totalLuzes + 2,
+
+                        totalLuzes + 3,
+
+                        Math.max(0, totalLuzes - 1)
+
+                    ],
+
+                    explicacao:
+
+                        "O cenário representa: " +
+
+                        nome +
+
+                        ". O observador encontra-se na " +
+
+                        "marcação relativa de " +
+
+                        angulo +
+
+                        "°. O motor identificou " +
+
+                        totalLuzes +
+
+                        " luzes visíveis, considerando " +
+
+                        "os setores horizontais nominais.",
+
+                    referencia,
+
+                    figura
+
+                });
+
+
+                if (questaoLuzes) {
+
+                    questoes.push(questaoLuzes);
+
+                }
+
+
+                // =====================================
+                // QUESTÃO 2 — IDENTIFICAÇÃO DA REGRA
+                // =====================================
+
+                const questaoRegra = criarQuestaoLM({
+
+                    id:
+
+                        "emb-regra-" + id + "-" + angulo,
+
+                    categoria: "embarcacoes",
+
+                    enunciado:
+
+                        "Considerando que o cenário " +
+
+                        "representa uma embarcação do tipo: " +
+
+                        nome +
+
+                        ", qual é a referência normativa " +
+
+                        "específica desta configuração?",
+
+                    resposta: referencia,
+
+                    distratores: configuracoes
+
+                        .map(([outroId]) =>
+
+                            obterEmbarcacao(outroId)
+
+                        )
+
+                        .filter(Boolean)
+
+                        .map(registro =>
+
+                            String(registro.referencia || "")
+
+                        )
+
+                        .filter(Boolean),
+
+                    explicacao:
+
+                        "A configuração apresentada está " +
+
+                        "associada à seguinte referência: " +
+
+                        referencia +
+
+                        ". As demais regras aplicáveis " +
+
+                        "também devem ser observadas.",
+
+                    referencia,
+
+                    figura
+
+                });
+
+
+                if (questaoRegra) {
+
+                    questoes.push(questaoRegra);
+
+                }
+
+
+                // =====================================
+                // QUESTÃO 3 — ASPECTO DA EMBARCAÇÃO
+                // =====================================
+
+                const aspecto = angulo < 90
+
+                    ? "Proa por boreste"
+
+                    : angulo > 270
+
+                        ? "Proa por bombordo"
+
+                        : angulo === 90
+
+                            ? "Través de boreste"
+
+                            : "Través de bombordo";
+
+
+                const questaoAspecto = criarQuestaoLM({
+
+                    id:
+
+                        "emb-aspecto-" + id + "-" + angulo,
+
+                    categoria: "embarcacoes",
+
+                    enunciado:
+
+                        "Qual é o aspecto da embarcação " +
+
+                        "apresentado nesta representação?",
+
+                    resposta: aspecto,
+
+                    distratores: [
+
+                        "Proa por boreste",
+
+                        "Proa por bombordo",
+
+                        "Través de boreste",
+
+                        "Través de bombordo"
+
+                    ],
+
+                    explicacao:
+
+                        "A marcação relativa do observador " +
+
+                        "é de " +
+
+                        angulo +
+
+                        "°, medida a partir da proa " +
+
+                        "da embarcação, no sentido horário. " +
+
+                        "O aspecto correspondente é: " +
+
+                        aspecto +
+
+                        ".",
+
+                    referencia:
+
+                        "Geometria do simulador — " +
+
+                        "COLREG, Regra 21",
+
+                    figura
+
+                });
+
+
+                if (questaoAspecto) {
+
+                    questoes.push(questaoAspecto);
+
+                }
+
+            }
+
+        }
+
+
+        return questoes;
+
+    }
     // =================================================
     // 132 — BANCO DINÂMICO DE QUESTÕES
     // =================================================
