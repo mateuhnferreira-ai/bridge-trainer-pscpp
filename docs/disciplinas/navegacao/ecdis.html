@@ -9647,3 +9647,7364 @@ Warning.
 
      NÃO FECHAR MAIN, BODY OU HTML.
 ===================================================== -->
+
+  
+<!-- =====================================================
+     PARTE 3 — APRESENTAÇÃO CARTOGRÁFICA
+     E CONFIGURAÇÃO DA TELA
+
+     BRIDGE TRAINER PSCPP
+
+     REFERÊNCIA PRINCIPAL:
+     MSC.530(106)
+
+     SEÇÕES 3.5, 3.6, 5, 6, 8, 9 E 10
+     APÊNDICE 2
+
+     CONTEÚDO PROGRAMÁTICO:
+     III — NAVEGAÇÃO EM ÁGUAS RESTRITAS
+     31.1 — ECDIS
+     31.3 — VANTAGENS E DESVANTAGENS
+     31.4 — PLANEJAMENTO E EXECUÇÃO
+     31.6 — PADRÕES DE DESEMPENHO IMO
+===================================================== -->
+
+
+<section class="abertura-parte">
+
+<div class="widget">
+
+<h2>
+PARTE 3 — APRESENTAÇÃO CARTOGRÁFICA
+E CONFIGURAÇÃO DA TELA
+</h2>
+
+<p>
+A quantidade de informações disponíveis
+na base de dados do ECDIS é superior
+à quantidade de informações que
+necessariamente precisa ser apresentada
+simultaneamente ao navegante.
+</p>
+
+<p>
+Por esse motivo, a MSC.530(106)
+estabelece categorias de apresentação,
+requisitos de escala, modos de orientação,
+modos de movimento e critérios
+de legibilidade.
+</p>
+
+<p>
+A configuração inadequada da apresentação
+pode ocultar informações relevantes
+ou produzir uma interpretação incorreta
+da situação de navegação, mesmo quando
+a base cartográfica está corretamente
+atualizada.
+</p>
+
+<p>
+<strong>Referência principal:</strong>
+MSC.530(106), Anexo 22,
+páginas 4 a 8 e 15 a 16.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 16 — APRESENTAÇÃO DA BASE
+========================================= -->
+
+<section
+class="topico-aula"
+id="apresentacao-system-database"
+data-topico-id="apresentacao-system-database"
+>
+
+<h2>
+16. Display of System Database Information
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 5 da MSC.530(106)
+estabelece os requisitos relacionados
+à apresentação das informações
+contidas na System Database.
+</p>
+
+<p>
+O equipamento deve ser capaz
+de apresentar e processar todas
+as informações da base de dados,
+conforme especificado pela IHO.
+</p>
+
+<p>
+Isso não significa que todas
+essas informações devam permanecer
+simultaneamente visíveis na tela.
+</p>
+
+
+<h3>
+16.1. Processamento e apresentação
+</h3>
+
+<p>
+É necessário distinguir três etapas
+do funcionamento do ECDIS:
+</p>
+
+<ul>
+
+<li>
+Disponibilidade da informação
+na System Database.
+</li>
+
+<li>
+Processamento da informação
+pelo equipamento.
+</li>
+
+<li>
+Apresentação gráfica da informação
+ao operador.
+</li>
+
+</ul>
+
+<p>
+Uma informação pode estar presente
+na base de dados sem estar
+visível na configuração atual
+da apresentação.
+</p>
+
+<p>
+Essa condição pode decorrer
+da categoria de apresentação,
+da escala utilizada ou das regras
+de apresentação aplicáveis.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 740 410"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p3-processamento-titulo"
+>
+
+<title id="ecdis-p3-processamento-titulo">
+Etapas de processamento e apresentação
+da informação cartográfica
+</title>
+
+<defs>
+
+<marker
+id="ecdis-p3-seta-processamento"
+markerWidth="10"
+markerHeight="10"
+refX="8"
+refY="3"
+orient="auto"
+>
+
+<path
+d="M0 0 L0 6 L9 3 Z"
+fill="#526d82"
+/>
+
+</marker>
+
+</defs>
+
+<rect
+x="5" y="5"
+width="730" height="400"
+rx="16"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+>
+
+<rect
+x="120" y="25"
+width="500" height="75"
+rx="10"
+fill="#17324d"
+/>
+
+<text
+x="370" y="55"
+font-size="22"
+font-weight="bold"
+fill="#ffffff"
+>
+SYSTEM DATABASE
+</text>
+
+<text
+x="370" y="80"
+font-size="16"
+fill="#ffffff"
+>
+Informações disponíveis
+</text>
+
+<path
+d="M370 100 V140"
+stroke="#526d82"
+stroke-width="3"
+marker-end="url(#ecdis-p3-seta-processamento)"
+/>
+
+<rect
+x="75" y="145"
+width="590" height="100"
+rx="10"
+fill="#dbeafe"
+stroke="#174a70"
+/>
+
+<text
+x="370" y="175"
+font-size="20"
+font-weight="bold"
+fill="#17324d"
+>
+PROCESSAMENTO
+</text>
+
+<text
+x="370" y="203"
+font-size="16"
+fill="#17324d"
+>
+Regras de apresentação IHO
+</text>
+
+<text
+x="370" y="226"
+font-size="16"
+fill="#17324d"
+>
+Escala e configurações do operador
+</text>
+
+<path
+d="M370 245 V285"
+stroke="#526d82"
+stroke-width="3"
+marker-end="url(#ecdis-p3-seta-processamento)"
+/>
+
+<rect
+x="120" y="290"
+width="500" height="80"
+rx="10"
+fill="#146b70"
+/>
+
+<text
+x="370" y="322"
+font-size="22"
+font-weight="bold"
+fill="#ffffff"
+>
+ECDIS DISPLAY
+</text>
+
+<text
+x="370" y="348"
+font-size="16"
+fill="#ffffff"
+>
+Informações efetivamente apresentadas
+</text>
+
+<text
+x="370" y="390"
+font-size="13"
+fill="#52617a"
+>
+Representação funcional simplificada
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 16 — Distinção entre disponibilidade,
+processamento e apresentação da informação
+cartográfica.
+</figcaption>
+
+</figure>
+
+
+<h3>
+16.2. Categorias de apresentação
+</h3>
+
+<p>
+A seção 5.2 estabelece que as
+informações disponíveis para
+apresentação durante o planejamento
+e o monitoramento da derrota
+devem ser subdivididas em três
+categorias:
+</p>
+
+<ul>
+
+<li>
+<strong>Display Base.</strong>
+</li>
+
+<li>
+<strong>Standard Display.</strong>
+</li>
+
+<li>
+<strong>All Other Information.</strong>
+</li>
+
+</ul>
+
+<p>
+O conteúdo dessas categorias
+encontra-se especificado
+no Apêndice 2 da resolução.
+</p>
+
+
+<h3>
+16.3. Retorno ao Standard Display
+</h3>
+
+<p>
+De acordo com a seção 5.3,
+o ECDIS deve permitir que
+o Standard Display seja apresentado
+a qualquer momento mediante
+uma única ação do operador.
+</p>
+
+<p>
+Essa funcionalidade permite
+restabelecer rapidamente
+a apresentação padronizada
+quando o operador estiver
+utilizando uma configuração
+personalizada.
+</p>
+
+
+<h3>
+16.4. Restabelecimento após desligamento
+</h3>
+
+<p>
+A seção 5.4 estabelece que,
+quando o equipamento for ligado
+após um desligamento ou uma
+falha de alimentação elétrica,
+ele deve retornar às configurações
+de apresentação mais recentes
+selecionadas manualmente.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Single Operator Action × Restart
+</h3>
+
+<p>
+<strong>Seção 5.3:</strong>
+retorno ao Standard Display
+mediante uma única ação
+do operador.
+</p>
+
+<p>
+<strong>Seção 5.4:</strong>
+retorno às configurações
+de apresentação mais recentes
+selecionadas manualmente,
+após desligamento ou falha
+de alimentação.
+</p>
+
+<p>
+São requisitos distintos.
+</p>
+
+</div>
+
+
+<h3>
+16.5. Adição e remoção de informações
+</h3>
+
+<p>
+A seção 5.5 determina que
+deve ser fácil adicionar
+ou remover informações
+da apresentação.
+</p>
+
+<p>
+Entretanto, não deve ser possível
+remover as informações integrantes
+do Display Base.
+</p>
+
+<p>
+Essa restrição estabelece
+um conteúdo cartográfico
+permanente, independentemente
+da personalização realizada
+pelo operador.
+</p>
+
+
+<h3>
+16.6. Consulta aos objetos cartográficos
+</h3>
+
+<p>
+A seção 5.6 estabelece que,
+para qualquer posição geográfica
+identificada pelo operador,
+o equipamento deve apresentar,
+sob demanda, informações
+sobre os objetos cartográficos
+associados àquela posição.
+</p>
+
+<p>
+A resolução apresenta como
+exemplo a seleção de uma
+posição por meio do cursor.
+</p>
+
+<p>
+Essa funcionalidade é frequentemente
+denominada Pick Report ou Object
+Information em interfaces comerciais,
+embora a nomenclatura possa variar
+entre fabricantes.
+</p>
+
+<p>
+A consulta permite acessar
+informações descritivas que
+não necessariamente estão
+representadas graficamente
+na apresentação atual.
+</p>
+
+
+<h3>
+16.7. Preservação do conteúdo
+</h3>
+
+<p>
+A seção 5.11 estabelece
+que o ENDS e todas as suas
+atualizações devem ser apresentados
+sem degradação do conteúdo
+informacional.
+</p>
+
+<p>
+A seção 5.12 exige meios
+para assegurar que o ENDS
+e suas atualizações tenham
+sido corretamente carregados
+na System Database.
+</p>
+
+<p>
+A seção 5.13 determina que
+os dados do ENDS e suas
+atualizações sejam claramente
+distinguíveis das demais
+informações apresentadas.
+</p>
+
+<p>
+A resolução inclui nessa
+distinção os elementos
+relacionados no Apêndice 3,
+que serão estudados durante
+a integração das informações
+de navegação.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+Após um desligamento,
+o ECDIS não deve necessariamente
+retornar ao Standard Display.
+</p>
+
+<p>
+O requisito da seção 5.4
+refere-se às configurações
+mais recentes selecionadas
+manualmente.
+</p>
+
+<p>
+O retorno ao Standard Display
+mediante uma única ação
+constitui outro requisito,
+estabelecido pela seção 5.3.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Display Settings</strong> —
+Configurações de apresentação.
+</li>
+
+<li>
+<strong>Single Operator Action</strong> —
+Uma única ação do operador.
+</li>
+
+<li>
+<strong>Cursor Picking</strong> —
+Seleção de uma posição pelo cursor.
+</li>
+
+<li>
+<strong>Pick Report</strong> —
+Consulta às informações associadas
+a objetos cartográficos.
+</li>
+
+<li>
+<strong>On Demand</strong> —
+Sob demanda.
+</li>
+
+<li>
+<strong>Information Content</strong> —
+Conteúdo informacional.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), Anexo 22,
+páginas 5 e 6,
+seções 5.1 a 5.6 e 5.11 a 5.13.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 17 — DISPLAY BASE
+========================================= -->
+
+<section
+class="topico-aula"
+id="display-base"
+data-topico-id="display-base"
+>
+
+<h2>
+17. Display Base
+</h2>
+
+<div class="widget">
+
+<p>
+A definição de Display Base
+encontra-se na seção 3.6
+da MSC.530(106).
+</p>
+
+<p>
+Corresponde ao conteúdo cartográfico
+especificado no Apêndice 2
+que não pode ser removido
+da apresentação.
+</p>
+
+<p>
+A própria resolução esclarece
+que essa categoria não foi
+concebida para ser suficiente
+à navegação segura.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Definição fundamental
+</h3>
+
+<p>
+O Display Base é um conjunto
+de informações cartográficas
+permanentemente apresentado.
+</p>
+
+<p>
+Sua permanência na tela
+não significa que seu conteúdo
+seja suficiente para o planejamento
+ou o monitoramento seguro
+da derrota.
+</p>
+
+</div>
+
+
+<h3>
+17.1. Coastline — High Water
+</h3>
+
+<p>
+Linha de costa correspondente
+à preamar, conforme a informação
+cartográfica disponível.
+</p>
+
+<p>
+É importante distinguir
+a linha de costa da drying line,
+que integra o Standard Display.
+</p>
+
+
+<h3>
+17.2. Own Ship's Safety Contour
+</h3>
+
+<p>
+Contorno de segurança
+do próprio navio.
+</p>
+
+<p>
+O contorno de segurança
+constitui uma referência
+fundamental para a distinção
+entre águas consideradas
+seguras e inseguras
+segundo o parâmetro
+selecionado no equipamento.
+</p>
+
+<p>
+Sua determinação e suas
+limitações serão aprofundadas
+na Parte 4.
+</p>
+
+
+<h3>
+17.3. Isolated Underwater Dangers
+</h3>
+
+<p>
+Perigos submarinos isolados
+com profundidades inferiores
+ao Safety Contour e situados
+dentro das águas seguras
+definidas por esse contorno.
+</p>
+
+<p>
+A localização desses perigos
+dentro da área considerada
+segura constitui uma condição
+expressamente indicada
+no Apêndice 2.
+</p>
+
+<p>
+Isso evita que a classificação
+geral da área como segura
+oculte a existência de
+determinados perigos isolados.
+</p>
+
+
+<h3>
+17.4. Other Isolated Dangers
+</h3>
+
+<p>
+Perigos isolados situados
+dentro das águas seguras
+definidas pelo Safety Contour.
+</p>
+
+<p>
+A resolução apresenta como
+exemplos estruturas fixas
+e cabos aéreos.
+</p>
+
+<p>
+Essa categoria não se restringe
+a perigos submersos.
+</p>
+
+
+<h3>
+17.5. Scale, Range and North Arrow
+</h3>
+
+<p>
+Escala, alcance da apresentação
+e seta indicadora do norte.
+</p>
+
+<p>
+Esses elementos permitem
+interpretar as dimensões
+e a orientação espacial
+da apresentação cartográfica.
+</p>
+
+
+<h3>
+17.6. Units of Depth and Height
+</h3>
+
+<p>
+Unidades de profundidade
+e de altura.
+</p>
+
+<p>
+A identificação das unidades
+é indispensável para interpretar
+corretamente os valores
+apresentados.
+</p>
+
+<p>
+A unidade de medida não deve
+ser confundida com o nível
+de referência utilizado
+para determinar profundidades
+ou alturas.
+</p>
+
+
+<h3>
+17.7. Display Mode
+</h3>
+
+<p>
+Modo de apresentação
+do equipamento.
+</p>
+
+<p>
+Sua identificação integra
+o conjunto de informações
+permanentes estabelecido
+pelo Apêndice 2.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 740 510"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p3-base-titulo"
+>
+
+<title id="ecdis-p3-base-titulo">
+Representação conceitual dos elementos
+do Display Base
+</title>
+
+<rect
+x="5" y="5"
+width="730" height="500"
+rx="16"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<rect
+x="25" y="50"
+width="690" height="380"
+rx="8"
+fill="#f8fafc"
+stroke="#526d82"
+/>
+
+<!-- ÁREA DE ÁGUAS RASAS -->
+
+<path
+d="M25 50 H290
+L310 115 L265 185
+L295 250 L245 320
+L275 430 H25 Z"
+fill="#9bcde5"
+/>
+
+<!-- TERRA -->
+
+<path
+d="M25 50 H145
+L170 115 L125 185
+L155 250 L105 320
+L135 430 H25 Z"
+fill="#e8d7a4"
+stroke="#735c35"
+stroke-width="2"
+/>
+
+<!-- SAFETY CONTOUR -->
+
+<path
+d="M290 50
+L310 115 L265 185
+L295 250 L245 320
+L275 430"
+fill="none"
+stroke="#17324d"
+stroke-width="5"
+/>
+
+<!-- PERIGO SUBMARINO ISOLADO -->
+
+<circle
+cx="465" cy="170"
+r="17"
+fill="#ffffff"
+stroke="#7c3aed"
+stroke-width="4"
+/>
+
+<circle
+cx="465" cy="164"
+r="4"
+fill="#17324d"
+/>
+
+<circle
+cx="465" cy="176"
+r="4"
+fill="#17324d"
+/>
+
+<!-- ESTRUTURA FIXA ESQUEMÁTICA -->
+
+<rect
+x="545" y="275"
+width="24" height="24"
+fill="#17324d"
+/>
+
+<!-- SETA NORTE -->
+
+<path
+d="M675 115 V65
+M663 85 L675 65 L687 85"
+fill="none"
+stroke="#17324d"
+stroke-width="3"
+/>
+
+<g font-family="Arial, sans-serif">
+
+<text
+x="370" y="33"
+text-anchor="middle"
+font-size="22"
+font-weight="bold"
+fill="#17324d"
+>
+DISPLAY BASE
+</text>
+
+<text
+x="675" y="60"
+text-anchor="middle"
+font-size="17"
+font-weight="bold"
+fill="#17324d"
+>
+N
+</text>
+
+<text
+x="65" y="220"
+font-size="17"
+font-weight="bold"
+fill="#735c35"
+>
+TERRA
+</text>
+
+<text
+x="190" y="210"
+font-size="15"
+fill="#17324d"
+>
+Águas
+</text>
+
+<text
+x="190" y="230"
+font-size="15"
+fill="#17324d"
+>
+rasas
+</text>
+
+<path
+d="M310 115 L365 85 H485"
+fill="none"
+stroke="#526d82"
+stroke-width="1.5"
+/>
+
+<text
+x="370" y="78"
+font-size="16"
+font-weight="bold"
+fill="#17324d"
+>
+Safety Contour
+</text>
+
+<text
+x="465" y="210"
+text-anchor="middle"
+font-size="15"
+fill="#17324d"
+>
+Perigo submarino isolado
+</text>
+
+<text
+x="557" y="320"
+text-anchor="middle"
+font-size="15"
+fill="#17324d"
+>
+Estrutura fixa
+</text>
+
+<text
+x="480" y="380"
+text-anchor="middle"
+font-size="17"
+fill="#52617a"
+>
+Águas definidas como seguras
+</text>
+
+<rect
+x="25" y="445"
+width="690" height="42"
+rx="6"
+fill="#17324d"
+/>
+
+<text
+x="370" y="472"
+text-anchor="middle"
+font-size="16"
+fill="#ffffff"
+>
+1:10 000 | Depth: m | Height: m | North-up
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 17 — Representação didática
+de elementos integrantes do Display Base.
+As cores e os símbolos são esquemáticos
+e não reproduzem integralmente
+a biblioteca oficial da IHO.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+O Apêndice 2 não inclui
+todas as boias, todas as
+sondagens ou todos os
+perigos cartográficos
+na categoria Display Base.
+</p>
+
+<p>
+A inclusão dos perigos
+isolados mencionados
+nos itens 1.3 e 1.4
+está relacionada à sua
+localização nas águas
+seguras definidas pelo
+Safety Contour.
+</p>
+
+<p>
+Para os perigos submarinos
+do item 1.3, existe ainda
+a condição de profundidade
+inferior ao contorno
+de segurança.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Display Base</strong> —
+Conteúdo cartográfico permanente.
+</li>
+
+<li>
+<strong>Coastline</strong> —
+Linha de costa.
+</li>
+
+<li>
+<strong>High Water</strong> —
+Preamar.
+</li>
+
+<li>
+<strong>Isolated Underwater Danger</strong> —
+Perigo submarino isolado.
+</li>
+
+<li>
+<strong>Fixed Structure</strong> —
+Estrutura fixa.
+</li>
+
+<li>
+<strong>Overhead Wire</strong> —
+Cabo aéreo.
+</li>
+
+<li>
+<strong>North Arrow</strong> —
+Seta indicadora do norte.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seção 3.6,
+seção 5.5 e Apêndice 2,
+item 1, página 15 do Anexo 22.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 18 — STANDARD DISPLAY
+========================================= -->
+
+<section
+class="topico-aula"
+id="standard-display"
+data-topico-id="standard-display"
+>
+
+<h2>
+18. Standard Display
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 3.5 da MSC.530(106)
+define o Standard Display
+como o modo de apresentação
+destinado a ser utilizado
+como mínimo durante
+o planejamento e o monitoramento
+da derrota.
+</p>
+
+<p>
+Seu conteúdo é estabelecido
+no item 2 do Apêndice 2.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Relação entre as categorias
+</h3>
+
+<p>
+O Standard Display contém
+integralmente o Display Base,
+acrescido de outros elementos
+cartográficos especificados
+pela resolução.
+</p>
+
+<p>
+Portanto, o Display Base
+está contido no Standard Display.
+</p>
+
+</div>
+
+
+<h3>
+18.1. Display Base
+</h3>
+
+<p>
+Todos os elementos permanentes
+estabelecidos no item 1
+do Apêndice 2.
+</p>
+
+
+<h3>
+18.2. Drying Line
+</h3>
+
+<p>
+Linha que delimita a extensão
+da área que pode ficar
+descoberta na baixa-mar,
+conforme a referência
+cartográfica utilizada.
+</p>
+
+<p>
+Permite identificar
+a transição entre a área
+intermareal e a região
+que permanece submersa
+segundo a representação
+da carta.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 740 340"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p3-drying-titulo"
+>
+
+<title id="ecdis-p3-drying-titulo">
+Diferença entre linha de costa
+e drying line
+</title>
+
+<rect
+x="5" y="5"
+width="730" height="330"
+rx="16"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<!-- TERRENO -->
+
+<path
+d="M25 65 H155
+L230 110 L330 175
+L450 225 L590 260
+L715 275 V310 H25 Z"
+fill="#d6bd88"
+stroke="#735c35"
+stroke-width="2"
+/>
+
+<!-- ÁGUA -->
+
+<path
+d="M330 175 H715
+V275 L590 260
+L450 225 Z"
+fill="#9bcde5"
+fill-opacity="0.8"
+/>
+
+<!-- PREAMAR -->
+
+<line
+x1="25" y1="110"
+x2="715" y2="110"
+stroke="#2563eb"
+stroke-width="2"
+stroke-dasharray="8 5"
+/>
+
+<!-- BAIXA-MAR -->
+
+<line
+x1="25" y1="175"
+x2="715" y2="175"
+stroke="#146b70"
+stroke-width="2"
+stroke-dasharray="8 5"
+/>
+
+<!-- ÁREA INTERMAREAL -->
+
+<path
+d="M230 110 L330 175 H230 Z"
+fill="#86efac"
+fill-opacity="0.65"
+/>
+
+<g
+font-family="Arial, sans-serif"
+fill="#17324d"
+>
+
+<text
+x="370" y="32"
+text-anchor="middle"
+font-size="20"
+font-weight="bold"
+>
+COASTLINE × DRYING LINE
+</text>
+
+<circle
+cx="230" cy="110"
+r="5"
+fill="#17324d"
+/>
+
+<path
+d="M230 110 V65 H95"
+fill="none"
+stroke="#17324d"
+/>
+
+<text
+x="40" y="58"
+font-size="16"
+font-weight="bold"
+>
+Coastline
+</text>
+
+<circle
+cx="330" cy="175"
+r="5"
+fill="#17324d"
+/>
+
+<path
+d="M330 175 V140 H430"
+fill="none"
+stroke="#17324d"
+/>
+
+<text
+x="435" y="145"
+font-size="16"
+font-weight="bold"
+>
+Drying line
+</text>
+
+<text
+x="570" y="100"
+font-size="16"
+fill="#2563eb"
+>
+Preamar
+</text>
+
+<text
+x="570" y="165"
+font-size="16"
+fill="#146b70"
+>
+Baixa-mar
+</text>
+
+<path
+d="M275 140 L190 240 H100"
+fill="none"
+stroke="#526d82"
+/>
+
+<text
+x="55" y="265"
+font-size="16"
+font-weight="bold"
+>
+Área intermareal
+</text>
+
+<text
+x="370" y="325"
+text-anchor="middle"
+font-size="13"
+>
+Corte transversal esquemático
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 18 — Distinção conceitual entre
+a linha de costa de preamar e a drying line.
+Os níveis apresentados são ilustrativos
+e não estabelecem um datum universal.
+</figcaption>
+
+</figure>
+
+
+<h3>
+18.3. Buoys, Beacons and Other Aids
+</h3>
+
+<p>
+Boias, balizas, outros auxílios
+à navegação e estruturas fixas.
+</p>
+
+<p>
+Esses elementos são fundamentais
+para a identificação das
+referências utilizadas
+durante a navegação costeira,
+a aproximação e a praticagem.
+</p>
+
+<p>
+A inclusão de uma estrutura
+fixa no Display Base pode
+decorrer da condição específica
+de perigo isolado estabelecida
+no item 1.4 do Apêndice 2.
+</p>
+
+
+<h3>
+18.4. Boundaries of Fairways and Channels
+</h3>
+
+<p>
+Limites de vias navegáveis,
+canais e outras áreas
+de navegação relacionadas.
+</p>
+
+<p>
+A representação dos limites
+do canal não deve ser
+interpretada isoladamente
+como garantia de profundidade
+suficiente para o navio.
+</p>
+
+<p>
+A avaliação depende também
+das informações batimétricas,
+das condições hidrográficas
+e dos parâmetros operacionais.
+</p>
+
+
+<h3>
+18.5. Visual and Radar Conspicuous Features
+</h3>
+
+<p>
+Feições conspícuas visualmente
+ou detectáveis de maneira
+destacada pelo radar.
+</p>
+
+<p>
+Essas referências podem
+auxiliar na identificação
+da posição do navio
+e na comparação entre
+a informação cartográfica
+e as observações realizadas
+durante a navegação.
+</p>
+
+<p>
+Não se deve confundir
+a representação cartográfica
+de uma feição conspícua
+ao radar com a imagem radar
+recebida em tempo real.
+</p>
+
+
+<h3>
+18.6. Prohibited and Restricted Areas
+</h3>
+
+<p>
+Áreas proibidas e áreas
+sujeitas a restrições.
+</p>
+
+<p>
+A representação dos limites
+dessas áreas permite
+identificar a existência
+de condições especiais
+aplicáveis à navegação.
+</p>
+
+<p>
+A natureza específica
+da restrição pode exigir
+a consulta aos atributos
+do objeto e às informações
+complementares pertinentes.
+</p>
+
+
+<h3>
+18.7. Chart Scale Boundaries
+</h3>
+
+<p>
+Limites das áreas cartográficas
+associadas a diferentes escalas.
+</p>
+
+<p>
+Esses limites auxiliam
+na identificação de mudanças
+na cobertura e no nível
+de detalhamento cartográfico.
+</p>
+
+<p>
+A existência de diferentes
+escalas em uma região
+não significa necessariamente
+que os dados hidrográficos
+tenham sido obtidos
+na mesma época ou com
+a mesma qualidade.
+</p>
+
+
+<h3>
+18.8. Indication of Cautionary Notes
+</h3>
+
+<p>
+Indicação da existência
+de notas de precaução.
+</p>
+
+<p>
+O Standard Display inclui
+a indicação dessas notas.
+</p>
+
+<p>
+O conteúdo das notas,
+por sua vez, está relacionado
+na categoria All Other Information.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Indication × Contents
+</h3>
+
+<p>
+<strong>Indication of cautionary notes:</strong>
+Standard Display.
+</p>
+
+<p>
+<strong>Contents of cautionary notes:</strong>
+All Other Information.
+</p>
+
+<p>
+A resolução distingue
+a indicação da existência
+da nota de seu conteúdo
+informacional.
+</p>
+
+</div>
+
+
+<h3>
+18.9. Ships' Routeing Systems and Ferry Routes
+</h3>
+
+<p>
+Sistemas de organização
+do tráfego marítimo
+e rotas de embarcações
+de transporte por ferry.
+</p>
+
+<p>
+Os sistemas de organização
+do tráfego podem incluir,
+conforme a informação
+cartográfica disponível,
+elementos relacionados
+a esquemas de separação
+de tráfego e outras
+medidas de organização
+da navegação.
+</p>
+
+
+<h3>
+18.10. Archipelagic Sea Lanes
+</h3>
+
+<p>
+Rotas marítimas arquipelágicas.
+</p>
+
+<p>
+Constituem o último elemento
+expressamente relacionado
+na categoria Standard Display
+do Apêndice 2.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 740 480"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p3-standard-titulo"
+>
+
+<title id="ecdis-p3-standard-titulo">
+Representação conceitual
+do Standard Display
+</title>
+
+<rect
+x="5" y="5"
+width="730" height="470"
+rx="16"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<rect
+x="25" y="50"
+width="690" height="370"
+rx="8"
+fill="#f8fafc"
+stroke="#526d82"
+/>
+
+<!-- ÁGUAS RASAS -->
+
+<path
+d="M25 50 H280
+L310 135 L260 220
+L285 310 L250 420 H25 Z"
+fill="#9bcde5"
+/>
+
+<!-- TERRA -->
+
+<path
+d="M25 50 H140
+L170 135 L120 220
+L145 310 L110 420 H25 Z"
+fill="#e8d7a4"
+stroke="#735c35"
+stroke-width="2"
+/>
+
+<!-- DRYING LINE -->
+
+<path
+d="M175 50
+L205 135 L155 220
+L180 310 L145 420"
+fill="none"
+stroke="#146b70"
+stroke-width="2"
+stroke-dasharray="5 4"
+/>
+
+<!-- SAFETY CONTOUR -->
+
+<path
+d="M280 50
+L310 135 L260 220
+L285 310 L250 420"
+fill="none"
+stroke="#17324d"
+stroke-width="4"
+/>
+
+<!-- LIMITES DO CANAL -->
+
+<path
+d="M365 50 V420
+M485 50 V420"
+fill="none"
+stroke="#7c3aed"
+stroke-width="2"
+stroke-dasharray="8 5"
+/>
+
+<!-- BOIAS -->
+
+<g stroke="#17324d" stroke-width="1.5">
+
+<circle cx="365" cy="125" r="8" fill="#dc2626"/>
+<circle cx="365" cy="235" r="8" fill="#dc2626"/>
+<circle cx="365" cy="345" r="8" fill="#dc2626"/>
+
+<circle cx="485" cy="125" r="8" fill="#16a34a"/>
+<circle cx="485" cy="235" r="8" fill="#16a34a"/>
+<circle cx="485" cy="345" r="8" fill="#16a34a"/>
+
+</g>
+
+<!-- ÁREA RESTRITA -->
+
+<rect
+x="535" y="95"
+width="145" height="100"
+fill="#f5d0fe"
+fill-opacity="0.6"
+stroke="#a21caf"
+stroke-width="2"
+stroke-dasharray="7 4"
+/>
+
+<!-- ROTA FERRY -->
+
+<path
+d="M285 365 H705"
+stroke="#7c3aed"
+stroke-width="2"
+stroke-dasharray="10 5"
+/>
+
+<!-- NOTA -->
+
+<circle
+cx="600" cy="265"
+r="15"
+fill="#ffffff"
+stroke="#17324d"
+stroke-width="2"
+/>
+
+<g font-family="Arial, sans-serif">
+
+<text
+x="370" y="33"
+text-anchor="middle"
+font-size="22"
+font-weight="bold"
+fill="#17324d"
+>
+STANDARD DISPLAY
+</text>
+
+<text
+x="425" y="95"
+text-anchor="middle"
+font-size="15"
+font-weight="bold"
+fill="#17324d"
+>
+Canal
+</text>
+
+<text
+x="607" y="135"
+text-anchor="middle"
+font-size="15"
+fill="#86198f"
+>
+Área
+</text>
+
+<text
+x="607" y="157"
+text-anchor="middle"
+font-size="15"
+fill="#86198f"
+>
+restrita
+</text>
+
+<text
+x="600" y="272"
+text-anchor="middle"
+font-size="20"
+font-weight="bold"
+fill="#17324d"
+>
+i
+</text>
+
+<text
+x="600" y="305"
+text-anchor="middle"
+font-size="14"
+fill="#17324d"
+>
+Indicação de nota
+</text>
+
+<text
+x="580" y="395"
+font-size="15"
+fill="#7c3aed"
+>
+Ferry route
+</text>
+
+<rect
+x="25" y="435"
+width="690" height="30"
+rx="5"
+fill="#17324d"
+/>
+
+<text
+x="370" y="455"
+text-anchor="middle"
+font-size="15"
+fill="#ffffff"
+>
+Display Base + elementos do Standard Display
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 19 — Exemplos esquemáticos
+de elementos adicionados ao Display Base
+para constituir o Standard Display.
+A figura não reproduz integralmente
+a simbologia oficial da IHO.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+O Standard Display constitui
+a apresentação destinada
+a ser utilizada como mínimo
+durante o planejamento
+e o monitoramento da derrota.
+</p>
+
+<p>
+Isso não significa que
+seu conteúdo seja suficiente
+para todas as situações
+operacionais.
+</p>
+
+<p>
+Em águas restritas,
+informações adicionais
+podem ser indispensáveis
+à avaliação da segurança
+da navegação.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Standard Display</strong> —
+Apresentação padronizada.
+</li>
+
+<li>
+<strong>Drying Line</strong> —
+Linha delimitadora da área
+que pode ficar descoberta.
+</li>
+
+<li>
+<strong>Fairway</strong> —
+Via ou faixa navegável.
+</li>
+
+<li>
+<strong>Beacon</strong> —
+Baliza.
+</li>
+
+<li>
+<strong>Conspicuous Feature</strong> —
+Feição conspícua ou destacada.
+</li>
+
+<li>
+<strong>Chart Scale Boundary</strong> —
+Limite de escala cartográfica.
+</li>
+
+<li>
+<strong>Cautionary Note</strong> —
+Nota de precaução.
+</li>
+
+<li>
+<strong>Ships' Routeing System</strong> —
+Sistema de organização
+do tráfego marítimo.
+</li>
+
+<li>
+<strong>Archipelagic Sea Lane</strong> —
+Rota marítima arquipelágica.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seção 3.5
+e Apêndice 2, item 2,
+página 15 do Anexo 22.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 19 — ALL OTHER INFORMATION
+========================================= -->
+
+<section
+class="topico-aula"
+id="all-other-information"
+data-topico-id="all-other-information"
+>
+
+<h2>
+19. All Other Information
+</h2>
+
+<div class="widget">
+
+<p>
+O item 3 do Apêndice 2
+estabelece a categoria
+All Other Information.
+</p>
+
+<p>
+As informações dessa categoria
+devem poder ser apresentadas
+individualmente, sob demanda.
+</p>
+
+<p>
+A resolução fornece uma
+relação de exemplos,
+não uma lista exaustiva
+de todos os dados adicionais
+que podem existir na
+System Database.
+</p>
+
+
+<h3>
+19.1. Spot Soundings
+</h3>
+
+<p>
+Sondagens pontuais.
+</p>
+
+<p>
+Correspondem aos valores
+de profundidade associados
+a determinadas posições
+geográficas.
+</p>
+
+<p>
+São particularmente importantes
+na avaliação de regiões
+com limitações batimétricas.
+</p>
+
+<p>
+Entretanto, não integram
+obrigatoriamente o Display Base
+ou o Standard Display.
+</p>
+
+<p>
+Sua relação com o Safety Depth
+será estudada na Parte 4.
+</p>
+
+
+<h3>
+19.2. Submarine Cables and Pipelines
+</h3>
+
+<p>
+Cabos submarinos e tubulações
+submarinas.
+</p>
+
+<p>
+Essas informações podem ser
+especialmente relevantes
+durante operações de fundeio,
+planejamento de contingências
+e outras atividades que
+envolvam interação com
+o fundo marinho.
+</p>
+
+
+<h3>
+19.3. Details of All Isolated Dangers
+</h3>
+
+<p>
+Detalhes de todos os
+perigos isolados.
+</p>
+
+<p>
+É necessário distinguir
+a representação obrigatória
+de determinados perigos
+no Display Base dos detalhes
+adicionais associados
+aos perigos cartográficos.
+</p>
+
+
+<h3>
+19.4. Details of Aids to Navigation
+</h3>
+
+<p>
+Detalhes dos auxílios
+à navegação.
+</p>
+
+<p>
+Podem incluir características
+descritivas associadas
+aos objetos, conforme
+os dados disponíveis.
+</p>
+
+<p>
+A representação de uma boia
+ou de uma baliza no
+Standard Display não significa
+que todos os seus atributos
+estejam simultaneamente
+visíveis.
+</p>
+
+
+<h3>
+19.5. Contents of Cautionary Notes
+</h3>
+
+<p>
+Conteúdo das notas
+de precaução.
+</p>
+
+<p>
+A consulta dessas informações
+permite identificar
+as condições descritas
+nas notas cartográficas.
+</p>
+
+
+<h3>
+19.6. ENC Edition Date
+</h3>
+
+<p>
+Data de edição da ENC.
+</p>
+
+<p>
+A data de edição permite
+identificar a edição
+do produto cartográfico
+utilizado.
+</p>
+
+<p>
+Não deve ser confundida
+com a data do levantamento
+hidrográfico que originou
+determinada informação.
+</p>
+
+
+<h3>
+19.7. Most Recent Chart Update Number
+</h3>
+
+<p>
+Número da atualização
+cartográfica mais recente.
+</p>
+
+<p>
+Essa informação auxilia
+na identificação da situação
+de atualização do produto.
+</p>
+
+<p>
+A análise completa dos
+registros de atualização
+será realizada na Parte 9.
+</p>
+
+
+<h3>
+19.8. Magnetic Variation
+</h3>
+
+<p>
+Declinação magnética.
+</p>
+
+<p>
+Corresponde à diferença
+angular entre as direções
+do norte verdadeiro
+e do norte magnético.
+</p>
+
+<p>
+Não deve ser confundida
+com o desvio da agulha
+magnética provocado
+pelas influências magnéticas
+do próprio navio.
+</p>
+
+
+<h3>
+19.9. Graticule
+</h3>
+
+<p>
+Reticulado geográfico
+constituído por meridianos
+e paralelos.
+</p>
+
+<p>
+Auxilia na interpretação
+das coordenadas geográficas
+e na identificação espacial
+das informações apresentadas.
+</p>
+
+
+<h3>
+19.10. Place Names
+</h3>
+
+<p>
+Nomes geográficos.
+</p>
+
+<p>
+Correspondem às denominações
+associadas aos locais
+e às feições geográficas
+representadas na carta.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 740 490"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p3-categorias-titulo"
+>
+
+<title id="ecdis-p3-categorias-titulo">
+Relação entre as três categorias
+de apresentação cartográfica
+</title>
+
+<rect
+x="5" y="5"
+width="730" height="480"
+rx="16"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+>
+
+<rect
+x="30" y="30"
+width="680" height="410"
+rx="16"
+fill="#e2e8f0"
+stroke="#52617a"
+stroke-width="2"
+/>
+
+<text
+x="370" y="60"
+font-size="22"
+font-weight="bold"
+fill="#17324d"
+>
+INFORMAÇÕES DISPONÍVEIS
+</text>
+
+<rect
+x="65" y="85"
+width="610" height="240"
+rx="12"
+fill="#dbeafe"
+stroke="#174a70"
+stroke-width="2"
+/>
+
+<text
+x="370" y="115"
+font-size="22"
+font-weight="bold"
+fill="#17324d"
+>
+STANDARD DISPLAY
+</text>
+
+<rect
+x="110" y="135"
+width="520" height="95"
+rx="10"
+fill="#17324d"
+/>
+
+<text
+x="370" y="170"
+font-size="24"
+font-weight="bold"
+fill="#ffffff"
+>
+DISPLAY BASE
+</text>
+
+<text
+x="370" y="200"
+font-size="17"
+fill="#ffffff"
+>
+Não pode ser removido
+</text>
+
+<text
+x="370" y="265"
+font-size="17"
+fill="#17324d"
+>
+Boias, limites de canais,
+áreas restritas...
+</text>
+
+<text
+x="370" y="295"
+font-size="15"
+fill="#17324d"
+>
+Mínimo previsto para planejamento
+e monitoramento
+</text>
+
+<text
+x="370" y="365"
+font-size="21"
+font-weight="bold"
+fill="#17324d"
+>
+ALL OTHER INFORMATION
+</text>
+
+<text
+x="370" y="395"
+font-size="16"
+fill="#17324d"
+>
+Sondagens, detalhes, cabos,
+notas e outros dados
+</text>
+
+<text
+x="370" y="420"
+font-size="15"
+fill="#17324d"
+>
+Apresentação individual sob demanda
+</text>
+
+<text
+x="370" y="465"
+font-size="13"
+fill="#52617a"
+>
+Relação conceitual baseada no Apêndice 2
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 20 — Relação entre Display Base,
+Standard Display e informações adicionais
+disponíveis sob demanda.
+</figcaption>
+
+</figure>
+
+
+<div class="destaque">
+
+<h3>
+Classificação normativa — revisão comparativa
+</h3>
+
+<p>
+<strong>Display Base:</strong>
+linha de costa de preamar,
+Safety Contour, perigos isolados
+nas condições especificadas,
+escala, alcance, seta do norte,
+unidades e modo de apresentação.
+</p>
+
+<p>
+<strong>Standard Display:</strong>
+Display Base, drying line,
+auxílios à navegação,
+limites de canais,
+feições conspícuas,
+áreas proibidas e restritas,
+limites de escala,
+indicação de notas,
+sistemas de organização
+do tráfego, rotas de ferry
+e rotas marítimas arquipelágicas.
+</p>
+
+<p>
+<strong>All Other Information:</strong>
+sondagens pontuais,
+cabos e tubulações submarinas,
+detalhes dos perigos,
+detalhes dos auxílios,
+conteúdo das notas,
+data de edição da ENC,
+número da atualização mais recente,
+declinação magnética,
+reticulado geográfico
+e nomes geográficos,
+entre outras informações.
+</p>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+As sondagens pontuais
+não integram obrigatoriamente
+o Standard Display.
+</p>
+
+<p>
+A declinação magnética
+também não integra
+obrigatoriamente essa categoria.
+</p>
+
+<p>
+O Safety Contour,
+por outro lado,
+integra o Display Base.
+</p>
+
+<p>
+A resolução distingue
+a representação de determinados
+objetos dos detalhes
+associados a esses objetos.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Spot Sounding</strong> —
+Sondagem pontual.
+</li>
+
+<li>
+<strong>Submarine Cable</strong> —
+Cabo submarino.
+</li>
+
+<li>
+<strong>Pipeline</strong> —
+Tubulação.
+</li>
+
+<li>
+<strong>ENC Edition Date</strong> —
+Data de edição da ENC.
+</li>
+
+<li>
+<strong>Chart Update Number</strong> —
+Número da atualização cartográfica.
+</li>
+
+<li>
+<strong>Magnetic Variation</strong> —
+Declinação magnética.
+</li>
+
+<li>
+<strong>Graticule</strong> —
+Reticulado geográfico.
+</li>
+
+<li>
+<strong>Place Names</strong> —
+Nomes geográficos.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), Apêndice 2,
+item 3, páginas 15 e 16
+do Anexo 22.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 20 — PERSONALIZAÇÃO
+========================================= -->
+
+<section
+class="topico-aula"
+id="personalizacao-display-ecdis"
+data-topico-id="personalizacao-display-ecdis"
+>
+
+<h2>
+20. Customization and Information Overload
+</h2>
+
+<div class="widget">
+
+<p>
+A possibilidade de selecionar
+informações cartográficas
+constitui uma importante
+característica do ECDIS.
+</p>
+
+<p>
+Entretanto, a personalização
+da apresentação pode introduzir
+dois problemas operacionais
+distintos:
+</p>
+
+<ul>
+
+<li>
+Excesso de informações.
+</li>
+
+<li>
+Supressão de informações relevantes.
+</li>
+
+</ul>
+
+
+<h3>
+20.1. Information Overload
+</h3>
+
+<p>
+Information Overload corresponde
+à sobrecarga de informações
+disponibilizadas ao operador.
+</p>
+
+<p>
+No ECDIS, a apresentação
+simultânea de numerosos
+símbolos, sondagens,
+textos e informações
+adicionais pode dificultar
+a identificação dos elementos
+mais relevantes para
+a situação de navegação.
+</p>
+
+<p>
+O problema não decorre
+necessariamente da ausência
+de informações, mas da
+dificuldade de selecionar
+e interpretar aquelas
+que são operacionalmente
+importantes.
+</p>
+
+
+<h3>
+20.2. Display Clutter
+</h3>
+
+<p>
+Display Clutter corresponde
+à poluição ou congestão
+visual da apresentação.
+</p>
+
+<p>
+Pode ocorrer quando
+numerosos elementos gráficos
+competem pelo mesmo espaço
+na tela.
+</p>
+
+<p>
+A congestão visual pode
+contribuir para a sobrecarga
+informacional, embora
+os dois conceitos não
+sejam integralmente
+equivalentes.
+</p>
+
+
+<h3>
+20.3. Excessive Decluttering
+</h3>
+
+<p>
+A redução excessiva
+das informações apresentadas
+também pode comprometer
+a interpretação da situação
+de navegação.
+</p>
+
+<p>
+Uma apresentação visualmente
+simples não constitui,
+por si só, uma apresentação
+adequada à operação.
+</p>
+
+<p>
+A seleção deve considerar
+a fase da viagem,
+a proximidade dos perigos
+e as necessidades específicas
+do planejamento ou
+monitoramento.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 750 320"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p3-clutter-titulo"
+>
+
+<title id="ecdis-p3-clutter-titulo">
+Comparação entre apresentação
+insuficiente, adequada e congestionada
+</title>
+
+<rect
+x="5" y="5"
+width="740" height="310"
+rx="15"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<g font-family="Arial, sans-serif">
+
+<!-- PAINEL 1 -->
+
+<rect
+x="20" y="55"
+width="225" height="190"
+rx="6"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<path
+d="M20 55 H75
+L95 115 L65 175
+L80 245 H20 Z"
+fill="#e8d7a4"
+stroke="#735c35"
+/>
+
+<path
+d="M155 235 V65"
+stroke="#7c3aed"
+stroke-width="3"
+stroke-dasharray="8 4"
+/>
+
+<!-- PAINEL 2 -->
+
+<rect
+x="262" y="55"
+width="225" height="190"
+rx="6"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<path
+d="M262 55 H317
+L337 115 L307 175
+L322 245 H262 Z"
+fill="#e8d7a4"
+stroke="#735c35"
+/>
+
+<path
+d="M345 55 L365 115
+L335 175 L350 245"
+fill="none"
+stroke="#17324d"
+stroke-width="3"
+/>
+
+<path
+d="M397 235 V65"
+stroke="#7c3aed"
+stroke-width="3"
+stroke-dasharray="8 4"
+/>
+
+<g fill="#dc2626">
+
+<circle cx="375" cy="105" r="5"/>
+<circle cx="375" cy="175" r="5"/>
+
+</g>
+
+<g fill="#16a34a">
+
+<circle cx="420" cy="105" r="5"/>
+<circle cx="420" cy="175" r="5"/>
+
+</g>
+
+<circle
+cx="450" cy="135"
+r="9"
+fill="#ffffff"
+stroke="#7c3aed"
+stroke-width="2"
+/>
+
+<!-- PAINEL 3 -->
+
+<rect
+x="504" y="55"
+width="225" height="190"
+rx="6"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<path
+d="M504 55 H559
+L579 115 L549 175
+L564 245 H504 Z"
+fill="#e8d7a4"
+stroke="#735c35"
+/>
+
+<path
+d="M587 55 L607 115
+L577 175 L592 245"
+fill="none"
+stroke="#17324d"
+stroke-width="3"
+/>
+
+<path
+d="M639 235 V65"
+stroke="#7c3aed"
+stroke-width="3"
+stroke-dasharray="8 4"
+/>
+
+<g font-size="12" fill="#17324d">
+
+<text x="580" y="75">12</text>
+<text x="610" y="85">14</text>
+<text x="650" y="75">16</text>
+<text x="680" y="95">18</text>
+<text x="590" y="110">10</text>
+<text x="620" y="125">15</text>
+<text x="660" y="115">19</text>
+<text x="700" y="135">20</text>
+<text x="580" y="155">9</text>
+<text x="610" y="165">13</text>
+<text x="655" y="155">18</text>
+<text x="680" y="180">21</text>
+<text x="590" y="195">11</text>
+<text x="620" y="210">16</text>
+<text x="650" y="225">17</text>
+<text x="690" y="230">22</text>
+
+</g>
+
+<path
+d="M580 85 H710
+M580 145 H710
+M580 205 H710"
+stroke="#52617a"
+stroke-width="1.5"
+stroke-dasharray="4 3"
+/>
+
+<g
+text-anchor="middle"
+font-size="16"
+font-weight="bold"
+>
+
+<text x="132" y="35" fill="#991b1b">
+INSUFICIENTE
+</text>
+
+<text x="374" y="35" fill="#146b70">
+SELECIONADA
+</text>
+
+<text x="616" y="35" fill="#991b1b">
+CONGESTIONADA
+</text>
+
+</g>
+
+<g
+text-anchor="middle"
+font-size="13"
+fill="#17324d"
+>
+
+<text x="132" y="270">
+Informações relevantes
+</text>
+
+<text x="132" y="290">
+não apresentadas
+</text>
+
+<text x="374" y="270">
+Informações selecionadas
+</text>
+
+<text x="374" y="290">
+conforme a operação
+</text>
+
+<text x="616" y="270">
+Excesso de elementos
+</text>
+
+<text x="616" y="290">
+visuais simultâneos
+</text>
+
+</g>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 21 — Comparação conceitual
+entre diferentes níveis de informação
+na apresentação.
+A figura central não constitui
+uma configuração universal
+de segurança para o ECDIS.
+</figcaption>
+
+</figure>
+
+
+<h3>
+20.4. Remoção de informações do Standard Display
+</h3>
+
+<p>
+A seção 10.5 da MSC.530(106)
+estabelece um requisito
+específico para a personalização
+do Standard Display.
+</p>
+
+<p>
+Caso categorias de informações
+integrantes do Standard Display
+sejam removidas para personalizar
+a apresentação, essa condição
+deve ser permanentemente indicada.
+</p>
+
+<p>
+A identificação das categorias
+removidas deve ser apresentada
+sob demanda.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Permanent Indication × On Demand
+</h3>
+
+<p>
+<strong>Indicação permanente:</strong>
+existência de categorias
+do Standard Display removidas.
+</p>
+
+<p>
+<strong>Sob demanda:</strong>
+identificação das categorias
+que foram removidas.
+</p>
+
+<p>
+A resolução estabelece
+requisitos diferentes
+para essas duas informações.
+</p>
+
+</div>
+
+
+<h3>
+20.5. Aplicação operacional na praticagem
+</h3>
+
+<p>
+Durante a troca de informações
+entre o comandante e o prático,
+é importante que a configuração
+do ECDIS seja compreendida
+pelos integrantes da equipe
+do passadiço.
+</p>
+
+<p>
+A existência de uma derrota
+previamente carregada
+não garante que todas
+as informações relevantes
+para sua avaliação
+estejam visíveis.
+</p>
+
+<p>
+A configuração utilizada
+durante a navegação
+em mar aberto pode
+necessitar de alterações
+para a aproximação
+ou para a navegação
+em águas restritas.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção do Prático
+</h3>
+
+<p>
+Não confundir uma tela
+com poucas informações
+com uma tela necessariamente
+segura.
+</p>
+
+<p>
+Também não presumir
+que a apresentação
+de todas as informações
+disponíveis seja sempre
+a configuração mais adequada.
+</p>
+
+<p>
+O objetivo operacional
+é assegurar a disponibilidade
+e a interpretação das
+informações relevantes
+para a situação de navegação.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Customization</strong> —
+Personalização.
+</li>
+
+<li>
+<strong>Information Overload</strong> —
+Sobrecarga informacional.
+</li>
+
+<li>
+<strong>Display Clutter</strong> —
+Congestão visual.
+</li>
+
+<li>
+<strong>Decluttering</strong> —
+Redução da congestão visual.
+</li>
+
+<li>
+<strong>Permanent Indication</strong> —
+Indicação permanente.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seções 5.3,
+5.5 e 10.5;
+Bridge Procedures Guide,
+6ª edição, seção 5.13.1.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 21 — ESCALA CARTOGRÁFICA
+========================================= -->
+
+<section
+class="topico-aula"
+id="escala-cartografica-ecdis"
+data-topico-id="escala-cartografica-ecdis"
+>
+
+<h2>
+21. Scale — Escala cartográfica
+</h2>
+
+<div class="widget">
+
+<p>
+A interpretação da escala
+constitui um dos fundamentos
+da utilização segura
+da cartografia eletrônica.
+</p>
+
+<p>
+Diferentemente da carta
+náutica em papel,
+a apresentação eletrônica
+permite modificar dinamicamente
+a escala de visualização.
+</p>
+
+<p>
+Essa possibilidade não
+modifica automaticamente
+a quantidade, a precisão
+ou a qualidade dos dados
+hidrográficos disponíveis.
+</p>
+
+
+<h3>
+21.1. Relação de escala
+</h3>
+
+<p>
+A escala cartográfica
+expressa a relação entre
+uma distância representada
+na carta e a distância
+correspondente na realidade.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Expressão matemática
+</h3>
+
+<p>
+<strong>
+E = d / D = 1 / M
+</strong>
+</p>
+
+<p>
+Onde:
+</p>
+
+<ul>
+
+<li>
+<strong>E:</strong>
+escala cartográfica.
+</li>
+
+<li>
+<strong>d:</strong>
+distância representada.
+</li>
+
+<li>
+<strong>D:</strong>
+distância real correspondente.
+</li>
+
+<li>
+<strong>M:</strong>
+denominador da escala.
+</li>
+
+</ul>
+
+<p>
+As distâncias d e D
+devem ser expressas
+na mesma unidade.
+</p>
+
+</div>
+
+
+<h3>
+21.2. Larger Scale × Smaller Scale
+</h3>
+
+<p>
+Uma escala maior possui
+um denominador menor.
+</p>
+
+<p>
+Uma escala menor possui
+um denominador maior.
+</p>
+
+<p>
+Por exemplo:
+</p>
+
+<ul>
+
+<li>
+1:5 000 é uma escala
+maior que 1:20 000.
+</li>
+
+<li>
+1:20 000 é uma escala
+maior que 1:100 000.
+</li>
+
+</ul>
+
+<p>
+Em condições comparáveis,
+uma carta produzida
+em escala maior é destinada
+a representar uma região
+com maior detalhamento.
+</p>
+
+<p>
+Entretanto, ampliar
+a apresentação de uma
+mesma ENC não equivale
+a obter dados produzidos
+originalmente em escala maior.
+</p>
+
+
+<h3>
+21.3. Exemplo numérico
+</h3>
+
+<p>
+Considere uma distância
+real de 200 metros.
+</p>
+
+<p>
+Convertendo para centímetros:
+</p>
+
+<p>
+<strong>
+200 m = 20 000 cm
+</strong>
+</p>
+
+<p>
+Em uma representação
+na escala 1:20 000:
+</p>
+
+<p>
+<strong>
+d = 20 000 / 20 000
+</strong>
+</p>
+
+<p>
+<strong>
+d = 1 cm
+</strong>
+</p>
+
+<p>
+Na escala 1:5 000:
+</p>
+
+<p>
+<strong>
+d = 20 000 / 5 000
+</strong>
+</p>
+
+<p>
+<strong>
+d = 4 cm
+</strong>
+</p>
+
+<p>
+A distância representada
+torna-se quatro vezes maior.
+</p>
+
+<p>
+Entretanto, se ambas
+as apresentações utilizarem
+a mesma base cartográfica,
+a ampliação não cria
+novas informações
+sobre o fundo marinho.
+</p>
+
+<p>
+O exemplo pressupõe
+uma representação física
+correspondente à escala
+indicada.
+</p>
+
+
+<h3>
+21.4. Compilation Scale
+</h3>
+
+<p>
+Compilation Scale corresponde
+à escala de compilação
+dos dados cartográficos.
+</p>
+
+<p>
+Está relacionada à escala
+para a qual os dados
+foram compilados e
+organizados cartograficamente.
+</p>
+
+<p>
+Não deve ser interpretada
+como uma medida isolada
+da precisão do levantamento
+hidrográfico.
+</p>
+
+
+<h3>
+21.5. Display Scale
+</h3>
+
+<p>
+Display Scale corresponde
+à escala utilizada
+na apresentação atual
+do equipamento.
+</p>
+
+<p>
+Pode ser diferente
+da escala associada
+aos dados cartográficos
+utilizados.
+</p>
+
+<p>
+A seção 5.7 da MSC.530(106)
+estabelece que deve ser
+possível alterar a escala
+de apresentação em
+intervalos apropriados.
+</p>
+
+<p>
+A resolução apresenta
+como exemplos a utilização
+de valores de escala
+cartográfica ou de alcances
+expressos em milhas náuticas.
+</p>
+
+
+<h3>
+21.6. Scale and Range
+</h3>
+
+<p>
+A escala expressa
+uma relação entre
+distâncias representadas
+e distâncias reais.
+</p>
+
+<p>
+O alcance, ou range,
+está relacionado à extensão
+espacial apresentada,
+conforme a definição
+utilizada pelo equipamento.
+</p>
+
+<p>
+Embora estejam relacionados,
+escala e alcance não
+são conceitos idênticos.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 740 370"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p3-scale-titulo"
+>
+
+<title id="ecdis-p3-scale-titulo">
+Ampliação da representação
+de uma mesma informação cartográfica
+</title>
+
+<rect
+x="5" y="5"
+width="730" height="360"
+rx="16"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+>
+
+<text
+x="370" y="32"
+font-size="20"
+font-weight="bold"
+fill="#17324d"
+>
+ESCALA DE APRESENTAÇÃO
+</text>
+
+<rect
+x="25" y="65"
+width="330" height="220"
+rx="8"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<rect
+x="385" y="65"
+width="330" height="220"
+rx="8"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<!-- DISTÂNCIA MENOR -->
+
+<circle cx="170" cy="165" r="7" fill="#17324d"/>
+<circle cx="210" cy="165" r="7" fill="#17324d"/>
+
+<line
+x1="170" y1="165"
+x2="210" y2="165"
+stroke="#17324d"
+stroke-width="3"
+/>
+
+<!-- DISTÂNCIA AMPLIADA -->
+
+<circle cx="470" cy="165" r="7" fill="#17324d"/>
+<circle cx="630" cy="165" r="7" fill="#17324d"/>
+
+<line
+x1="470" y1="165"
+x2="630" y2="165"
+stroke="#17324d"
+stroke-width="3"
+/>
+
+<g font-size="17" fill="#17324d">
+
+<text x="190" y="95" font-weight="bold">
+1:20 000
+</text>
+
+<text x="550" y="95" font-weight="bold">
+1:5 000
+</text>
+
+<text x="190" y="145">
+200 m
+</text>
+
+<text x="550" y="145">
+200 m
+</text>
+
+<text x="190" y="225">
+Representação menor
+</text>
+
+<text x="550" y="225">
+Representação ampliada
+</text>
+
+</g>
+
+<rect
+x="45" y="305"
+width="650" height="42"
+rx="7"
+fill="#17324d"
+/>
+
+<text
+x="370" y="331"
+font-size="16"
+fill="#ffffff"
+>
+A ampliação não aumenta a precisão dos dados
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 22 — Efeito conceitual
+da mudança de escala sobre
+a representação de uma mesma distância.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+Maior escala significa
+menor denominador.
+</p>
+
+<p>
+Uma apresentação ampliada
+não implica necessariamente
+maior precisão cartográfica.
+</p>
+
+<p>
+É necessário distinguir
+a escala de apresentação
+da escala de compilação
+dos dados utilizados.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Compilation Scale</strong> —
+Escala de compilação.
+</li>
+
+<li>
+<strong>Display Scale</strong> —
+Escala de apresentação.
+</li>
+
+<li>
+<strong>Larger Scale</strong> —
+Escala maior.
+</li>
+
+<li>
+<strong>Smaller Scale</strong> —
+Escala menor.
+</li>
+
+<li>
+<strong>Range</strong> —
+Alcance.
+</li>
+
+<li>
+<strong>Zoom In</strong> —
+Ampliação da apresentação.
+</li>
+
+<li>
+<strong>Zoom Out</strong> —
+Redução da apresentação.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seções 5.7 e 6;
+Navegação: A Ciência e a Arte,
+Volume I, Capítulo 2.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 22 — OVERSCALE E SCAMIN
+========================================= -->
+
+<section
+class="topico-aula"
+id="overscale-scamin"
+data-topico-id="overscale-scamin"
+>
+
+<h2>
+22. Overscale, Larger Scale ENC e SCAMIN
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 6.1 da MSC.530(106)
+estabelece três condições
+distintas relacionadas
+à escala cartográfica
+para as quais o ECDIS
+deve fornecer uma indicação.
+</p>
+
+<p>
+A compreensão das diferenças
+entre essas condições
+é especialmente importante
+para a interpretação
+dos requisitos normativos.
+</p>
+
+
+<h3>
+22.1. Overscale — Seção 6.1.1
+</h3>
+
+<p>
+O ECDIS deve fornecer
+uma indicação quando
+a informação estiver
+sendo apresentada
+em escala maior que
+aquela contida na ENC.
+</p>
+
+<p>
+Essa condição é denominada
+Overscale.
+</p>
+
+<p>
+Considere uma ENC
+associada à escala
+1:20 000.
+</p>
+
+<p>
+Se a apresentação
+for ampliada para
+1:5 000 utilizando
+os mesmos dados,
+a informação estará
+sendo apresentada
+em escala quatro vezes
+maior.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Fator de ampliação
+</h3>
+
+<p>
+<strong>
+F = Mcomp / Mdisp
+</strong>
+</p>
+
+<p>
+Onde:
+</p>
+
+<ul>
+
+<li>
+Mcomp — denominador
+da escala de compilação.
+</li>
+
+<li>
+Mdisp — denominador
+da escala de apresentação.
+</li>
+
+</ul>
+
+<p>
+No exemplo:
+</p>
+
+<p>
+<strong>
+F = 20 000 / 5 000 = 4
+</strong>
+</p>
+
+<p>
+A representação linear
+foi ampliada quatro vezes.
+</p>
+
+<p>
+Esse cálculo é uma
+demonstração didática,
+não uma fórmula de
+classificação de alertas
+estabelecida pela resolução.
+</p>
+
+</div>
+
+
+<h3>
+22.2. Consequências do Overscale
+</h3>
+
+<p>
+A ampliação excessiva
+pode produzir uma percepção
+visual de precisão superior
+àquela efetivamente
+disponível nos dados.
+</p>
+
+<p>
+Linhas de costa,
+contornos batimétricos
+e limites cartográficos
+podem parecer mais
+detalhados na tela,
+sem que novas informações
+tenham sido acrescentadas.
+</p>
+
+<p>
+A ampliação também
+aumenta a representação
+gráfica das incertezas
+espaciais associadas
+aos dados.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 740 360"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p3-overscale-titulo"
+>
+
+<title id="ecdis-p3-overscale-titulo">
+Efeito do overscale
+sobre uma mesma informação
+cartográfica
+</title>
+
+<rect
+x="5" y="5"
+width="730" height="350"
+rx="16"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<rect
+x="25" y="60"
+width="330" height="230"
+rx="8"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<rect
+x="385" y="60"
+width="330" height="230"
+rx="8"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<!-- OBJETO NA ESCALA ORIGINAL -->
+
+<circle
+cx="190" cy="170"
+r="18"
+fill="#fca5a5"
+fill-opacity="0.5"
+stroke="#b91c1c"
+stroke-width="2"
+stroke-dasharray="5 4"
+/>
+
+<circle
+cx="190" cy="170"
+r="5"
+fill="#17324d"
+/>
+
+<!-- OBJETO AMPLIADO -->
+
+<circle
+cx="550" cy="170"
+r="72"
+fill="#fca5a5"
+fill-opacity="0.5"
+stroke="#b91c1c"
+stroke-width="2"
+stroke-dasharray="5 4"
+/>
+
+<circle
+cx="550" cy="170"
+r="5"
+fill="#17324d"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+fill="#17324d"
+>
+
+<text x="370" y="32"
+font-size="22"
+font-weight="bold">
+OVERSCALE
+</text>
+
+<text x="190" y="90"
+font-size="17"
+font-weight="bold">
+1:20 000
+</text>
+
+<text x="550" y="90"
+font-size="17"
+font-weight="bold">
+1:5 000
+</text>
+
+<text x="190" y="265"
+font-size="15">
+Representação original
+</text>
+
+<text x="550" y="265"
+font-size="15">
+Mesmos dados ampliados
+</text>
+
+<text x="370" y="320"
+font-size="16"
+font-weight="bold"
+fill="#991b1b">
+A incerteza real permanece inalterada
+</text>
+
+<text x="370" y="342"
+font-size="13">
+Círculos ilustrativos de incerteza posicional
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 23 — Ampliação gráfica
+de uma incerteza posicional hipotética.
+Os círculos são didáticos e não
+representam uma categoria CATZOC
+ou um símbolo obrigatório do ECDIS.
+</figcaption>
+
+</figure>
+
+
+<h3>
+22.3. Larger Scale ENC Available — Seção 6.1.2
+</h3>
+
+<p>
+O ECDIS deve fornecer
+uma indicação quando
+a posição do próprio navio
+estiver coberta por uma ENC
+de escala maior que
+aquela proporcionada
+pela apresentação.
+</p>
+
+<p>
+Essa condição deve ser
+distinguida do Overscale.
+</p>
+
+<p>
+Considere a seguinte situação:
+</p>
+
+<ul>
+
+<li>
+Escala de apresentação:
+1:50 000.
+</li>
+
+<li>
+ENC de escala maior
+disponível para a posição
+do navio: 1:10 000.
+</li>
+
+</ul>
+
+<p>
+Nesse caso, existe
+informação cartográfica
+de escala maior
+para a posição
+do próprio navio.
+</p>
+
+<p>
+A condição não significa,
+necessariamente, que
+a informação atualmente
+apresentada esteja ampliada
+além de sua escala
+de compilação.
+</p>
+
+
+<h3>
+22.4. Scale Minimum for Display — Seção 6.1.3
+</h3>
+
+<p>
+O ECDIS deve fornecer
+uma indicação quando
+informações na posição
+do próprio navio
+não estiverem sendo
+apresentadas em razão
+da aplicação da escala
+mínima de apresentação.
+</p>
+
+<p>
+Na arquitetura tradicional
+das ENC S-57,
+o atributo SCAMIN
+está relacionado
+a esse mecanismo
+de seleção por escala.
+</p>
+
+
+<h3>
+22.5. SCAMIN — Scale Minimum
+</h3>
+
+<p>
+O SCAMIN estabelece
+uma condição de escala
+para a apresentação
+de determinadas informações
+cartográficas.
+</p>
+
+<p>
+Sua utilização contribui
+para evitar que objetos
+destinados a escalas
+maiores sejam apresentados
+indiscriminadamente
+em visualizações de
+escala menor.
+</p>
+
+<p>
+A aplicação do atributo
+deve respeitar as regras
+de apresentação pertinentes
+da IHO.
+</p>
+
+<p>
+Nem todos os elementos
+cartográficos estão
+sujeitos ao mesmo
+comportamento de supressão
+por escala.
+</p>
+
+
+<h3>
+22.6. Exemplo conceitual de SCAMIN
+</h3>
+
+<p>
+Considere um objeto
+hipotético com SCAMIN
+correspondente a 1:20 000.
+</p>
+
+<p>
+Em uma apresentação
+na escala 1:50 000,
+o objeto pode ser
+suprimido em decorrência
+da aplicação do atributo.
+</p>
+
+<p>
+Ao selecionar uma escala
+maior, como 1:10 000,
+o objeto torna-se
+elegível para apresentação,
+desde que as demais
+condições de apresentação
+sejam satisfeitas.
+</p>
+
+<p>
+A supressão gráfica
+não significa que o objeto
+tenha sido excluído
+da base de dados.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 740 360"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p3-scamin-titulo"
+>
+
+<title id="ecdis-p3-scamin-titulo">
+Exemplo conceitual
+de seleção por escala mínima
+</title>
+
+<rect
+x="5" y="5"
+width="730" height="350"
+rx="16"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+>
+
+<text
+x="370" y="32"
+font-size="21"
+font-weight="bold"
+fill="#17324d"
+>
+SCAMIN HIPOTÉTICO — 1:20 000
+</text>
+
+<rect
+x="25" y="60"
+width="330" height="210"
+rx="8"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<rect
+x="385" y="60"
+width="330" height="210"
+rx="8"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<path
+d="M25 60 H100
+L135 130 L95 200
+L115 270 H25 Z"
+fill="#e8d7a4"
+stroke="#735c35"
+/>
+
+<path
+d="M385 60 H460
+L495 130 L455 200
+L475 270 H385 Z"
+fill="#e8d7a4"
+stroke="#735c35"
+/>
+
+<circle
+cx="550" cy="155"
+r="11"
+fill="#7c3aed"
+stroke="#17324d"
+stroke-width="2"
+/>
+
+<text
+x="190" y="90"
+font-size="18"
+font-weight="bold"
+fill="#17324d"
+>
+1:50 000
+</text>
+
+<text
+x="550" y="90"
+font-size="18"
+font-weight="bold"
+fill="#17324d"
+>
+1:10 000
+</text>
+
+<text
+x="190" y="230"
+font-size="16"
+fill="#17324d"
+>
+Objeto não apresentado
+</text>
+
+<text
+x="550" y="230"
+font-size="16"
+fill="#17324d"
+>
+Objeto apresentado
+</text>
+
+<rect
+x="45" y="290"
+width="650" height="48"
+rx="8"
+fill="#17324d"
+/>
+
+<text
+x="370" y="320"
+font-size="16"
+fill="#ffffff"
+>
+O objeto permanece na base de dados
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 24 — Exemplo simplificado
+de aplicação do conceito SCAMIN.
+A apresentação efetiva depende
+das demais regras IHO aplicáveis.
+</figcaption>
+
+</figure>
+
+
+<h3>
+22.7. Escala de apresentação e verificações automáticas
+</h3>
+
+<p>
+A seção 11.2 da MSC.530(106)
+estabelece que os dados
+de maior escala disponíveis
+na System Database para
+a área considerada
+devem ser utilizados
+pelo ECDIS nas condições
+especificadas pela resolução.
+</p>
+
+<p>
+O requisito abrange
+os alertas ou indicações
+de cruzamento do Safety Contour,
+entrada em área proibida
+e os alertas e indicações
+relacionados no Apêndice 5.
+</p>
+
+<p>
+Portanto, para essas
+verificações, a escala
+dos dados utilizados
+pelo processamento
+não deve ser confundida
+com a escala escolhida
+para apresentação na tela.
+</p>
+
+<p>
+A resolução não estabelece,
+nesse item, que todas
+as funções do ECDIS
+devam utilizar
+indiscriminadamente
+os dados de maior escala.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+As três condições da seção 6.1
+</h3>
+
+<p>
+<strong>6.1.1 — Overscale:</strong>
+informação apresentada
+em escala maior que
+aquela contida na ENC.
+</p>
+
+<p>
+<strong>6.1.2 — Larger Scale ENC:</strong>
+posição do próprio navio
+coberta por uma ENC
+de escala maior que
+a proporcionada pela
+apresentação.
+</p>
+
+<p>
+<strong>6.1.3 — Scale Minimum:</strong>
+informação na posição
+do próprio navio
+não apresentada devido
+à aplicação da escala
+mínima de apresentação.
+</p>
+
+<p>
+Nas três condições,
+a seção 6.1 estabelece
+uma indicação.
+</p>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A MSC.530(106) utiliza
+o termo Indication
+para as condições
+estabelecidas na seção 6.1.
+</p>
+
+<p>
+Não se deve substituir
+esse termo automaticamente
+por Alarm ou Warning.
+</p>
+
+<p>
+Também não se deve
+confundir a condição
+de Overscale com
+a disponibilidade
+de uma ENC de escala
+maior ou com a supressão
+de informações por
+escala mínima.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Overscale</strong> —
+Apresentação em escala
+superior à dos dados.
+</li>
+
+<li>
+<strong>Larger Scale ENC Available</strong> —
+ENC de escala maior disponível.
+</li>
+
+<li>
+<strong>SCAMIN</strong> —
+Atributo relacionado à escala
+mínima de apresentação.
+</li>
+
+<li>
+<strong>Scale Minimum for Display</strong> —
+Escala mínima para apresentação.
+</li>
+
+<li>
+<strong>Positional Uncertainty</strong> —
+Incerteza posicional.
+</li>
+
+<li>
+<strong>Indication</strong> —
+Indicação.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência principal:</strong>
+MSC.530(106), seção 6.1,
+itens 6.1.1 a 6.1.3,
+e seção 11.2.
+</p>
+
+<p>
+A explicação do atributo
+SCAMIN constitui uma
+complementação conceitual
+relacionada à cartografia S-57.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 23 — ORIENTAÇÃO DA APRESENTAÇÃO
+========================================= -->
+
+<section
+class="topico-aula"
+id="orientacao-display-ecdis"
+data-topico-id="orientacao-display-ecdis"
+>
+
+<h2>
+23. Display Orientation — Orientação da apresentação
+</h2>
+
+<div class="widget">
+
+<p>
+A orientação da apresentação
+determina qual direção
+geográfica ou referência
+angular será posicionada
+na parte superior da tela.
+</p>
+
+<p>
+Esse conceito deve ser
+distinguido do modo
+de movimento da apresentação,
+que será estudado
+no próximo tópico.
+</p>
+
+
+<h3>
+23.1. North-up
+</h3>
+
+<p>
+No modo North-up,
+o norte verdadeiro
+permanece orientado
+para a parte superior
+da apresentação.
+</p>
+
+<p>
+A orientação da carta
+permanece associada
+ao referencial geográfico,
+independentemente
+do aproamento instantâneo
+do navio.
+</p>
+
+<p>
+A seção 8.1 da MSC.530(106)
+estabelece que deve ser
+sempre possível apresentar
+as informações da
+System Database
+na orientação North-up.
+</p>
+
+
+<h3>
+23.2. Head-up
+</h3>
+
+<p>
+Na orientação Head-up,
+a referência superior
+da apresentação está
+associada ao aproamento
+do próprio navio.
+</p>
+
+<p>
+Essa orientação pode
+facilitar determinadas
+comparações entre
+a situação apresentada
+e a percepção visual
+a partir do passadiço.
+</p>
+
+<p>
+Entretanto, mudanças
+de aproamento podem
+exigir alterações
+na orientação gráfica
+da apresentação.
+</p>
+
+
+<h3>
+23.3. Course-up
+</h3>
+
+<p>
+Na orientação Course-up,
+a parte superior
+da apresentação está
+associada a uma referência
+de rumo selecionada.
+</p>
+
+<p>
+A implementação dessa
+referência pode variar
+conforme o equipamento.
+</p>
+
+<p>
+O Course-up não deve
+ser confundido com
+o Head-up, pois a
+referência selecionada
+de rumo não precisa
+coincidir continuamente
+com o aproamento
+instantâneo do navio.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 750 330"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p3-orientacao-titulo"
+>
+
+<title id="ecdis-p3-orientacao-titulo">
+Comparação entre North-up,
+Head-up e Course-up
+</title>
+
+<defs>
+
+<g id="ecdis-p3-orientacao-navio">
+
+<path
+d="M0 -30 L-12 20
+L0 28 L12 20 Z"
+fill="#17324d"
+/>
+
+</g>
+
+<g id="ecdis-p3-orientacao-norte">
+
+<path
+d="M0 -70 V-100
+M-6 -90 L0 -100 L6 -90"
+fill="none"
+stroke="#2563eb"
+stroke-width="2.5"
+/>
+
+<text
+x="0" y="-108"
+text-anchor="middle"
+font-family="Arial"
+font-size="14"
+font-weight="bold"
+fill="#2563eb"
+>
+N
+</text>
+
+</g>
+
+</defs>
+
+<rect
+x="5" y="5"
+width="740" height="320"
+rx="16"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<g fill="#dbeafe" stroke="#526d82">
+
+<circle cx="130" cy="160" r="110"/>
+<circle cx="375" cy="160" r="110"/>
+<circle cx="620" cy="160" r="110"/>
+
+</g>
+
+<!-- NORTH-UP -->
+
+<g transform="translate(130 160)">
+
+<use href="#ecdis-p3-orientacao-norte"/>
+
+<g transform="rotate(60)">
+
+<use href="#ecdis-p3-orientacao-navio"/>
+
+</g>
+
+<g transform="rotate(30)">
+
+<path
+d="M0 85 V-85"
+stroke="#7c3aed"
+stroke-width="2"
+stroke-dasharray="7 5"
+/>
+
+</g>
+
+</g>
+
+<!-- HEAD-UP -->
+
+<g transform="translate(375 160)">
+
+<g transform="rotate(-60)">
+
+<use href="#ecdis-p3-orientacao-norte"/>
+
+</g>
+
+<use href="#ecdis-p3-orientacao-navio"/>
+
+<g transform="rotate(-30)">
+
+<path
+d="M0 85 V-85"
+stroke="#7c3aed"
+stroke-width="2"
+stroke-dasharray="7 5"
+/>
+
+</g>
+
+</g>
+
+<!-- COURSE-UP -->
+
+<g transform="translate(620 160)">
+
+<g transform="rotate(-30)">
+
+<use href="#ecdis-p3-orientacao-norte"/>
+
+</g>
+
+<g transform="rotate(30)">
+
+<use href="#ecdis-p3-orientacao-navio"/>
+
+</g>
+
+<path
+d="M0 85 V-85"
+stroke="#7c3aed"
+stroke-width="2"
+stroke-dasharray="7 5"
+/>
+
+</g>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+fill="#17324d"
+>
+
+<text x="130" y="30"
+font-size="20"
+font-weight="bold">
+NORTH-UP
+</text>
+
+<text x="375" y="30"
+font-size="20"
+font-weight="bold">
+HEAD-UP
+</text>
+
+<text x="620" y="30"
+font-size="20"
+font-weight="bold">
+COURSE-UP
+</text>
+
+<text x="375" y="295"
+font-size="15">
+Exemplo: aproamento 060°T e rumo de referência 030°T
+</text>
+
+<text x="375" y="315"
+font-size="13"
+fill="#7c3aed">
+Linha tracejada — rumo de referência
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 25 — Representação da mesma
+situação de navegação em três
+orientações distintas.
+</figcaption>
+
+</figure>
+
+
+<h3>
+23.4. Estabilidade da orientação
+</h3>
+
+<p>
+A seção 8.1 permite
+outras orientações
+além de North-up.
+</p>
+
+<p>
+Quando essas outras
+orientações forem
+utilizadas, as alterações
+de orientação devem
+ocorrer em intervalos
+suficientemente grandes
+para evitar uma
+apresentação instável
+das informações
+cartográficas.
+</p>
+
+<p>
+A resolução não estabelece
+nesse item um intervalo
+angular numérico universal
+para essas alterações.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+North-up constitui
+a orientação cuja
+disponibilidade é
+expressamente exigida
+pela seção 8.1.
+</p>
+
+<p>
+Outras orientações
+são permitidas.
+</p>
+
+<p>
+A resolução não exige
+nesse item que todos
+os equipamentos
+implementem obrigatoriamente
+Head-up e Course-up.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>North-up</strong> —
+Norte orientado para cima.
+</li>
+
+<li>
+<strong>Head-up</strong> —
+Aproamento orientado para cima.
+</li>
+
+<li>
+<strong>Course-up</strong> —
+Rumo de referência orientado
+para cima.
+</li>
+
+<li>
+<strong>Display Orientation</strong> —
+Orientação da apresentação.
+</li>
+
+<li>
+<strong>Heading</strong> —
+Aproamento.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seção 8.1,
+página 7 do Anexo 22.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 24 — MODOS DE MOVIMENTO
+========================================= -->
+
+<section
+class="topico-aula"
+id="modos-movimento-ecdis"
+data-topico-id="modos-movimento-ecdis"
+>
+
+<h2>
+24. True Motion e Relative Motion
+</h2>
+
+<div class="widget">
+
+<p>
+Os modos de movimento
+determinam a maneira
+pela qual o deslocamento
+do navio é representado
+em relação à apresentação
+cartográfica.
+</p>
+
+<p>
+Não devem ser confundidos
+com os modos de orientação.
+</p>
+
+
+<h3>
+24.1. True Motion
+</h3>
+
+<p>
+No modo True Motion,
+ou movimento verdadeiro,
+o símbolo do próprio navio
+desloca-se sobre a
+representação cartográfica
+de acordo com seu
+movimento geográfico.
+</p>
+
+<p>
+Entre as atualizações
+da área apresentada,
+as referências geográficas
+fixas permanecem
+estacionárias na tela.
+</p>
+
+<p>
+A seção 8.2 estabelece
+que o ECDIS deve
+disponibilizar o modo
+True Motion.
+</p>
+
+<p>
+Outros modos de movimento
+são permitidos.
+</p>
+
+
+<h3>
+24.2. Relative Motion
+</h3>
+
+<p>
+Em uma apresentação
+típica de movimento relativo,
+o próprio navio permanece
+em uma posição de referência
+na tela, enquanto
+a apresentação cartográfica
+se desloca relativamente
+ao movimento do navio.
+</p>
+
+<p>
+A posição de referência
+do próprio navio
+não precisa estar
+necessariamente no centro
+geométrico da tela.
+</p>
+
+<p>
+O Relative Motion
+constitui um exemplo
+de modo adicional,
+não uma exigência
+expressa da seção 8.2.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 740 540"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p3-motion-titulo"
+>
+
+<title id="ecdis-p3-motion-titulo">
+Comparação entre movimento verdadeiro
+e movimento relativo
+</title>
+
+<defs>
+
+<g id="ecdis-p3-motion-navio">
+
+<path
+d="M0 -15 L-7 10
+L0 14 L7 10 Z"
+fill="#17324d"
+/>
+
+</g>
+
+</defs>
+
+<rect
+x="5" y="5"
+width="730" height="530"
+rx="16"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+fill="#17324d"
+>
+
+<text x="190" y="35"
+font-size="21"
+font-weight="bold">
+TRUE MOTION
+</text>
+
+<text x="550" y="35"
+font-size="21"
+font-weight="bold">
+RELATIVE MOTION
+</text>
+
+</g>
+
+<!-- TEMPO 1 — TRUE MOTION -->
+
+<rect
+x="25" y="55"
+width="330" height="185"
+rx="6"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<path
+d="M25 55 H105
+L135 115 L90 180
+L115 240 H25 Z"
+fill="#e8d7a4"
+stroke="#735c35"
+/>
+
+<circle
+cx="275" cy="105"
+r="9"
+fill="#7c3aed"
+/>
+
+<use
+href="#ecdis-p3-motion-navio"
+transform="translate(190 195)"
+/>
+
+<!-- TEMPO 1 — RELATIVE MOTION -->
+
+<rect
+x="385" y="55"
+width="330" height="185"
+rx="6"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<path
+d="M385 55 H465
+L495 115 L450 180
+L475 240 H385 Z"
+fill="#e8d7a4"
+stroke="#735c35"
+/>
+
+<circle
+cx="635" cy="105"
+r="9"
+fill="#7c3aed"
+/>
+
+<use
+href="#ecdis-p3-motion-navio"
+transform="translate(550 195)"
+/>
+
+<!-- TEMPO 2 — TRUE MOTION -->
+
+<rect
+x="25" y="285"
+width="330" height="185"
+rx="6"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<path
+d="M25 285 H105
+L135 345 L90 410
+L115 470 H25 Z"
+fill="#e8d7a4"
+stroke="#735c35"
+/>
+
+<circle
+cx="275" cy="335"
+r="9"
+fill="#7c3aed"
+/>
+
+<use
+href="#ecdis-p3-motion-navio"
+transform="translate(190 365)"
+/>
+
+<!-- TEMPO 2 — RELATIVE MOTION -->
+
+<rect
+x="385" y="285"
+width="330" height="185"
+rx="6"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<path
+d="M385 285 H445
+L465 345 L495 405
+L450 470 H385 Z"
+fill="#e8d7a4"
+stroke="#735c35"
+/>
+
+<circle
+cx="635" cy="395"
+r="9"
+fill="#7c3aed"
+/>
+
+<use
+href="#ecdis-p3-motion-navio"
+transform="translate(550 425)"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+fill="#17324d"
+>
+
+<text x="370" y="265"
+font-size="16"
+font-weight="bold">
+Deslocamento do navio para o norte
+</text>
+
+<text x="190" y="495"
+font-size="15">
+Navio muda de posição
+</text>
+
+<text x="190" y="515"
+font-size="15">
+Referências fixas permanecem
+</text>
+
+<text x="550" y="495"
+font-size="15">
+Navio mantém posição relativa
+</text>
+
+<text x="550" y="515"
+font-size="15">
+Carta desloca-se na tela
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 26 — Comparação conceitual
+entre True Motion e Relative Motion,
+em duas situações sucessivas,
+mantendo a mesma orientação North-up.
+</figcaption>
+
+</figure>
+
+
+<h3>
+24.3. Orientação e movimento
+</h3>
+
+<p>
+North-up, Head-up
+e Course-up descrevem
+referências de orientação.
+</p>
+
+<p>
+True Motion e Relative Motion
+descrevem formas de
+representar o movimento
+em relação à tela.
+</p>
+
+<p>
+Uma apresentação
+North-up pode utilizar
+True Motion ou outro
+modo de movimento,
+desde que essa combinação
+seja suportada
+pelo equipamento.
+</p>
+
+<p>
+Não existe equivalência
+conceitual obrigatória
+entre North-up
+e True Motion.
+</p>
+
+
+<h3>
+24.4. Automatic Reset — Seção 8.3
+</h3>
+
+<p>
+Durante a utilização
+do True Motion,
+a posição do navio
+pode aproximar-se
+dos limites da
+área apresentada.
+</p>
+
+<p>
+A seção 8.3 estabelece
+que o reposicionamento
+da apresentação e
+a geração da área
+cartográfica vizinha
+devem ocorrer
+automaticamente.
+</p>
+
+<p>
+Essa operação deve
+ocorrer quando o próprio
+navio atingir uma
+distância da borda
+da apresentação
+determinada pelo navegante.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 740 370"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p3-reset-titulo"
+>
+
+<title id="ecdis-p3-reset-titulo">
+Reposicionamento automático
+no modo True Motion
+</title>
+
+<defs>
+
+<marker
+id="ecdis-p3-reset-seta"
+markerWidth="10"
+markerHeight="10"
+refX="8"
+refY="3"
+orient="auto"
+>
+
+<path
+d="M0 0 L0 6 L9 3 Z"
+fill="#17324d"
+/>
+
+</marker>
+
+</defs>
+
+<rect
+x="5" y="5"
+width="730" height="360"
+rx="16"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<rect
+x="25" y="60"
+width="310" height="240"
+rx="8"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<rect
+x="405" y="60"
+width="310" height="240"
+rx="8"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<!-- PRIMEIRA TELA -->
+
+<rect
+x="25" y="60"
+width="310" height="55"
+fill="#fca5a5"
+fill-opacity="0.4"
+/>
+
+<line
+x1="25" y1="115"
+x2="335" y2="115"
+stroke="#b91c1c"
+stroke-width="2"
+stroke-dasharray="7 4"
+/>
+
+<path
+d="M180 115 L168 150
+L180 158 L192 150 Z"
+fill="#17324d"
+/>
+
+<path
+d="M180 245 V160"
+stroke="#7c3aed"
+stroke-width="2"
+stroke-dasharray="6 4"
+/>
+
+<!-- SETA -->
+
+<path
+d="M345 180 H395"
+stroke="#17324d"
+stroke-width="3"
+marker-end="url(#ecdis-p3-reset-seta)"
+/>
+
+<!-- SEGUNDA TELA -->
+
+<rect
+x="405" y="60"
+width="310" height="145"
+fill="#a7f3d0"
+fill-opacity="0.5"
+/>
+
+<path
+d="M560 225 L548 260
+L560 268 L572 260 Z"
+fill="#17324d"
+/>
+
+<path
+d="M560 225 V140"
+stroke="#7c3aed"
+stroke-width="2"
+stroke-dasharray="6 4"
+marker-end="url(#ecdis-p3-reset-seta)"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+fill="#17324d"
+>
+
+<text x="180" y="35"
+font-size="18"
+font-weight="bold">
+ANTES DO RESET
+</text>
+
+<text x="560" y="35"
+font-size="18"
+font-weight="bold">
+APÓS O RESET
+</text>
+
+<text x="180" y="90"
+font-size="15"
+fill="#991b1b">
+Distância selecionada
+</text>
+
+<text x="560" y="100"
+font-size="16"
+font-weight="bold"
+fill="#146b70">
+Área vizinha
+</text>
+
+<text x="560" y="123"
+font-size="16"
+fill="#146b70">
+apresentada
+</text>
+
+<text x="370" y="335"
+font-size="16"
+font-weight="bold">
+Reposicionamento da apresentação
+</text>
+
+<text x="370" y="353"
+font-size="13">
+A posição geográfica real do navio não é alterada
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 27 — Funcionamento conceitual
+do reposicionamento automático
+e da geração da área cartográfica
+vizinha no modo True Motion.
+</figcaption>
+
+</figure>
+
+
+<h3>
+24.5. Manual Adjustment — Seção 8.4
+</h3>
+
+<p>
+Deve ser possível alterar
+manualmente a área
+cartográfica apresentada
+e a posição do próprio
+navio relativamente
+à borda da apresentação.
+</p>
+
+<p>
+Essa funcionalidade
+permite, por exemplo,
+visualizar uma extensão
+maior da área situada
+à frente do navio.
+</p>
+
+<p>
+A alteração da posição
+gráfica do navio
+relativamente à tela
+não significa alterar
+sua posição geográfica
+recebida do sistema
+de posicionamento.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+O modo de movimento
+obrigatoriamente disponível
+segundo a seção 8.2
+é o True Motion.
+</p>
+
+<p>
+A orientação obrigatoriamente
+disponível segundo a seção 8.1
+é North-up.
+</p>
+
+<p>
+São requisitos independentes.
+</p>
+
+<p>
+No True Motion,
+o reposicionamento automático
+deve considerar uma distância
+da borda determinada
+pelo navegante.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>True Motion</strong> —
+Movimento verdadeiro.
+</li>
+
+<li>
+<strong>Relative Motion</strong> —
+Movimento relativo.
+</li>
+
+<li>
+<strong>Own Ship</strong> —
+Próprio navio.
+</li>
+
+<li>
+<strong>Automatic Reset</strong> —
+Reposicionamento automático
+da apresentação.
+</li>
+
+<li>
+<strong>Neighbouring Area</strong> —
+Área cartográfica vizinha.
+</li>
+
+<li>
+<strong>Edge of Display</strong> —
+Borda da apresentação.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seções 8.2,
+8.3 e 8.4,
+página 7 do Anexo 22.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 25 — COBERTURA INADEQUADA
+========================================= -->
+
+<section
+class="topico-aula"
+id="cobertura-cartografica-inadequada"
+data-topico-id="cobertura-cartografica-inadequada"
+>
+
+<h2>
+25. Inadequate ENC Coverage
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 8.5 da MSC.530(106)
+estabelece um requisito
+relacionado à existência
+de áreas para as quais
+não esteja disponível
+uma ENC em escala
+apropriada à navegação.
+</p>
+
+<p>
+Caso a área apresentada
+pelo ECDIS inclua águas
+nessa condição,
+as regiões correspondentes
+devem conter uma indicação
+ao navegante para consultar
+a carta em papel
+ou o modo RCDS.
+</p>
+
+<p>
+A referência ao modo
+RCDS está condicionada
+à sua disponibilidade
+e às condições
+regulamentares aplicáveis.
+</p>
+
+
+<h3>
+25.1. Ausência de ENC e inadequação de escala
+</h3>
+
+<p>
+A inexistência de uma ENC
+em escala apropriada
+não significa necessariamente
+a inexistência absoluta
+de qualquer informação
+cartográfica para
+aquela região.
+</p>
+
+<p>
+Pode existir uma ENC
+de pequena escala
+que não seja adequada
+à operação pretendida.
+</p>
+
+<p>
+Essa distinção é
+especialmente importante
+durante a transição
+entre navegação oceânica,
+costeira e portuária.
+</p>
+
+
+<h3>
+25.2. Aplicação em águas restritas
+</h3>
+
+<p>
+Considere uma aproximação
+portuária para a qual
+exista cobertura
+cartográfica regional,
+mas não esteja disponível
+uma ENC em escala
+apropriada à navegação
+na área pretendida.
+</p>
+
+<p>
+A ampliação da carta
+regional não elimina
+essa inadequação.
+</p>
+
+<p>
+O navegante deve
+identificar a condição
+e avaliar os recursos
+cartográficos apropriados
+à operação.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 740 350"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p3-coverage-titulo"
+>
+
+<title id="ecdis-p3-coverage-titulo">
+Área sem cobertura ENC
+em escala apropriada
+</title>
+
+<defs>
+
+<pattern
+id="ecdis-p3-coverage-hatch"
+width="12"
+height="12"
+patternUnits="userSpaceOnUse"
+patternTransform="rotate(45)"
+>
+
+<line
+x1="0" y1="0"
+x2="0" y2="12"
+stroke="#a16207"
+stroke-width="3"
+/>
+
+</pattern>
+
+</defs>
+
+<rect
+x="5" y="5"
+width="730" height="340"
+rx="16"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<rect
+x="25" y="50"
+width="690" height="240"
+rx="8"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<rect
+x="430" y="50"
+width="285" height="240"
+fill="#fef3c7"
+/>
+
+<rect
+x="430" y="50"
+width="285" height="240"
+fill="url(#ecdis-p3-coverage-hatch)"
+opacity="0.35"
+/>
+
+<line
+x1="430" y1="50"
+x2="430" y2="290"
+stroke="#a16207"
+stroke-width="3"
+stroke-dasharray="8 5"
+/>
+
+<path
+d="M100 210 L300 175 L610 125"
+stroke="#7c3aed"
+stroke-width="3"
+stroke-dasharray="8 5"
+fill="none"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+fill="#17324d"
+>
+
+<text x="370" y="30"
+font-size="21"
+font-weight="bold">
+COBERTURA CARTOGRÁFICA
+</text>
+
+<text x="225" y="95"
+font-size="17"
+font-weight="bold">
+ENC apropriada
+</text>
+
+<text x="570" y="85"
+font-size="16"
+font-weight="bold"
+fill="#78350f">
+Sem ENC em escala
+</text>
+
+<text x="570" y="107"
+font-size="16"
+font-weight="bold"
+fill="#78350f">
+apropriada
+</text>
+
+<rect
+x="455" y="190"
+width="235" height="70"
+rx="8"
+fill="#ffffff"
+stroke="#a16207"
+/>
+
+<text x="572" y="216"
+font-size="16"
+font-weight="bold"
+fill="#78350f">
+INDICATION
+</text>
+
+<text x="572" y="242"
+font-size="15"
+fill="#78350f">
+Paper chart / RCDS
+</text>
+
+<text x="370" y="320"
+font-size="14">
+Representação conceitual da condição da seção 8.5
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 28 — Área para a qual
+não existe ENC em escala
+apropriada à navegação.
+O hachurado e a caixa de indicação
+são recursos didáticos,
+não símbolos oficiais obrigatórios.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A seção 8.5 refere-se
+à ausência de ENC
+em escala apropriada
+à navegação.
+</p>
+
+<p>
+A indicação deve orientar
+o navegante a consultar
+a carta em papel
+ou o modo RCDS.
+</p>
+
+<p>
+Não confundir essa
+condição com a mera
+existência de Overscale
+na apresentação.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>ENC Coverage</strong> —
+Cobertura de ENC.
+</li>
+
+<li>
+<strong>Appropriate Scale</strong> —
+Escala apropriada.
+</li>
+
+<li>
+<strong>Inadequate Coverage</strong> —
+Cobertura inadequada.
+</li>
+
+<li>
+<strong>Paper Chart</strong> —
+Carta náutica em papel.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seção 8.5
+e Apêndice 5.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 26 — CORES E SÍMBOLOS
+========================================= -->
+
+<section
+class="topico-aula"
+id="cores-simbolos-ecdis"
+data-topico-id="cores-simbolos-ecdis"
+>
+
+<h2>
+26. Colours and Symbols
+</h2>
+
+<div class="widget">
+
+<p>
+A padronização das cores
+e dos símbolos constitui
+um elemento essencial
+para a interpretação
+consistente das informações
+cartográficas.
+</p>
+
+<p>
+A seção 9 da MSC.530(106)
+distingue os requisitos
+aplicáveis à representação
+da System Database
+daqueles relacionados
+a outros símbolos
+de navegação.
+</p>
+
+
+<h3>
+26.1. IHO Colours and Symbols
+</h3>
+
+<p>
+A seção 9.1 estabelece
+que as cores e os símbolos
+recomendados pela IHO
+devem ser utilizados
+para representar
+as informações da
+System Database.
+</p>
+
+<p>
+A nota de referência
+associada ao item
+menciona a publicação
+S-52, o catálogo
+de apresentação da S-101
+e a S-98.
+</p>
+
+<p>
+A padronização permite
+que os dados cartográficos
+sejam apresentados
+segundo regras técnicas
+aplicáveis, independentemente
+das diferenças existentes
+entre fabricantes.
+</p>
+
+
+<h3>
+26.2. IMO Navigational Symbols
+</h3>
+
+<p>
+A seção 9.2 estabelece
+que as demais cores
+e símbolos, não abrangidos
+pela seção 9.1,
+devem atender aos
+requisitos aplicáveis
+dos padrões IMO
+para símbolos de navegação.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+IHO × IMO
+</h3>
+
+<p>
+<strong>Seção 9.1:</strong>
+cores e símbolos
+recomendados pela IHO
+para representar
+a System Database.
+</p>
+
+<p>
+<strong>Seção 9.2:</strong>
+demais cores e símbolos
+em conformidade com
+os requisitos aplicáveis
+dos padrões IMO
+para símbolos de navegação.
+</p>
+
+</div>
+
+
+<h3>
+26.3. Conditional Portrayal
+</h3>
+
+<p>
+A apresentação gráfica
+de determinados objetos
+pode depender de condições
+operacionais, atributos
+cartográficos e parâmetros
+selecionados no equipamento.
+</p>
+
+<p>
+Isso significa que
+a representação de
+um objeto não precisa
+ser invariável em
+todas as configurações.
+</p>
+
+<p>
+No contexto tradicional
+da S-52, procedimentos
+de simbologia condicional
+são utilizados para
+determinar a apresentação
+de determinadas informações
+segundo condições específicas.
+</p>
+
+<p>
+Um exemplo importante
+está relacionado à
+representação de perigos
+em função dos parâmetros
+de segurança selecionados.
+</p>
+
+<p>
+Esse assunto será
+aprofundado na Parte 4.
+</p>
+
+
+<h3>
+26.4. Day, Dusk and Night
+</h3>
+
+<p>
+As condições de iluminação
+do passadiço variam
+durante a operação
+diurna e noturna.
+</p>
+
+<p>
+Os sistemas ECDIS
+utilizam configurações
+de apresentação adequadas
+a diferentes condições
+de iluminação, segundo
+os padrões aplicáveis.
+</p>
+
+<p>
+A arquitetura tradicional
+de apresentação IHO
+contempla esquemas
+de cores associados
+às condições de dia,
+crepúsculo e noite.
+</p>
+
+<p>
+A alteração do esquema
+de cores não representa
+uma alteração dos dados
+hidrográficos oficiais.
+</p>
+
+<p>
+A seção 10.4 da MSC.530(106)
+exige que as informações
+sejam claramente visíveis
+a mais de um observador,
+nas condições de iluminação
+normalmente encontradas
+no passadiço durante
+o dia e a noite.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 750 280"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p3-colours-titulo"
+>
+
+<title id="ecdis-p3-colours-titulo">
+Representação ilustrativa
+de diferentes condições de iluminação
+</title>
+
+<rect
+x="5" y="5"
+width="740" height="270"
+rx="16"
+fill="#e2e8f0"
+stroke="#94a3b8"
+/>
+
+<!-- DIA -->
+
+<rect
+x="20" y="55"
+width="225" height="170"
+rx="8"
+fill="#e8f4fc"
+stroke="#526d82"
+/>
+
+<path
+d="M20 55 H95
+L120 115 L85 170
+L105 225 H20 Z"
+fill="#e8d7a4"
+stroke="#735c35"
+/>
+
+<path
+d="M145 55 L170 115
+L135 170 L155 225"
+stroke="#17324d"
+stroke-width="3"
+fill="none"
+/>
+
+<circle
+cx="200" cy="150"
+r="7"
+fill="#b91c1c"
+/>
+
+<!-- CREPÚSCULO -->
+
+<rect
+x="262" y="55"
+width="225" height="170"
+rx="8"
+fill="#526d82"
+stroke="#17324d"
+/>
+
+<path
+d="M262 55 H337
+L362 115 L327 170
+L347 225 H262 Z"
+fill="#8a795b"
+stroke="#c0ac83"
+/>
+
+<path
+d="M387 55 L412 115
+L377 170 L397 225"
+stroke="#b7d9e9"
+stroke-width="3"
+fill="none"
+/>
+
+<circle
+cx="442" cy="150"
+r="7"
+fill="#f87171"
+/>
+
+<!-- NOITE -->
+
+<rect
+x="504" y="55"
+width="225" height="170"
+rx="8"
+fill="#142b3d"
+stroke="#17324d"
+/>
+
+<path
+d="M504 55 H579
+L604 115 L569 170
+L589 225 H504 Z"
+fill="#403a2d"
+stroke="#786d52"
+/>
+
+<path
+d="M629 55 L654 115
+L619 170 L639 225"
+stroke="#789db0"
+stroke-width="3"
+fill="none"
+/>
+
+<circle
+cx="684" cy="150"
+r="7"
+fill="#b85d62"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+fill="#17324d"
+>
+
+<text x="132" y="35"
+font-size="20"
+font-weight="bold">
+DAY
+</text>
+
+<text x="374" y="35"
+font-size="20"
+font-weight="bold">
+DUSK
+</text>
+
+<text x="616" y="35"
+font-size="20"
+font-weight="bold">
+NIGHT
+</text>
+
+<text x="375" y="255"
+font-size="14">
+Mesma informação — diferentes condições de apresentação
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 29 — Representação conceitual
+da adaptação da apresentação
+às condições de iluminação.
+As cores utilizadas são ilustrativas
+e não reproduzem as tabelas
+cromáticas oficiais da IHO.
+</figcaption>
+
+</figure>
+
+
+<h3>
+26.5. Own Ship Symbol — Seção 9.3
+</h3>
+
+<p>
+A MSC.530(106) estabelece
+que o ECDIS deve permitir
+ao navegante selecionar
+se o próprio navio
+será apresentado
+em escala verdadeira
+ou como um símbolo.
+</p>
+
+<p>
+A representação em escala
+verdadeira permite
+visualizar as dimensões
+do navio em relação
+à escala cartográfica.
+</p>
+
+<p>
+A representação simbólica
+utiliza uma figura
+convencional que não
+necessariamente corresponde
+às dimensões físicas
+do navio na escala
+apresentada.
+</p>
+
+
+<h3>
+26.6. Exemplo dimensional
+</h3>
+
+<p>
+Considere um navio
+de 300 metros
+de comprimento.
+</p>
+
+<p>
+Na escala 1:10 000,
+se a representação
+corresponder fisicamente
+à escala indicada,
+seu comprimento gráfico
+será:
+</p>
+
+<p>
+<strong>
+d = 300 / 10 000
+</strong>
+</p>
+
+<p>
+<strong>
+d = 0,03 m = 30 mm
+</strong>
+</p>
+
+<p>
+Na escala 1:50 000:
+</p>
+
+<p>
+<strong>
+d = 300 / 50 000
+</strong>
+</p>
+
+<p>
+<strong>
+d = 0,006 m = 6 mm
+</strong>
+</p>
+
+<p>
+A representação em escala
+verdadeira varia
+com a escala utilizada.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 740 340"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p3-ownship-titulo"
+>
+
+<title id="ecdis-p3-ownship-titulo">
+Comparação entre representação
+em escala verdadeira e símbolo
+do próprio navio
+</title>
+
+<rect
+x="5" y="5"
+width="730" height="330"
+rx="16"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<rect
+x="25" y="55"
+width="330" height="230"
+rx="8"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<rect
+x="385" y="55"
+width="330" height="230"
+rx="8"
+fill="#dbeafe"
+stroke="#526d82"
+/>
+
+<!-- NAVIO EM ESCALA -->
+
+<path
+d="M190 75
+Q165 95 165 125
+V245
+Q190 255 215 245
+V125
+Q215 95 190 75 Z"
+fill="#ffffff"
+stroke="#17324d"
+stroke-width="3"
+/>
+
+<line
+x1="145" y1="75"
+x2="145" y2="250"
+stroke="#52617a"
+stroke-width="2"
+/>
+
+<line
+x1="135" y1="75"
+x2="155" y2="75"
+stroke="#52617a"
+stroke-width="2"
+/>
+
+<line
+x1="135" y1="250"
+x2="155" y2="250"
+stroke="#52617a"
+stroke-width="2"
+/>
+
+<!-- SÍMBOLO -->
+
+<path
+d="M550 130 L532 185
+L550 175 L568 185 Z"
+fill="#17324d"
+/>
+
+<circle
+cx="550" cy="170"
+r="4"
+fill="#ffffff"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+fill="#17324d"
+>
+
+<text x="190" y="35"
+font-size="20"
+font-weight="bold">
+TRUE SCALE
+</text>
+
+<text x="550" y="35"
+font-size="20"
+font-weight="bold">
+SYMBOL
+</text>
+
+<text x="105" y="165"
+font-size="15">
+LOA
+</text>
+
+<text x="550" y="225"
+font-size="15">
+Representação convencional
+</text>
+
+<text x="370" y="315"
+font-size="14">
+Representações esquemáticas do próprio navio
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 30 — Distinção conceitual
+entre representação do próprio navio
+em escala verdadeira e representação
+por símbolo.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção do Prático
+</h3>
+
+<p>
+A representação do navio
+em escala verdadeira
+pode auxiliar na
+interpretação espacial
+durante a navegação
+em águas restritas.
+</p>
+
+<p>
+Entretanto, a precisão
+da representação depende
+das informações disponíveis,
+da configuração do equipamento
+e da qualidade dos dados
+cartográficos e de
+posicionamento.
+</p>
+
+<p>
+A figura apresentada
+não constitui uma
+garantia de afastamento
+seguro entre o casco
+e os limites cartográficos.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Colours and Symbols</strong> —
+Cores e símbolos.
+</li>
+
+<li>
+<strong>Conditional Portrayal</strong> —
+Apresentação condicional.
+</li>
+
+<li>
+<strong>Day</strong> —
+Apresentação diurna.
+</li>
+
+<li>
+<strong>Dusk</strong> —
+Apresentação crepuscular.
+</li>
+
+<li>
+<strong>Night</strong> —
+Apresentação noturna.
+</li>
+
+<li>
+<strong>True Scale</strong> —
+Escala verdadeira.
+</li>
+
+<li>
+<strong>Own Ship Symbol</strong> —
+Símbolo do próprio navio.
+</li>
+
+<li>
+<strong>Length Overall — LOA</strong> —
+Comprimento total do navio.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seções 9.1,
+9.2, 9.3 e 10.4;
+Apêndice 1.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 27 — DISPLAY REQUIREMENTS
+========================================= -->
+
+<section
+class="topico-aula"
+id="display-requirements-ecdis"
+data-topico-id="display-requirements-ecdis"
+>
+
+<h2>
+27. Display Requirements
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 10 da MSC.530(106)
+estabelece requisitos
+relacionados à capacidade,
+às dimensões efetivas
+e à legibilidade
+da apresentação
+do ECDIS.
+</p>
+
+
+<h3>
+27.1. Finalidade da apresentação — Seção 10.1
+</h3>
+
+<p>
+O ECDIS deve ser capaz
+de apresentar informações
+para:
+</p>
+
+<ul>
+
+<li>
+Planejamento da derrota
+e tarefas suplementares
+de navegação.
+</li>
+
+<li>
+Monitoramento da derrota.
+</li>
+
+</ul>
+
+<p>
+A resolução distingue
+essas finalidades,
+reconhecendo que o
+equipamento deve atender
+tanto à preparação
+da navegação quanto
+à sua execução.
+</p>
+
+
+<h3>
+27.2. Effective Chart Presentation Size
+</h3>
+
+<p>
+A seção 10.2 estabelece
+que o tamanho efetivo
+da apresentação cartográfica
+destinada ao monitoramento
+da derrota deve ser
+de pelo menos:
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Dimensão mínima normativa
+</h3>
+
+<p>
+<strong>
+270 mm × 270 mm
+</strong>
+</p>
+
+<p>
+Equivalente a:
+</p>
+
+<p>
+<strong>
+27 cm × 27 cm
+</strong>
+</p>
+
+<p>
+O requisito refere-se
+ao tamanho efetivo
+da apresentação cartográfica
+para o monitoramento
+da derrota.
+</p>
+
+</div>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 740 460"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p3-display-size-titulo"
+>
+
+<title id="ecdis-p3-display-size-titulo">
+Dimensão mínima efetiva
+da apresentação cartográfica
+</title>
+
+<rect
+x="5" y="5"
+width="730" height="450"
+rx="16"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<!-- MONITOR -->
+
+<rect
+x="85" y="45"
+width="570" height="350"
+rx="15"
+fill="#17324d"
+/>
+
+<!-- ÁREA CARTOGRÁFICA -->
+
+<rect
+x="105" y="65"
+width="300" height="300"
+fill="#dbeafe"
+stroke="#ffffff"
+stroke-width="2"
+/>
+
+<!-- PAINEL LATERAL -->
+
+<rect
+x="425" y="65"
+width="210" height="300"
+rx="5"
+fill="#334155"
+/>
+
+<path
+d="M105 65 H190
+L220 140 L175 225
+L200 300 L180 365 H105 Z"
+fill="#e8d7a4"
+stroke="#735c35"
+/>
+
+<path
+d="M260 65 L290 140
+L245 225 L270 300
+L250 365"
+fill="none"
+stroke="#17324d"
+stroke-width="3"
+/>
+
+<!-- DIMENSÃO HORIZONTAL -->
+
+<line
+x1="105" y1="415"
+x2="405" y2="415"
+stroke="#17324d"
+stroke-width="2"
+/>
+
+<line
+x1="105" y1="405"
+x2="105" y2="425"
+stroke="#17324d"
+stroke-width="2"
+/>
+
+<line
+x1="405" y1="405"
+x2="405" y2="425"
+stroke="#17324d"
+stroke-width="2"
+/>
+
+<!-- DIMENSÃO VERTICAL -->
+
+<line
+x1="60" y1="65"
+x2="60" y2="365"
+stroke="#17324d"
+stroke-width="2"
+/>
+
+<line
+x1="50" y1="65"
+x2="70" y2="65"
+stroke="#17324d"
+stroke-width="2"
+/>
+
+<line
+x1="50" y1="365"
+x2="70" y2="365"
+stroke="#17324d"
+stroke-width="2"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+>
+
+<text
+x="370" y="28"
+font-size="21"
+font-weight="bold"
+fill="#17324d"
+>
+EFFECTIVE CHART PRESENTATION
+</text>
+
+<text
+x="255" y="200"
+font-size="19"
+font-weight="bold"
+fill="#17324d"
+>
+Área
+</text>
+
+<text
+x="255" y="225"
+font-size="19"
+font-weight="bold"
+fill="#17324d"
+>
+cartográfica
+</text>
+
+<text
+x="530" y="170"
+font-size="17"
+fill="#ffffff"
+>
+Painéis
+</text>
+
+<text
+x="530" y="195"
+font-size="17"
+fill="#ffffff"
+>
+de informação
+</text>
+
+<text
+x="255" y="442"
+font-size="18"
+font-weight="bold"
+fill="#17324d"
+>
+≥ 270 mm
+</text>
+
+<text
+x="35" y="215"
+transform="rotate(-90 35 215)"
+font-size="18"
+font-weight="bold"
+fill="#17324d"
+>
+≥ 270 mm
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 31 — Dimensões mínimas
+da apresentação cartográfica efetiva
+destinada ao monitoramento da derrota.
+A disposição dos painéis é ilustrativa.
+</figcaption>
+
+</figure>
+
+
+<h3>
+27.3. Área cartográfica versus tamanho do monitor
+</h3>
+
+<p>
+O requisito não deve
+ser interpretado
+como uma dimensão
+mínima da diagonal
+do monitor.
+</p>
+
+<p>
+Também não corresponde
+necessariamente às
+dimensões externas
+do equipamento.
+</p>
+
+<p>
+A dimensão normativa
+refere-se à área
+efetiva destinada
+à apresentação
+cartográfica durante
+o monitoramento.
+</p>
+
+<p>
+Painéis laterais,
+menus e outros
+elementos de interface
+não devem ser confundidos
+com a área cartográfica
+efetiva.
+</p>
+
+
+<h3>
+27.4. Colours and Resolution — Seção 10.3
+</h3>
+
+<p>
+A apresentação deve
+ser capaz de atender
+às recomendações
+da IHO relativas
+às cores e à resolução.
+</p>
+
+<p>
+A seção 10.3 não
+estabelece diretamente
+um número universal
+de pixels para todos
+os equipamentos.
+</p>
+
+<p>
+A conformidade deve
+considerar as recomendações
+técnicas pertinentes
+referenciadas pela
+resolução.
+</p>
+
+
+<h3>
+27.5. Multiple Observers — Seção 10.4
+</h3>
+
+<p>
+O método de apresentação
+deve assegurar que
+as informações apresentadas
+sejam claramente visíveis
+a mais de um observador.
+</p>
+
+<p>
+Essa condição deve
+ser atendida nas
+condições de iluminação
+normalmente experimentadas
+no passadiço do navio,
+durante o dia e a noite.
+</p>
+
+<p>
+O requisito possui
+relevância operacional
+para o trabalho
+coordenado da equipe
+do passadiço.
+</p>
+
+<p>
+O ECDIS não deve
+ser compreendido
+apenas como uma
+fonte de informações
+de utilização individual
+e isolada.
+</p>
+
+
+<h3>
+27.6. Customized Display — Seção 10.5
+</h3>
+
+<p>
+A remoção de categorias
+integrantes do Standard Display
+deve ser permanentemente
+indicada.
+</p>
+
+<p>
+A identificação das categorias
+removidas deve ser apresentada
+sob demanda.
+</p>
+
+<p>
+Esse requisito foi
+analisado detalhadamente
+no tópico 20.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A dimensão mínima
+estabelecida pela
+MSC.530(106) é
+270 mm × 270 mm.
+</p>
+
+<p>
+O requisito refere-se
+à apresentação cartográfica
+efetiva destinada
+ao Route Monitoring.
+</p>
+
+<p>
+A resolução também
+exige visibilidade
+para mais de um
+observador nas condições
+normais de iluminação
+diurna e noturna
+do passadiço.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Effective Chart Presentation</strong> —
+Apresentação cartográfica efetiva.
+</li>
+
+<li>
+<strong>Display Resolution</strong> —
+Resolução da apresentação.
+</li>
+
+<li>
+<strong>Multiple Observers</strong> —
+Múltiplos observadores.
+</li>
+
+<li>
+<strong>Legibility</strong> —
+Legibilidade.
+</li>
+
+<li>
+<strong>Supplementary Navigation Tasks</strong> —
+Tarefas suplementares de navegação.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seção 10,
+itens 10.1 a 10.5,
+página 8 do Anexo 22.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     CONSOLIDAÇÃO DA PARTE 3
+========================================= -->
+
+<section>
+
+<h2>
+📌 Consolidação normativa — Parte 3
+</h2>
+
+<div class="widget">
+
+<h3>
+Requisitos fundamentais da MSC.530(106)
+</h3>
+
+<ul>
+
+<li>
+<strong>3.5:</strong>
+Standard Display destinado
+a ser utilizado como mínimo
+durante Route Planning
+e Route Monitoring.
+</li>
+
+<li>
+<strong>3.6:</strong>
+Display Base não pode
+ser removido e não foi
+concebido como suficiente
+à navegação segura.
+</li>
+
+<li>
+<strong>5.2:</strong>
+três categorias de
+apresentação cartográfica.
+</li>
+
+<li>
+<strong>5.3:</strong>
+Standard Display disponível
+a qualquer momento
+mediante uma única
+ação do operador.
+</li>
+
+<li>
+<strong>5.4:</strong>
+retorno às configurações
+de apresentação mais recentes
+selecionadas manualmente
+após desligamento
+ou falha de alimentação.
+</li>
+
+<li>
+<strong>5.5:</strong>
+facilidade para adicionar
+ou remover informações,
+sem possibilidade
+de remoção do Display Base.
+</li>
+
+<li>
+<strong>5.6:</strong>
+consulta sob demanda
+às informações dos
+objetos associados
+a uma posição geográfica.
+</li>
+
+<li>
+<strong>5.7:</strong>
+alteração da escala
+em intervalos apropriados.
+</li>
+
+<li>
+<strong>5.11:</strong>
+apresentação do ENDS
+e suas atualizações
+sem degradação do
+conteúdo informacional.
+</li>
+
+<li>
+<strong>5.12:</strong>
+meios para assegurar
+o carregamento correto
+dos dados e atualizações.
+</li>
+
+<li>
+<strong>5.13:</strong>
+distinção entre os
+dados do ENDS e
+as demais informações.
+</li>
+
+<li>
+<strong>6.1:</strong>
+indicações relacionadas
+a Overscale, disponibilidade
+de ENC de escala maior
+e supressão de informações
+por escala mínima.
+</li>
+
+<li>
+<strong>8.1:</strong>
+North-up obrigatoriamente
+disponível.
+</li>
+
+<li>
+<strong>8.2:</strong>
+True Motion obrigatoriamente
+disponível.
+</li>
+
+<li>
+<strong>8.3:</strong>
+reposicionamento automático
+no True Motion.
+</li>
+
+<li>
+<strong>8.4:</strong>
+possibilidade de alteração
+manual da área apresentada.
+</li>
+
+<li>
+<strong>8.5:</strong>
+indicação nas áreas
+sem ENC em escala
+apropriada à navegação.
+</li>
+
+<li>
+<strong>9.1:</strong>
+cores e símbolos IHO
+para a System Database.
+</li>
+
+<li>
+<strong>9.2:</strong>
+demais cores e símbolos
+conforme os requisitos
+IMO aplicáveis.
+</li>
+
+<li>
+<strong>9.3:</strong>
+seleção entre representação
+do próprio navio em
+escala verdadeira
+ou como símbolo.
+</li>
+
+<li>
+<strong>10.2:</strong>
+dimensão cartográfica
+efetiva mínima de
+270 mm × 270 mm
+para Route Monitoring.
+</li>
+
+<li>
+<strong>10.3:</strong>
+conformidade com as
+recomendações IHO
+de cores e resolução.
+</li>
+
+<li>
+<strong>10.4:</strong>
+visibilidade para mais
+de um observador,
+durante o dia e a noite.
+</li>
+
+<li>
+<strong>10.5:</strong>
+indicação permanente
+da remoção de categorias
+do Standard Display
+e identificação dessas
+categorias sob demanda.
+</li>
+
+<li>
+<strong>11.2:</strong>
+utilização dos dados
+de maior escala
+disponíveis nas
+verificações especificadas
+pela resolução.
+</li>
+
+</ul>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     PRECISÃO CONCEITUAL — PSCPP
+========================================= -->
+
+<section>
+
+<h2>
+🎯 Distinções importantes para o PSCPP
+</h2>
+
+<div class="widget">
+
+<div class="atencao-pratico">
+
+<h3>
+Não confundir
+</h3>
+
+<ul>
+
+<li>
+Display Base com
+Standard Display.
+</li>
+
+<li>
+Indicação de uma nota
+de precaução com
+o conteúdo dessa nota.
+</li>
+
+<li>
+Sondagens pontuais
+com Safety Contour.
+</li>
+
+<li>
+Escala de apresentação
+com escala de compilação.
+</li>
+
+<li>
+Ampliação gráfica
+com precisão hidrográfica.
+</li>
+
+<li>
+Overscale com
+disponibilidade de
+ENC de escala maior.
+</li>
+
+<li>
+Supressão gráfica
+por SCAMIN com exclusão
+do objeto da base de dados.
+</li>
+
+<li>
+North-up com True Motion.
+</li>
+
+<li>
+Head-up com Course-up.
+</li>
+
+<li>
+Reposicionamento da tela
+com alteração da posição
+geográfica do navio.
+</li>
+
+<li>
+Representação em escala
+verdadeira com símbolo
+convencional do navio.
+</li>
+
+<li>
+Dimensão efetiva
+da apresentação cartográfica
+com dimensão externa
+ou diagonal do monitor.
+</li>
+
+<li>
+Indication com
+Alarm ou Warning.
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FIM DA PARTE 3
+
+     TÓPICOS DESENVOLVIDOS:
+
+     16. DISPLAY OF SYSTEM DATABASE INFORMATION
+     17. DISPLAY BASE
+     18. STANDARD DISPLAY
+     19. ALL OTHER INFORMATION
+     20. CUSTOMIZATION AND INFORMATION OVERLOAD
+     21. SCALE
+     22. OVERSCALE, LARGER SCALE ENC E SCAMIN
+     23. DISPLAY ORIENTATION
+     24. TRUE MOTION E RELATIVE MOTION
+     25. INADEQUATE ENC COVERAGE
+     26. COLOURS AND SYMBOLS
+     27. DISPLAY REQUIREMENTS
+
+     PRÓXIMA PARTE:
+
+     PARTE 4 — PARÂMETROS DE SEGURANÇA
+     E PREVENÇÃO DE ENCALHE
+
+     SAFETY CONTOUR
+     SAFETY DEPTH
+     SHALLOW CONTOUR
+     DEEP CONTOUR
+     ISOLATED DANGERS
+     UNDER KEEL CLEARANCE
+     DYNAMIC WATER LEVEL ADJUSTMENT
+
+     REFERÊNCIAS PRINCIPAIS:
+
+     MSC.530(106)
+     SEÇÕES 5.8, 5.9, 5.10 E 11
+
+     BRIDGE PROCEDURES GUIDE
+     6ª EDIÇÃO
+     CAPÍTULO 3
+
+     NÃO FECHAR MAIN, BODY OU HTML.
+===================================================== -->
+
+
+    
