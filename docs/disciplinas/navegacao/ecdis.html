@@ -1,1 +1,4482 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>
+ECDIS - Bridge Trainer PSCPP
+</title>
+
+<link
+    rel="stylesheet"
+    href="../../css/style.css"
+>
+
+</head>
+
+
+<body
+    data-disciplina="navegacao"
+    data-aula="ecdis"
+>
+
+
+<!-- =====================================================
+     BRIDGE TRAINER PSCPP
+
+     DISCIPLINA: NAVEGAÇÃO EM ÁGUAS RESTRITAS
+     AULA: ECDIS
+
+     REFERÊNCIA PRINCIPAL:
+     IMO RESOLUTION MSC.530(106)
+
+     IDENTIFICADORES PERMANENTES:
+     data-disciplina="navegacao"
+     data-aula="ecdis"
+===================================================== -->
+
+
+<!-- =========================================
+     CABEÇALHO PRINCIPAL
+========================================= -->
+
+<header class="topo">
+
+<div class="logo">
+
+<h1>⚓ Bridge Trainer PSCPP</h1>
+
+<p>Navegação em Águas Restritas</p>
+
+</div>
+
+</header>
+
+
+
+<!-- =========================================
+     MENU DE NAVEGAÇÃO
+========================================= -->
+
+<nav class="navbar">
+
+<button
+    type="button"
+    onclick="voltarPagina()"
+>
+⬅ Voltar
+</button>
+
+<a href="../../index.html">
+🏠 Início
+</a>
+
+<a href="../../guia-estudos/index.html">
+📚 Guia de Estudos
+</a>
+
+<a href="#">
+📊 Progresso
+</a>
+
+<a href="#">
+📝 Simulados
+</a>
+
+</nav>
+
+
+
+<main>
+
+
+<!-- =========================================
+     APRESENTAÇÃO DA AULA
+========================================= -->
+
+<section class="dashboard">
+
+<h2>
+⚓ ECDIS
+</h2>
+
+<p>
+<strong>
+Electronic Chart Display and Information System
+</strong>
+</p>
+
+<p>
+Estudo técnico e normativo dos sistemas de apresentação
+de cartas eletrônicas e informações de navegação,
+com ênfase nos padrões de desempenho estabelecidos
+pela Resolução IMO MSC.530(106) e na sua aplicação
+à navegação em águas restritas e à praticagem.
+</p>
+
+<p>
+A abordagem contempla a arquitetura dos dados
+cartográficos, os requisitos de apresentação,
+os parâmetros de segurança, o planejamento e
+monitoramento da derrota, a integração de sensores,
+os alertas, as limitações operacionais e os
+arranjos de backup.
+</p>
+
+</section>
+
+
+
+<!-- =========================================
+     PROGRESSO DA AULA
+     BLOCO FIXO — NÃO ALTERAR
+========================================= -->
+
+<section>
+
+<h2>📊 Progresso da Aula</h2>
+
+<div class="widget">
+
+<div class="barra-progresso">
+
+<div
+    class="progresso"
+    id="barra-progresso-aula"
+    role="progressbar"
+    aria-valuemin="0"
+    aria-valuemax="100"
+    aria-valuenow="0"
+    style="width: 0%;"
+>
+</div>
+
+</div>
+
+<p id="texto-progresso-aula">
+0% da aula concluída
+</p>
+
+<button
+    type="button"
+    onclick="irParaOndeParei()"
+>
+📍 Ir para onde parei
+</button>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     IDENTIFICAÇÃO DA AULA
+========================================= -->
+
+<section>
+
+<h2>📘 Identificação da aula</h2>
+
+<div class="widget">
+
+<p>
+<strong>Disciplina:</strong>
+Navegação em Águas Restritas
+</p>
+
+<p>
+<strong>Assunto:</strong>
+ECDIS
+</p>
+
+<p>
+<strong>Termo técnico principal:</strong>
+Electronic Chart Display and Information System
+</p>
+
+<p>
+<strong>Nível:</strong>
+PSCPP
+</p>
+
+<p>
+<strong>Referência normativa principal:</strong>
+IMO Resolution MSC.530(106),
+adotada em 7 de novembro de 2022.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     CRONÔMETRO DE ESTUDO — POMODORO
+     BLOCO FIXO — NÃO ALTERAR
+========================================= -->
+
+<section class="secao-pomodoro">
+
+<h2>⏱ Cronômetro de Estudo</h2>
+
+<div class="widget pomodoro-widget">
+
+<div class="pomodoro-cabecalho">
+
+<div class="pomodoro-icone">
+⏱
+</div>
+
+<div>
+
+<span class="pomodoro-rotulo">
+Fase atual
+</span>
+
+<h3 id="pomodoro-fase">
+📖 Estudo
+</h3>
+
+</div>
+
+</div>
+
+
+<div class="pomodoro-tempo-principal">
+
+<span class="pomodoro-tempo-label">
+Tempo restante
+</span>
+
+<strong id="pomodoro-restante">
+30:00
+</strong>
+
+</div>
+
+
+<div class="pomodoro-informacoes">
+
+<div class="pomodoro-caixa">
+
+<span class="pomodoro-caixa-icone">
+🎯
+</span>
+
+<div>
+
+<span class="pomodoro-caixa-titulo">
+Sessão atual
+</span>
+
+<strong id="pomodoro-sessao">
+00:00
+</strong>
+
+</div>
+
+</div>
+
+
+<div class="pomodoro-caixa">
+
+<span class="pomodoro-caixa-icone">
+📚
+</span>
+
+<div>
+
+<span class="pomodoro-caixa-titulo">
+Total na disciplina
+</span>
+
+<strong id="pomodoro-cumulativo">
+00:00
+</strong>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="pomodoro-controles">
+
+<button
+type="button"
+class="botao pomodoro-botao pomodoro-botao-iniciar"
+id="pomodoro-btn-start"
+onclick="iniciarPomodoro()"
+>
+▶ Iniciar
+</button>
+
+<button
+type="button"
+class="botao pomodoro-botao"
+id="pomodoro-btn-pause"
+onclick="pausarPomodoro()"
+disabled
+>
+⏸ Pausar
+</button>
+
+<button
+type="button"
+class="botao pomodoro-botao"
+onclick="zerarPomodoro()"
+>
+↺ Zerar ciclo
+</button>
+
+</div>
+
+
+<p class="pomodoro-orientacao">
+
+Estude com concentração durante o ciclo e utilize a pausa
+para descansar antes de iniciar uma nova sessão.
+
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     INÍCIO DO CONTEÚDO EDITÁVEL DA AULA
+===================================================== -->
+
+
+<!-- =========================================
+     CONTEÚDO PROGRAMÁTICO
+========================================= -->
+
+<section>
+
+<h2>📋 Conteúdo programático</h2>
+
+<div class="widget">
+
+<p>
+<strong>
+III — Navegação em Águas Restritas
+</strong>
+</p>
+
+<h3>
+31. Cartas eletrônicas
+</h3>
+
+<ul>
+
+<li data-progresso-topico="fundamentos-ecdis">
+31.1. ECDIS
+</li>
+
+<li data-progresso-topico="ecdis-ecs">
+31.2. ECS
+</li>
+
+<li data-progresso-topico="vantagens-limitacoes-ecdis">
+31.3. Vantagens e desvantagens de um ECDIS
+</li>
+
+<li data-progresso-topico="planejamento-rota-ecdis">
+31.4. Planejamento e execução da Navegação
+</li>
+
+<li data-progresso-topico="integracao-radar-arpa-ais">
+31.5. Integração do ECDIS com o radar,
+o ARPA e o AIS
+</li>
+
+<li data-progresso-topico="padroes-desempenho-ecdis">
+31.6. Regulamentação IMO para o desempenho
+padrão ECDIS
+</li>
+
+</ul>
+
+
+<h3>
+Assuntos correlatos do conteúdo programático
+</h3>
+
+<ul>
+
+<li data-progresso-topico="planejamento-praticagem-ecdis">
+35.1.8. A segurança reduzida deve ser marcada
+no ECDIS.
+</li>
+
+<li data-progresso-topico="planejamento-praticagem-ecdis">
+35.1.9. Plano de navegação de praticagem no ECDIS.
+</li>
+
+<li data-progresso-topico="planejamento-rota-ecdis">
+36.2.4.4. Planejamento de passagem usando ECDIS.
+</li>
+
+<li data-progresso-topico="catzoc">
+36.2.4.5. Zona de confiança da categoria.
+</li>
+
+<li data-progresso-topico="anomalias-ecdis">
+36.3.1.4. Anomalias do ECDIS.
+</li>
+
+<li data-progresso-topico="seguranca-cibernetica-ecdis">
+36.3.1.5. Segurança cibernética.
+</li>
+
+<li data-progresso-topico="cartografia-eletronica">
+36.3.12.3. Cartas eletrônicas.
+</li>
+
+<li data-progresso-topico="fundamentos-ecdis">
+36.3.13.1. Visão geral.
+</li>
+
+<li data-progresso-topico="atualizacao-cartas-ecdis">
+36.3.13.2. Atualizações de cartas náuticas.
+</li>
+
+<li data-progresso-topico="atualizacao-software-ecdis">
+36.3.13.3. Atualizações do software ECDIS.
+</li>
+
+<li data-progresso-topico="backup-ecdis">
+36.3.13.4. Requisitos de backup.
+</li>
+
+</ul>
+
+<p>
+Os assuntos relacionados aos sistemas integrados
+de passadiço e de navegação serão abordados
+exclusivamente sob a perspectiva das interfaces
+e dos requisitos aplicáveis ao ECDIS.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     OBJETIVOS DE APRENDIZAGEM
+========================================= -->
+
+<section>
+
+<h2>🎯 Objetivos de aprendizagem</h2>
+
+<div class="widget">
+
+<p>
+Ao concluir esta aula, o aluno deverá ser capaz de:
+</p>
+
+<ul>
+
+<li>
+Interpretar os requisitos de desempenho
+estabelecidos pela MSC.530(106).
+</li>
+
+<li>
+Distinguir ECDIS, ECS, ENC, RNC, ENDS
+e System Database.
+</li>
+
+<li>
+Compreender as condições regulamentares para
+a substituição das cartas náuticas em papel.
+</li>
+
+<li>
+Interpretar corretamente as categorias de
+apresentação e os parâmetros de segurança.
+</li>
+
+<li>
+Avaliar as limitações decorrentes da qualidade
+dos levantamentos hidrográficos e dos sensores.
+</li>
+
+<li>
+Compreender os recursos de planejamento,
+monitoramento e registro da navegação.
+</li>
+
+<li>
+Distinguir alarmes, advertências, precauções
+e indicações.
+</li>
+
+<li>
+Avaliar os requisitos de atualização,
+redundância e continuidade da navegação.
+</li>
+
+<li>
+Identificar configurações inadequadas do ECDIS
+e suas consequências durante a praticagem.
+</li>
+
+</ul>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     PUBLICAÇÕES UTILIZADAS
+========================================= -->
+
+<section>
+
+<h2>📚 Publicações utilizadas</h2>
+
+<div class="widget">
+
+<h3>
+Referência principal
+</h3>
+
+<p>
+<strong>
+IMO — Resolution MSC.530(106)
+</strong>
+</p>
+
+<p>
+Performance Standards for Electronic Chart
+Display and Information Systems (ECDIS).
+</p>
+
+<p>
+Adotada em 7 de novembro de 2022.
+</p>
+
+<p>
+<strong>Trechos utilizados:</strong>
+preâmbulo, disposições de aplicação,
+seções 1 a 16 e apêndices 1 a 7.
+</p>
+
+<p>
+A resolução constitui a estrutura normativa
+central desta aula.
+</p>
+
+<hr>
+
+<h3>
+SOLAS — Consolidated Edition 2024
+</h3>
+
+<p>
+Chapter V — Safety of Navigation.
+</p>
+
+<p>
+<strong>Trechos utilizados:</strong>
+Regulations 2, 18, 19, 27 e 34,
+conforme sua relação com o ECDIS.
+</p>
+
+<hr>
+
+<h3>
+Bridge Procedures Guide — ICS
+</h3>
+
+<p>
+6th Edition, 2022.
+</p>
+
+<p>
+<strong>Trechos utilizados:</strong>
+Chapter 2 — Effective Bridge Organisation;
+Chapter 3 — Passage Planning;
+Chapter 5 — Operation and Maintenance of
+Bridge Equipment;
+Chapter 6 — Pilotage.
+</p>
+
+<p>
+Referência complementar para os procedimentos
+operacionais, configuração dos parâmetros de
+segurança, CATZOC, atualização, familiarização
+e utilização durante a praticagem.
+</p>
+
+<hr>
+
+<h3>
+Navegação: A Ciência e a Arte
+</h3>
+
+<p>
+Altineu Pires Miguens.
+Volumes I e III.
+</p>
+
+<p>
+Fundamentação cartográfica e conceitos
+relacionados à navegação eletrônica,
+respeitando os capítulos indicados
+na bibliografia do PSCPP.
+</p>
+
+<hr>
+
+<h3>
+NORMAM-511/DHN
+</h3>
+
+<p>
+Normas da Autoridade Marítima para
+Navegação e Cartas Náuticas.
+</p>
+
+<p>
+Versão de 2026, Revisão 1,
+disponibilizada na biblioteca do projeto.
+</p>
+
+<p>
+<strong>Trechos utilizados:</strong>
+definições, requisitos de dotação,
+cartas náuticas digitais e classificação
+dos sistemas ECS.
+</p>
+
+<hr>
+
+<h3>
+Theory and Practices of Marine Pilotage
+</h3>
+
+<p>
+Capt. Santosha K. Nayak.
+</p>
+
+<p>
+<strong>Trechos utilizados:</strong>
+Chapter 5 — Entering Pilotage Waters;
+Chapter 6 — Safe Positioning of a Vessel
+in the Channel;
+Chapter 13 — Manoeuvering Inside Harbour Limits.
+</p>
+
+<p>
+Utilização complementar dos trechos pertinentes
+ao posicionamento eletrônico e à navegação
+em águas de praticagem.
+</p>
+
+<p>
+A edição disponível para consulta é a segunda,
+de 2021, enquanto a bibliografia indica 2020.
+Essa diferença editorial deve ser considerada.
+</p>
+
+<hr>
+
+<h3>
+IMO — Resolution MSC.192(79)
+</h3>
+
+<p>
+Adoption of the Revised Performance
+Standards for Radar Equipment.
+</p>
+
+<p>
+Utilização restrita aos requisitos de
+interface entre radar e ECDIS.
+</p>
+
+<hr>
+
+<h3>
+IMO — Resolution A.1106(29)
+</h3>
+
+<p>
+Revised Guidelines for the Onboard Operational
+Use of Shipborne Automatic Identification
+Systems (AIS).
+</p>
+
+<p>
+Utilização restrita à apresentação e
+interpretação das informações AIS no ECDIS.
+</p>
+
+<hr>
+
+<h3>
+NORMAM-501/DHN
+</h3>
+
+<p>
+Normas da Autoridade Marítima para
+Levantamentos Hidrográficos.
+</p>
+
+<p>
+Referência complementar para a compreensão
+da origem e da qualidade das informações
+hidrográficas utilizadas na cartografia.
+</p>
+
+<div class="destaque">
+
+<h3>
+Critério de utilização das referências
+</h3>
+
+<p>
+A MSC.530(106), em sua redação de 2022,
+será utilizada como referência normativa
+principal.
+</p>
+
+<p>
+As demais publicações serão empregadas
+para complementar requisitos específicos,
+sem duplicar assuntos já desenvolvidos.
+</p>
+
+<p>
+A publicação Navegação Integrada, de Carlos
+Norberto Stumpf Bento, não será utilizada
+nesta aula, por não estar disponível
+na biblioteca de estudo.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     ORGANIZAÇÃO DA AULA
+========================================= -->
+
+<section>
+
+<h2>🗂 Organização da aula</h2>
+
+<div class="widget">
+
+<ol>
+
+<li>
+Fundamentos e regulamentação do ECDIS.
+</li>
+
+<li>
+Cartografia eletrônica e arquitetura dos dados.
+</li>
+
+<li>
+Apresentação cartográfica e configuração da tela.
+</li>
+
+<li>
+Parâmetros de segurança e prevenção de encalhe.
+</li>
+
+<li>
+CATZOC, precisão e confiabilidade das informações.
+</li>
+
+<li>
+Route Planning.
+</li>
+
+<li>
+Route Monitoring e integração de equipamentos.
+</li>
+
+<li>
+Alertas, anomalias e limitações.
+</li>
+
+<li>
+Atualizações, backup e resiliência.
+</li>
+
+<li>
+Aplicação operacional na praticagem
+e consolidação dos conhecimentos.
+</li>
+
+</ol>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PARTE 1 — FUNDAMENTOS E REGULAMENTAÇÃO
+===================================================== -->
+
+<section class="abertura-parte">
+
+<div class="widget">
+
+<h2>
+PARTE 1 — FUNDAMENTOS E REGULAMENTAÇÃO DO ECDIS
+</h2>
+
+<p>
+O ECDIS não deve ser compreendido simplesmente
+como um equipamento destinado à apresentação
+de cartas náuticas em formato digital.
+</p>
+
+<p>
+Trata-se de um sistema de informações de navegação
+submetido a requisitos específicos de desempenho,
+integridade dos dados, apresentação cartográfica,
+monitoramento, geração de alertas e continuidade
+das funções essenciais de navegação.
+</p>
+
+<p>
+Nesta primeira parte serão estabelecidos os
+fundamentos conceituais e regulamentares
+necessários à interpretação das demais
+seções da MSC.530(106).
+</p>
+
+<p>
+<strong>Referências principais:</strong>
+MSC.530(106), preâmbulo e seções 1, 2 e 3;
+SOLAS, Chapter V;
+NORMAM-511/DHN, Revisão 1.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 1 — FUNDAMENTOS DO ECDIS
+========================================= -->
+
+<section
+class="topico-aula"
+id="fundamentos-ecdis"
+data-topico-id="fundamentos-ecdis"
+>
+
+<h2>
+1. Conceito e finalidade do ECDIS
+</h2>
+
+<div class="widget">
+
+<p>
+ECDIS é a sigla de
+<strong>
+Electronic Chart Display and Information System
+</strong>,
+traduzida como Sistema de Apresentação de Cartas
+Eletrônicas e Informações de Navegação.
+</p>
+
+<p>
+De acordo com a seção 3.1 da MSC.530(106),
+o ECDIS é um sistema de informações de navegação
+que, associado a arranjos adequados de backup,
+pode ser aceito como atendendo aos requisitos
+de cartas e publicações náuticas atualizadas
+estabelecidos pelas regras V/19 e V/27 da SOLAS.
+</p>
+
+<p>
+O sistema apresenta informações selecionadas
+de uma base de dados, associadas às informações
+de posicionamento provenientes dos sensores
+de navegação, com a finalidade de auxiliar
+o navegante no planejamento e no monitoramento
+da derrota.
+</p>
+
+<p>
+Informações adicionais relacionadas à navegação
+também podem ser apresentadas quando necessário.
+</p>
+
+<div class="destaque">
+
+<h3>
+Função primária do ECDIS
+</h3>
+
+<p>
+<strong>
+The primary function of ECDIS is to contribute
+to safe navigation.
+</strong>
+</p>
+
+<p>
+A função primária do ECDIS é contribuir
+para a segurança da navegação.
+</p>
+
+<p>
+Essa finalidade encontra-se expressamente
+estabelecida na seção 1.1 da MSC.530(106).
+</p>
+
+</div>
+
+
+<h3>
+1.1. Arquitetura funcional
+</h3>
+
+<p>
+Conceitualmente, o ECDIS reúne informações
+cartográficas, dados provenientes de sensores
+e funções de processamento destinadas
+ao apoio à navegação.
+</p>
+
+<figure class="figura-aula">
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 760 620"
+    width="100%"
+    role="img"
+    aria-labelledby="ecdis-arquitetura-titulo"
+>
+
+<title id="ecdis-arquitetura-titulo">
+Arquitetura funcional simplificada do ECDIS
+</title>
+
+<defs>
+
+<marker
+    id="ecdis-p1-seta"
+    markerWidth="10"
+    markerHeight="10"
+    refX="8"
+    refY="3"
+    orient="auto"
+>
+
+<path
+    d="M0,0 L0,6 L9,3 z"
+    fill="#526d82"
+/>
+
+</marker>
+
+</defs>
+
+<rect
+    x="5" y="5"
+    width="750" height="610"
+    rx="18"
+    fill="#f1f5f9"
+    stroke="#94a3b8"
+/>
+
+<g
+    font-family="Arial, sans-serif"
+    text-anchor="middle"
+>
+
+<text
+    x="380" y="37"
+    font-size="21"
+    font-weight="bold"
+    fill="#17324d"
+>
+ARQUITETURA FUNCIONAL DO ECDIS
+</text>
+
+<rect
+    x="25" y="65"
+    width="220" height="105"
+    rx="10"
+    fill="#174a70"
+/>
+
+<text
+    x="135" y="93"
+    font-size="18"
+    font-weight="bold"
+    fill="#ffffff"
+>
+DADOS OFICIAIS
+</text>
+
+<text x="135" y="121"
+    font-size="16" fill="#ffffff">
+ENC / ENDS
+</text>
+
+<text x="135" y="145"
+    font-size="14" fill="#ffffff">
+Cartas e publicações
+</text>
+
+<rect
+    x="270" y="65"
+    width="220" height="105"
+    rx="10"
+    fill="#146b70"
+/>
+
+<text
+    x="380" y="93"
+    font-size="18"
+    font-weight="bold"
+    fill="#ffffff"
+>
+SENSORES
+</text>
+
+<text x="380" y="121"
+    font-size="15" fill="#ffffff">
+Posição e aproamento
+</text>
+
+<text x="380" y="145"
+    font-size="15" fill="#ffffff">
+Velocidade
+</text>
+
+<rect
+    x="515" y="65"
+    width="220" height="105"
+    rx="10"
+    fill="#52617a"
+/>
+
+<text
+    x="625" y="93"
+    font-size="17"
+    font-weight="bold"
+    fill="#ffffff"
+>
+DADOS ADICIONAIS
+</text>
+
+<text x="625" y="121"
+    font-size="15" fill="#ffffff">
+Radar / ARPA / AIS
+</text>
+
+<text x="625" y="145"
+    font-size="14" fill="#ffffff">
+Outras informações
+</text>
+
+<g
+    stroke="#526d82"
+    stroke-width="3"
+    fill="none"
+    marker-end="url(#ecdis-p1-seta)"
+>
+
+<path d="M135 170 V195 H220 V225"/>
+
+<path d="M380 170 V225"/>
+
+<path d="M625 170 V195 H540 V225"/>
+
+</g>
+
+<rect
+    x="120" y="230"
+    width="520" height="150"
+    rx="15"
+    fill="#102c46"
+/>
+
+<text
+    x="380" y="267"
+    font-size="27"
+    font-weight="bold"
+    fill="#ffffff"
+>
+ECDIS
+</text>
+
+<text x="380" y="301"
+    font-size="18" fill="#ffffff">
+System Database
+</text>
+
+<text x="380" y="330"
+    font-size="16" fill="#ffffff">
+Processamento e apresentação
+</text>
+
+<text x="380" y="355"
+    font-size="16" fill="#ffffff">
+Funções de apoio à navegação
+</text>
+
+<g
+    stroke="#526d82"
+    stroke-width="3"
+    fill="none"
+    marker-end="url(#ecdis-p1-seta)"
+>
+
+<path d="M220 380 V405 H135 V435"/>
+
+<path d="M380 380 V435"/>
+
+<path d="M540 380 V405 H625 V435"/>
+
+</g>
+
+<rect
+    x="25" y="440"
+    width="220" height="95"
+    rx="10"
+    fill="#dbeafe"
+    stroke="#174a70"
+    stroke-width="2"
+/>
+
+<text x="135" y="470"
+    font-size="17"
+    font-weight="bold"
+    fill="#17324d">
+Route Planning
+</text>
+
+<text x="135" y="497"
+    font-size="15" fill="#17324d">
+Planejamento
+</text>
+
+<text x="135" y="517"
+    font-size="15" fill="#17324d">
+da derrota
+</text>
+
+<rect
+    x="270" y="440"
+    width="220" height="95"
+    rx="10"
+    fill="#dbeafe"
+    stroke="#174a70"
+    stroke-width="2"
+/>
+
+<text x="380" y="470"
+    font-size="17"
+    font-weight="bold"
+    fill="#17324d">
+Route Monitoring
+</text>
+
+<text x="380" y="497"
+    font-size="15" fill="#17324d">
+Monitoramento
+</text>
+
+<text x="380" y="517"
+    font-size="15" fill="#17324d">
+da derrota
+</text>
+
+<rect
+    x="515" y="440"
+    width="220" height="95"
+    rx="10"
+    fill="#dbeafe"
+    stroke="#174a70"
+    stroke-width="2"
+/>
+
+<text x="625" y="470"
+    font-size="17"
+    font-weight="bold"
+    fill="#17324d">
+Voyage Recording
+</text>
+
+<text x="625" y="497"
+    font-size="15" fill="#17324d">
+Registro
+</text>
+
+<text x="625" y="517"
+    font-size="15" fill="#17324d">
+da navegação
+</text>
+
+<text
+    x="380" y="575"
+    font-size="20"
+    font-weight="bold"
+    fill="#17324d"
+>
+SAFE NAVIGATION
+</text>
+
+<text
+    x="380" y="596"
+    font-size="14"
+    fill="#52617a"
+>
+Segurança da navegação
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 1 — Arquitetura funcional simplificada
+do ECDIS. Elaboração didática baseada na
+MSC.530(106), seções 1, 3.1 e 15.
+Os dados adicionais de radar, ARPA e AIS
+não representam entradas obrigatórias
+em todas as configurações.
+</figcaption>
+
+</figure>
+
+
+<h3>
+1.2. Sistema de informações de navegação
+</h3>
+
+<p>
+A expressão Navigation Information System,
+presente na definição normativa,
+é fundamental para compreender a natureza
+do ECDIS.
+</p>
+
+<p>
+A carta eletrônica representa uma das fontes
+de informação utilizadas pelo sistema,
+mas não constitui, isoladamente, o ECDIS.
+</p>
+
+<p>
+A integração entre dados cartográficos,
+informações de posicionamento e funções
+de navegação permite que o equipamento
+execute verificações e apresente informações
+que não estão disponíveis automaticamente
+em uma carta náutica convencional.
+</p>
+
+<p>
+Entretanto, o equipamento continua dependente
+da qualidade dos dados recebidos, da configuração
+adotada pelo operador e das limitações inerentes
+às fontes de informação.
+</p>
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A existência de uma carta eletrônica oficial
+em determinado equipamento não é suficiente
+para caracterizá-lo como ECDIS.
+</p>
+
+<p>
+A caracterização depende do atendimento
+aos requisitos de desempenho aplicáveis
+ao sistema, e não apenas ao tipo de
+cartografia utilizada.
+</p>
+
+</div>
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>ECDIS</strong> —
+Electronic Chart Display and Information System.
+</li>
+
+<li>
+<strong>Navigation Information System</strong> —
+Sistema de informações de navegação.
+</li>
+
+<li>
+<strong>Navigation Sensors</strong> —
+Sensores de navegação.
+</li>
+
+<li>
+<strong>Safe Navigation</strong> —
+Navegação segura.
+</li>
+
+<li>
+<strong>Route Planning</strong> —
+Planejamento da derrota.
+</li>
+
+<li>
+<strong>Route Monitoring</strong> —
+Monitoramento da derrota.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), Anexo 22,
+páginas 3 e 4, seções 1.1, 1.2 e 3.1.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 2 — ESCOPO DO ECDIS
+========================================= -->
+
+<section
+class="topico-aula"
+id="escopo-ecdis"
+data-topico-id="escopo-ecdis"
+>
+
+<h2>
+2. Scope of ECDIS — Escopo e capacidades
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 1 da MSC.530(106) estabelece
+as finalidades e capacidades gerais
+esperadas do equipamento.
+</p>
+
+<p>
+Esses requisitos constituem a base para
+a interpretação dos requisitos funcionais
+desenvolvidos nas demais seções.
+</p>
+
+
+<h3>
+2.1. Atendimento aos requisitos da SOLAS
+</h3>
+
+<p>
+A seção 1.2 estabelece que o ECDIS,
+associado a arranjos adequados de backup,
+pode ser aceito como atendendo aos requisitos
+de cartas e publicações náuticas atualizadas
+das regras V/19 e V/27 da SOLAS.
+</p>
+
+<p>
+Para os propósitos da MSC.530(106),
+o conceito de ENDS abrange as cartas
+e publicações náuticas definidas no
+Capítulo V da SOLAS e nos padrões
+aplicáveis da IHO.
+</p>
+
+<p>
+A substituição das publicações em papel
+não decorre automaticamente da simples
+instalação de um ECDIS.
+</p>
+
+<p>
+Devem ser observadas a disponibilidade
+dos dados oficiais necessários à viagem,
+a adequação do sistema, os requisitos
+de backup e as condições regulamentares
+aplicáveis ao navio.
+</p>
+
+
+<h3>
+2.2. Apresentação de informações oficiais
+</h3>
+
+<p>
+Conforme a seção 1.3, o equipamento deve
+ser capaz de apresentar as informações
+náuticas necessárias à navegação segura
+e eficiente, originadas e distribuídas
+por autoridades governamentais,
+serviços hidrográficos autorizados
+ou outras instituições governamentais
+competentes.
+</p>
+
+<p>
+O requisito relaciona a confiabilidade
+da informação cartográfica à sua
+origem oficial.
+</p>
+
+<p>
+Uma informação produzida por uma entidade
+privada não se transforma em informação
+cartográfica oficial apenas por ser
+apresentada na tela do equipamento.
+</p>
+
+
+<h3>
+2.3. Atualização dos dados
+</h3>
+
+<p>
+A seção 1.4 estabelece que o ECDIS deve
+facilitar a atualização simples e confiável
+do Electronic Navigational Data Service
+(ENDS).
+</p>
+
+<p>
+Os procedimentos de atualização oficial
+e manual serão estudados na parte
+específica sobre atualização e integridade
+dos dados.
+</p>
+
+
+<h3>
+2.4. Redução da carga de trabalho
+</h3>
+
+<p>
+Segundo a seção 1.5, o ECDIS deve reduzir
+a carga de trabalho relacionada à navegação
+quando comparado à utilização de cartas
+e publicações náuticas em papel.
+</p>
+
+<p>
+O equipamento deve permitir que o navegante
+execute, de maneira conveniente e oportuna,
+as atividades de planejamento da derrota,
+monitoramento da derrota e posicionamento.
+</p>
+
+<p>
+Também deve ser capaz de indicar,
+monitorar e registrar continuamente
+a posição do navio.
+</p>
+
+<div class="destaque">
+
+<h3>
+Workload Reduction
+</h3>
+
+<p>
+A redução da carga de trabalho é uma
+finalidade prevista no padrão de desempenho.
+</p>
+
+<p>
+Isso não significa redução da responsabilidade
+do navegante, dispensa de vigilância
+ou eliminação da necessidade de
+verificação independente da posição.
+</p>
+
+</div>
+
+
+<h3>
+2.5. Apresentação de informações adicionais
+</h3>
+
+<p>
+A seção 1.6 estabelece que a apresentação
+do ECDIS também pode ser utilizada para
+exibir informações de radar, alvos
+acompanhados pelo radar, AIS e outras
+camadas de dados apropriadas ao
+monitoramento da derrota.
+</p>
+
+<p>
+A expressão normativa empregada é
+<strong>may also be used</strong>.
+</p>
+
+<p>
+Portanto, esse dispositivo descreve
+a possibilidade de apresentação
+de informações adicionais.
+</p>
+
+<p>
+Não estabelece, isoladamente,
+que todas essas informações devam
+estar permanentemente sobrepostas
+à apresentação cartográfica.
+</p>
+
+
+<h3>
+2.6. Alertas e indicações
+</h3>
+
+<p>
+Conforme a seção 1.7, o equipamento deve
+fornecer alertas ou indicações apropriados
+relacionados às informações apresentadas
+ou ao mau funcionamento do sistema.
+</p>
+
+<p>
+A resolução também determina o atendimento
+aos padrões de desempenho relativos ao
+Bridge Alert Management, estabelecidos
+pela MSC.302(87).
+</p>
+
+<p>
+A classificação e as condições de geração
+dos alertas serão estudadas posteriormente,
+em conjunto com o Apêndice 5.
+</p>
+
+
+<h3>
+2.7. Operação em modo RCDS
+</h3>
+
+<p>
+A seção 1.8 prevê que, quando a informação
+cartográfica pertinente não estiver
+disponível no formato apropriado,
+alguns equipamentos ECDIS poderão
+operar no modo RCDS.
+</p>
+
+<p>
+RCDS significa
+<strong>Raster Chart Display System</strong>.
+</p>
+
+<p>
+A operação nesse modo deve atender
+a padrões de desempenho não inferiores
+aos estabelecidos no Apêndice 7.
+</p>
+
+<p>
+A expressão <strong>some ECDIS equipment</strong>
+indica que essa capacidade não deve ser
+presumida como universal.
+</p>
+
+<p>
+As diferenças funcionais entre a cartografia
+vetorial e raster serão desenvolvidas
+na Parte 2.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Precisão normativa — PSCPP
+</h3>
+
+<p>
+É necessário distinguir os requisitos
+expressos por <strong>should</strong>,
+as possibilidades expressas por
+<strong>may</strong> e as condições
+estabelecidas para determinadas
+configurações do equipamento.
+</p>
+
+<p>
+A interpretação deve considerar o contexto
+do padrão de desempenho e sua aplicação
+regulamentar, evitando transformar
+uma capacidade opcional em uma exigência
+universal.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Scope</strong> —
+Escopo ou abrangência.
+</li>
+
+<li>
+<strong>Workload</strong> —
+Carga de trabalho.
+</li>
+
+<li>
+<strong>Data Layer</strong> —
+Camada de informações.
+</li>
+
+<li>
+<strong>Tracked Target</strong> —
+Alvo acompanhado.
+</li>
+
+<li>
+<strong>Bridge Alert Management (BAM)</strong> —
+Gerenciamento de alertas do passadiço.
+</li>
+
+<li>
+<strong>RCDS</strong> —
+Raster Chart Display System.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), Anexo 22,
+página 3, seções 1.2 a 1.8.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 3 — SOLAS E ECDIS
+========================================= -->
+
+<section
+class="topico-aula"
+id="solas-ecdis"
+data-topico-id="solas-ecdis"
+>
+
+<h2>
+3. Fundamentação regulamentar — SOLAS
+</h2>
+
+<div class="widget">
+
+<p>
+A utilização do ECDIS deve ser compreendida
+a partir da distinção entre os requisitos
+de dotação estabelecidos pela SOLAS
+e os padrões de desempenho adotados
+pela IMO.
+</p>
+
+<p>
+Enquanto a SOLAS estabelece as obrigações
+regulamentares aplicáveis aos navios,
+a MSC.530(106) estabelece os requisitos
+de desempenho do equipamento dentro
+de seu campo de aplicação.
+</p>
+
+
+<h3>
+3.1. Regulation V/2 — Definitions
+</h3>
+
+<p>
+A regra V/2 apresenta definições aplicáveis
+ao Capítulo V da SOLAS.
+</p>
+
+<p>
+Para a compreensão do ECDIS, destaca-se
+o conceito de carta náutica ou publicação
+náutica, que pode assumir a forma de
+mapa, livro ou base de dados especialmente
+compilada, da qual tais produtos sejam
+derivados.
+</p>
+
+<p>
+A emissão oficial, por autoridade
+governamental ou instituição autorizada,
+constitui elemento essencial dessa
+definição.
+</p>
+
+
+<h3>
+3.2. Regulation V/18 — Approval,
+surveys and performance standards
+</h3>
+
+<p>
+A regra V/18 estabelece requisitos
+relacionados à aprovação, às inspeções
+e aos padrões de desempenho dos
+sistemas e equipamentos de navegação.
+</p>
+
+<p>
+O atendimento aos padrões de desempenho
+adotados pela IMO deve ser interpretado
+em conjunto com os requisitos de
+aprovação aplicáveis.
+</p>
+
+<p>
+Consequentemente, a capacidade de
+apresentar informações cartográficas
+não é suficiente para demonstrar
+a conformidade regulamentar de
+um equipamento.
+</p>
+
+
+<h3>
+3.3. Regulation V/19 — Carriage requirements
+</h3>
+
+<p>
+A regra V/19 estabelece os requisitos
+de dotação de sistemas e equipamentos
+de navegação de bordo.
+</p>
+
+<p>
+O parágrafo 2.1.4 estabelece a necessidade
+de cartas e publicações náuticas para
+planejar e apresentar a derrota pretendida,
+bem como plotar e monitorar a posição
+do navio durante a viagem.
+</p>
+
+<p>
+O ECDIS é aceito como meio de atendimento
+aos requisitos de dotação de cartas
+náuticas desse dispositivo.
+</p>
+
+<p>
+Os navios abrangidos pelo parágrafo 2.10
+devem atender aos requisitos específicos
+de dotação obrigatória de ECDIS
+estabelecidos naquele parágrafo.
+</p>
+
+<p>
+O parágrafo 2.1.5 estabelece a necessidade
+de arranjos de backup para atender
+aos requisitos funcionais do parágrafo
+anterior quando a função for cumprida
+parcial ou integralmente por meios
+eletrônicos.
+</p>
+
+<div class="destaque">
+
+<h3>
+Distinção fundamental
+</h3>
+
+<p>
+A aceitação do ECDIS como meio de
+atendimento aos requisitos de cartas
+náuticas não deve ser confundida
+com a obrigação de dotar determinado
+navio com esse equipamento.
+</p>
+
+<p>
+A primeira questão está relacionada
+à aceitação regulamentar do sistema.
+</p>
+
+<p>
+A segunda depende dos requisitos de
+aplicabilidade e dotação previstos
+na SOLAS.
+</p>
+
+</div>
+
+
+<h3>
+3.4. Regulation V/27 — Nautical charts
+and nautical publications
+</h3>
+
+<p>
+A regra V/27 estabelece que as cartas
+e publicações náuticas necessárias
+à viagem pretendida devem ser
+adequadas e atualizadas.
+</p>
+
+<p>
+Entre as publicações abrangidas estão
+os roteiros, listas de faróis,
+avisos aos navegantes, tábuas de marés
+e demais publicações necessárias
+à viagem.
+</p>
+
+<p>
+A exigência permanece aplicável
+independentemente do suporte
+utilizado para disponibilizar
+as informações.
+</p>
+
+<p>
+Portanto, um equipamento aprovado
+não compensa a ausência de cobertura
+cartográfica adequada ou a utilização
+de informações desatualizadas.
+</p>
+
+
+<h3>
+3.5. Regulation V/34 — Safe navigation
+and avoidance of dangerous situations
+</h3>
+
+<p>
+Antes de proceder ao mar, o comandante
+deve assegurar que a viagem pretendida
+tenha sido planejada utilizando cartas
+e publicações náuticas apropriadas
+para a área considerada.
+</p>
+
+<p>
+O planejamento deve considerar os
+sistemas de organização do tráfego
+aplicáveis, o espaço necessário
+à passagem segura, os perigos
+conhecidos à navegação, as condições
+meteorológicas adversas e as medidas
+de proteção do meio ambiente marinho.
+</p>
+
+<p>
+O ECDIS constitui um instrumento
+para auxiliar no cumprimento
+dessas obrigações.
+</p>
+
+<p>
+A utilização do equipamento não
+transfere para o sistema eletrônico
+a responsabilidade pela elaboração
+e avaliação do plano de viagem.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 720 540"
+    width="100%"
+    role="img"
+    aria-labelledby="ecdis-solas-titulo"
+>
+
+<title id="ecdis-solas-titulo">
+Relação entre SOLAS, padrões de desempenho
+e utilização do ECDIS
+</title>
+
+<defs>
+
+<marker
+    id="ecdis-solas-seta"
+    markerWidth="10"
+    markerHeight="10"
+    refX="8"
+    refY="3"
+    orient="auto"
+>
+
+<path
+    d="M0 0 L0 6 L9 3 Z"
+    fill="#526d82"
+/>
+
+</marker>
+
+</defs>
+
+<rect
+    x="5" y="5"
+    width="710" height="530"
+    rx="18"
+    fill="#f1f5f9"
+    stroke="#94a3b8"
+/>
+
+<g
+    font-family="Arial, sans-serif"
+    text-anchor="middle"
+>
+
+<rect
+    x="160" y="25"
+    width="400" height="80"
+    rx="12"
+    fill="#17324d"
+/>
+
+<text x="360" y="57"
+    font-size="23"
+    font-weight="bold"
+    fill="#ffffff">
+SOLAS — CHAPTER V
+</text>
+
+<text x="360" y="83"
+    font-size="17"
+    fill="#ffffff">
+Requisitos regulamentares
+</text>
+
+<g
+    fill="none"
+    stroke="#526d82"
+    stroke-width="3"
+    marker-end="url(#ecdis-solas-seta)"
+>
+
+<path d="M360 105 V125 H125 V150"/>
+
+<path d="M360 105 V150"/>
+
+<path d="M360 125 H595 V150"/>
+
+</g>
+
+<rect
+    x="20" y="155"
+    width="210" height="110"
+    rx="10"
+    fill="#174a70"
+/>
+
+<text x="125" y="186"
+    font-size="19"
+    font-weight="bold"
+    fill="#ffffff">
+REGULATION 18
+</text>
+
+<text x="125" y="215"
+    font-size="15"
+    fill="#ffffff">
+Aprovação e padrões
+</text>
+
+<text x="125" y="238"
+    font-size="15"
+    fill="#ffffff">
+de desempenho
+</text>
+
+<rect
+    x="255" y="155"
+    width="210" height="110"
+    rx="10"
+    fill="#174a70"
+/>
+
+<text x="360" y="186"
+    font-size="19"
+    font-weight="bold"
+    fill="#ffffff">
+REGULATION 19
+</text>
+
+<text x="360" y="215"
+    font-size="15"
+    fill="#ffffff">
+Dotação e requisitos
+</text>
+
+<text x="360" y="238"
+    font-size="15"
+    fill="#ffffff">
+de backup
+</text>
+
+<rect
+    x="490" y="155"
+    width="210" height="110"
+    rx="10"
+    fill="#174a70"
+/>
+
+<text x="595" y="186"
+    font-size="19"
+    font-weight="bold"
+    fill="#ffffff">
+REGULATION 27
+</text>
+
+<text x="595" y="215"
+    font-size="15"
+    fill="#ffffff">
+Cartas e publicações
+</text>
+
+<text x="595" y="238"
+    font-size="15"
+    fill="#ffffff">
+adequadas e atualizadas
+</text>
+
+<g
+    fill="none"
+    stroke="#526d82"
+    stroke-width="3"
+    marker-end="url(#ecdis-solas-seta)"
+>
+
+<path d="M125 265 V305"/>
+
+<path d="M360 265 V305"/>
+
+<path d="M595 265 V305"/>
+
+</g>
+
+<rect
+    x="20" y="310"
+    width="210" height="85"
+    rx="10"
+    fill="#146b70"
+/>
+
+<text x="125" y="340"
+    font-size="18"
+    font-weight="bold"
+    fill="#ffffff">
+MSC.530(106)
+</text>
+
+<text x="125" y="367"
+    font-size="14"
+    fill="#ffffff">
+Quando aplicável
+</text>
+
+<rect
+    x="255" y="310"
+    width="210" height="85"
+    rx="10"
+    fill="#146b70"
+/>
+
+<text x="360" y="340"
+    font-size="18"
+    font-weight="bold"
+    fill="#ffffff">
+ECDIS + BACKUP
+</text>
+
+<text x="360" y="367"
+    font-size="14"
+    fill="#ffffff">
+Arranjo regulamentar
+</text>
+
+<rect
+    x="490" y="310"
+    width="210" height="85"
+    rx="10"
+    fill="#146b70"
+/>
+
+<text x="595" y="340"
+    font-size="18"
+    font-weight="bold"
+    fill="#ffffff">
+DADOS OFICIAIS
+</text>
+
+<text x="595" y="367"
+    font-size="14"
+    fill="#ffffff">
+Adequação à viagem
+</text>
+
+<g
+    fill="none"
+    stroke="#526d82"
+    stroke-width="3"
+    marker-end="url(#ecdis-solas-seta)"
+>
+
+<path d="M125 395 V415 H360 V440"/>
+
+<path d="M360 395 V440"/>
+
+<path d="M595 395 V415 H360 V440"/>
+
+</g>
+
+<rect
+    x="100" y="445"
+    width="520" height="70"
+    rx="12"
+    fill="#17324d"
+/>
+
+<text x="360" y="473"
+    font-size="19"
+    font-weight="bold"
+    fill="#ffffff">
+REGULATION 34
+</text>
+
+<text x="360" y="497"
+    font-size="15"
+    fill="#ffffff">
+Planejamento e navegação segura
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 2 — Relação conceitual entre as
+obrigações regulamentares da SOLAS
+e os requisitos associados ao ECDIS.
+Elaboração didática.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Aplicação operacional
+</h3>
+
+<p>
+Durante a praticagem, a existência de
+um ECDIS aprovado não garante que
+a derrota apresentada tenha sido
+adequadamente verificada.
+</p>
+
+<p>
+A conformidade do equipamento,
+a atualização dos dados e a adequação
+do planejamento representam aspectos
+distintos da segurança da navegação.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Carriage Requirements</strong> —
+Requisitos de dotação.
+</li>
+
+<li>
+<strong>Performance Standards</strong> —
+Padrões de desempenho.
+</li>
+
+<li>
+<strong>Type Approval</strong> —
+Aprovação de tipo.
+</li>
+
+<li>
+<strong>Adequate and Up to Date</strong> —
+Adequado e atualizado.
+</li>
+
+<li>
+<strong>Intended Voyage</strong> —
+Viagem pretendida.
+</li>
+
+<li>
+<strong>Back-up Arrangements</strong> —
+Arranjos de backup.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+SOLAS, Chapter V,
+Regulations 2, 18, 19, 27 e 34;
+MSC.530(106), seções 1.2 e 3.1.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 4 — PADRÕES DE DESEMPENHO
+========================================= -->
+
+<section
+class="topico-aula"
+id="padroes-desempenho-ecdis"
+data-topico-id="padroes-desempenho-ecdis"
+>
+
+<h2>
+4. Evolução dos padrões de desempenho
+</h2>
+
+<div class="widget">
+
+<p>
+Os padrões de desempenho do ECDIS
+evoluíram em função do desenvolvimento
+tecnológico, da experiência operacional
+e da necessidade de aprimoramento
+da confiabilidade dos equipamentos.
+</p>
+
+<p>
+O preâmbulo da MSC.530(106) faz referência
+expressa às resoluções A.817(19),
+conforme emendada, e MSC.232(82).
+</p>
+
+
+<h3>
+4.1. Resolution A.817(19)
+</h3>
+
+<p>
+Representa a geração anterior de padrões
+de desempenho considerada pela
+MSC.530(106).
+</p>
+
+<p>
+Para os períodos de instalação
+especificados na resolução de 2022,
+devem ser consideradas também
+as emendas introduzidas pelas
+resoluções MSC.64(67) e MSC.86(70).
+</p>
+
+
+<h3>
+4.2. Resolution MSC.232(82)
+</h3>
+
+<p>
+Estabeleceu padrões de desempenho
+revisados para o ECDIS.
+</p>
+
+<p>
+Permanece expressamente referenciada
+nas disposições de transição
+da MSC.530(106).
+</p>
+
+<p>
+Consequentemente, a adoção da resolução
+de 2022 não significa que todos os
+equipamentos anteriormente instalados
+tenham de ser imediatamente substituídos.
+</p>
+
+
+<h3>
+4.3. Resolution MSC.530(106)
+</h3>
+
+<p>
+Adotada em 7 de novembro de 2022,
+estabelece novos padrões de desempenho
+para o ECDIS.
+</p>
+
+<p>
+Entre os aspectos destacados em seu
+preâmbulo encontram-se os avanços
+tecnológicos, o aprimoramento da
+confiabilidade operacional e novas
+funcionalidades de transferência
+de cartas eletrônicas, relacionadas
+ao desenvolvimento do conceito
+de e-navigation.
+</p>
+
+<p>
+A resolução também incorpora uma
+arquitetura de dados mais abrangente,
+representada pelo conceito de ENDS,
+que será estudado na Parte 2.
+</p>
+
+
+<h3>
+4.4. Datas de aplicação
+</h3>
+
+<p>
+O parágrafo 2 das disposições iniciais
+da MSC.530(106), em sua redação original,
+recomenda aos governos assegurar que
+os equipamentos ECDIS atendam aos
+padrões correspondentes às respectivas
+datas de instalação.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 720 510"
+    width="100%"
+    role="img"
+    aria-labelledby="ecdis-cronologia-titulo"
+>
+
+<title id="ecdis-cronologia-titulo">
+Cronologia dos padrões de desempenho do ECDIS
+segundo a MSC.530(106) de 2022
+</title>
+
+<rect
+    x="5" y="5"
+    width="710" height="500"
+    rx="18"
+    fill="#f1f5f9"
+    stroke="#94a3b8"
+/>
+
+<g font-family="Arial, sans-serif">
+
+<text
+    x="360" y="35"
+    font-size="21"
+    font-weight="bold"
+    text-anchor="middle"
+    fill="#17324d"
+>
+PADRÕES DE DESEMPENHO
+</text>
+
+<line
+    x1="60" y1="70"
+    x2="60" y2="460"
+    stroke="#526d82"
+    stroke-width="5"
+/>
+
+<circle cx="60" cy="100" r="10" fill="#174a70"/>
+
+<rect
+    x="90" y="65"
+    width="600" height="85"
+    rx="10"
+    fill="#dbeafe"
+    stroke="#174a70"
+/>
+
+<text x="110" y="92"
+    font-size="18"
+    font-weight="bold"
+    fill="#17324d">
+01 JAN 1996 — 31 DEZ 2008
+</text>
+
+<text x="110" y="118"
+    font-size="18"
+    fill="#17324d">
+A.817(19), conforme emendada
+</text>
+
+<text x="110" y="138"
+    font-size="13"
+    fill="#52617a">
+MSC.64(67) e MSC.86(70)
+</text>
+
+<circle cx="60" cy="210" r="10" fill="#174a70"/>
+
+<rect
+    x="90" y="170"
+    width="600" height="80"
+    rx="10"
+    fill="#dbeafe"
+    stroke="#174a70"
+/>
+
+<text x="110" y="200"
+    font-size="18"
+    font-weight="bold"
+    fill="#17324d">
+01 JAN 2009 — 31 DEZ 2025
+</text>
+
+<text x="110" y="228"
+    font-size="18"
+    fill="#17324d">
+MSC.232(82)
+</text>
+
+<circle cx="60" cy="315" r="10" fill="#a16207"/>
+
+<rect
+    x="90" y="270"
+    width="600" height="90"
+    rx="10"
+    fill="#fef3c7"
+    stroke="#a16207"
+/>
+
+<text x="110" y="298"
+    font-size="18"
+    font-weight="bold"
+    fill="#78350f">
+01 JAN 2026 — 31 DEZ 2028
+</text>
+
+<text x="110" y="325"
+    font-size="18"
+    fill="#78350f">
+MSC.232(82) OU MSC.530(106)
+</text>
+
+<text x="110" y="345"
+    font-size="14"
+    fill="#78350f">
+Período de transição
+</text>
+
+<circle cx="60" cy="420" r="10" fill="#146b70"/>
+
+<rect
+    x="90" y="380"
+    width="600" height="80"
+    rx="10"
+    fill="#ccfbf1"
+    stroke="#146b70"
+/>
+
+<text x="110" y="410"
+    font-size="18"
+    font-weight="bold"
+    fill="#134e4a">
+A PARTIR DE 01 JAN 2029
+</text>
+
+<text x="110" y="438"
+    font-size="18"
+    fill="#134e4a">
+MSC.530(106)
+</text>
+
+<text
+    x="360" y="485"
+    font-size="13"
+    text-anchor="middle"
+    fill="#52617a"
+>
+Cronologia da redação original de 2022
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 3 — Cronologia de aplicação dos padrões
+de desempenho conforme o parágrafo 2,
+alíneas (a) a (d), da MSC.530(106),
+em sua redação original de 2022.
+</figcaption>
+
+</figure>
+
+
+<h3>
+4.5. Interpretação do período de transição
+</h3>
+
+<p>
+Para equipamentos instalados a partir
+de 1º de janeiro de 2026 e antes de
+1º de janeiro de 2029, a redação original
+da MSC.530(106) admite padrões de
+desempenho não inferiores aos estabelecidos
+pela própria MSC.530(106) ou pela
+MSC.232(82).
+</p>
+
+<p>
+Assim, nesse período, não se estabelece
+a aplicação exclusiva dos padrões
+da MSC.530(106).
+</p>
+
+<p>
+A partir de 1º de janeiro de 2029,
+a resolução recomenda que os equipamentos
+abrangidos pelo critério de instalação
+correspondente atendam a padrões
+não inferiores aos estabelecidos
+em seu anexo.
+</p>
+
+
+<h3>
+4.6. Significado da expressão
+Installed on or after 1 January 2029
+</h3>
+
+<p>
+O parágrafo 3 da resolução estabelece
+uma definição específica para a expressão
+<strong>installed on or after 1 January 2029</strong>.
+</p>
+
+<p>
+A definição distingue duas situações.
+</p>
+
+<h4>
+Situação A — Navios novos
+</h4>
+
+<p>
+Para navios cujo contrato de construção
+seja celebrado em ou após 1º de janeiro
+de 2029, ou, na ausência de contrato,
+que sejam construídos em ou após
+essa data, considera-se qualquer
+data de instalação do equipamento
+a bordo.
+</p>
+
+<h4>
+Situação B — Demais navios
+</h4>
+
+<p>
+Para os navios não abrangidos pela
+situação anterior, considera-se a data
+contratual de entrega do equipamento
+ou, na ausência dessa data contratual,
+a data efetiva de entrega do equipamento
+ao navio, em ou após 1º de janeiro
+de 2029.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Exemplo de interpretação normativa
+</h3>
+
+<p>
+Considere um navio existente,
+não enquadrado na situação A,
+que receberá um novo equipamento
+ECDIS.
+</p>
+
+<p>
+Se a data contratual de entrega
+do equipamento for 10 de fevereiro
+de 2029, aplica-se o critério
+estabelecido no parágrafo 3(b)
+da MSC.530(106).
+</p>
+
+<p>
+O critério não se resume à data
+em que o equipamento é fisicamente
+fixado no passadiço.
+</p>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+Não confundir:
+</p>
+
+<ul>
+
+<li>
+Data de adoção da resolução:
+7 de novembro de 2022.
+</li>
+
+<li>
+Início do período de transição:
+1º de janeiro de 2026.
+</li>
+
+<li>
+Marco de aplicação exclusiva dos novos
+padrões às instalações abrangidas:
+1º de janeiro de 2029.
+</li>
+
+</ul>
+
+<p>
+Essas datas correspondem à redação
+original da publicação indicada
+na bibliografia.
+</p>
+
+<p>
+Eventuais alterações posteriores devem
+ser verificadas separadamente para
+fins de aplicação regulamentar atual.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Adopted</strong> —
+Adotada.
+</li>
+
+<li>
+<strong>As Amended</strong> —
+Conforme emendada.
+</li>
+
+<li>
+<strong>Installed On or After</strong> —
+Instalado em ou após determinada data,
+conforme definição aplicável.
+</li>
+
+<li>
+<strong>Building Contract</strong> —
+Contrato de construção.
+</li>
+
+<li>
+<strong>Contractual Delivery Date</strong> —
+Data contratual de entrega.
+</li>
+
+<li>
+<strong>Actual Delivery Date</strong> —
+Data efetiva de entrega.
+</li>
+
+<li>
+<strong>Not Inferior To</strong> —
+Não inferior a determinado padrão.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), Anexo 22,
+páginas 1 e 2,
+preâmbulo e parágrafos 1, 2 e 3.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 5 — APLICABILIDADE
+========================================= -->
+
+<section
+class="topico-aula"
+id="aplicabilidade-ecdis"
+data-topico-id="aplicabilidade-ecdis"
+>
+
+<h2>
+5. Application of These Standards
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 2 da MSC.530(106) estabelece
+a abrangência dos padrões de desempenho
+em relação às diferentes configurações
+e modos de operação do equipamento.
+</p>
+
+
+<h3>
+5.1. Dedicated Stand-alone Workstation
+</h3>
+
+<p>
+A primeira configuração prevista
+na seção 2.1 corresponde a uma
+estação de trabalho dedicada
+e independente.
+</p>
+
+<p>
+Nessa configuração, o equipamento
+constitui uma estação destinada
+às funções do ECDIS.
+</p>
+
+<p>
+A expressão stand-alone não significa
+que o sistema dispense informações
+provenientes de sensores externos.
+</p>
+
+<p>
+A independência da estação não elimina
+os requisitos de conexão com os
+equipamentos de navegação previstos
+na seção 15.
+</p>
+
+
+<h3>
+5.2. Multifunction Workstation
+</h3>
+
+<p>
+A segunda configuração corresponde
+a uma estação multifuncional integrante
+de um Integrated Navigation System
+(INS).
+</p>
+
+<p>
+Nessa configuração, a função ECDIS
+pode ser disponibilizada em uma
+estação integrada a outras funções
+de navegação.
+</p>
+
+<p>
+A integração em um INS não elimina
+a necessidade de atendimento
+aos padrões de desempenho
+aplicáveis à função ECDIS.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 720 360"
+    width="100%"
+    role="img"
+    aria-labelledby="ecdis-estacoes-titulo"
+>
+
+<title id="ecdis-estacoes-titulo">
+Configurações de estação ECDIS
+</title>
+
+<rect
+    x="5" y="5"
+    width="710" height="350"
+    rx="16"
+    fill="#f1f5f9"
+    stroke="#94a3b8"
+/>
+
+<g
+    font-family="Arial, sans-serif"
+    text-anchor="middle"
+>
+
+<text x="180" y="35"
+    font-size="17"
+    font-weight="bold"
+    fill="#17324d">
+STAND-ALONE
+</text>
+
+<text x="540" y="35"
+    font-size="17"
+    font-weight="bold"
+    fill="#17324d">
+MULTIFUNCTION
+</text>
+
+<rect
+    x="35" y="65"
+    width="290" height="180"
+    rx="12"
+    fill="#17324d"
+/>
+
+<rect
+    x="50" y="80"
+    width="260" height="150"
+    rx="4"
+    fill="#dbeafe"
+/>
+
+<path
+    d="M50 80 H150
+       L180 125
+       L125 170
+       L160 230 H50 Z"
+    fill="#e8d7a4"
+/>
+
+<path
+    d="M190 90 L215 135 L190 180 L245 220"
+    fill="none"
+    stroke="#b91c1c"
+    stroke-width="4"
+    stroke-dasharray="8 5"
+/>
+
+<path
+    d="M207 130 L199 152 L215 152 Z"
+    fill="#17324d"
+/>
+
+<text x="260" y="105"
+    font-size="15"
+    font-weight="bold"
+    fill="#17324d">
+ECDIS
+</text>
+
+<rect
+    x="150" y="245"
+    width="60" height="20"
+    fill="#52617a"
+/>
+
+<rect
+    x="110" y="265"
+    width="140" height="12"
+    rx="4"
+    fill="#17324d"
+/>
+
+<rect
+    x="395" y="65"
+    width="290" height="180"
+    rx="12"
+    fill="#17324d"
+/>
+
+<rect
+    x="410" y="80"
+    width="165" height="150"
+    rx="4"
+    fill="#dbeafe"
+/>
+
+<path
+    d="M410 80 H460 L485 130
+       L450 175 L470 230 H410 Z"
+    fill="#e8d7a4"
+/>
+
+<path
+    d="M510 90 L530 140 L500 185 L545 220"
+    fill="none"
+    stroke="#b91c1c"
+    stroke-width="3"
+    stroke-dasharray="6 4"
+/>
+
+<rect
+    x="580" y="80"
+    width="90" height="70"
+    rx="3"
+    fill="#164e63"
+/>
+
+<circle
+    cx="625" cy="115" r="26"
+    fill="none"
+    stroke="#86efac"
+/>
+
+<line
+    x1="625" y1="115"
+    x2="642" y2="95"
+    stroke="#86efac"
+    stroke-width="2"
+/>
+
+<rect
+    x="580" y="155"
+    width="90" height="75"
+    rx="3"
+    fill="#334155"
+/>
+
+<text x="625" y="180"
+    font-size="11"
+    fill="#ffffff">
+NAV DATA
+</text>
+
+<text x="625" y="198"
+    font-size="12"
+    fill="#ffffff">
+HDG
+</text>
+
+<text x="625" y="215"
+    font-size="12"
+    fill="#ffffff">
+SOG / COG
+</text>
+
+<rect
+    x="510" y="245"
+    width="60" height="20"
+    fill="#52617a"
+/>
+
+<rect
+    x="470" y="265"
+    width="140" height="12"
+    rx="4"
+    fill="#17324d"
+/>
+
+<text x="180" y="307"
+    font-size="16"
+    fill="#17324d">
+Estação dedicada
+</text>
+
+<text x="540" y="307"
+    font-size="16"
+    fill="#17324d">
+Estação integrante de um INS
+</text>
+
+<text x="360" y="335"
+    font-size="13"
+    fill="#52617a">
+Ambas sujeitas aos padrões aplicáveis ao ECDIS
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 4 — Representação conceitual das duas
+configurações previstas na seção 2.1.
+A distribuição gráfica das informações é
+meramente ilustrativa e não representa
+um modelo obrigatório de interface.
+</figcaption>
+
+</figure>
+
+
+<h3>
+5.3. Modos de operação e backup
+</h3>
+
+<p>
+A seção 2.2 estabelece que os padrões
+se aplicam:
+</p>
+
+<ul>
+
+<li>
+Ao modo de operação ECDIS.
+</li>
+
+<li>
+Ao ECDIS operando em modo RCDS,
+conforme o Apêndice 7.
+</li>
+
+<li>
+Aos arranjos de backup do ECDIS,
+conforme o Apêndice 6.
+</li>
+
+</ul>
+
+<p>
+Portanto, os requisitos de backup
+integram a abrangência do padrão
+de desempenho.
+</p>
+
+
+<h3>
+5.4. Competência dos padrões IHO
+</h3>
+
+<p>
+A seção 2.3 atribui aos padrões
+pertinentes da International
+Hydrographic Organization (IHO)
+os requisitos relacionados à
+estrutura, ao formato, à criptografia
+e à apresentação do ENDS.
+</p>
+
+<p>
+Essa divisão de competências
+é fundamental para compreender
+a relação entre os padrões de
+desempenho do equipamento e os
+padrões técnicos dos dados
+utilizados pelo sistema.
+</p>
+
+<p>
+Os padrões IHO pertinentes encontram-se
+relacionados no Apêndice 1.
+</p>
+
+
+<h3>
+5.5. Requisitos complementares
+</h3>
+
+<p>
+A seção 2.4 determina que o ECDIS
+atenda também aos requisitos gerais
+e de apresentação referenciados
+pela resolução, incluindo:
+</p>
+
+<ul>
+
+<li>
+Resolução A.694(17).
+</li>
+
+<li>
+Resolução MSC.191(79),
+conforme emendada.
+</li>
+
+<li>
+Diretrizes pertinentes sobre
+princípios ergonômicos adotados
+pela IMO.
+</li>
+
+</ul>
+
+<p>
+Essas referências demonstram que
+os padrões de desempenho do ECDIS
+não se limitam ao conteúdo
+cartográfico apresentado.
+</p>
+
+<p>
+Aspectos de apresentação das informações,
+ergonomia e requisitos gerais dos
+equipamentos de navegação também
+integram o contexto normativo.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A MSC.530(106) não restringe a função
+ECDIS a um equipamento fisicamente
+independente.
+</p>
+
+<p>
+Uma estação multifuncional integrante
+de um INS também pode executar
+a função ECDIS, desde que sejam
+atendidos os requisitos aplicáveis.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Stand-alone Workstation</strong> —
+Estação de trabalho independente.
+</li>
+
+<li>
+<strong>Multifunction Workstation</strong> —
+Estação de trabalho multifuncional.
+</li>
+
+<li>
+<strong>Integrated Navigation System (INS)</strong> —
+Sistema integrado de navegação.
+</li>
+
+<li>
+<strong>IHO</strong> —
+International Hydrographic Organization.
+</li>
+
+<li>
+<strong>Encryption</strong> —
+Criptografia.
+</li>
+
+<li>
+<strong>Ergonomic Principles</strong> —
+Princípios ergonômicos.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), Anexo 22,
+páginas 3 e 4,
+seções 2.1 a 2.4.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 6 — ECDIS E ECS
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-ecs"
+data-topico-id="ecdis-ecs"
+>
+
+<h2>
+6. ECDIS versus ECS
+</h2>
+
+<div class="widget">
+
+<p>
+ECS é a sigla de
+<strong>Electronic Chart System</strong>.
+</p>
+
+<p>
+Embora tanto o ECDIS quanto o ECS
+possam apresentar informações
+cartográficas eletrônicas,
+os dois conceitos não são
+regulamentarmente equivalentes.
+</p>
+
+<p>
+A distinção não deve ser estabelecida
+apenas pela aparência da tela,
+pela capacidade de receber informações
+de posicionamento ou pela possibilidade
+de apresentar cartas eletrônicas.
+</p>
+
+
+<h3>
+6.1. Caracterização do ECDIS
+</h3>
+
+<p>
+O ECDIS é um sistema sujeito
+a padrões de desempenho específicos
+adotados pela IMO.
+</p>
+
+<p>
+Quando atendidas as condições
+regulamentares pertinentes,
+incluindo os arranjos adequados
+de backup, pode ser aceito
+como meio de atendimento
+aos requisitos de cartas
+e publicações náuticas da SOLAS.
+</p>
+
+
+<h3>
+6.2. Caracterização do ECS
+</h3>
+
+<p>
+Um ECS constitui um sistema de
+apresentação e utilização de
+informações cartográficas eletrônicas,
+cujas capacidades dependem
+da sua classificação e dos
+padrões técnicos aplicáveis.
+</p>
+
+<p>
+A utilização de uma ENC oficial
+em um ECS não transforma
+automaticamente esse sistema
+em um ECDIS.
+</p>
+
+<p>
+O reconhecimento regulamentar
+depende dos requisitos aplicáveis
+ao equipamento e à embarcação.
+</p>
+
+
+<h3>
+6.3. Classificação dos sistemas ECS
+segundo a NORMAM-511/DHN
+</h3>
+
+<p>
+A NORMAM-511/DHN, Revisão 1,
+apresenta a classificação dos
+sistemas RTCM ECS em quatro
+classes: A, B, C e D.
+</p>
+
+<p>
+RTCM corresponde a
+<strong>
+Radio Technical Commission for Maritime Services
+</strong>.
+</p>
+
+
+<h4>
+RTCM ECS — Classe A
+</h4>
+
+<p>
+Destina-se à operação como backup
+de um ECDIS e como sistema auxiliar
+à navegação de navios que operam
+em áreas marítimas.
+</p>
+
+<p>
+Deve apresentar informações de
+cartas náuticas digitais e possuir
+capacidade de planejamento,
+monitoramento e gravação
+de uma viagem.
+</p>
+
+<p>
+A finalidade prevista para a classe
+não dispensa a verificação dos
+requisitos regulamentares de
+aceitação do arranjo de backup
+em determinado navio.
+</p>
+
+
+<h4>
+RTCM ECS — Classe B
+</h4>
+
+<p>
+Destina-se à operação como sistema
+auxiliar à navegação de navios
+que operam em áreas marítimas.
+</p>
+
+<p>
+Não precisa possuir todas as
+capacidades de navegação de
+um ECS classe A.
+</p>
+
+<p>
+Entretanto, deve apresentar
+informações de cartas náuticas
+digitais e possuir capacidade
+de planejamento, monitoramento
+e gravação de uma viagem.
+</p>
+
+
+<h4>
+RTCM ECS — Classe C
+</h4>
+
+<p>
+Destina-se à plotagem e ao
+monitoramento da posição
+de navios que geralmente
+operam em águas interiores.
+</p>
+
+<p>
+Não precisa possuir todas
+as capacidades de um ECS
+classe B, como o planejamento
+e o monitoramento de uma viagem.
+</p>
+
+<p>
+Deve apresentar informações
+de cartas náuticas digitais.
+</p>
+
+<p>
+É importante distinguir o
+monitoramento da posição
+do navio do monitoramento
+de uma viagem planejada.
+</p>
+
+
+<h4>
+RTCM ECS — Classe D
+</h4>
+
+<p>
+Destina-se à plotagem da posição
+dos navios que operam
+em águas interiores.
+</p>
+
+<p>
+Não precisa possuir todas as
+capacidades de um ECS classe C,
+nem as funções de planejamento
+da viagem e monitoramento
+da posição do navio.
+</p>
+
+<p>
+Deve apresentar informações
+de cartas náuticas digitais
+e possuir capacidade de
+plotar a posição do navio.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 740 530"
+    width="100%"
+    role="img"
+    aria-labelledby="ecdis-ecs-classes-titulo"
+>
+
+<title id="ecdis-ecs-classes-titulo">
+Classes RTCM ECS segundo a NORMAM-511
+</title>
+
+<rect
+    x="5" y="5"
+    width="730" height="520"
+    rx="16"
+    fill="#f1f5f9"
+    stroke="#94a3b8"
+/>
+
+<g font-family="Arial, sans-serif">
+
+<text
+    x="370" y="37"
+    text-anchor="middle"
+    font-size="22"
+    font-weight="bold"
+    fill="#17324d"
+>
+CLASSIFICAÇÃO RTCM ECS
+</text>
+
+<rect
+    x="25" y="65"
+    width="85" height="90"
+    rx="10"
+    fill="#17324d"
+/>
+
+<text
+    x="67" y="121"
+    font-size="36"
+    font-weight="bold"
+    text-anchor="middle"
+    fill="#ffffff"
+>
+A
+</text>
+
+<rect
+    x="125" y="65"
+    width="590" height="90"
+    rx="10"
+    fill="#dbeafe"
+    stroke="#174a70"
+/>
+
+<text x="145" y="91"
+    font-size="18"
+    font-weight="bold"
+    fill="#17324d">
+Backup e auxílio à navegação marítima
+</text>
+
+<text x="145" y="118"
+    font-size="15"
+    fill="#17324d">
+Planejamento, monitoramento e gravação
+</text>
+
+<text x="145" y="139"
+    font-size="15"
+    fill="#17324d">
+da viagem
+</text>
+
+<rect
+    x="25" y="170"
+    width="85" height="90"
+    rx="10"
+    fill="#174a70"
+/>
+
+<text
+    x="67" y="226"
+    font-size="36"
+    font-weight="bold"
+    text-anchor="middle"
+    fill="#ffffff"
+>
+B
+</text>
+
+<rect
+    x="125" y="170"
+    width="590" height="90"
+    rx="10"
+    fill="#dbeafe"
+    stroke="#174a70"
+/>
+
+<text x="145" y="196"
+    font-size="18"
+    font-weight="bold"
+    fill="#17324d">
+Auxílio à navegação marítima
+</text>
+
+<text x="145" y="223"
+    font-size="15"
+    fill="#17324d">
+Planejamento, monitoramento e gravação
+</text>
+
+<text x="145" y="244"
+    font-size="15"
+    fill="#17324d">
+da viagem, com capacidades reduzidas
+</text>
+
+<rect
+    x="25" y="275"
+    width="85" height="90"
+    rx="10"
+    fill="#146b70"
+/>
+
+<text
+    x="67" y="331"
+    font-size="36"
+    font-weight="bold"
+    text-anchor="middle"
+    fill="#ffffff"
+>
+C
+</text>
+
+<rect
+    x="125" y="275"
+    width="590" height="90"
+    rx="10"
+    fill="#ccfbf1"
+    stroke="#146b70"
+/>
+
+<text x="145" y="301"
+    font-size="18"
+    font-weight="bold"
+    fill="#134e4a">
+Plotagem e monitoramento da posição
+</text>
+
+<text x="145" y="328"
+    font-size="15"
+    fill="#134e4a">
+Navios que geralmente operam
+</text>
+
+<text x="145" y="349"
+    font-size="15"
+    fill="#134e4a">
+em águas interiores
+</text>
+
+<rect
+    x="25" y="380"
+    width="85" height="90"
+    rx="10"
+    fill="#52617a"
+/>
+
+<text
+    x="67" y="436"
+    font-size="36"
+    font-weight="bold"
+    text-anchor="middle"
+    fill="#ffffff"
+>
+D
+</text>
+
+<rect
+    x="125" y="380"
+    width="590" height="90"
+    rx="10"
+    fill="#e2e8f0"
+    stroke="#52617a"
+/>
+
+<text x="145" y="406"
+    font-size="18"
+    font-weight="bold"
+    fill="#17324d">
+Plotagem da posição
+</text>
+
+<text x="145" y="433"
+    font-size="15"
+    fill="#17324d">
+Navios que operam em águas interiores
+</text>
+
+<text x="145" y="454"
+    font-size="15"
+    fill="#17324d">
+Capacidades mais limitadas
+</text>
+
+<text
+    x="370" y="503"
+    text-anchor="middle"
+    font-size="13"
+    fill="#52617a"
+>
+Fonte: NORMAM-511/DHN — Revisão 1
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 5 — Síntese das finalidades e capacidades
+das quatro classes de RTCM ECS descritas
+pela NORMAM-511/DHN, Revisão 1,
+Capítulo 3, item 3.3.
+</figcaption>
+
+</figure>
+
+
+<div class="destaque">
+
+<h3>
+Diferença entre as classes A e B
+</h3>
+
+<p>
+Ambas possuem capacidade de planejamento,
+monitoramento e gravação de uma viagem.
+</p>
+
+<p>
+Entretanto, a classe B não precisa
+possuir todas as capacidades
+da classe A.
+</p>
+
+<p>
+A classe A possui, adicionalmente,
+a finalidade prevista de operação
+como backup de um ECDIS.
+</p>
+
+</div>
+
+
+<div class="destaque">
+
+<h3>
+Diferença entre as classes C e D
+</h3>
+
+<p>
+A classe C destina-se à plotagem
+e ao monitoramento da posição.
+</p>
+
+<p>
+A classe D destina-se à plotagem
+da posição, não sendo obrigada
+a possuir a capacidade de
+monitoramento exigida para
+a classe C.
+</p>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+ECDIS e ECS não são diferenciados
+simplesmente pela utilização
+de cartas vetoriais ou raster.
+</p>
+
+<p>
+Um ECS pode utilizar informações
+cartográficas digitais sem
+possuir todas as funcionalidades
+ou a aprovação regulamentar
+de um ECDIS.
+</p>
+
+<p>
+A possibilidade de utilização
+de um ECS classe A como backup
+deve ser interpretada considerando
+os requisitos aplicáveis ao
+arranjo de backup do navio,
+não constituindo uma autorização
+universal para substituir qualquer
+ECDIS por um ECS.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>ECS</strong> —
+Electronic Chart System.
+</li>
+
+<li>
+<strong>RTCM</strong> —
+Radio Technical Commission
+for Maritime Services.
+</li>
+
+<li>
+<strong>Position Plotting</strong> —
+Plotagem da posição.
+</li>
+
+<li>
+<strong>Position Monitoring</strong> —
+Monitoramento da posição.
+</li>
+
+<li>
+<strong>Voyage Monitoring</strong> —
+Monitoramento da viagem.
+</li>
+
+<li>
+<strong>Inland Waters</strong> —
+Águas interiores.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+NORMAM-511/DHN, Revisão 1,
+Capítulo 3, item 3.3,
+página 3-3;
+MSC.530(106), seção 3.1.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 7 — VANTAGENS E LIMITAÇÕES
+========================================= -->
+
+<section
+class="topico-aula"
+id="vantagens-limitacoes-ecdis"
+data-topico-id="vantagens-limitacoes-ecdis"
+>
+
+<h2>
+7. Vantagens e limitações fundamentais
+</h2>
+
+<div class="widget">
+
+<p>
+A avaliação das vantagens e desvantagens
+do ECDIS deve considerar não apenas
+as funcionalidades disponibilizadas
+pelo equipamento, mas também as
+condições necessárias para que
+essas funcionalidades contribuam
+efetivamente para a segurança
+da navegação.
+</p>
+
+
+<h3>
+7.1. Vantagens funcionais
+</h3>
+
+<ul>
+
+<li>
+Apresentação contínua da posição
+do navio sobre a informação cartográfica.
+</li>
+
+<li>
+Integração de informações provenientes
+de diferentes sensores de navegação.
+</li>
+
+<li>
+Facilidade de elaboração e alteração
+de derrotas.
+</li>
+
+<li>
+Possibilidade de verificações
+automáticas relacionadas à rota.
+</li>
+
+<li>
+Geração de alertas e indicações
+associados a determinadas condições
+de navegação.
+</li>
+
+<li>
+Atualização sistemática das
+informações cartográficas oficiais.
+</li>
+
+<li>
+Consulta de informações associadas
+aos objetos cartográficos.
+</li>
+
+<li>
+Registro das informações
+relacionadas à navegação.
+</li>
+
+<li>
+Possibilidade de reduzir a carga
+de trabalho do navegante.
+</li>
+
+</ul>
+
+
+<h3>
+7.2. Limitações e dependências
+</h3>
+
+<p>
+As capacidades anteriores dependem
+da integridade dos componentes
+que constituem o sistema.
+</p>
+
+<p>
+Entre as principais dependências
+operacionais encontram-se:
+</p>
+
+<ul>
+
+<li>
+Qualidade e atualização dos
+dados cartográficos.
+</li>
+
+<li>
+Confiabilidade das informações
+provenientes dos sensores.
+</li>
+
+<li>
+Configuração correta dos parâmetros
+de segurança.
+</li>
+
+<li>
+Seleção apropriada da escala
+e das informações apresentadas.
+</li>
+
+<li>
+Disponibilidade de alimentação
+elétrica e arranjos de backup.
+</li>
+
+<li>
+Conhecimento das funcionalidades
+e limitações do equipamento.
+</li>
+
+</ul>
+
+<p>
+Essas dependências não representam
+necessariamente defeitos do ECDIS.
+</p>
+
+<p>
+Constituem condições que precisam
+ser consideradas para que o
+equipamento seja utilizado
+de maneira segura.
+</p>
+
+
+<h3>
+7.3. Precisão aparente e confiabilidade
+</h3>
+
+<p>
+A apresentação gráfica da posição
+do navio pode transmitir uma
+impressão de elevada precisão.
+</p>
+
+<p>
+Entretanto, a precisão gráfica
+da representação não demonstra,
+por si só, a exatidão da posição
+do navio em relação aos perigos
+cartografados.
+</p>
+
+<p>
+A confiabilidade dessa relação
+depende tanto da qualidade da
+posição fornecida pelos sensores
+quanto da qualidade e da exatidão
+das informações cartográficas.
+</p>
+
+<p>
+Esses dois componentes podem
+apresentar incertezas distintas.
+</p>
+
+<p>
+Uma posição determinada com elevada
+precisão não elimina as incertezas
+associadas ao levantamento
+hidrográfico utilizado na
+produção da carta.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 740 410"
+    width="100%"
+    role="img"
+    aria-labelledby="ecdis-precisao-titulo"
+>
+
+<title id="ecdis-precisao-titulo">
+Incerteza da posição do navio e da
+posição de um perigo cartografado
+</title>
+
+<rect
+    x="5" y="5"
+    width="730" height="400"
+    rx="16"
+    fill="#f1f5f9"
+    stroke="#94a3b8"
+/>
+
+<g font-family="Arial, sans-serif">
+
+<text
+    x="370" y="35"
+    font-size="20"
+    font-weight="bold"
+    text-anchor="middle"
+    fill="#17324d"
+>
+INCERTEZAS INDEPENDENTES
+</text>
+
+<rect
+    x="25" y="55"
+    width="690" height="260"
+    rx="10"
+    fill="#cce7f3"
+/>
+
+<path
+    d="M25 55 H150
+       L190 120 L130 195
+       L165 315 H25 Z"
+    fill="#e8d7a4"
+    stroke="#9c874f"
+    stroke-width="2"
+/>
+
+<path
+    d="M220 55 L260 120
+       L220 195 L260 315"
+    fill="none"
+    stroke="#6597b5"
+    stroke-width="2"
+/>
+
+<circle
+    cx="350" cy="180" r="34"
+    fill="#2563eb"
+    fill-opacity="0.15"
+    stroke="#2563eb"
+    stroke-width="2"
+    stroke-dasharray="6 4"
+/>
+
+<path
+    d="M350 155
+       L337 195
+       L350 204
+       L363 195 Z"
+    fill="#17324d"
+/>
+
+<circle
+    cx="565" cy="180" r="82"
+    fill="#dc2626"
+    fill-opacity="0.10"
+    stroke="#b91c1c"
+    stroke-width="2"
+    stroke-dasharray="7 5"
+/>
+
+<g stroke="#991b1b" stroke-width="3">
+
+<line x1="553" y1="168"
+    x2="577" y2="192"/>
+
+<line x1="577" y1="168"
+    x2="553" y2="192"/>
+
+</g>
+
+<line
+    x1="350" y1="180"
+    x2="565" y2="180"
+    stroke="#52617a"
+    stroke-width="2"
+    stroke-dasharray="5 5"
+/>
+
+<text x="457" y="160"
+    font-size="13"
+    text-anchor="middle"
+    fill="#17324d">
+Separação apresentada
+</text>
+
+<text x="350" y="245"
+    font-size="15"
+    font-weight="bold"
+    text-anchor="middle"
+    fill="#17324d">
+Navio
+</text>
+
+<text x="565" y="280"
+    font-size="15"
+    font-weight="bold"
+    text-anchor="middle"
+    fill="#991b1b">
+Perigo cartografado
+</text>
+
+<circle cx="45" cy="340" r="8"
+    fill="#2563eb"/>
+
+<text x="65" y="345"
+    font-size="15"
+    fill="#17324d">
+Incerteza da posição do navio
+</text>
+
+<circle cx="45" cy="370" r="8"
+    fill="#b91c1c"/>
+
+<text x="65" y="375"
+    font-size="15"
+    fill="#17324d">
+Incerteza da informação cartográfica
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 6 — Representação conceitual das
+incertezas associadas à posição do navio
+e à localização de um perigo cartografado.
+As dimensões dos círculos são hipotéticas
+e não representam valores de CATZOC,
+probabilidades ou limites operacionais.
+</figcaption>
+
+</figure>
+
+
+<div class="destaque">
+
+<h3>
+Princípio operacional
+</h3>
+
+<p>
+A exatidão da posição do navio
+e a exatidão da informação
+cartográfica são propriedades
+distintas.
+</p>
+
+<p>
+O aumento da precisão de uma
+dessas informações não elimina
+automaticamente a incerteza
+da outra.
+</p>
+
+</div>
+
+
+<h3>
+7.4. Limitações humanas
+</h3>
+
+<p>
+A utilização segura do ECDIS
+depende também da capacidade
+do operador de interpretar
+as informações apresentadas,
+reconhecer configurações
+inadequadas e identificar
+discrepâncias.
+</p>
+
+<p>
+O excesso de confiança no
+equipamento pode conduzir
+à aceitação de informações
+sem a necessária verificação.
+</p>
+
+<p>
+Da mesma forma, a apresentação
+excessiva de informações
+pode dificultar a identificação
+dos elementos relevantes
+para determinada situação
+de navegação.
+</p>
+
+<p>
+As anomalias, os erros de
+configuração e as limitações
+associadas à interpretação
+dos alertas serão aprofundados
+na Parte 8.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Aplicação operacional na praticagem
+</h3>
+
+<p>
+O ECDIS deve ser empregado como
+instrumento de apoio à avaliação
+da situação de navegação.
+</p>
+
+<p>
+As informações apresentadas
+devem ser interpretadas
+em conjunto com os demais
+recursos disponíveis,
+considerando as condições
+locais e as limitações
+das fontes de informação.
+</p>
+
+<p>
+A apresentação de uma posição
+sobre uma derrota planejada
+não constitui, isoladamente,
+demonstração de que o navio
+se encontra em condições
+seguras de navegação.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Accuracy</strong> —
+Exatidão.
+</li>
+
+<li>
+<strong>Precision</strong> —
+Precisão.
+</li>
+
+<li>
+<strong>Data Integrity</strong> —
+Integridade dos dados.
+</li>
+
+<li>
+<strong>Position Uncertainty</strong> —
+Incerteza de posicionamento.
+</li>
+
+<li>
+<strong>Over-reliance</strong> —
+Dependência ou confiança excessiva.
+</li>
+
+<li>
+<strong>Situational Awareness</strong> —
+Consciência situacional.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seções 1.3 a 1.7,
+4, 11 e 12;
+Bridge Procedures Guide,
+6ª edição, seções 3.4.4, 3.4.5
+e 5.13.1.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     CONSOLIDAÇÃO DA PARTE 1
+========================================= -->
+
+<section>
+
+<h2>
+📌 Consolidação normativa — Parte 1
+</h2>
+
+<div class="widget">
+
+<ul>
+
+<li>
+A função primária do ECDIS
+é contribuir para a segurança
+da navegação.
+</li>
+
+<li>
+O ECDIS não é simplesmente
+um visualizador de cartas
+eletrônicas.
+</li>
+
+<li>
+A aceitação regulamentar
+do sistema depende do atendimento
+aos requisitos aplicáveis,
+incluindo arranjos adequados
+de backup.
+</li>
+
+<li>
+A SOLAS estabelece requisitos
+regulamentares de dotação,
+enquanto a MSC.530(106)
+estabelece padrões de desempenho.
+</li>
+
+<li>
+Na redação original da MSC.530(106),
+o período entre 2026 e 2028 admite
+a aplicação dos padrões da
+MSC.232(82) ou da MSC.530(106).
+</li>
+
+<li>
+A expressão Installed on or after
+1 January 2029 possui definição
+específica no parágrafo 3
+da resolução.
+</li>
+
+<li>
+Os padrões aplicam-se tanto
+às estações independentes
+quanto às estações multifuncionais
+integrantes de um INS.
+</li>
+
+<li>
+O ECS não é regulamentarmente
+equivalente ao ECDIS.
+</li>
+
+<li>
+A NORMAM-511/DHN apresenta
+quatro classes de RTCM ECS:
+A, B, C e D.
+</li>
+
+<li>
+A precisão do posicionamento
+eletrônico não elimina
+as incertezas cartográficas.
+</li>
+
+</ul>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FIM DA PARTE 1
+
+     PRÓXIMA PARTE:
+
+     PARTE 2 — CARTOGRAFIA ELETRÔNICA
+     E ARQUITETURA DOS DADOS
+
+     ENC
+     RNC
+     ENDS
+     SYSTEM DATABASE
+     SENC
+     SRNC
+     RCDS
+     PADRÕES IHO
+     INTEGRIDADE DOS DADOS
+
+     NÃO FECHAR MAIN, BODY OU HTML.
+     OS SCRIPTS SERÃO INSERIDOS
+     NA ÚLTIMA PARTE.
+===================================================== -->
+
