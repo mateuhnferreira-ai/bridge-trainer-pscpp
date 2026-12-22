@@ -33881,4 +33881,6667 @@ da passagem.
 ===================================================== -->
 
 
-    
+  
+<!-- =====================================================
+     PARTE 7 — ROUTE MONITORING,
+     VOYAGE RECORDING E INTEGRAÇÃO
+
+     BRIDGE TRAINER PSCPP
+
+     REFERÊNCIAS PRINCIPAIS:
+
+     MSC.530(106)
+     SEÇÕES 7, 11.4, 11.5, 12 E 15
+     APÊNDICE 3
+
+     MSC.192(79)
+     PERFORMANCE STANDARDS FOR RADAR EQUIPMENT
+
+     A.1106(29)
+     GUIDELINES FOR THE ONBOARD OPERATIONAL
+     USE OF SHIPBORNE AIS
+
+     CONTEÚDO PROGRAMÁTICO:
+
+     III — NAVEGAÇÃO EM ÁGUAS RESTRITAS
+
+     31.4 — PLANEJAMENTO E EXECUÇÃO
+            DA NAVEGAÇÃO
+
+     31.5 — INTEGRAÇÃO DO ECDIS
+            COM RADAR, ARPA E AIS
+
+     31.6 — REGULAMENTAÇÃO IMO PARA
+            DESEMPENHO PADRÃO ECDIS
+
+     36.3.14 — IBS E INS
+===================================================== -->
+
+
+<section class="abertura-parte">
+
+<div class="widget">
+
+<h2>
+PARTE 7 — ROUTE MONITORING,
+VOYAGE RECORDING E INTEGRAÇÃO
+</h2>
+
+<p>
+Durante a execução da passagem,
+o ECDIS integra informações
+cartográficas, posicionamento,
+parâmetros de movimento
+e elementos da derrota planejada,
+permitindo acompanhar continuamente
+a evolução da navegação.
+</p>
+
+<p>
+A MSC.530(106) estabelece
+requisitos específicos
+para o monitoramento,
+a identificação de condições
+potencialmente perigosas,
+a integração com sensores externos
+e o registro das informações
+necessárias à reconstrução da viagem.
+</p>
+
+<div class="destaque">
+
+<h3>
+Princípio fundamental
+</h3>
+
+<p>
+A integração de informações
+em uma única apresentação
+não garante que essas informações
+sejam independentes,
+corretas ou igualmente confiáveis.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 64 — ROUTE MONITORING
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-route-monitoring"
+data-topico-id="ecdis-route-monitoring"
+>
+
+<h2>
+64. Route Monitoring — Monitoramento da derrota
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.4.1 da MSC.530(106)
+estabelece que a derrota selecionada
+e a posição do próprio navio
+devem aparecer sempre que
+a apresentação abranger
+a área correspondente.
+</p>
+
+<p>
+O monitoramento permite
+acompanhar a posição do navio
+em relação à derrota selecionada,
+aos perigos cartográficos
+e aos parâmetros de segurança
+estabelecidos.
+</p>
+
+
+<h3>
+64.1. Monitoramento fora da área apresentada
+</h3>
+
+<p>
+A seção 11.4.2 estabelece
+que deve ser possível
+apresentar uma região marítima
+que não contenha
+a posição do próprio navio,
+sem interromper
+o monitoramento da derrota.
+</p>
+
+<p>
+Essa funcionalidade permite,
+por exemplo:
+</p>
+
+<ul>
+
+<li>
+Examinar regiões situadas
+adiante do navio.
+</li>
+
+<li>
+Consultar trechos subsequentes
+da derrota.
+</li>
+
+<li>
+Avaliar alterações
+no planejamento.
+</li>
+
+</ul>
+
+<p>
+Quando essa operação
+for realizada na apresentação
+utilizada para monitoramento,
+as funções automáticas
+devem permanecer contínuas.
+</p>
+
+<p>
+A resolução menciona expressamente
+a atualização da posição
+do próprio navio
+e o fornecimento
+de alertas e indicações.
+</p>
+
+
+<h3>
+64.2. Retorno à posição do próprio navio
+</h3>
+
+<p>
+Deve ser possível retornar
+imediatamente à apresentação
+de monitoramento que abrange
+a posição do próprio navio
+mediante uma única ação
+do operador.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 370"
+width="100%"
+role="img"
+aria-label="Monitoramento contínuo durante consulta de outra área"
+>
+
+<rect x="5" y="5" width="750"
+height="360" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<g font-family="Arial,sans-serif"
+fill="#17324d" text-anchor="middle">
+
+<text x="380" y="35"
+font-size="22" font-weight="bold">
+CONTINUOUS ROUTE MONITORING
+</text>
+
+<rect x="25" y="60" width="340"
+height="190" fill="#dcebf2"
+stroke="#526d82"/>
+
+<rect x="395" y="60" width="340"
+height="190" fill="#dcebf2"
+stroke="#526d82"/>
+
+<path d="M25 60 H100 L150 130
+L95 250 H25 Z" fill="#c9b58e"/>
+
+<path d="M395 60 H500 L540 145
+L480 250 H395 Z" fill="#c9b58e"/>
+
+<path d="M240 230 V80"
+stroke="#9d174d" stroke-width="4"/>
+
+<path d="M620 230 V145 L690 80"
+fill="none" stroke="#9d174d"
+stroke-width="4"/>
+
+<path d="M240 150 L228 180
+H252 Z" fill="#17324d"/>
+
+<text x="240" y="205" font-size="15">
+Own ship
+</text>
+
+<text x="565" y="110" font-size="15">
+Área adiante
+</text>
+
+<text x="195" y="275" font-size="16">
+Monitoramento
+</text>
+
+<text x="565" y="275" font-size="16">
+Consulta de outra área
+</text>
+
+<rect x="75" y="295" width="610"
+height="45" rx="6" fill="#146b70"/>
+
+<text x="380" y="323"
+font-size="17" fill="#ffffff"
+font-weight="bold">
+Monitoramento automático permanece ativo
+</text>
+
+<text x="380" y="355" font-size="13">
+Retorno imediato mediante uma única ação.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 75 — A consulta de uma área
+que não contém o próprio navio
+não deve interromper
+as funções automáticas
+de monitoramento.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A posição do próprio navio
+não precisa permanecer
+obrigatoriamente visível
+durante toda operação
+do ECDIS.
+</p>
+
+<p>
+Entretanto, as funções automáticas
+de monitoramento devem continuar
+e o retorno à apresentação
+do próprio navio deve ser imediato,
+mediante uma única ação.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seções 11.4.1
+e 11.4.2, Anexo 22, página 9.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 65 — LOOK AHEAD
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-look-ahead"
+data-topico-id="ecdis-look-ahead"
+>
+
+<h2>
+65. Look Ahead — Avaliação antecipada
+</h2>
+
+<div class="widget">
+
+<p>
+O monitoramento do ECDIS
+não se limita à posição
+instantânea do próprio navio.
+</p>
+
+<p>
+A MSC.530(106) estabelece
+funcionalidades destinadas
+à identificação antecipada
+de condições relevantes
+à segurança da navegação.
+</p>
+
+<p>
+Essas funcionalidades utilizam
+parâmetros de tempo ou distância
+especificados pelo navegante.
+</p>
+
+
+<h3>
+65.1. Parâmetros distintos
+</h3>
+
+<p>
+Nos requisitos das seções
+11.4.3, 11.4.4 e 11.4.6,
+devem ser distinguidos
+dois parâmetros:
+</p>
+
+<ul>
+
+<li>
+<strong>Look-ahead time or distance</strong> —
+Horizonte temporal ou espacial
+utilizado na avaliação antecipada.
+</li>
+
+<li>
+<strong>User-selected distance</strong> —
+Distância de proximidade
+em relação ao elemento
+cartográfico considerado.
+</li>
+
+</ul>
+
+<p>
+O primeiro determina
+até onde a condição futura
+será avaliada.
+</p>
+
+<p>
+O segundo estabelece
+a proximidade considerada
+relevante para a indicação
+ou alerta.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 390"
+width="100%"
+role="img"
+aria-label="Horizonte de avaliação antecipada e distância de proximidade"
+>
+
+<rect x="5" y="5" width="750"
+height="380" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<rect x="25" y="60" width="710"
+height="265" fill="#dcebf2"
+stroke="#526d82"/>
+
+<rect x="590" y="60" width="145"
+height="265" fill="#a5cfe8"/>
+
+<line x1="590" y1="60" x2="590"
+y2="325" stroke="#17324d"
+stroke-width="4"/>
+
+<rect x="530" y="60" width="60"
+height="265" fill="#e6a23c"
+fill-opacity="0.35"/>
+
+<rect x="125" y="155" width="430"
+height="70" fill="#146b70"
+fill-opacity="0.15"
+stroke="#146b70"
+stroke-dasharray="6 4"/>
+
+<path d="M125 190 L85 175
+V205 Z" fill="#17324d"/>
+
+<line x1="125" y1="190"
+x2="555" y2="190"
+stroke="#9d174d" stroke-width="3"
+stroke-dasharray="8 4"/>
+
+<circle cx="545" cy="190"
+r="9" fill="#b91c1c"/>
+
+<g font-family="Arial,sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+LOOK-AHEAD PARAMETERS
+</text>
+
+<text x="340" y="145"
+text-anchor="middle" font-size="17">
+Horizonte de avaliação
+</text>
+
+<text x="100" y="245" font-size="15">
+Own ship
+</text>
+
+<text x="605" y="90" font-size="15">
+Safety
+</text>
+
+<text x="605" y="110" font-size="15">
+Contour
+</text>
+
+<line x1="530" y1="275"
+x2="590" y2="275"
+stroke="#17324d" stroke-width="2"/>
+
+<text x="560" y="298"
+text-anchor="middle" font-size="14">
+Distância
+</text>
+
+<text x="380" y="350"
+text-anchor="middle" font-size="16"
+font-weight="bold">
+Horizonte e proximidade são parâmetros distintos.
+</text>
+
+<text x="380" y="373"
+text-anchor="middle" font-size="13">
+Geometria ilustrativa, não prescrita pela IMO.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 76 — Distinção conceitual
+entre o horizonte de avaliação
+antecipada e a distância
+de proximidade de um elemento
+cartográfico.
+</figcaption>
+
+</figure>
+
+
+<h3>
+65.2. Relação entre tempo e distância
+</h3>
+
+<p>
+Para uma velocidade constante,
+a distância percorrida
+durante determinado intervalo
+pode ser calculada por:
+</p>
+
+<div class="destaque">
+
+<p>
+<strong>
+D = V × t / 60
+</strong>
+</p>
+
+<ul>
+
+<li>D — distância em milhas náuticas.</li>
+
+<li>V — velocidade em nós.</li>
+
+<li>t — intervalo em minutos.</li>
+
+</ul>
+
+</div>
+
+<p>
+Considere um horizonte temporal
+de três minutos
+e velocidade sobre o fundo
+de oito nós.
+</p>
+
+<p>
+D = 8 × 3 / 60
+</p>
+
+<p>
+D = 0,4 milha náutica.
+</p>
+
+<p>
+Como uma milha náutica
+corresponde a 1.852 metros:
+</p>
+
+<p>
+<strong>
+D = 740,8 metros.
+</strong>
+</p>
+
+<p>
+Se a velocidade aumentar
+para doze nós,
+mantendo-se o mesmo intervalo:
+</p>
+
+<p>
+D = 12 × 3 / 60
+</p>
+
+<p>
+<strong>
+D = 0,6 milha náutica
+= 1.111,2 metros.
+</strong>
+</p>
+
+<p>
+O exemplo demonstra
+que um horizonte temporal fixo
+corresponde a diferentes
+distâncias percorridas
+quando a velocidade varia.
+</p>
+
+<p>
+Trata-se de uma relação
+cinemática complementar,
+e não de um algoritmo
+obrigatório de Look Ahead
+estabelecido pela IMO.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção do Prático
+</h3>
+
+<p>
+O horizonte de avaliação
+não deve ser interpretado
+como uma garantia
+de que haverá tempo
+ou espaço suficiente
+para evitar determinado perigo.
+</p>
+
+<p>
+A capacidade de reação
+depende também
+da manobrabilidade,
+da velocidade,
+das condições ambientais
+e do tempo necessário
+para a tomada de decisão.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seções 11.4.3,
+11.4.4 e 11.4.6.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 66 — SAFETY CONTOUR MONITORING
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-monitoring-safety-contour"
+data-topico-id="ecdis-monitoring-safety-contour"
+>
+
+<h2>
+66. Safety Contour — Monitoramento
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.4.3 da MSC.530(106)
+estabelece que deve ser possível
+selecionar o fornecimento
+de um alarme
+e da indicação gráfica associada
+quando o próprio navio,
+dentro do tempo ou distância
+especificados pelo navegante,
+passar a uma distância inferior
+à selecionada pelo usuário
+em relação ao Safety Contour.
+</p>
+
+
+<h3>
+66.1. Natureza antecipada do alarme
+</h3>
+
+<p>
+O requisito não depende
+da ocorrência efetiva
+do cruzamento do Safety Contour.
+</p>
+
+<p>
+A condição prevista
+de aproximação inferior
+à distância selecionada
+é suficiente para caracterizar
+a situação descrita
+na seção 11.4.3.
+</p>
+
+
+<h3>
+66.2. Desativação do alarme
+</h3>
+
+<p>
+A resolução estabelece
+que deve existir
+uma indicação permanente
+quando o alarme
+do Safety Contour
+estiver desmarcado.
+</p>
+
+<div class="destaque">
+
+<h3>
+Permanent Indication
+</h3>
+
+<p>
+A possibilidade de desmarcar
+o alarme não elimina
+a obrigação de indicar
+permanentemente essa condição.
+</p>
+
+</div>
+
+
+<h3>
+66.3. Avaliação da derrota selecionada
+</h3>
+
+<p>
+A seção 11.4.7 estabelece
+um requisito diferente.
+</p>
+
+<p>
+Deve ser fornecida
+uma indicação gráfica
+quando o trecho atual
+ou o próximo trecho
+da derrota selecionada
+passar a uma distância inferior
+à especificada pelo usuário
+em relação ao Safety Contour.
+</p>
+
+<p>
+Portanto, existem
+dois objetos de avaliação:
+</p>
+
+<ul>
+
+<li>
+A aproximação prevista
+do próprio navio,
+conforme a seção 11.4.3.
+</li>
+
+<li>
+A proximidade geométrica
+do trecho atual ou seguinte
+da derrota selecionada,
+conforme a seção 11.4.7.
+</li>
+
+</ul>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 400"
+width="100%"
+role="img"
+aria-label="Diferença entre previsão do movimento e avaliação da derrota"
+>
+
+<rect x="5" y="5" width="750"
+height="390" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<g font-family="Arial,sans-serif"
+fill="#17324d" text-anchor="middle">
+
+<text x="380" y="35"
+font-size="22" font-weight="bold">
+OWN SHIP × SELECTED ROUTE
+</text>
+
+<rect x="25" y="60" width="340"
+height="240" fill="#dcebf2"
+stroke="#526d82"/>
+
+<rect x="395" y="60" width="340"
+height="240" fill="#dcebf2"
+stroke="#526d82"/>
+
+<rect x="290" y="60" width="75"
+height="240" fill="#a5cfe8"/>
+
+<rect x="660" y="60" width="75"
+height="240" fill="#a5cfe8"/>
+
+<path d="M290 60 V300
+M660 60 V300"
+stroke="#17324d" stroke-width="4"/>
+
+<path d="M130 270 V90"
+stroke="#9d174d" stroke-width="3"/>
+
+<path d="M130 220 L270 120"
+stroke="#2563eb" stroke-width="4"
+stroke-dasharray="7 4"/>
+
+<path d="M130 220 L120 245
+H140 Z" fill="#17324d"/>
+
+<circle cx="270" cy="120"
+r="8" fill="#b91c1c"/>
+
+<path d="M480 270 L640 155 L480 90"
+fill="none" stroke="#9d174d"
+stroke-width="4"/>
+
+<path d="M480 270 L480 120"
+stroke="#2563eb" stroke-width="3"
+stroke-dasharray="7 4"/>
+
+<path d="M480 240 L470 265
+H490 Z" fill="#17324d"/>
+
+<circle cx="640" cy="155"
+r="8" fill="#b91c1c"/>
+
+<text x="195" y="325"
+font-size="17" font-weight="bold">
+11.4.3 — Próprio navio
+</text>
+
+<text x="565" y="325"
+font-size="17" font-weight="bold">
+11.4.7 — Derrota
+</text>
+
+<text x="195" y="350" font-size="15">
+Alarme selecionável
+</text>
+
+<text x="565" y="350" font-size="15">
+Indicação gráfica
+</text>
+
+<text x="380" y="380" font-size="13">
+Trajetórias e cores meramente ilustrativas.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 77 — Distinção entre
+a avaliação antecipada
+da aproximação do próprio navio
+e a avaliação geométrica
+da derrota selecionada.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A seção 11.4.3 prevê
+alarme selecionável
+e indicação gráfica associada.
+</p>
+
+<p>
+A seção 11.4.7 prevê
+indicação gráfica
+relacionada ao trecho atual
+ou seguinte da derrota.
+</p>
+
+<p>
+As duas funcionalidades
+não devem ser confundidas.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seções 11.4.3
+e 11.4.7, páginas 9 e 10.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 67 — ÁREAS E PERIGOS
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-monitoring-danger-areas"
+data-topico-id="ecdis-monitoring-danger-areas"
+>
+
+<h2>
+67. Monitoring of Areas, Dangers and Aids
+</h2>
+
+<div class="widget">
+
+<p>
+Além do Safety Contour,
+a MSC.530(106) estabelece
+requisitos de monitoramento
+relacionados a áreas geográficas,
+perigos à navegação
+e auxílios à navegação.
+</p>
+
+
+<h3>
+67.1. Áreas geográficas — Seção 11.4.4
+</h3>
+
+<p>
+O ECDIS deve fornecer
+uma advertência,
+uma precaução
+ou uma indicação,
+conforme selecionado
+pelo navegante,
+acompanhada da indicação
+gráfica correspondente.
+</p>
+
+<p>
+A condição ocorre quando,
+dentro do tempo ou distância
+especificados,
+o próprio navio passar
+a uma distância inferior
+à selecionada
+em relação ao limite
+de uma categoria selecionável
+de área proibida
+ou de área geográfica
+com condições especiais.
+</p>
+
+<p>
+As áreas relacionadas
+no Apêndice 4
+foram estudadas na Parte 6.
+</p>
+
+
+<h3>
+67.2. Perigos e auxílios — Seção 11.4.6
+</h3>
+
+<p>
+A seção 11.4.6 estabelece
+a avaliação da aproximação
+do próprio navio
+considerando a continuidade
+do rumo e da velocidade atuais.
+</p>
+
+<p>
+Deve ser fornecida
+uma advertência,
+uma precaução
+ou uma indicação,
+conforme selecionado
+pelo navegante,
+com a indicação gráfica associada,
+quando a condição prevista
+de proximidade envolver:
+</p>
+
+<ul>
+
+<li>
+Uma categoria selecionável
+de perigo cuja profundidade
+seja inferior
+ao Safety Contour.
+</li>
+
+<li>
+Uma categoria selecionável
+de auxílio à navegação.
+</li>
+
+</ul>
+
+<p>
+Entre os perigos,
+a resolução menciona:
+</p>
+
+<ul>
+
+<li>Obstruction — Obstrução.</li>
+
+<li>Wreck — Naufrágio.</li>
+
+<li>Rock — Rocha.</li>
+
+</ul>
+
+<p>
+O requisito de profundidade
+inferior ao Safety Contour
+está associado aos perigos
+mencionados na seção.
+</p>
+
+<p>
+Não constitui uma condição
+de profundidade aplicável
+indistintamente
+a todos os auxílios
+à navegação.
+</p>
+
+
+<h3>
+67.3. Categorias desmarcadas
+</h3>
+
+<p>
+As seções 11.4.4 e 11.4.6
+estabelecem que:
+</p>
+
+<ul>
+
+<li>
+As categorias selecionáveis
+devem corresponder
+às seleções de apresentação
+dos objetos.
+</li>
+
+<li>
+Essas categorias devem
+estar fundamentadas
+nos padrões da IHO.
+</li>
+
+<li>
+Deve existir indicação permanente
+quando alguma categoria
+estiver desmarcada.
+</li>
+
+<li>
+Os detalhes das categorias
+desmarcadas devem estar
+disponíveis sob demanda.
+</li>
+
+</ul>
+
+
+<h3>
+67.4. Avaliação da derrota — Seção 11.4.8
+</h3>
+
+<p>
+Deve ser fornecida
+uma indicação gráfica
+quando o trecho atual
+ou seguinte da derrota selecionada
+passar a uma distância inferior
+à especificada
+em relação ao limite
+de uma categoria selecionável
+de área proibida
+ou com condições especiais.
+</p>
+
+<p>
+A seção também estabelece
+indicação gráfica
+quando a derrota selecionada
+passar a uma distância inferior
+à especificada
+em relação a uma categoria
+selecionável de objetos pontuais.
+</p>
+
+<p>
+Entre os exemplos apresentados
+estão os auxílios fixos
+ou flutuantes à navegação
+e os perigos isolados.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 400"
+width="100%"
+role="img"
+aria-label="Avaliação antecipada de áreas e objetos"
+>
+
+<rect x="5" y="5" width="750"
+height="390" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<rect x="25" y="60" width="710"
+height="285" fill="#dcebf2"
+stroke="#526d82"/>
+
+<rect x="320" y="80" width="180"
+height="100" fill="#e6a23c"
+fill-opacity="0.35"
+stroke="#b45309"
+stroke-width="2"/>
+
+<circle cx="410" cy="230"
+r="45" fill="#b91c1c"
+fill-opacity="0.15"
+stroke="#b91c1c"
+stroke-dasharray="6 4"/>
+
+<circle cx="410" cy="230"
+r="7" fill="#b91c1c"/>
+
+<circle cx="600" cy="220"
+r="40" fill="#146b70"
+fill-opacity="0.15"
+stroke="#146b70"
+stroke-dasharray="6 4"/>
+
+<rect x="594" y="214"
+width="12" height="12"
+fill="#146b70"/>
+
+<path d="M110 200 L75 185
+V215 Z" fill="#17324d"/>
+
+<line x1="110" y1="200"
+x2="680" y2="200"
+stroke="#2563eb" stroke-width="3"
+stroke-dasharray="8 5"/>
+
+<g font-family="Arial,sans-serif"
+fill="#17324d" text-anchor="middle">
+
+<text x="380" y="35"
+font-size="22" font-weight="bold">
+MONITORING OF CHARTED OBJECTS
+</text>
+
+<text x="410" y="120" font-size="16">
+Área especial
+</text>
+
+<text x="410" y="300" font-size="16">
+Perigo
+</text>
+
+<text x="600" y="285" font-size="16">
+Auxílio à navegação
+</text>
+
+<text x="155" y="175" font-size="15">
+Movimento previsto
+</text>
+
+<text x="380" y="375" font-size="16">
+Avaliação condicionada às categorias e parâmetros.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 78 — Avaliação conceitual
+da aproximação do próprio navio
+em relação a áreas especiais,
+perigos e auxílios à navegação.
+</figcaption>
+
+</figure>
+
+
+<h3>
+67.5. Exatidão hidrográfica
+</h3>
+
+<p>
+A seção 11.4.9 estabelece
+que deve ser possível
+selecionar a consideração
+das informações de exatidão
+hidrográfica relevantes
+nas indicações previstas
+nas seguintes seções:
+</p>
+
+<ul>
+
+<li>11.4.3 — Safety Contour.</li>
+
+<li>11.4.4 — Áreas geográficas.</li>
+
+<li>11.4.6 — Perigos e auxílios.</li>
+
+<li>11.4.7 — Derrota e Safety Contour.</li>
+
+<li>11.4.8 — Derrota, áreas e objetos.</li>
+
+</ul>
+
+<p>
+A consideração dessas informações
+deve estar fundamentada
+nos padrões da IHO.
+</p>
+
+<p>
+Os fundamentos de CATZOC
+e das incertezas hidrográficas
+foram desenvolvidos na Parte 5.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+As seções 11.4.4 e 11.4.6
+não estabelecem obrigatoriamente
+um Alarm para todas
+as condições descritas.
+</p>
+
+<p>
+A classificação prevista é:
+</p>
+
+<p>
+<strong>
+Warning or Caution or Indication,
+as selected by the mariner.
+</strong>
+</p>
+
+<p>
+A classificação dos alertas
+será consolidada na Parte 8.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seções 11.4.4,
+11.4.6, 11.4.8 e 11.4.9,
+páginas 9 e 10.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 68 — OFF-TRACK ALARM
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-off-track-alarm"
+data-topico-id="ecdis-off-track-alarm"
+>
+
+<h2>
+68. Off-track Alarm
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.4.5 da MSC.530(106)
+estabelece que deve ser
+fornecido um alarme
+quando o limite transversal
+especificado pelo navegante
+durante o planejamento
+for ultrapassado.
+</p>
+
+<p>
+Esse requisito complementa
+a funcionalidade de configuração
+prevista na seção 11.3.8,
+estudada na Parte 6.
+</p>
+
+
+<h3>
+68.1. Condição de ativação
+</h3>
+
+<p>
+Considerando uma representação
+simplificada do desvio:
+</p>
+
+<div class="destaque">
+
+<p>
+<strong>
+|XTE| &gt; XTD
+</strong>
+</p>
+
+<p>
+O módulo do desvio transversal
+ultrapassa o limite
+correspondente estabelecido
+no planejamento.
+</p>
+
+</div>
+
+<p>
+A expressão representa
+didaticamente a condição
+de ultrapassagem do limite,
+considerando um corredor
+simétrico.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 340"
+width="100%"
+role="img"
+aria-label="Ultrapassagem do limite transversal da derrota"
+>
+
+<rect x="5" y="5" width="750"
+height="330" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<rect x="25" y="60" width="710"
+height="225" fill="#dcebf2"
+stroke="#526d82"/>
+
+<rect x="40" y="130" width="680"
+height="100" fill="#146b70"
+fill-opacity="0.15"/>
+
+<path d="M40 130 H720 M40 230 H720"
+stroke="#146b70" stroke-width="2"
+stroke-dasharray="7 4"/>
+
+<line x1="40" y1="180"
+x2="720" y2="180"
+stroke="#9d174d" stroke-width="3"/>
+
+<path d="M110 180 Q280 180
+350 145 T610 85"
+fill="none" stroke="#2563eb"
+stroke-width="3"/>
+
+<circle cx="390" cy="130"
+r="7" fill="#b91c1c"/>
+
+<path d="M610 85 L585 75
+V95 Z" fill="#17324d"/>
+
+<g font-family="Arial,sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+OFF-TRACK ALARM
+</text>
+
+<text x="405" y="120"
+font-size="16" fill="#991b1b">
+Ultrapassagem do limite
+</text>
+
+<text x="500" y="205" font-size="16">
+Derrota selecionada
+</text>
+
+<text x="380" y="315"
+text-anchor="middle"
+font-size="17" font-weight="bold">
+O alarme indica desvio, não necessariamente perigo imediato.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 79 — Ultrapassagem
+do limite transversal
+estabelecido no planejamento.
+</figcaption>
+
+</figure>
+
+
+<h3>
+68.2. Interpretação operacional
+</h3>
+
+<p>
+O Off-track Alarm indica
+que o navio ultrapassou
+o limite estabelecido
+em relação à derrota selecionada.
+</p>
+
+<p>
+O alarme não determina
+automaticamente
+qual manobra deve ser executada.
+</p>
+
+<p>
+Uma alteração de rumo
+necessária para evitar
+uma situação de risco
+de abalroamento,
+por exemplo,
+pode produzir um desvio
+da derrota planejada.
+</p>
+
+<p>
+A resposta operacional
+deve considerar
+as circunstâncias existentes,
+o tráfego,
+os perigos cartográficos
+e as regras aplicáveis.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção do Prático
+</h3>
+
+<p>
+O retorno imediato
+à derrota planejada
+não deve ser executado
+automaticamente
+apenas porque ocorreu
+um Off-track Alarm.
+</p>
+
+<p>
+A segurança da manobra
+deve ser avaliada
+antes da correção do desvio.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seções 11.3.8
+e 11.4.5.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 69 — CRITICAL POINTS
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-critical-points"
+data-topico-id="ecdis-critical-points"
+>
+
+<h2>
+69. Approach to Critical Points
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.4.12 da MSC.530(106)
+estabelece que o ECDIS
+deve fornecer uma advertência
+quando o navio atingir
+o tempo ou a distância
+especificados pelo navegante
+antes de um ponto crítico
+da derrota planejada.
+</p>
+
+
+<h3>
+69.1. Finalidade operacional
+</h3>
+
+<p>
+A identificação antecipada
+da aproximação de pontos críticos
+permite preparar
+ações relevantes
+para a execução da passagem.
+</p>
+
+<p>
+Como exemplos didáticos,
+podem ser considerados:
+</p>
+
+<ul>
+
+<li>
+Pontos de início
+de alterações importantes de rumo.
+</li>
+
+<li>
+Pontos de decisão operacional.
+</li>
+
+<li>
+Pontos associados
+a restrições de passagem.
+</li>
+
+<li>
+Pontos de comunicação
+ou preparação de manobras.
+</li>
+
+</ul>
+
+<p>
+A resolução não apresenta
+nessa seção uma lista exaustiva
+dos pontos que devem
+ser classificados como críticos.
+</p>
+
+
+<h3>
+69.2. Wheel-over Position
+</h3>
+
+<p>
+O Apêndice 3 inclui
+a posição e o horário
+de início da alteração de rumo
+entre os elementos
+e parâmetros de navegação.
+</p>
+
+<p>
+A Wheel-over Position
+não deve ser confundida
+automaticamente
+com o waypoint geométrico
+situado na interseção
+dos segmentos da derrota.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 370"
+width="100%"
+role="img"
+aria-label="Advertência antecipada de ponto crítico e posição de início da guinada"
+>
+
+<rect x="5" y="5" width="750"
+height="360" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<rect x="25" y="60" width="710"
+height="245" fill="#dcebf2"
+stroke="#526d82"/>
+
+<path d="M60 245 H530 V80"
+fill="none" stroke="#64748b"
+stroke-width="2"
+stroke-dasharray="6 4"/>
+
+<path d="M60 245 H430
+A100 100 0 0 0 530 145
+V80"
+fill="none" stroke="#9d174d"
+stroke-width="4"/>
+
+<circle cx="260" cy="245"
+r="9" fill="#e6a23c"
+stroke="#92400e"/>
+
+<circle cx="430" cy="245"
+r="7" fill="#146b70"/>
+
+<circle cx="530" cy="245"
+r="7" fill="#ffffff"
+stroke="#17324d"/>
+
+<path d="M210 245 L185 235
+V255 Z" fill="#17324d"/>
+
+<g font-family="Arial,sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+APPROACH TO CRITICAL POINT
+</text>
+
+<text x="260" y="215"
+text-anchor="middle"
+font-size="16" fill="#92400e">
+Warning
+</text>
+
+<text x="430" y="275"
+text-anchor="middle" font-size="15">
+Wheel-over
+</text>
+
+<text x="545" y="270"
+font-size="15">
+Waypoint
+</text>
+
+<line x1="260" y1="180"
+x2="430" y2="180"
+stroke="#17324d" stroke-width="2"/>
+
+<path d="M260 175 V185 M430 175 V185"
+stroke="#17324d" stroke-width="2"/>
+
+<text x="345" y="165"
+text-anchor="middle" font-size="15">
+Distância antecipada
+</text>
+
+<text x="380" y="335"
+text-anchor="middle" font-size="16">
+Exemplo de ponto crítico associado ao início da guinada.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 80 — Advertência antecipada
+de aproximação de um ponto crítico,
+utilizando como exemplo
+a posição de início da guinada.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A classificação estabelecida
+pela seção 11.4.12 é Warning.
+</p>
+
+<p>
+A resolução permite
+a especificação de tempo
+ou distância pelo navegante,
+sem estabelecer
+um valor universal.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seção 11.4.12
+e Apêndice 3, item 16.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 70 — POSICIONAMENTO INDEPENDENTE
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-independent-positioning"
+data-topico-id="ecdis-independent-positioning"
+>
+
+<h2>
+70. Independent Positioning Sources
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.4.10 da MSC.530(106)
+estabelece que a posição
+do próprio navio
+deve ser obtida
+de um sistema de posicionamento
+contínuo cuja exatidão
+seja compatível
+com os requisitos
+da navegação segura.
+</p>
+
+<p>
+Sempre que possível,
+deve ser fornecida
+uma segunda fonte independente
+de posicionamento,
+preferencialmente
+de tipo diferente.
+</p>
+
+<p>
+Nessas circunstâncias,
+o ECDIS deve ser capaz
+de identificar discrepâncias
+entre as duas fontes.
+</p>
+
+
+<h3>
+70.1. Redundância e independência
+</h3>
+
+<p>
+A existência de dois equipamentos
+não demonstra necessariamente
+que as informações produzidas
+sejam independentes.
+</p>
+
+<p>
+Dois receptores GNSS,
+por exemplo,
+podem estar sujeitos
+a determinadas fontes comuns
+de erro ou interferência.
+</p>
+
+<p>
+A utilização de métodos
+baseados em princípios
+de medição diferentes
+pode contribuir
+para a identificação
+de falhas comuns.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 420"
+width="100%"
+role="img"
+aria-label="Redundância e independência de fontes de posicionamento"
+>
+
+<rect x="5" y="5" width="750"
+height="410" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<g font-family="Arial,sans-serif"
+text-anchor="middle">
+
+<text x="380" y="35"
+font-size="22" font-weight="bold"
+fill="#17324d">
+REDUNDANCY × INDEPENDENCE
+</text>
+
+<rect x="30" y="65" width="330"
+height="310" rx="8"
+fill="#ffffff" stroke="#94a3b8"/>
+
+<rect x="400" y="65" width="330"
+height="310" rx="8"
+fill="#ffffff" stroke="#94a3b8"/>
+
+<text x="195" y="95"
+font-size="17" font-weight="bold"
+fill="#17324d">
+Mesmo princípio
+</text>
+
+<text x="565" y="95"
+font-size="17" font-weight="bold"
+fill="#17324d">
+Princípios diferentes
+</text>
+
+<rect x="80" y="115" width="230"
+height="45" rx="5" fill="#e6a23c"/>
+
+<text x="195" y="143"
+font-size="16" fill="#17324d">
+Possível erro comum GNSS
+</text>
+
+<path d="M195 160 V180 H110 V200
+M195 180 H280 V200"
+fill="none" stroke="#526d82"
+stroke-width="2"/>
+
+<rect x="45" y="200" width="130"
+height="45" rx="5" fill="#477a9b"/>
+
+<rect x="215" y="200" width="130"
+height="45" rx="5" fill="#477a9b"/>
+
+<text x="110" y="228"
+font-size="15" fill="#ffffff">
+GNSS 1
+</text>
+
+<text x="280" y="228"
+font-size="15" fill="#ffffff">
+GNSS 2
+</text>
+
+<rect x="415" y="200" width="130"
+height="45" rx="5" fill="#477a9b"/>
+
+<rect x="585" y="200" width="130"
+height="45" rx="5" fill="#146b70"/>
+
+<text x="480" y="228"
+font-size="15" fill="#ffffff">
+GNSS
+</text>
+
+<text x="650" y="228"
+font-size="15" fill="#ffffff">
+Radar / visual
+</text>
+
+<text x="565" y="140"
+font-size="15" fill="#17324d">
+Observações por métodos distintos
+</text>
+
+<path d="M110 245 V265 H195 V285
+M280 245 V265 H195
+M480 245 V265 H565 V285
+M650 245 V265 H565"
+fill="none" stroke="#526d82"
+stroke-width="2"/>
+
+<rect x="95" y="285" width="200"
+height="50" rx="5" fill="#17324d"/>
+
+<rect x="465" y="285" width="200"
+height="50" rx="5" fill="#17324d"/>
+
+<text x="195" y="316"
+font-size="17" fill="#ffffff">
+Comparação
+</text>
+
+<text x="565" y="316"
+font-size="17" fill="#ffffff">
+Verificação cruzada
+</text>
+
+<text x="195" y="355"
+font-size="14" fill="#92400e">
+Possibilidade de falha comum
+</text>
+
+<text x="565" y="355"
+font-size="14" fill="#146b70">
+Maior diversidade de observações
+</text>
+
+<text x="380" y="400"
+font-size="13" fill="#17324d">
+Exemplo conceitual: independência depende da arquitetura real.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 81 — Distinção entre
+redundância de equipamentos
+e diversidade dos princípios
+utilizados para determinar
+a posição.
+</figcaption>
+
+</figure>
+
+
+<h3>
+70.2. Discrepancy Detection
+</h3>
+
+<p>
+A capacidade de identificar
+uma discrepância
+não significa necessariamente
+que o ECDIS seja capaz
+de determinar automaticamente
+qual fonte está correta.
+</p>
+
+<p>
+Uma diferença entre posições
+deve motivar a investigação
+da origem da discrepância
+e a verificação por outros meios.
+</p>
+
+
+<h3>
+70.3. Exemplo de erro comum
+</h3>
+
+<p>
+Considere dois receptores
+que apresentem posições
+praticamente coincidentes,
+mas que estejam sujeitos
+a uma mesma interferência
+ou fonte de erro.
+</p>
+
+<p>
+A pequena diferença
+entre as posições apresentadas
+não comprova a exatidão
+de ambas.
+</p>
+
+<p>
+A concordância entre fontes
+deve ser interpretada
+considerando sua independência
+e suas limitações.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+Observe a redação
+da seção 11.4.10:
+</p>
+
+<p>
+<strong>
+Whenever possible.
+</strong>
+</p>
+
+<p>
+Sempre que possível.
+</p>
+
+<p>
+<strong>
+Preferably of a different type.
+</strong>
+</p>
+
+<p>
+Preferencialmente
+de tipo diferente.
+</p>
+
+<p>
+A resolução não determina
+nessa seção que todos os navios
+devam possuir obrigatoriamente
+dois sistemas GNSS.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seção 11.4.10,
+página 10.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 71 — SENSOR INPUT FAILURE
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-sensor-input-failure"
+data-topico-id="ecdis-sensor-input-failure"
+>
+
+<h2>
+71. Sensor Input Failure
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.4.11 estabelece
+que o ECDIS deve fornecer
+uma advertência
+quando ocorrer perda
+da entrada de informações
+provenientes das fontes de:
+</p>
+
+<ul>
+
+<li>Position — Posição.</li>
+
+<li>Heading — Aproamento.</li>
+
+<li>Speed — Velocidade.</li>
+
+</ul>
+
+
+<h3>
+71.1. Perda da informação
+e informação incorreta
+</h3>
+
+<p>
+A perda de uma entrada
+não deve ser confundida
+com a recepção contínua
+de uma informação incorreta.
+</p>
+
+<p>
+Um sensor pode continuar
+transmitindo dados
+mesmo quando esses dados
+não representam adequadamente
+a condição real do navio.
+</p>
+
+<p>
+Consequentemente,
+a ausência de advertência
+de perda da entrada
+não demonstra, isoladamente,
+a exatidão da informação.
+</p>
+
+
+<h3>
+71.2. Repetição de alertas dos sensores
+</h3>
+
+<p>
+A mesma seção estabelece
+que o ECDIS deve repetir
+os alertas ou indicações
+recebidos das fontes
+de posição,
+aproamento ou velocidade.
+</p>
+
+<p>
+Entretanto, essa repetição
+deve ocorrer apenas
+como uma indicação.
+</p>
+
+<div class="destaque">
+
+<h3>
+Distinção normativa
+</h3>
+
+<p>
+<strong>
+Perda da entrada do sensor:
+Warning.
+</strong>
+</p>
+
+<p>
+<strong>
+Repetição de alerta ou indicação
+recebido do sensor:
+Indication.
+</strong>
+</p>
+
+</div>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 340"
+width="100%"
+role="img"
+aria-label="Diferença entre perda da entrada e repetição de alerta"
+>
+
+<rect x="5" y="5" width="750"
+height="330" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<g font-family="Arial,sans-serif"
+text-anchor="middle">
+
+<text x="380" y="35"
+font-size="22" font-weight="bold"
+fill="#17324d">
+SENSOR INPUT AND ALERTS
+</text>
+
+<rect x="30" y="65" width="330"
+height="65" rx="6" fill="#477a9b"/>
+
+<rect x="400" y="65" width="330"
+height="65" rx="6" fill="#477a9b"/>
+
+<text x="195" y="103"
+font-size="18" fill="#ffffff">
+Sensor
+</text>
+
+<text x="565" y="103"
+font-size="18" fill="#ffffff">
+Sensor
+</text>
+
+<line x1="195" y1="130"
+x2="195" y2="165"
+stroke="#b91c1c" stroke-width="3"
+stroke-dasharray="5 4"/>
+
+<path d="M185 140 L205 160
+M205 140 L185 160"
+stroke="#b91c1c" stroke-width="3"/>
+
+<line x1="565" y1="130"
+x2="565" y2="200"
+stroke="#526d82" stroke-width="3"/>
+
+<text x="195" y="185"
+font-size="16" fill="#991b1b">
+Entrada perdida
+</text>
+
+<text x="580" y="160"
+text-anchor="start"
+font-size="14" fill="#17324d">
+Alerta
+</text>
+
+<rect x="30" y="205" width="330"
+height="85" rx="6"
+fill="#fef3c7" stroke="#b45309"/>
+
+<rect x="400" y="205" width="330"
+height="85" rx="6"
+fill="#e2e8f0" stroke="#526d82"/>
+
+<text x="195" y="235"
+font-size="17" fill="#17324d">
+ECDIS
+</text>
+
+<text x="565" y="235"
+font-size="17" fill="#17324d">
+ECDIS
+</text>
+
+<text x="195" y="267"
+font-size="20" font-weight="bold"
+fill="#92400e">
+WARNING
+</text>
+
+<text x="565" y="267"
+font-size="20" font-weight="bold"
+fill="#17324d">
+INDICATION
+</text>
+
+<text x="380" y="315"
+font-size="14" fill="#17324d">
+MSC.530(106), seção 11.4.11.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 82 — Distinção normativa
+entre a perda de uma entrada
+de sensor e a repetição
+de um alerta recebido.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A perda da entrada
+de posição, aproamento
+ou velocidade
+é classificada nessa seção
+como Warning,
+e não como Alarm.
+</p>
+
+<p>
+A repetição dos alertas
+provenientes dessas fontes
+ocorre apenas como Indication.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seção 11.4.11,
+página 10.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 72 — DATUM GEODÉSICO
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-geodetic-datum"
+data-topico-id="ecdis-geodetic-datum"
+>
+
+<h2>
+72. Geodetic Datum and Position Consistency
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.4.13 estabelece
+que o sistema de posicionamento
+e a System Database
+devem utilizar
+o mesmo datum geodésico.
+</p>
+
+<p>
+Caso essa condição
+não seja atendida,
+o ECDIS deve fornecer
+uma advertência.
+</p>
+
+
+<h3>
+72.1. Datum e coordenadas
+</h3>
+
+<p>
+Um conjunto de coordenadas
+geográficas somente pode
+ser corretamente interpretado
+quando associado
+ao sistema de referência
+correspondente.
+</p>
+
+<p>
+A utilização de referências
+geodésicas incompatíveis
+pode produzir deslocamentos
+entre a posição apresentada
+e os elementos cartográficos.
+</p>
+
+
+<h3>
+72.2. Distinção entre as seções
+7.3 e 11.4.13
+</h3>
+
+<p>
+A seção 7.3 estabelece
+que o ECDIS
+e as informações adicionais
+de navegação
+devem utilizar
+um sistema de referência comum.
+</p>
+
+<p>
+Quando essa condição
+não for atendida,
+deve ser fornecida
+uma indicação.
+</p>
+
+<p>
+A seção 11.4.13,
+por sua vez,
+trata especificamente
+da incompatibilidade
+entre o datum geodésico
+do sistema de posicionamento
+e o da System Database.
+</p>
+
+<div class="destaque">
+
+<p>
+<strong>
+7.3 — Different Reference System:
+Indication.
+</strong>
+</p>
+
+<p>
+<strong>
+11.4.13 — Different Geodetic Datum:
+Warning.
+</strong>
+</p>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+Embora relacionadas
+à compatibilidade
+das referências utilizadas,
+as duas seções estabelecem
+classificações diferentes.
+</p>
+
+<p>
+Essa distinção deve ser preservada
+em questões de precisão normativa.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seções 7.3
+e 11.4.13.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 73 — MANUAL POSITION ADJUSTMENT
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-manual-position-adjustment"
+data-topico-id="ecdis-manual-position-adjustment"
+>
+
+<h2>
+73. Manual Position Adjustment
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.4.17 estabelece
+que deve ser possível
+ajustar manualmente
+a posição geográfica
+apresentada do próprio navio.
+</p>
+
+<p>
+Esse ajuste está sujeito
+a três requisitos específicos.
+</p>
+
+<ul>
+
+<li>
+Deve ser indicado
+alfanumericamente na tela.
+</li>
+
+<li>
+Deve ser mantido
+até ser alterado
+pelo navegante.
+</li>
+
+<li>
+Deve ser registrado
+automaticamente.
+</li>
+
+</ul>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 360"
+width="100%"
+role="img"
+aria-label="Ajuste manual da posição apresentada"
+>
+
+<rect x="5" y="5" width="750"
+height="350" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<rect x="25" y="60" width="710"
+height="240" fill="#dcebf2"
+stroke="#526d82"/>
+
+<path d="M25 60 H150
+L220 180 L145 300 H25 Z"
+fill="#c9b58e"/>
+
+<line x1="450" y1="75"
+x2="450" y2="285"
+stroke="#9d174d" stroke-width="3"
+stroke-dasharray="7 4"/>
+
+<circle cx="370" cy="180"
+r="12" fill="none"
+stroke="#64748b" stroke-width="3"/>
+
+<circle cx="450" cy="180"
+r="12" fill="#146b70"
+stroke="#ffffff" stroke-width="2"/>
+
+<line x1="385" y1="180"
+x2="430" y2="180"
+stroke="#2563eb" stroke-width="3"/>
+
+<path d="M440 180 L427 173
+V187 Z" fill="#2563eb"/>
+
+<g font-family="Arial,sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+MANUAL POSITION ADJUSTMENT
+</text>
+
+<text x="350" y="215"
+text-anchor="end" font-size="15">
+Posição recebida
+</text>
+
+<text x="470" y="215"
+font-size="15">
+Posição ajustada
+</text>
+
+<rect x="480" y="80" width="230"
+height="65" rx="5"
+fill="#fef3c7" stroke="#b45309"/>
+
+<text x="595" y="105"
+text-anchor="middle"
+font-size="15" font-weight="bold"
+fill="#92400e">
+MANUAL OFFSET ACTIVE
+</text>
+
+<text x="595" y="128"
+text-anchor="middle"
+font-size="14">
+Ajuste manual indicado
+</text>
+
+<text x="380" y="330"
+text-anchor="middle" font-size="16">
+Indicação — persistência — registro automático
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 83 — Representação
+conceitual de ajuste manual
+da posição geográfica apresentada.
+</figcaption>
+
+</figure>
+
+
+<h3>
+73.1. Limitações do ajuste
+</h3>
+
+<p>
+O ajuste manual da posição
+apresentada não constitui
+uma alteração
+da cartografia oficial.
+</p>
+
+<p>
+Também não demonstra
+que o erro original
+do sistema de posicionamento
+tenha sido corrigido
+na sua fonte.
+</p>
+
+<p>
+A manutenção de um ajuste
+inadequado pode produzir
+uma representação incorreta
+da posição do próprio navio.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A MSC.530(106) estabelece
+que o ajuste manual
+seja mantido
+até ser alterado
+pelo navegante.
+</p>
+
+<p>
+Não estabelece nessa seção
+um cancelamento automático
+do ajuste após determinado
+intervalo de tempo.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seção 11.4.17,
+página 11.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 74 — MANUAL OBSERVATIONS
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-manual-observations"
+data-topico-id="ecdis-manual-observations"
+>
+
+<h2>
+74. Lines of Position and Manual Observations
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.4.18 estabelece
+que o ECDIS deve possuir
+capacidade de introduzir
+e traçar linhas de posição
+obtidas manualmente
+por marcações e distâncias.
+</p>
+
+<p>
+O equipamento deve ser capaz
+de calcular a posição resultante
+do próprio navio.
+</p>
+
+
+<h3>
+74.1. Line of Position — LOP
+</h3>
+
+<p>
+Uma linha de posição
+representa um conjunto
+de posições possíveis
+compatíveis com determinada
+observação de navegação.
+</p>
+
+<p>
+A combinação de observações
+adequadas permite determinar
+uma posição observada.
+</p>
+
+<p>
+O ECDIS deve permitir
+a utilização dessa posição
+como origem
+para a navegação estimada
+por Dead Reckoning.
+</p>
+
+
+<h3>
+74.2. Comparação de posições
+</h3>
+
+<p>
+A seção 11.4.19 estabelece
+que o ECDIS deve indicar
+discrepâncias entre:
+</p>
+
+<ul>
+
+<li>
+Posições obtidas
+por sistemas contínuos
+de posicionamento.
+</li>
+
+<li>
+Posições obtidas
+por observações manuais.
+</li>
+
+</ul>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 420"
+width="100%"
+role="img"
+aria-label="Comparação entre posição contínua e posição obtida por observações"
+>
+
+<rect x="5" y="5" width="750"
+height="410" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<rect x="25" y="60" width="710"
+height="300" fill="#dcebf2"
+stroke="#526d82"/>
+
+<path d="M25 60 H180
+L240 160 L140 360 H25 Z"
+fill="#c9b58e"/>
+
+<path d="M550 60 H735 V150
+L620 130 Z" fill="#c9b58e"/>
+
+<circle cx="180" cy="100"
+r="7" fill="#17324d"/>
+
+<circle cx="620" cy="110"
+r="7" fill="#17324d"/>
+
+<path d="M180 100 L520 355"
+stroke="#2563eb" stroke-width="3"/>
+
+<path d="M620 110 L260 350"
+stroke="#146b70" stroke-width="3"/>
+
+<circle cx="399" cy="264"
+r="10" fill="#146b70"
+stroke="#ffffff" stroke-width="2"/>
+
+<circle cx="460" cy="220"
+r="10" fill="#b91c1c"
+stroke="#ffffff" stroke-width="2"/>
+
+<line x1="399" y1="264"
+x2="460" y2="220"
+stroke="#17324d" stroke-width="2"
+stroke-dasharray="5 4"/>
+
+<g font-family="Arial,sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+MANUAL FIX × CONTINUOUS POSITION
+</text>
+
+<text x="105" y="90"
+font-size="15">Referência A</text>
+
+<text x="630" y="100"
+font-size="15">Referência B</text>
+
+<text x="245" y="170"
+font-size="16" fill="#2563eb">
+LOP 1
+</text>
+
+<text x="535" y="180"
+font-size="16" fill="#146b70">
+LOP 2
+</text>
+
+<text x="390" y="300"
+text-anchor="middle"
+font-size="16" fill="#146b70">
+Manual fix
+</text>
+
+<text x="475" y="215"
+font-size="16" fill="#991b1b">
+GNSS fix
+</text>
+
+<text x="460" y="260"
+font-size="14">
+Discrepância
+</text>
+
+<text x="380" y="390"
+text-anchor="middle" font-size="16">
+A divergência deve ser investigada.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 84 — Comparação
+entre uma posição obtida
+por observações manuais
+e uma posição proveniente
+de um sistema contínuo.
+</figcaption>
+
+</figure>
+
+
+<h3>
+74.3. Aplicação operacional
+</h3>
+
+<p>
+A identificação de discrepância
+entre posições não permite
+concluir automaticamente
+que a posição manual
+esteja correta
+e a posição contínua
+esteja incorreta.
+</p>
+
+<p>
+As observações manuais
+também possuem limitações,
+relacionadas à identificação
+dos objetos,
+à geometria das observações
+e à exatidão das medições.
+</p>
+
+<p>
+O valor operacional
+da comparação está
+na possibilidade
+de identificar inconsistências
+e investigar suas causas.
+</p>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Line of Position — LOP</strong> —
+Linha de posição.
+</li>
+
+<li>
+<strong>Fix</strong> —
+Posição determinada
+por observações.
+</li>
+
+<li>
+<strong>Dead Reckoning — DR</strong> —
+Navegação estimada.
+</li>
+
+<li>
+<strong>Estimated Position — EP</strong> —
+Posição estimada considerando
+informações adicionais
+sobre o deslocamento.
+</li>
+
+<li>
+<strong>Discrepancy</strong> —
+Discrepância entre informações.
+</li>
+
+</ul>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A comparação prevista
+na seção 11.4.19
+é diferente da comparação
+entre duas fontes contínuas
+de posicionamento
+prevista na seção 11.4.10.
+</p>
+
+<p>
+A primeira envolve
+observações manuais;
+a segunda envolve
+fontes independentes
+de posicionamento.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seções 11.4.18
+e 11.4.19, página 11.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 75 — FERRAMENTAS DE NAVEGAÇÃO
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-navigational-elements"
+data-topico-id="ecdis-navigational-elements"
+>
+
+<h2>
+75. Navigational Elements and Parameters
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.4.15 estabelece
+que deve ser possível
+apresentar marcas temporais
+ao longo da trajetória
+do próprio navio.
+</p>
+
+<p>
+Essas marcas devem poder
+ser apresentadas:
+</p>
+
+<ul>
+
+<li>
+Manualmente, sob demanda.
+</li>
+
+<li>
+Automaticamente,
+em intervalos selecionáveis
+entre 1 e 120 minutos.
+</li>
+
+</ul>
+
+<p>
+Também deve ser possível
+apresentar uma quantidade
+adequada de pontos,
+linhas eletrônicas de marcação
+livremente deslocáveis,
+marcadores de distância
+fixos e variáveis
+e outros símbolos
+especificados no Apêndice 3.
+</p>
+
+
+<h3>
+75.1. Elementos do Apêndice 3
+</h3>
+
+<ol>
+
+<li>
+<strong>Own Ship</strong> —
+Próprio navio,
+incluindo trajetórias passadas
+primária e secundária
+com marcas temporais.
+</li>
+
+<li>
+<strong>Vector for Course and Speed Made Good</strong> —
+Vetor representativo
+do movimento efetivamente realizado.
+</li>
+
+<li>
+<strong>Variable Range Marker and/or Electronic Bearing Line</strong> —
+Marcador variável de distância
+e/ou linha eletrônica de marcação.
+</li>
+
+<li>
+<strong>Cursor</strong> —
+Cursor.
+</li>
+
+<li>
+<strong>Event</strong> —
+Evento, incluindo posição
+e horário de DR e EP.
+</li>
+
+<li>
+<strong>Fix and Time</strong> —
+Posição observada e horário.
+</li>
+
+<li>
+<strong>Position Line and Time</strong> —
+Linha de posição e horário.
+</li>
+
+<li>
+<strong>Transferred Position Line and Time</strong> —
+Linha de posição transportada
+e horário.
+</li>
+
+<li>
+<strong>Tidal Data</strong> —
+Vetores previstos ou calculados
+de corrente de maré ou corrente,
+com horário de validade
+e intensidade.
+</li>
+
+<li>
+<strong>Danger Highlight</strong> —
+Destaque de perigo.
+</li>
+
+<li>
+<strong>Clearing Line</strong> —
+Linha de resguardo.
+</li>
+
+<li>
+<strong>Planned Course and Speed to Make Good</strong> —
+Direção e velocidade planejadas
+para o movimento a realizar.
+</li>
+
+<li>
+<strong>Waypoint</strong> —
+Ponto da derrota.
+</li>
+
+<li>
+<strong>Distance to Run</strong> —
+Distância a percorrer.
+</li>
+
+<li>
+<strong>Planned Position with Date and Time</strong> —
+Posição planejada
+com data e horário.
+</li>
+
+<li>
+<strong>Position and Time of Wheel Over</strong> —
+Posição e horário
+de início da alteração de rumo.
+</li>
+
+</ol>
+
+
+<h3>
+75.2. Clearing Line
+</h3>
+
+<p>
+Uma linha de resguardo
+pode auxiliar o navegante
+a identificar uma referência
+geométrica relacionada
+ao afastamento de um perigo.
+</p>
+
+<p>
+Sua finalidade operacional
+é diferente daquela
+de um Safety Contour,
+que está associado
+às informações de profundidade
+da cartografia eletrônica.
+</p>
+
+
+<h3>
+75.3. EBL e VRM
+</h3>
+
+<p>
+A Electronic Bearing Line
+permite trabalhar
+com referências angulares.
+</p>
+
+<p>
+O Variable Range Marker
+permite trabalhar
+com referências de distância.
+</p>
+
+<p>
+No ECDIS, esses elementos
+podem auxiliar
+a avaliação geométrica
+das informações apresentadas.
+</p>
+
+<p>
+Uma medição realizada
+sobre a cartografia
+não deve ser confundida
+com uma observação independente
+obtida diretamente pelo radar.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 420"
+width="100%"
+role="img"
+aria-label="Elementos e parâmetros de navegação apresentados no ECDIS"
+>
+
+<rect x="5" y="5" width="750"
+height="410" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<rect x="25" y="60" width="710"
+height="300" fill="#dcebf2"
+stroke="#526d82"/>
+
+<path d="M25 60 H150
+L210 150 L150 360 H25 Z"
+fill="#c9b58e"/>
+
+<path d="M380 330 V95"
+stroke="#9d174d" stroke-width="3"/>
+
+<path d="M380 210 L368 240
+H392 Z" fill="#17324d"/>
+
+<circle cx="380" cy="230"
+r="100" fill="none"
+stroke="#2563eb" stroke-width="2"
+stroke-dasharray="6 4"/>
+
+<line x1="380" y1="230"
+x2="580" y2="110"
+stroke="#2563eb" stroke-width="2"/>
+
+<line x1="250" y1="75"
+x2="250" y2="345"
+stroke="#b45309" stroke-width="3"
+stroke-dasharray="8 5"/>
+
+<circle cx="380" cy="95"
+r="7" fill="#ffffff"
+stroke="#17324d"/>
+
+<path d="M380 245 L400 275
+L390 300 L405 330"
+fill="none" stroke="#146b70"
+stroke-width="3"/>
+
+<g fill="#146b70">
+
+<circle cx="400" cy="275" r="4"/>
+<circle cx="390" cy="300" r="4"/>
+<circle cx="405" cy="330" r="4"/>
+
+</g>
+
+<g font-family="Arial,sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+NAVIGATIONAL ELEMENTS
+</text>
+
+<text x="410" y="100"
+font-size="16">Waypoint</text>
+
+<text x="590" y="110"
+font-size="16" fill="#2563eb">EBL</text>
+
+<text x="485" y="245"
+font-size="16" fill="#2563eb">VRM</text>
+
+<text x="240" y="200"
+transform="rotate(-90 240 200)"
+text-anchor="middle"
+font-size="16" fill="#92400e">
+Clearing Line
+</text>
+
+<text x="410" y="280"
+font-size="14">10:12</text>
+
+<text x="410" y="305"
+font-size="14">10:10</text>
+
+<text x="420" y="335"
+font-size="14">10:08</text>
+
+<text x="520" y="325"
+font-size="16" fill="#146b70">
+Past track
+</text>
+
+<text x="380" y="390"
+text-anchor="middle" font-size="14">
+Representação didática, sem reprodução da simbologia oficial.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 85 — Representação
+de alguns elementos
+e parâmetros de navegação
+previstos no Apêndice 3.
+</figcaption>
+
+</figure>
+
+
+<h3>
+75.4. Consulta de coordenadas
+</h3>
+
+<p>
+A seção 11.4.16 estabelece
+duas funcionalidades:
+</p>
+
+<ul>
+
+<li>
+Introduzir as coordenadas
+geográficas de uma posição
+e apresentá-la sob demanda.
+</li>
+
+<li>
+Selecionar um ponto,
+elemento ou símbolo
+na apresentação
+e consultar suas coordenadas
+geográficas sob demanda.
+</li>
+
+</ul>
+
+
+<h3>
+75.5. Alteração da derrota durante a viagem
+</h3>
+
+<p>
+A seção 11.4.14 estabelece
+que deve ser possível
+apresentar derrotas alternativas
+além da derrota selecionada.
+</p>
+
+<p>
+A derrota selecionada
+deve ser claramente distinguível
+das demais.
+</p>
+
+<p>
+Durante a viagem,
+o navegante deve poder
+modificar a derrota selecionada
+ou mudar para uma alternativa.
+</p>
+
+<p>
+Os procedimentos de revisão
+e verificação da derrota
+foram estudados na Parte 6.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+Os intervalos de 1 a 120 minutos
+da seção 11.4.15
+referem-se à apresentação
+automática de marcas temporais
+ao longo da trajetória.
+</p>
+
+<p>
+Não correspondem
+aos intervalos obrigatórios
+de registro da viagem
+estabelecidos na seção 11.5.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seções 11.4.14,
+11.4.15, 11.4.16
+e Apêndice 3, página 17.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 76 — SENSOR INTEGRATION
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-sensor-integration"
+data-topico-id="ecdis-sensor-integration"
+>
+
+<h2>
+76. Connections with Other Equipment
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 15 da MSC.530(106)
+estabelece requisitos
+para a conexão do ECDIS
+com outros equipamentos.
+</p>
+
+
+<h3>
+76.1. Conexões previstas na seção 15.2
+</h3>
+
+<p>
+O ECDIS deve estar conectado:
+</p>
+
+<ul>
+
+<li>
+Ao sistema de determinação
+da posição do navio.
+</li>
+
+<li>
+À agulha giroscópica.
+</li>
+
+<li>
+Ao equipamento de medição
+de velocidade e distância.
+</li>
+
+</ul>
+
+<p>
+Para navios que não possuam
+agulha giroscópica,
+o ECDIS deve estar conectado
+a um Marine Transmitting
+Heading Device.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 440"
+width="100%"
+role="img"
+aria-label="Arquitetura conceitual de integração de sensores ao ECDIS"
+>
+
+<rect x="5" y="5" width="750"
+height="430" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<g font-family="Arial,sans-serif"
+text-anchor="middle">
+
+<text x="380" y="35"
+font-size="22" font-weight="bold"
+fill="#17324d">
+ECDIS SENSOR INTEGRATION
+</text>
+
+<g fill="#477a9b">
+
+<rect x="25" y="65" width="220"
+height="65" rx="6"/>
+
+<rect x="270" y="65" width="220"
+height="65" rx="6"/>
+
+<rect x="515" y="65" width="220"
+height="65" rx="6"/>
+
+</g>
+
+<g fill="#ffffff" font-size="17">
+
+<text x="135" y="92">Position fixing</text>
+<text x="135" y="113">system</text>
+
+<text x="380" y="92">Gyrocompass</text>
+<text x="380" y="113">ou THD aplicável</text>
+
+<text x="625" y="92">Speed and distance</text>
+<text x="625" y="113">measuring device</text>
+
+</g>
+
+<path d="M135 130 V155 H380 V180
+M380 130 V180
+M625 130 V155 H380"
+fill="none" stroke="#526d82"
+stroke-width="3"/>
+
+<rect x="255" y="180" width="250"
+height="100" rx="8" fill="#17324d"/>
+
+<text x="380" y="220"
+font-size="26" font-weight="bold"
+fill="#ffffff">ECDIS</text>
+
+<text x="380" y="250"
+font-size="16" fill="#ffffff">
+System Database
+</text>
+
+<rect x="25" y="195" width="165"
+height="70" rx="6" fill="#146b70"/>
+
+<rect x="570" y="195" width="165"
+height="70" rx="6" fill="#146b70"/>
+
+<text x="107" y="222"
+font-size="17" fill="#ffffff">RADAR / TT</text>
+
+<text x="107" y="245"
+font-size="14" fill="#ffffff">Adicional</text>
+
+<text x="652" y="222"
+font-size="17" fill="#ffffff">AIS</text>
+
+<text x="652" y="245"
+font-size="14" fill="#ffffff">Adicional</text>
+
+<path d="M190 230 H255
+M570 230 H505"
+stroke="#146b70" stroke-width="3"
+stroke-dasharray="6 4"/>
+
+<line x1="380" y1="280"
+x2="380" y2="315"
+stroke="#526d82" stroke-width="3"/>
+
+<rect x="200" y="315" width="360"
+height="55" rx="6" fill="#ffffff"
+stroke="#526d82"/>
+
+<text x="380" y="338"
+font-size="17" font-weight="bold"
+fill="#17324d">
+Apresentação integrada
+</text>
+
+<text x="380" y="358"
+font-size="14" fill="#17324d">
+Monitoramento da navegação
+</text>
+
+<text x="380" y="405"
+font-size="15" fill="#17324d">
+Conexões obrigatórias e informações adicionais.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 86 — Arquitetura conceitual
+das conexões previstas
+na seção 15.2
+e das informações adicionais
+permitidas pela seção 7.
+</figcaption>
+
+</figure>
+
+
+<h3>
+76.2. Preservação do desempenho
+</h3>
+
+<p>
+A seção 15.1 estabelece
+que o ECDIS não deve degradar
+o desempenho dos equipamentos
+que fornecem entradas
+de sensores.
+</p>
+
+<p>
+Da mesma forma,
+a conexão de equipamentos
+opcionais não deve reduzir
+o desempenho do ECDIS
+abaixo dos requisitos
+do padrão estabelecido.
+</p>
+
+
+<h3>
+76.3. Fornecimento de dados externos
+</h3>
+
+<p>
+A seção 15.3 permite
+que o ECDIS disponibilize
+meios para fornecer
+informações da System Database
+a equipamentos externos.
+</p>
+
+<p>
+Essa possibilidade
+não constitui uma obrigação
+universal de disponibilização
+de todas as informações
+cartográficas a qualquer
+equipamento conectado.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+Radar e AIS não integram
+a lista de conexões obrigatórias
+especificada na seção 15.2.
+</p>
+
+<p>
+A transferência de suas
+informações ao ECDIS
+é contemplada pela seção 7.
+</p>
+
+<p>
+Não confundir os requisitos
+de conexão do ECDIS
+com os requisitos de dotação
+de equipamentos estabelecidos
+pela SOLAS.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seções 7.1
+e 15.1 a 15.3.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 77 — OTHER NAVIGATIONAL INFORMATION
+========================================= -->
+
+<section
+class="topico-aula"
+id="integracao-radar-arpa-ais"
+data-topico-id="integracao-radar-arpa-ais"
+>
+
+<h2>
+77. Display of Other Navigational Information
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 7.1 permite
+a transferência ao ECDIS
+de informações de radar
+e/ou AIS provenientes
+de sistemas compatíveis
+com os padrões relevantes
+da IMO.
+</p>
+
+<p>
+Outras informações
+de navegação também podem
+ser adicionadas à apresentação.
+</p>
+
+
+<h3>
+77.1. Proteção da informação cartográfica
+</h3>
+
+<p>
+As informações adicionais
+estão sujeitas
+a duas condições fundamentais:
+</p>
+
+<ul>
+
+<li>
+Não devem degradar
+a informação apresentada
+da System Database.
+</li>
+
+<li>
+Devem ser claramente
+distinguíveis da informação
+da System Database.
+</li>
+
+</ul>
+
+
+<h3>
+77.2. Single Operator Action
+</h3>
+
+<p>
+A seção 7.2 estabelece
+que deve ser possível
+remover as informações
+de radar,
+AIS e outras informações
+adicionais de navegação
+mediante uma única ação
+do operador.
+</p>
+
+<p>
+A remoção dessas informações
+da apresentação
+não significa necessariamente
+o desligamento
+dos equipamentos
+que as fornecem.
+</p>
+
+
+<h3>
+77.3. Common Reference System
+</h3>
+
+<p>
+A seção 7.3 estabelece
+que o ECDIS
+e as informações adicionais
+de navegação
+devem utilizar
+um sistema de referência comum.
+</p>
+
+<p>
+Caso isso não ocorra,
+deve ser fornecida
+uma indicação.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 390"
+width="100%"
+role="img"
+aria-label="Camadas cartográficas e informações adicionais"
+>
+
+<rect x="5" y="5" width="750"
+height="380" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<g font-family="Arial,sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+NAVIGATIONAL INFORMATION LAYERS
+</text>
+
+<path d="M75 250 L350 175
+L660 250 L385 325 Z"
+fill="#dcebf2" stroke="#526d82"/>
+
+<path d="M75 250 L175 225
+L275 265 L190 280 Z"
+fill="#c9b58e"/>
+
+<path d="M75 185 L350 110
+L660 185 L385 260 Z"
+fill="#146b70" fill-opacity="0.12"
+stroke="#146b70"/>
+
+<path d="M150 180 L200 170
+L245 185 L300 175"
+fill="none" stroke="#146b70"
+stroke-width="6"/>
+
+<path d="M75 120 L350 45
+L660 120 L385 195 Z"
+fill="#477a9b" fill-opacity="0.12"
+stroke="#477a9b"/>
+
+<g fill="#2563eb">
+
+<path d="M320 110 L305 125
+L330 128 Z"/>
+
+<path d="M440 105 L425 120
+L450 123 Z"/>
+
+<path d="M380 145 L365 160
+L390 163 Z"/>
+
+</g>
+
+<text x="675" y="125"
+font-size="16">AIS</text>
+
+<text x="675" y="190"
+font-size="16">Radar</text>
+
+<text x="665" y="255"
+font-size="15">Base</text>
+
+<text x="665" y="275"
+font-size="15">oficial</text>
+
+<text x="380" y="350"
+text-anchor="middle"
+font-size="16" font-weight="bold">
+As informações adicionais devem ser distinguíveis.
+</text>
+
+<text x="380" y="372"
+text-anchor="middle" font-size="13">
+Camadas conceituais, não arquitetura gráfica obrigatória.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 87 — Representação
+conceitual da distinção
+entre informações cartográficas
+e informações adicionais
+de radar e AIS.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A resolução permite
+a integração de informações
+adicionais,
+mas não autoriza
+que elas prejudiquem
+a apresentação cartográfica
+necessária à navegação.
+</p>
+
+<p>
+A integração deve preservar
+a identificação
+da origem das informações.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seções 7.1,
+7.2 e 7.3.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 78 — RADAR OVERLAY
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-radar-overlay"
+data-topico-id="ecdis-radar-overlay"
+>
+
+<h2>
+78. Radar Overlay
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 7.4.1 da MSC.530(106)
+estabelece que as informações
+transferidas do radar
+podem conter:
+</p>
+
+<ul>
+
+<li>
+Radar Image — Imagem radar.
+</li>
+
+<li>
+Tracked Target Information —
+Informações de alvos acompanhados.
+</li>
+
+<li>
+Ambas as informações.
+</li>
+
+</ul>
+
+
+<h3>
+78.1. Compatibilidade geométrica
+</h3>
+
+<p>
+Quando a imagem radar
+for adicionada
+à apresentação do ECDIS,
+a seção 7.4.2 estabelece
+que a carta e a imagem radar
+devem coincidir em:
+</p>
+
+<ul>
+
+<li>Scale — Escala.</li>
+
+<li>Projection — Projeção.</li>
+
+<li>Orientation — Orientação.</li>
+
+</ul>
+
+
+<h3>
+78.2. Aplicação operacional
+</h3>
+
+<p>
+A sobreposição radar
+pode auxiliar
+a comparação entre
+os ecos observados
+e os elementos cartográficos.
+</p>
+
+<p>
+Essa comparação pode contribuir
+para a identificação
+de inconsistências
+entre a posição apresentada
+e as observações radar.
+</p>
+
+<p>
+Entretanto, a coincidência
+ou divergência
+entre as duas apresentações
+deve ser interpretada
+considerando as limitações
+das informações envolvidas.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 390"
+width="100%"
+role="img"
+aria-label="Sobreposição radar alinhada e desalinhada"
+>
+
+<rect x="5" y="5" width="750"
+height="380" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<rect x="25" y="60" width="340"
+height="260" fill="#dcebf2"
+stroke="#526d82"/>
+
+<rect x="395" y="60" width="340"
+height="260" fill="#dcebf2"
+stroke="#526d82"/>
+
+<path d="M25 60 H135
+L185 140 L150 210 L210 320 H25 Z"
+fill="#c9b58e"/>
+
+<path d="M395 60 H505
+L555 140 L520 210 L580 320 H395 Z"
+fill="#c9b58e"/>
+
+<path d="M135 60 L185 140
+L150 210 L210 320"
+fill="none" stroke="#146b70"
+stroke-width="7"
+stroke-dasharray="12 5"/>
+
+<path d="M535 60 L585 140
+L550 210 L610 320"
+fill="none" stroke="#146b70"
+stroke-width="7"
+stroke-dasharray="12 5"/>
+
+<line x1="555" y1="140"
+x2="585" y2="140"
+stroke="#b91c1c" stroke-width="3"/>
+
+<g font-family="Arial,sans-serif"
+fill="#17324d" text-anchor="middle">
+
+<text x="380" y="35"
+font-size="22" font-weight="bold">
+RADAR IMAGE ALIGNMENT
+</text>
+
+<text x="270" y="150" font-size="15">
+Eco radar
+</text>
+
+<text x="660" y="150" font-size="15">
+Eco radar
+</text>
+
+<text x="195" y="345"
+font-size="17" font-weight="bold"
+fill="#146b70">
+Coincidência
+</text>
+
+<text x="565" y="345"
+font-size="17" font-weight="bold"
+fill="#991b1b">
+Discrepância
+</text>
+
+<text x="380" y="375"
+font-size="14">
+A origem do desalinhamento deve ser investigada.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 88 — Comparação conceitual
+entre uma sobreposição radar
+coincidente com a cartografia
+e outra apresentando discrepância.
+</figcaption>
+
+</figure>
+
+
+<h3>
+78.3. Possíveis origens de discrepâncias
+</h3>
+
+<p>
+Como análise operacional,
+uma divergência pode estar
+relacionada a fatores como:
+</p>
+
+<ul>
+
+<li>
+Erro de posicionamento.
+</li>
+
+<li>
+Erro de aproamento.
+</li>
+
+<li>
+Configuração inadequada
+das referências geométricas.
+</li>
+
+<li>
+Incerteza da informação
+cartográfica.
+</li>
+
+<li>
+Características dos ecos radar
+e dos objetos observados.
+</li>
+
+<li>
+Diferenças entre
+a linha de costa cartografada
+e a superfície efetivamente
+detectada pelo radar.
+</li>
+
+</ul>
+
+<p>
+A lista representa
+possíveis causas operacionais,
+não um diagnóstico automático
+estabelecido pela resolução.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção do Prático
+</h3>
+
+<p>
+Uma divergência
+entre radar e cartografia
+não deve ser eliminada
+mediante ajuste manual
+da posição apenas
+para obter coincidência visual.
+</p>
+
+<p>
+A origem da divergência
+deve ser investigada
+antes de qualquer correção.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seções 7.4.1
+e 7.4.2.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 79 — ANTENNA OFFSET
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-antenna-offset"
+data-topico-id="ecdis-antenna-offset"
+>
+
+<h2>
+79. Antenna Offset and Conning Position
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 7.4.3 da MSC.530(106)
+estabelece que a imagem radar
+e a posição proveniente
+do sensor de posicionamento
+devem ser automaticamente
+ajustadas em relação
+ao deslocamento das antenas
+referente à Conning Position.
+</p>
+
+
+<h3>
+79.1. Origem geométrica das informações
+</h3>
+
+<p>
+As antenas de radar
+e de posicionamento
+podem estar instaladas
+em posições diferentes
+ao longo da estrutura do navio.
+</p>
+
+<p>
+Consequentemente,
+as informações produzidas
+podem possuir origens
+geométricas diferentes.
+</p>
+
+<p>
+A integração exige
+que essas diferenças
+sejam consideradas
+na apresentação.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 430"
+width="100%"
+role="img"
+aria-label="Deslocamentos entre antenas e posição de referência de condução"
+>
+
+<rect x="5" y="5" width="750"
+height="420" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<path d="M90 150 H600
+Q675 150 720 215
+Q675 280 600 280
+H90 Q65 215 90 150 Z"
+fill="#94a3b8" stroke="#17324d"
+stroke-width="2"/>
+
+<rect x="145" y="160" width="135"
+height="110" fill="#e2e8f0"
+stroke="#526d82"/>
+
+<line x1="90" y1="215"
+x2="710" y2="215"
+stroke="#ffffff" stroke-width="2"
+stroke-dasharray="7 4"/>
+
+<circle cx="185" cy="185"
+r="9" fill="#2563eb"/>
+
+<circle cx="250" cy="240"
+r="9" fill="#146b70"/>
+
+<circle cx="280" cy="215"
+r="9" fill="#b91c1c"/>
+
+<path d="M185 185 V215 H280
+M250 240 V215 H280"
+fill="none" stroke="#17324d"
+stroke-width="2"
+stroke-dasharray="5 4"/>
+
+<g font-family="Arial,sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+ANTENNA OFFSET
+</text>
+
+<text x="185" y="100"
+text-anchor="middle"
+font-size="17" fill="#2563eb">
+GNSS antenna
+</text>
+
+<line x1="185" y1="110"
+x2="185" y2="175"
+stroke="#2563eb" stroke-width="2"/>
+
+<text x="250" y="335"
+text-anchor="middle"
+font-size="17" fill="#146b70">
+Radar antenna
+</text>
+
+<line x1="250" y1="250"
+x2="250" y2="315"
+stroke="#146b70" stroke-width="2"/>
+
+<text x="390" y="110"
+font-size="17" fill="#991b1b">
+Conning Position
+</text>
+
+<path d="M390 120 H280 V205"
+fill="none" stroke="#b91c1c"
+stroke-width="2"/>
+
+<text x="590" y="205"
+font-size="16">Proa</text>
+
+<text x="380" y="380"
+text-anchor="middle"
+font-size="17" font-weight="bold">
+Referência geométrica comum
+</text>
+
+<text x="380" y="405"
+text-anchor="middle" font-size="13">
+Posições ilustrativas, sem dimensões reais.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 89 — Representação
+dos deslocamentos geométricos
+entre as antenas
+e a Conning Position.
+</figcaption>
+
+</figure>
+
+
+<h3>
+79.2. Exemplo geométrico simplificado
+</h3>
+
+<p>
+Considere uma antena GNSS
+situada 40 metros à ré
+da posição de referência
+de condução.
+</p>
+
+<p>
+Se o navio estiver aproado
+para o norte verdadeiro,
+a posição de referência
+estará 40 metros ao norte
+da posição da antena,
+considerando apenas
+o deslocamento longitudinal.
+</p>
+
+<p>
+Se o navio estiver aproado
+para leste verdadeiro,
+a mesma posição de referência
+estará 40 metros a leste
+da antena.
+</p>
+
+<p>
+O deslocamento permanece fixo
+em relação à estrutura do navio,
+mas sua orientação geográfica
+varia com o aproamento.
+</p>
+
+
+<h3>
+79.3. Common Consistent Reference Point
+</h3>
+
+<p>
+A MSC.192(79),
+relativa ao desempenho
+dos equipamentos radar,
+também contempla
+a utilização de uma referência
+comum e consistente
+para as informações
+relacionadas ao próprio navio.
+</p>
+
+<p>
+O conceito de CCRP
+é importante na integração
+dos equipamentos,
+pois permite tratar
+as diferentes origens
+geométricas das informações.
+</p>
+
+<p>
+A implementação específica
+depende da arquitetura
+e da configuração
+dos equipamentos instalados.
+</p>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Antenna Offset</strong> —
+Deslocamento da antena
+em relação à referência adotada.
+</li>
+
+<li>
+<strong>Conning Position</strong> —
+Posição de referência
+associada à condução do navio.
+</li>
+
+<li>
+<strong>CCRP — Common Consistent Reference Point</strong> —
+Ponto de referência comum
+e consistente.
+</li>
+
+</ul>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A seção 7.4.3 estabelece
+ajuste automático
+tanto da imagem radar
+quanto da posição proveniente
+do sensor de posicionamento.
+</p>
+
+<p>
+Não se trata exclusivamente
+de uma correção
+da imagem radar.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seção 7.4.3;
+MSC.192(79),
+requisitos de referência
+do próprio navio.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 80 — ARPA E TRACKED TARGETS
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-arpa-tracked-targets"
+data-topico-id="ecdis-arpa-tracked-targets"
+>
+
+<h2>
+80. Integration of Radar Tracked Targets
+</h2>
+
+<div class="widget">
+
+<p>
+A transferência de informações
+de alvos acompanhados pelo radar
+é permitida pela seção 7.4.1
+da MSC.530(106).
+</p>
+
+<p>
+Essa funcionalidade permite
+apresentar informações
+relacionadas ao tráfego
+juntamente com a cartografia
+eletrônica.
+</p>
+
+
+<h3>
+80.1. Radar Image e Tracked Target
+</h3>
+
+<p>
+A imagem radar
+representa os ecos
+obtidos pelo equipamento.
+</p>
+
+<p>
+A informação de alvo acompanhado
+representa dados produzidos
+pelo processamento
+e acompanhamento do alvo.
+</p>
+
+<p>
+A apresentação de alvos
+acompanhados no ECDIS
+não significa necessariamente
+que a imagem radar completa
+esteja sendo apresentada.
+</p>
+
+
+<h3>
+80.2. Dependência das informações recebidas
+</h3>
+
+<p>
+A apresentação de informações
+de alvos acompanhados
+depende dos dados
+fornecidos pelo equipamento
+de origem.
+</p>
+
+<p>
+A transferência para o ECDIS
+não elimina limitações
+do processo de acompanhamento
+realizado pelo radar.
+</p>
+
+<p>
+Também não transforma
+automaticamente o ECDIS
+em um equipamento radar
+ou ARPA aprovado
+para cumprir todos
+os requisitos de desempenho
+da MSC.192(79).
+</p>
+
+
+<h3>
+80.3. Vetores e referências de movimento
+</h3>
+
+<p>
+Na interpretação
+das informações transferidas,
+deve-se distinguir
+o movimento relativo
+do movimento verdadeiro.
+</p>
+
+<p>
+A orientação da apresentação
+e a referência utilizada
+para os vetores de movimento
+são características distintas.
+</p>
+
+<p>
+Uma apresentação North-up,
+por exemplo,
+não determina por si só
+que todos os vetores
+sejam verdadeiros.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 400"
+width="100%"
+role="img"
+aria-label="Imagem radar e informações de alvos acompanhados"
+>
+
+<rect x="5" y="5" width="750"
+height="390" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<rect x="25" y="60" width="340"
+height="270" fill="#dcebf2"
+stroke="#526d82"/>
+
+<rect x="395" y="60" width="340"
+height="270" fill="#dcebf2"
+stroke="#526d82"/>
+
+<g fill="#146b70">
+
+<ellipse cx="120" cy="130"
+rx="10" ry="5"/>
+
+<ellipse cx="250" cy="190"
+rx="14" ry="6"/>
+
+<ellipse cx="160" cy="265"
+rx="8" ry="5"/>
+
+</g>
+
+<g fill="none" stroke="#17324d"
+stroke-width="2">
+
+<circle cx="490" cy="130" r="10"/>
+<circle cx="620" cy="190" r="10"/>
+<circle cx="530" cy="265" r="10"/>
+
+</g>
+
+<g stroke="#17324d" stroke-width="3">
+
+<line x1="490" y1="130"
+x2="540" y2="90"/>
+
+<line x1="620" y1="190"
+x2="580" y2="130"/>
+
+<line x1="530" y1="265"
+x2="610" y2="275"/>
+
+</g>
+
+<g font-family="Arial,sans-serif"
+fill="#17324d" text-anchor="middle">
+
+<text x="380" y="35"
+font-size="22" font-weight="bold">
+RADAR IMAGE × TRACKED TARGETS
+</text>
+
+<text x="195" y="355"
+font-size="18" font-weight="bold">
+Radar Image
+</text>
+
+<text x="565" y="355"
+font-size="18" font-weight="bold">
+Tracked Target Information
+</text>
+
+<text x="380" y="380"
+font-size="13">
+Representação conceitual, não simbologia oficial de alvos.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 90 — Distinção
+entre apresentação de ecos radar
+e apresentação de informações
+de alvos acompanhados.
+</figcaption>
+
+</figure>
+
+
+<h3>
+80.4. Integração no sentido inverso
+</h3>
+
+<p>
+A MSC.192(79),
+na seção 5.33,
+contempla a apresentação
+de informações cartográficas
+no equipamento radar.
+</p>
+
+<p>
+A seção 5.33.3 estabelece,
+no contexto dessa funcionalidade,
+a disponibilização,
+como mínimo,
+dos elementos do Standard Display
+do ECDIS.
+</p>
+
+<p>
+Devem ser distinguidas
+as duas situações:
+</p>
+
+<ul>
+
+<li>
+Informações radar
+apresentadas no ECDIS.
+</li>
+
+<li>
+Informações cartográficas
+apresentadas no radar.
+</li>
+
+</ul>
+
+<p>
+Cada equipamento permanece
+sujeito aos requisitos
+de desempenho aplicáveis
+à sua função.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A possibilidade de apresentar
+informações cartográficas
+em um radar
+não significa automaticamente
+que esse equipamento
+constitua um ECDIS
+aprovado.
+</p>
+
+<p>
+Da mesma forma,
+a apresentação de alvos radar
+no ECDIS não demonstra
+que ele cumpra integralmente
+os requisitos de desempenho
+de um radar.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seções 7.1 e 7.4;
+MSC.192(79), seção 5.33.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 81 — AIS INTEGRATION
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-ais-integration"
+data-topico-id="ecdis-ais-integration"
+>
+
+<h2>
+81. AIS Integration
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 7.1 da MSC.530(106)
+permite que informações AIS
+sejam transferidas ao ECDIS
+a partir de sistemas
+compatíveis com os padrões
+relevantes da IMO.
+</p>
+
+<p>
+Essa integração permite
+associar informações
+recebidas de outras embarcações
+à apresentação cartográfica.
+</p>
+
+
+<h3>
+81.1. Natureza da informação AIS
+</h3>
+
+<p>
+As informações AIS
+apresentadas no ECDIS
+são provenientes
+de transmissões recebidas.
+</p>
+
+<p>
+Não constituem necessariamente
+observações independentes
+realizadas pelos sensores
+do próprio navio.
+</p>
+
+<p>
+A exatidão das informações
+depende, entre outros fatores,
+dos dados introduzidos
+e dos sensores utilizados
+pela estação transmissora.
+</p>
+
+
+<h3>
+81.2. AIS e prevenção de abalroamentos
+</h3>
+
+<p>
+A resolução A.1106(29),
+nos parágrafos 40 a 44,
+estabelece orientações
+sobre a utilização do AIS
+em situações de prevenção
+de abalroamentos.
+</p>
+
+<p>
+As informações AIS
+podem auxiliar
+a avaliação da situação,
+mas não substituem
+as demais informações
+necessárias ao cumprimento
+do COLREG.
+</p>
+
+<p>
+A utilização do AIS
+não elimina a necessidade
+de vigilância apropriada
+e de utilização
+dos meios disponíveis
+adequados às circunstâncias.
+</p>
+
+
+<h3>
+81.3. Radar e AIS — Natureza distinta
+</h3>
+
+<p>
+O radar realiza
+a detecção de objetos
+por meio dos ecos recebidos.
+</p>
+
+<p>
+O AIS disponibiliza
+informações transmitidas
+pelas estações participantes
+do sistema.
+</p>
+
+<p>
+Um alvo radar
+e um alvo AIS
+podem corresponder
+à mesma embarcação,
+mas possuem origens
+de informação diferentes.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 410"
+width="100%"
+role="img"
+aria-label="Diferença entre observação radar e informação AIS"
+>
+
+<rect x="5" y="5" width="750"
+height="400" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<g font-family="Arial,sans-serif"
+text-anchor="middle">
+
+<text x="380" y="35"
+font-size="22" font-weight="bold"
+fill="#17324d">
+RADAR × AIS INFORMATION
+</text>
+
+<rect x="230" y="65" width="300"
+height="60" rx="6" fill="#17324d"/>
+
+<text x="380" y="102"
+font-size="19" fill="#ffffff">
+Outra embarcação
+</text>
+
+<path d="M300 125 V155 H195 V180
+M460 125 V155 H565 V180"
+fill="none" stroke="#526d82"
+stroke-width="3"/>
+
+<rect x="30" y="180" width="330"
+height="80" rx="6" fill="#146b70"/>
+
+<rect x="400" y="180" width="330"
+height="80" rx="6" fill="#477a9b"/>
+
+<text x="195" y="210"
+font-size="19" font-weight="bold"
+fill="#ffffff">RADAR</text>
+
+<text x="195" y="238"
+font-size="16" fill="#ffffff">
+Observação de ecos
+</text>
+
+<text x="565" y="210"
+font-size="19" font-weight="bold"
+fill="#ffffff">AIS</text>
+
+<text x="565" y="238"
+font-size="16" fill="#ffffff">
+Dados transmitidos
+</text>
+
+<path d="M195 260 V285 H380 V310
+M565 260 V285 H380"
+fill="none" stroke="#526d82"
+stroke-width="3"/>
+
+<rect x="200" y="310" width="360"
+height="55" rx="6" fill="#17324d"/>
+
+<text x="380" y="343"
+font-size="18" font-weight="bold"
+fill="#ffffff">
+Apresentação no ECDIS
+</text>
+
+<text x="380" y="390"
+font-size="14" fill="#17324d">
+Origens distintas — limitações distintas.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 91 — Distinção
+entre informações obtidas
+por observação radar
+e informações recebidas
+por transmissão AIS.
+</figcaption>
+
+</figure>
+
+
+<h3>
+81.4. Discrepância entre alvos
+</h3>
+
+<p>
+Diferenças entre
+as posições apresentadas
+de um alvo radar
+e de um alvo AIS
+podem estar relacionadas
+a diversos fatores.
+</p>
+
+<ul>
+
+<li>
+Diferenças entre
+as referências geométricas.
+</li>
+
+<li>
+Intervalos de atualização
+das informações.
+</li>
+
+<li>
+Erros de posicionamento
+da estação transmissora.
+</li>
+
+<li>
+Limitações do acompanhamento radar.
+</li>
+
+<li>
+Erros ou inconsistências
+nas informações recebidas.
+</li>
+
+</ul>
+
+<p>
+A coincidência visual
+entre dois símbolos
+não deve ser utilizada
+isoladamente
+como comprovação
+da exatidão de todas
+as informações associadas.
+</p>
+
+
+<h3>
+81.5. Associação de alvos
+</h3>
+
+<p>
+A MSC.192(79) contempla
+a associação de alvos
+radar e AIS
+no contexto dos requisitos
+de desempenho do radar.
+</p>
+
+<p>
+Essa associação permite
+tratar informações
+que provavelmente correspondem
+ao mesmo alvo.
+</p>
+
+<p>
+Não se deve atribuir
+automaticamente ao ECDIS
+todos os requisitos
+de associação de alvos
+estabelecidos especificamente
+para equipamentos radar.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção do Prático
+</h3>
+
+<p>
+A presença de informações AIS
+na apresentação cartográfica
+não demonstra que todos
+os navios ou objetos
+relevantes à navegação
+estejam sendo apresentados.
+</p>
+
+<p>
+A ausência de um alvo AIS
+não comprova
+a ausência de tráfego.
+</p>
+
+<p>
+O ECDIS não substitui
+a avaliação de risco
+de abalroamento
+exigida pelo COLREG.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seção 7;
+A.1106(29), parágrafos 40 a 44;
+MSC.192(79),
+requisitos de acompanhamento
+e associação de alvos.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 82 — CÁLCULOS E EXATIDÃO
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-calculations-accuracy"
+data-topico-id="ecdis-calculations-accuracy"
+>
+
+<h2>
+82. Calculations and Accuracy
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 12 da MSC.530(106)
+estabelece requisitos
+relacionados à exatidão
+dos cálculos executados
+pelo ECDIS.
+</p>
+
+
+<h3>
+82.1. Independência do dispositivo de saída
+</h3>
+
+<p>
+A seção 12.1 estabelece
+que a exatidão dos cálculos
+realizados pelo ECDIS
+deve ser independente
+das características
+do dispositivo de saída.
+</p>
+
+<p>
+Essa exatidão deve ser
+compatível com a exatidão
+da System Database.
+</p>
+
+<p>
+Portanto, a ampliação
+da apresentação
+não deve ser interpretada
+como aumento automático
+da exatidão
+dos dados cartográficos.
+</p>
+
+
+<h3>
+82.2. Medições gráficas
+</h3>
+
+<p>
+A seção 12.2 estabelece
+que as marcações
+e distâncias traçadas
+na apresentação,
+ou medidas entre elementos
+já apresentados,
+devem possuir exatidão
+não inferior àquela
+proporcionada pela resolução
+do dispositivo de apresentação.
+</p>
+
+<p>
+A resolução diferencia
+a exatidão dos cálculos
+da capacidade de representação
+e medição gráfica.
+</p>
+
+
+<h3>
+82.3. Cálculos obrigatórios
+</h3>
+
+<p>
+A seção 12.3 estabelece
+que o sistema deve ser capaz
+de executar e apresentar
+os resultados de,
+pelo menos,
+três grupos de cálculos.
+</p>
+
+<div class="destaque">
+
+<h4>
+12.3.1 — Problema geodésico inverso
+</h4>
+
+<p>
+Distância verdadeira
+e azimute
+entre duas posições
+geográficas.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<h4>
+12.3.2 — Problema geodésico direto
+</h4>
+
+<p>
+Determinação de uma posição
+geográfica a partir
+de uma posição conhecida,
+distância e azimute.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<h4>
+12.3.3 — Cálculos geodésicos
+</h4>
+
+<p>
+Cálculos como distância
+sobre o esferoide,
+loxodromia
+e ortodromia.
+</p>
+
+</div>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 370"
+width="100%"
+role="img"
+aria-label="Problemas geodésicos direto e inverso"
+>
+
+<rect x="5" y="5" width="750"
+height="360" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<g font-family="Arial,sans-serif"
+fill="#17324d" text-anchor="middle">
+
+<text x="380" y="35"
+font-size="22" font-weight="bold">
+DIRECT AND INVERSE GEODETIC PROBLEMS
+</text>
+
+<rect x="25" y="60" width="340"
+height="250" rx="6" fill="#ffffff"
+stroke="#94a3b8"/>
+
+<rect x="395" y="60" width="340"
+height="250" rx="6" fill="#ffffff"
+stroke="#94a3b8"/>
+
+<circle cx="90" cy="240"
+r="7" fill="#17324d"/>
+
+<circle cx="300" cy="120"
+r="7" fill="#17324d"/>
+
+<line x1="90" y1="240"
+x2="300" y2="120"
+stroke="#2563eb" stroke-width="3"/>
+
+<line x1="90" y1="240"
+x2="90" y2="120"
+stroke="#64748b" stroke-width="2"/>
+
+<path d="M90 195 Q120 195 130 217"
+fill="none" stroke="#146b70"
+stroke-width="2"/>
+
+<text x="80" y="260" font-size="16">A</text>
+<text x="310" y="110" font-size="16">B</text>
+<text x="200" y="165" font-size="16">D = ?</text>
+<text x="130" y="185" font-size="16">Az = ?</text>
+<text x="90" y="110" font-size="15">N</text>
+
+<circle cx="460" cy="240"
+r="7" fill="#17324d"/>
+
+<circle cx="670" cy="120"
+r="9" fill="#ffffff"
+stroke="#b45309" stroke-width="3"/>
+
+<line x1="460" y1="240"
+x2="670" y2="120"
+stroke="#2563eb" stroke-width="3"/>
+
+<line x1="460" y1="240"
+x2="460" y2="120"
+stroke="#64748b" stroke-width="2"/>
+
+<path d="M460 195 Q490 195 500 217"
+fill="none" stroke="#146b70"
+stroke-width="2"/>
+
+<text x="450" y="260" font-size="16">A</text>
+<text x="680" y="105" font-size="16">B = ?</text>
+<text x="575" y="165" font-size="15">D conhecida</text>
+<text x="505" y="185" font-size="15">Az conhecido</text>
+<text x="460" y="110" font-size="15">N</text>
+
+<text x="195" y="290"
+font-size="17" font-weight="bold">
+Problema inverso
+</text>
+
+<text x="565" y="290"
+font-size="17" font-weight="bold">
+Problema direto
+</text>
+
+<text x="380" y="345"
+font-size="14">
+Representação plana para explicar os dados de entrada e saída.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 92 — Distinção
+entre os problemas geodésicos
+direto e inverso.
+</figcaption>
+
+</figure>
+
+
+<h3>
+82.4. Precisão numérica e exatidão
+</h3>
+
+<p>
+Uma distância apresentada
+com várias casas decimais
+não demonstra necessariamente
+que a informação possua
+exatidão correspondente.
+</p>
+
+<p>
+Por exemplo,
+uma distância calculada
+de 52,37 metros
+até determinado objeto
+cartográfico pode estar
+associada a incertezas
+hidrográficas superiores
+à resolução numérica
+apresentada.
+</p>
+
+<p>
+Os cálculos podem ser
+numericamente precisos,
+sem que a posição real
+do objeto seja conhecida
+com a mesma exatidão.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A exatidão dos cálculos
+deve ser compatível
+com a System Database
+e independente
+das características
+do dispositivo de saída.
+</p>
+
+<p>
+Não confundir
+resolução gráfica,
+precisão numérica
+e exatidão hidrográfica.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seções 12.1,
+12.2 e 12.3,
+páginas 11 e 12.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 83 — VOYAGE RECORDING
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-voyage-recording"
+data-topico-id="ecdis-voyage-recording"
+>
+
+<h2>
+83. Voyage Recording
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.5 da MSC.530(106)
+estabelece requisitos
+para o registro
+das informações da viagem.
+</p>
+
+<p>
+Esses registros devem permitir
+a reconstrução da navegação
+e a verificação
+da base de dados oficial
+utilizada durante
+as 12 horas anteriores.
+</p>
+
+
+<h3>
+83.1. Intervalo obrigatório
+</h3>
+
+<p>
+A seção 11.5.1 estabelece
+que determinados dados
+devem ser registrados
+em intervalos de um minuto.
+</p>
+
+
+<h3>
+83.2. Registro da trajetória
+</h3>
+
+<p>
+A seção 11.5.1.1 estabelece
+o registro dos seguintes dados:
+</p>
+
+<ul>
+
+<li>Time — Horário.</li>
+
+<li>Position — Posição.</li>
+
+<li>Heading — Aproamento.</li>
+
+<li>Speed — Velocidade.</li>
+
+</ul>
+
+<p>
+Essas informações
+permitem reconstruir
+a trajetória passada
+do próprio navio.
+</p>
+
+
+<h3>
+83.3. Registro dos dados oficiais
+</h3>
+
+<p>
+A seção 11.5.1.2 estabelece
+o registro de informações
+relacionadas à ENC utilizada:
+</p>
+
+<ul>
+
+<li>ENC Source — Fonte.</li>
+
+<li>Edition — Edição.</li>
+
+<li>Date — Data.</li>
+
+<li>Cell — Célula.</li>
+
+<li>Update History — Histórico de atualizações.</li>
+
+</ul>
+
+<p>
+O objetivo é permitir
+a identificação
+dos dados oficiais utilizados
+durante a navegação.
+</p>
+
+
+<h3>
+83.4. Registro das configurações
+</h3>
+
+<p>
+A seção 11.5.1.3 estabelece
+o registro de alterações
+nos seguintes parâmetros:
+</p>
+
+<ul>
+
+<li>Safety Contour.</li>
+
+<li>Look Ahead.</li>
+
+<li>
+Route Monitoring Alert Settings —
+Configurações de alertas
+do monitoramento da derrota.
+</li>
+
+</ul>
+
+<p>
+Essas informações permitem
+avaliar não apenas
+a posição do navio,
+mas também determinadas
+configurações utilizadas
+durante a navegação.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 410"
+width="100%"
+role="img"
+aria-label="Grupos de informações registrados pelo ECDIS"
+>
+
+<rect x="5" y="5" width="750"
+height="400" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<g font-family="Arial,sans-serif"
+text-anchor="middle">
+
+<text x="380" y="35"
+font-size="22" font-weight="bold"
+fill="#17324d">
+VOYAGE RECORDING — 11.5.1
+</text>
+
+<rect x="25" y="65" width="220"
+height="220" rx="6"
+fill="#ffffff" stroke="#94a3b8"/>
+
+<rect x="270" y="65" width="220"
+height="220" rx="6"
+fill="#ffffff" stroke="#94a3b8"/>
+
+<rect x="515" y="65" width="220"
+height="220" rx="6"
+fill="#ffffff" stroke="#94a3b8"/>
+
+<g fill="#17324d"
+font-size="17" font-weight="bold">
+
+<text x="135" y="95">11.5.1.1</text>
+<text x="380" y="95">11.5.1.2</text>
+<text x="625" y="95">11.5.1.3</text>
+
+<text x="135" y="125">Trajetória</text>
+<text x="380" y="125">Dados oficiais</text>
+<text x="625" y="125">Configurações</text>
+
+</g>
+
+<g fill="#17324d" font-size="16">
+
+<text x="135" y="165">Time</text>
+<text x="135" y="195">Position</text>
+<text x="135" y="225">Heading</text>
+<text x="135" y="255">Speed</text>
+
+<text x="380" y="155">ENC source</text>
+<text x="380" y="180">Edition</text>
+<text x="380" y="205">Date</text>
+<text x="380" y="230">Cell</text>
+<text x="380" y="255">Update history</text>
+
+<text x="625" y="165">Safety Contour</text>
+<text x="625" y="195">Look Ahead</text>
+<text x="625" y="225">Route monitoring</text>
+<text x="625" y="250">alert settings</text>
+
+</g>
+
+<path d="M135 285 V305 H380 V325
+M380 285 V325
+M625 285 V305 H380"
+fill="none" stroke="#526d82"
+stroke-width="2"/>
+
+<rect x="140" y="325" width="480"
+height="55" rx="6" fill="#146b70"/>
+
+<text x="380" y="348"
+font-size="18" font-weight="bold"
+fill="#ffffff">
+Registro em intervalos de 1 minuto
+</text>
+
+<text x="380" y="368"
+font-size="15" fill="#ffffff">
+Reconstrução das 12 horas anteriores
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 93 — Grupos de informações
+previstos na seção 11.5.1
+para reconstrução da navegação
+e verificação dos dados oficiais.
+</figcaption>
+
+</figure>
+
+
+<h3>
+83.5. Registro da viagem completa
+</h3>
+
+<p>
+Além dos registros
+das 12 horas anteriores,
+a seção 11.5.3 estabelece
+que o ECDIS deve registrar
+a trajetória completa
+de toda a viagem.
+</p>
+
+<p>
+Essa trajetória deve conter
+marcas temporais
+em intervalos
+não superiores a quatro horas.
+</p>
+
+
+<h3>
+83.6. Integridade e preservação
+</h3>
+
+<p>
+A seção 11.5.4 estabelece
+que não deve ser possível
+manipular ou alterar
+as informações registradas.
+</p>
+
+<p>
+A seção 11.5.5 estabelece
+que o ECDIS deve possuir
+capacidade de preservar
+o registro das 12 horas
+anteriores
+e a trajetória da viagem.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+Não confundir:
+</p>
+
+<ul>
+
+<li>
+<strong>1 minuto:</strong>
+intervalo de registro
+dos dados previstos
+na seção 11.5.1.
+</li>
+
+<li>
+<strong>12 horas:</strong>
+período anterior
+a ser reconstruído
+pelos registros especificados.
+</li>
+
+<li>
+<strong>4 horas:</strong>
+intervalo máximo
+entre marcas temporais
+da trajetória completa
+da viagem.
+</li>
+
+<li>
+<strong>1 a 120 minutos:</strong>
+intervalos selecionáveis
+de apresentação automática
+das marcas temporais
+previstas na seção 11.4.15.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seções 11.5.1,
+11.5.3, 11.5.4 e 11.5.5,
+página 11.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 84 — VDR INTEGRATION
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-vdr-integration"
+data-topico-id="ecdis-vdr-integration"
+>
+
+<h2>
+84. Voyage Data Recorder Integration
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.5.2 da MSC.530(106)
+estabelece que o ECDIS
+deve fornecer ao Voyage Data
+Recorder as informações
+relacionadas nas seções
+11.5.1.2 e 11.5.1.3.
+</p>
+
+<p>
+Portanto, essa disposição
+faz referência expressa
+a dois grupos de informações.
+</p>
+
+
+<h3>
+84.1. Informações da base oficial
+</h3>
+
+<ul>
+
+<li>Fonte da ENC.</li>
+
+<li>Edição.</li>
+
+<li>Data.</li>
+
+<li>Célula.</li>
+
+<li>Histórico de atualizações.</li>
+
+</ul>
+
+
+<h3>
+84.2. Alterações nas configurações
+</h3>
+
+<ul>
+
+<li>Safety Contour.</li>
+
+<li>Look Ahead.</li>
+
+<li>Route Monitoring Alert Settings.</li>
+
+</ul>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 380"
+width="100%"
+role="img"
+aria-label="Transferência de informações específicas do ECDIS para o VDR"
+>
+
+<rect x="5" y="5" width="750"
+height="370" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<g font-family="Arial,sans-serif"
+text-anchor="middle">
+
+<text x="380" y="35"
+font-size="22" font-weight="bold"
+fill="#17324d">
+ECDIS TO VDR — 11.5.2
+</text>
+
+<rect x="25" y="65" width="220"
+height="95" rx="6" fill="#e2e8f0"
+stroke="#94a3b8"/>
+
+<rect x="270" y="65" width="220"
+height="95" rx="6" fill="#146b70"/>
+
+<rect x="515" y="65" width="220"
+height="95" rx="6" fill="#146b70"/>
+
+<text x="135" y="95"
+font-size="18" font-weight="bold"
+fill="#17324d">11.5.1.1</text>
+
+<text x="135" y="125"
+font-size="16" fill="#17324d">
+Trajetória
+</text>
+
+<text x="380" y="95"
+font-size="18" font-weight="bold"
+fill="#ffffff">11.5.1.2</text>
+
+<text x="380" y="125"
+font-size="16" fill="#ffffff">
+Dados oficiais
+</text>
+
+<text x="625" y="95"
+font-size="18" font-weight="bold"
+fill="#ffffff">11.5.1.3</text>
+
+<text x="625" y="125"
+font-size="16" fill="#ffffff">
+Configurações
+</text>
+
+<path d="M380 160 V190 H500 V230
+M625 160 V190 H500"
+fill="none" stroke="#146b70"
+stroke-width="3"/>
+
+<rect x="335" y="230" width="330"
+height="75" rx="6" fill="#17324d"/>
+
+<text x="500" y="260"
+font-size="22" font-weight="bold"
+fill="#ffffff">VDR</text>
+
+<text x="500" y="285"
+font-size="15" fill="#ffffff">
+Saída expressamente prevista
+</text>
+
+<text x="135" y="200"
+font-size="14" fill="#17324d">
+Não citado
+</text>
+
+<text x="135" y="220"
+font-size="14" fill="#17324d">
+na seção 11.5.2
+</text>
+
+<text x="380" y="340"
+font-size="15" fill="#17324d">
+A seção referencia expressamente 11.5.1.2 e 11.5.1.3.
+</text>
+
+<text x="380" y="360"
+font-size="12" fill="#17324d">
+Não representa a totalidade dos requisitos de gravação do VDR.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 94 — Grupos de informações
+cuja transferência ao VDR
+é expressamente prevista
+pela seção 11.5.2.
+</figcaption>
+
+</figure>
+
+
+<h3>
+84.3. Distinção normativa
+</h3>
+
+<p>
+A seção 11.5.2
+não referencia expressamente
+o grupo de informações
+da seção 11.5.1.1.
+</p>
+
+<p>
+Isso não significa
+que o VDR esteja dispensado
+de registrar informações
+de posição,
+aproamento ou velocidade.
+</p>
+
+<p>
+Os requisitos próprios
+de desempenho e gravação
+do VDR devem ser avaliados
+nas normas aplicáveis
+a esse equipamento.
+</p>
+
+<p>
+A distinção apresentada
+neste tópico refere-se
+exclusivamente
+à redação da seção 11.5.2
+da MSC.530(106).
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+Em uma questão que solicite
+a identificação literal
+das informações
+que devem ser fornecidas
+ao VDR segundo
+a seção 11.5.2,
+a resposta deve considerar
+as seções:
+</p>
+
+<p>
+<strong>
+11.5.1.2 e 11.5.1.3.
+</strong>
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seção 11.5.2,
+página 11.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     CONSOLIDAÇÃO NORMATIVA
+========================================= -->
+
+<section>
+
+<h2>
+📌 Consolidação normativa — Route Monitoring
+</h2>
+
+<div class="widget">
+
+<h3>
+MSC.530(106) — Seção 11.4
+</h3>
+
+<div class="destaque">
+
+<p><strong>11.4.1</strong></p>
+
+<p>
+Apresentação da derrota selecionada
+e da posição do próprio navio
+quando a área correspondente
+estiver abrangida pela tela.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.2</strong></p>
+
+<p>
+Consulta de outras áreas
+sem interrupção
+do monitoramento automático
+e retorno imediato
+mediante uma única ação.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.3</strong></p>
+
+<p>
+Alarme selecionável
+e indicação gráfica
+por aproximação prevista
+do Safety Contour.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.4</strong></p>
+
+<p>
+Warning, Caution ou Indication
+por aproximação prevista
+de áreas selecionáveis,
+com indicação gráfica associada.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.5</strong></p>
+
+<p>
+Alarm por ultrapassagem
+do limite de desvio transversal.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.6</strong></p>
+
+<p>
+Warning, Caution ou Indication
+por aproximação prevista
+de perigos e auxílios selecionáveis,
+considerando rumo
+e velocidade atuais.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.7</strong></p>
+
+<p>
+Indicação gráfica
+da proximidade do trecho atual
+ou seguinte da derrota
+em relação ao Safety Contour.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.8</strong></p>
+
+<p>
+Indicações gráficas
+relacionadas à proximidade
+da derrota de áreas especiais
+e objetos pontuais.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.9</strong></p>
+
+<p>
+Possibilidade de considerar
+informações relevantes
+de exatidão hidrográfica.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.10</strong></p>
+
+<p>
+Posicionamento contínuo,
+segunda fonte independente
+sempre que possível,
+preferencialmente
+de tipo diferente,
+e identificação de discrepâncias.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.11</strong></p>
+
+<p>
+Warning por perda de entrada
+de posição, aproamento
+ou velocidade.
+</p>
+
+<p>
+Repetição de alertas
+dos sensores como Indication.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.12</strong></p>
+
+<p>
+Warning por aproximação
+de ponto crítico.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.13</strong></p>
+
+<p>
+Warning por incompatibilidade
+de datum geodésico.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.14</strong></p>
+
+<p>
+Apresentação de derrotas
+alternativas e possibilidade
+de modificar ou substituir
+a derrota selecionada
+durante a viagem.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.15</strong></p>
+
+<p>
+Marcas temporais manuais
+e automáticas,
+intervalos selecionáveis
+de 1 a 120 minutos
+e elementos de navegação.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.16</strong></p>
+
+<p>
+Introdução e consulta
+de coordenadas geográficas.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.17</strong></p>
+
+<p>
+Ajuste manual da posição
+com indicação alfanumérica,
+persistência
+e registro automático.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.18</strong></p>
+
+<p>
+Introdução de linhas de posição
+obtidas manualmente,
+cálculo da posição resultante
+e possibilidade de utilização
+como origem de Dead Reckoning.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p><strong>11.4.19</strong></p>
+
+<p>
+Indicação de discrepâncias
+entre posições contínuas
+e posições obtidas
+por observações manuais.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     CONSOLIDAÇÃO DOS INTERVALOS
+========================================= -->
+
+<section>
+
+<h2>
+🎯 Memorização — Intervalos temporais
+</h2>
+
+<div class="widget">
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 420"
+width="100%"
+role="img"
+aria-label="Comparação dos intervalos temporais previstos pela MSC.530(106)"
+>
+
+<rect x="5" y="5" width="750"
+height="410" rx="12"
+fill="#f1f5f9" stroke="#94a3b8"/>
+
+<g font-family="Arial,sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+ECDIS — TIME REQUIREMENTS
+</text>
+
+<rect x="25" y="60" width="710"
+height="75" rx="6"
+fill="#ffffff" stroke="#94a3b8"/>
+
+<rect x="25" y="145" width="710"
+height="75" rx="6"
+fill="#ffffff" stroke="#94a3b8"/>
+
+<rect x="25" y="230" width="710"
+height="75" rx="6"
+fill="#ffffff" stroke="#94a3b8"/>
+
+<rect x="25" y="315" width="710"
+height="75" rx="6"
+fill="#ffffff" stroke="#94a3b8"/>
+
+<g font-size="25" font-weight="bold"
+fill="#146b70" text-anchor="middle">
+
+<text x="150" y="105">1 min</text>
+
+<text x="150" y="190">12 h</text>
+
+<text x="150" y="275">4 h</text>
+
+<text x="150" y="360">1–120 min</text>
+
+</g>
+
+<g font-size="17" font-weight="bold">
+
+<text x="285" y="88">
+Intervalo de registro
+</text>
+
+<text x="285" y="173">
+Período anterior registrado
+</text>
+
+<text x="285" y="258">
+Intervalo máximo
+</text>
+
+<text x="285" y="343">
+Intervalo selecionável
+</text>
+
+</g>
+
+<g font-size="15">
+
+<text x="285" y="113">
+Dados da seção 11.5.1
+</text>
+
+<text x="285" y="198">
+Reconstrução da navegação
+</text>
+
+<text x="285" y="283">
+Marcas da trajetória de toda a viagem
+</text>
+
+<text x="285" y="368">
+Apresentação automática — 11.4.15
+</text>
+
+</g>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 95 — Consolidação
+dos diferentes requisitos temporais
+relacionados à apresentação
+e ao registro da trajetória.
+</figcaption>
+
+</figure>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     PONTOS DE ATENÇÃO PARA O PSCPP
+========================================= -->
+
+<section>
+
+<h2>
+🎯 Pontos de atenção para o PSCPP
+</h2>
+
+<div class="widget">
+
+<div class="atencao-pratico">
+
+<h3>
+Distinções fundamentais
+</h3>
+
+<ul>
+
+<li>
+Monitoramento contínuo
+não significa apresentação
+permanente do próprio navio.
+</li>
+
+<li>
+Horizonte de Look Ahead
+não equivale à distância
+de proximidade do perigo.
+</li>
+
+<li>
+Avaliação da aproximação
+do próprio navio
+não equivale à avaliação
+geométrica da derrota.
+</li>
+
+<li>
+Redundância não garante
+independência das fontes.
+</li>
+
+<li>
+Perda de entrada de sensor
+não equivale à recepção
+de informação incorreta.
+</li>
+
+<li>
+Different Reference System
+é classificado como Indication
+na seção 7.3.
+</li>
+
+<li>
+Different Geodetic Datum
+é classificado como Warning
+na seção 11.4.13.
+</li>
+
+<li>
+Ajuste manual da posição
+não equivale à correção
+do sensor de origem.
+</li>
+
+<li>
+Radar Image não equivale
+a Tracked Target Information.
+</li>
+
+<li>
+Radar Overlay não constitui
+garantia de exatidão
+da posição.
+</li>
+
+<li>
+AIS não constitui substituto
+da observação radar
+ou da vigilância apropriada.
+</li>
+
+<li>
+Precisão numérica
+não equivale
+à exatidão hidrográfica.
+</li>
+
+<li>
+Apresentação de marcas temporais
+não equivale ao registro
+obrigatório da viagem.
+</li>
+
+<li>
+A seção 11.5.2 referencia
+expressamente os grupos
+11.5.1.2 e 11.5.1.3
+para fornecimento ao VDR.
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     SÍNTESE OPERACIONAL
+========================================= -->
+
+<section>
+
+<h2>
+⚓ Síntese operacional — Parte 7
+</h2>
+
+<div class="widget">
+
+<p>
+A integração proporcionada
+pelo ECDIS permite reunir
+informações de diferentes
+origens em uma apresentação
+destinada a apoiar
+a navegação segura.
+</p>
+
+<p>
+Entretanto, cada informação
+possui características,
+referências e limitações
+que devem ser compreendidas
+pelo navegante.
+</p>
+
+<p>
+A MSC.530(106) estabelece
+requisitos destinados
+a preservar a continuidade
+do monitoramento,
+a identificação
+de condições relevantes,
+a compatibilidade
+das informações integradas
+e a possibilidade
+de reconstrução da viagem.
+</p>
+
+<div class="destaque">
+
+<h3>
+Princípio a memorizar
+</h3>
+
+<p>
+A integração de equipamentos
+aumenta a disponibilidade
+de informações,
+mas não elimina
+a necessidade
+de verificação independente.
+</p>
+
+<p>
+A segurança da navegação
+depende da correta interpretação
+das informações,
+e não apenas
+da quantidade de dados
+apresentados na tela.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FIM DA PARTE 7
+
+     TÓPICOS DESENVOLVIDOS:
+
+     64. ROUTE MONITORING
+     65. LOOK AHEAD
+     66. SAFETY CONTOUR MONITORING
+     67. MONITORING OF AREAS AND DANGERS
+     68. OFF-TRACK ALARM
+     69. CRITICAL POINTS
+     70. INDEPENDENT POSITIONING
+     71. SENSOR INPUT FAILURE
+     72. GEODETIC DATUM
+     73. MANUAL POSITION ADJUSTMENT
+     74. MANUAL OBSERVATIONS
+     75. NAVIGATIONAL ELEMENTS
+     76. SENSOR INTEGRATION
+     77. OTHER NAVIGATIONAL INFORMATION
+     78. RADAR OVERLAY
+     79. ANTENNA OFFSET
+     80. RADAR TRACKED TARGETS
+     81. AIS INTEGRATION
+     82. CALCULATIONS AND ACCURACY
+     83. VOYAGE RECORDING
+     84. VDR INTEGRATION
+
+     FIGURAS 75 A 95
+
+     PRÓXIMA PARTE:
+
+     PARTE 8 — ALERTS, ANOMALIES
+     AND OPERATIONAL LIMITATIONS
+
+     MSC.530(106):
+
+     SEÇÃO 13 — PERFORMANCE TESTS,
+     MALFUNCTIONS ALERTS AND INDICATIONS
+
+     APÊNDICE 5 — ALERTS AND INDICATIONS
+
+     BRIDGE PROCEDURES GUIDE:
+
+     SEÇÃO 5.1.4 — ECDIS ANOMALIES
+
+     CLASSIFICAÇÃO:
+
+     ALARM
+     WARNING
+     CAUTION
+     INDICATION
+
+     BRIDGE ALERT MANAGEMENT
+
+     FALHAS DE SENSORES
+     FALHAS DE APRESENTAÇÃO
+     ANOMALIAS CARTOGRÁFICAS
+     AUTOMATION BIAS
+     OVER-RELIANCE
+     ALERT FATIGUE
+
+     NÃO FECHAR MAIN, BODY OU HTML.
+===================================================== -->
+  
