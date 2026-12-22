@@ -40545,3 +40545,3038 @@ apresentados na tela.
      NÃO FECHAR MAIN, BODY OU HTML.
 ===================================================== -->
   
+<!-- =====================================================
+     PARTE 8
+     ALERTAS, ANOMALIAS E LIMITAÇÕES OPERACIONAIS
+===================================================== -->
+
+<section class="abertura-parte">
+
+<div class="widget">
+
+<h2>
+PARTE 8 — Alertas, anomalias e limitações operacionais
+</h2>
+
+<p>
+<strong>Alerts, Indicators, Malfunctions and ECDIS Anomalies</strong>
+</p>
+
+<p>
+A segurança proporcionada pelo ECDIS depende não apenas
+da qualidade das informações disponíveis, mas também
+da capacidade do navegante de reconhecer situações
+anormais, interpretar corretamente os alertas e
+identificar condições que possam comprometer a
+confiabilidade do sistema.
+</p>
+
+<p>
+Nesta parte serão estudados os requisitos de desempenho
+estabelecidos pela Resolução MSC.530(106), com especial
+atenção ao Apêndice 5, que estabelece as condições
+associadas aos alertas e indicações do ECDIS.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     CLASSIFICAÇÃO DOS ALERTAS
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="classificacao-alertas-ecdis"
+    data-topico-id="classificacao-alertas-ecdis"
+>
+
+<h2>Classificação dos alertas do ECDIS</h2>
+
+<div class="widget">
+
+<p>
+A Resolução MSC.530(106), em seu item 1.7,
+estabelece que o ECDIS deve fornecer alertas
+e indicações apropriados relacionados às
+informações apresentadas e às falhas do
+equipamento.
+</p>
+
+<p>
+O sistema deve atender aos requisitos aplicáveis
+de gerenciamento de alertas do passadiço,
+estabelecidos pela Resolução MSC.302(87),
+denominada <strong>Bridge Alert Management — BAM</strong>.
+</p>
+
+<h3>Alert — Alerta</h3>
+
+<p>
+Anúncio audível e/ou visual de uma condição
+que requer atenção.
+</p>
+
+<p>
+Os alertas considerados pelo Apêndice 5 da
+MSC.530(106) possuem três prioridades:
+</p>
+
+<ul>
+
+<li>
+<strong>Alarm:</strong> alarme;
+</li>
+
+<li>
+<strong>Warning:</strong> advertência;
+</li>
+
+<li>
+<strong>Caution:</strong> precaução.
+</li>
+
+</ul>
+
+
+<h3>Alarm — Alarme</h3>
+
+<p>
+Alerta de prioridade elevada associado a uma
+condição que exige atenção e ação imediatas
+da equipe do passadiço.
+</p>
+
+<p>
+No contexto do ECDIS, pode estar relacionado
+à aproximação excessiva do contorno de
+segurança ou ao desvio da rota além do
+limite estabelecido.
+</p>
+
+
+<h3>Warning — Advertência</h3>
+
+<p>
+Alerta associado a uma condição que requer
+atenção imediata por razões de precaução,
+pois poderá evoluir para uma situação perigosa.
+</p>
+
+<p>
+A perda de informações provenientes dos sensores
+de posição, proa ou velocidade constitui um
+exemplo de condição associada a uma advertência
+no ECDIS.
+</p>
+
+
+<h3>Caution — Precaução</h3>
+
+<p>
+Alerta de prioridade inferior ao warning,
+destinado a chamar a atenção para uma condição
+que necessita de conhecimento e consideração
+pelo navegante.
+</p>
+
+
+<h3>Indication — Indicação</h3>
+
+<p>
+Informação visual relacionada à condição
+de um sistema ou equipamento.
+</p>
+
+<p>
+Uma indicação pode informar, por exemplo,
+que existe uma ENC de maior escala disponível,
+que determinadas informações foram suprimidas
+em função da escala ou que o sistema está
+utilizando o contorno de segurança padrão.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 470"
+    width="100%"
+    role="img"
+    aria-label="Classificação dos alertas e indicações do ECDIS"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="470"
+    rx="15"
+    fill="#101d2c"
+/>
+
+<text
+    x="380"
+    y="35"
+    fill="#ffffff"
+    font-size="21"
+    text-anchor="middle"
+    font-weight="bold"
+>
+    ECDIS — ALERTS AND INDICATORS
+</text>
+
+<rect
+    x="35"
+    y="65"
+    width="440"
+    height="50"
+    rx="8"
+    fill="#26394e"
+/>
+
+<text
+    x="255"
+    y="96"
+    fill="#ffffff"
+    font-size="19"
+    text-anchor="middle"
+>
+    ALERTS
+</text>
+
+<rect
+    x="55"
+    y="135"
+    width="400"
+    height="80"
+    rx="8"
+    fill="#982b35"
+/>
+
+<text
+    x="255"
+    y="165"
+    fill="#ffffff"
+    font-size="22"
+    text-anchor="middle"
+    font-weight="bold"
+>
+    ALARM
+</text>
+
+<text
+    x="255"
+    y="191"
+    fill="#ffffff"
+    font-size="15"
+    text-anchor="middle"
+>
+    Atenção e ação imediatas
+</text>
+
+<rect
+    x="55"
+    y="230"
+    width="400"
+    height="80"
+    rx="8"
+    fill="#a65b20"
+/>
+
+<text
+    x="255"
+    y="260"
+    fill="#ffffff"
+    font-size="22"
+    text-anchor="middle"
+    font-weight="bold"
+>
+    WARNING
+</text>
+
+<text
+    x="255"
+    y="286"
+    fill="#ffffff"
+    font-size="15"
+    text-anchor="middle"
+>
+    Atenção imediata por precaução
+</text>
+
+<rect
+    x="55"
+    y="325"
+    width="400"
+    height="80"
+    rx="8"
+    fill="#d6b84d"
+/>
+
+<text
+    x="255"
+    y="355"
+    fill="#15202b"
+    font-size="22"
+    text-anchor="middle"
+    font-weight="bold"
+>
+    CAUTION
+</text>
+
+<text
+    x="255"
+    y="381"
+    fill="#15202b"
+    font-size="15"
+    text-anchor="middle"
+>
+    Conhecimento da condição
+</text>
+
+<rect
+    x="500"
+    y="65"
+    width="225"
+    height="340"
+    rx="10"
+    fill="#233d57"
+    stroke="#70b9ef"
+    stroke-width="2"
+/>
+
+<text
+    x="612"
+    y="115"
+    fill="#ffffff"
+    font-size="20"
+    text-anchor="middle"
+    font-weight="bold"
+>
+    INDICATION
+</text>
+
+<circle
+    cx="612"
+    cy="195"
+    r="35"
+    fill="#70b9ef"
+/>
+
+<text
+    x="612"
+    y="210"
+    fill="#101d2c"
+    font-size="42"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    i
+</text>
+
+<text
+    x="612"
+    y="270"
+    fill="#ffffff"
+    font-size="16"
+    text-anchor="middle"
+>
+    Informação visual
+</text>
+
+<text
+    x="612"
+    y="298"
+    fill="#ffffff"
+    font-size="16"
+    text-anchor="middle"
+>
+    sobre a condição
+</text>
+
+<text
+    x="612"
+    y="326"
+    fill="#ffffff"
+    font-size="16"
+    text-anchor="middle"
+>
+    do sistema
+</text>
+
+<text
+    x="380"
+    y="445"
+    fill="#b7c8da"
+    font-size="13"
+    text-anchor="middle"
+>
+    Representação conceitual — cores meramente didáticas
+</text>
+
+</svg>
+
+<figcaption>
+Distinção conceitual entre as três prioridades
+de alerta e as indicações do ECDIS.
+Elaboração didática baseada no Apêndice 5 da
+MSC.530(106) e nas referências normativas nele citadas.
+</figcaption>
+
+</figure>
+
+
+<div class="destaque">
+
+<h3>Conceito fundamental</h3>
+
+<p>
+Alarm, Warning e Caution são prioridades de alerta.
+Indication constitui uma categoria distinta de
+informação visual.
+</p>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção PSCPP</h3>
+
+<p>
+Uma indicação não deve ser classificada como
+um alerta de quarta prioridade.
+</p>
+
+<p>
+Além disso, uma indicação pode possuir grande
+relevância operacional, mesmo não sendo
+classificada como alarme ou advertência.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), item 1.7 e Apêndice 5,
+página 19 do Anexo 22.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     ALARMES OBRIGATÓRIOS
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="alarmes-obrigatorios-ecdis"
+    data-topico-id="alarmes-obrigatorios-ecdis"
+>
+
+<h2>Alarmes previstos pela MSC.530(106)</h2>
+
+<div class="widget">
+
+<p>
+O Apêndice 5 identifica duas condições
+específicas de monitoramento da rota
+classificadas como Alarm.
+</p>
+
+
+<h3>1. Aproximação do contorno de segurança</h3>
+
+<p>
+<strong>Pass closer than set distance from
+the safety contour.</strong>
+</p>
+
+<p>
+Conforme o item 11.4.3, o ECDIS deve permitir
+que o navegante selecione a emissão de um alarme
+quando, mantendo o rumo e a velocidade atuais,
+o navio estiver previsto passar a uma distância
+inferior à estabelecida em relação ao
+contorno de segurança.
+</p>
+
+<p>
+A avaliação considera um intervalo de tempo
+ou distância configurado pelo navegante.
+</p>
+
+<p>
+Portanto, o sistema pode antecipar uma situação
+perigosa antes que o navio efetivamente
+alcance ou atravesse o contorno de segurança.
+</p>
+
+
+<div class="destaque">
+
+<h3>Caráter preditivo</h3>
+
+<p>
+O requisito não se limita à detecção do
+cruzamento efetivo da Safety Contour.
+</p>
+
+<p>
+A aproximação prevista, dentro dos parâmetros
+selecionados, já pode determinar a emissão
+do alarme.
+</p>
+
+</div>
+
+
+<h3>2. Desvio da rota</h3>
+
+<p>
+<strong>Deviation from route.</strong>
+</p>
+
+<p>
+Conforme o item 11.4.5, deve ser emitido
+um alarme quando o limite de desvio lateral
+estabelecido para a rota for excedido.
+</p>
+
+<p>
+Esse requisito está diretamente associado
+ao Cross Track Limit configurado durante
+o planejamento.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 390"
+    width="100%"
+    role="img"
+    aria-label="Alarme de desvio lateral da rota"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="390"
+    rx="12"
+    fill="#142c40"
+/>
+
+<text
+    x="380"
+    y="35"
+    fill="#ffffff"
+    font-size="21"
+    text-anchor="middle"
+    font-weight="bold"
+>
+    OFF-TRACK ALARM
+</text>
+
+<rect
+    x="70"
+    y="110"
+    width="620"
+    height="150"
+    fill="#24576a"
+    opacity="0.7"
+/>
+
+<line
+    x1="70"
+    y1="110"
+    x2="690"
+    y2="110"
+    stroke="#eac766"
+    stroke-width="3"
+    stroke-dasharray="12 7"
+/>
+
+<line
+    x1="70"
+    y1="260"
+    x2="690"
+    y2="260"
+    stroke="#eac766"
+    stroke-width="3"
+    stroke-dasharray="12 7"
+/>
+
+<line
+    x1="70"
+    y1="185"
+    x2="690"
+    y2="185"
+    stroke="#f17cde"
+    stroke-width="4"
+/>
+
+<text
+    x="85"
+    y="100"
+    fill="#eac766"
+    font-size="15"
+>
+    Cross Track Limit
+</text>
+
+<text
+    x="85"
+    y="176"
+    fill="#ffffff"
+    font-size="15"
+>
+    Planned Route
+</text>
+
+<path
+    d="M 115 185 Q 350 185 545 70"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="3"
+    stroke-dasharray="7 6"
+/>
+
+<g transform="translate(545 70) rotate(55)">
+
+<path
+    d="M 0 -28 L 13 -8 L 13 24 L -13 24 L -13 -8 Z"
+    fill="#ffffff"
+    stroke="#101d2c"
+    stroke-width="2"
+/>
+
+</g>
+
+<line
+    x1="545"
+    y1="70"
+    x2="545"
+    y2="185"
+    stroke="#ff7777"
+    stroke-width="3"
+/>
+
+<text
+    x="560"
+    y="145"
+    fill="#ffb0b0"
+    font-size="17"
+>
+    XTE
+</text>
+
+<rect
+    x="170"
+    y="295"
+    width="420"
+    height="55"
+    rx="8"
+    fill="#982b35"
+/>
+
+<text
+    x="380"
+    y="329"
+    fill="#ffffff"
+    font-size="19"
+    text-anchor="middle"
+    font-weight="bold"
+>
+    XTE &gt; XTL — ALARM
+</text>
+
+</svg>
+
+<figcaption>
+Representação conceitual de uma situação em que
+o erro transversal da posição do navio excede
+o limite lateral configurado para a rota.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção PSCPP</h3>
+
+<p>
+O alarme de desvio da rota não significa,
+necessariamente, que o navio esteja em águas
+inseguras.
+</p>
+
+<p>
+Significa que o limite de desvio estabelecido
+foi excedido.
+</p>
+
+<p>
+Da mesma forma, permanecer dentro dos limites
+da rota não constitui garantia absoluta de
+segurança contra encalhe.
+</p>
+
+<p>
+Os limites devem ser compatíveis com as
+características hidrográficas e operacionais
+da área navegada.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), itens 11.4.3 e 11.4.5,
+Apêndice 5.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     WARNINGS
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="warnings-ecdis"
+    data-topico-id="warnings-ecdis"
+>
+
+<h2>Advertências — Warnings</h2>
+
+<div class="widget">
+
+<h3>Perda das informações dos sensores</h3>
+
+<p>
+O item 11.4.11 estabelece que o ECDIS
+deve fornecer uma advertência quando
+ocorrer perda das informações provenientes
+das fontes de:
+</p>
+
+<ul>
+
+<li>Posição — Position;</li>
+
+<li>Proa — Heading;</li>
+
+<li>Velocidade — Speed.</li>
+
+</ul>
+
+<p>
+Essas informações constituem elementos
+fundamentais para o monitoramento da
+posição e do movimento do navio.
+</p>
+
+
+<h3>Repetição de alertas dos sensores</h3>
+
+<p>
+O mesmo item estabelece que os alertas
+ou indicações transmitidos ao ECDIS
+pelas fontes de posição, proa ou velocidade
+devem ser repetidos pelo ECDIS apenas
+como indicações.
+</p>
+
+<div class="destaque">
+
+<h3>Distinção normativa</h3>
+
+<ul>
+
+<li>
+Perda da informação proveniente do sensor:
+<strong>Warning.</strong>
+</li>
+
+<li>
+Repetição de um alerta recebido do sensor:
+<strong>Indication.</strong>
+</li>
+
+</ul>
+
+</div>
+
+
+<h3>Aproximação de ponto crítico</h3>
+
+<p>
+O item 11.4.12 estabelece que o ECDIS
+deve emitir uma advertência quando
+o navio atingir um tempo ou distância
+previamente especificado pelo navegante
+antes de um ponto crítico da rota planejada.
+</p>
+
+<p>
+Um ponto crítico pode estar associado,
+operacionalmente, a situações como:
+</p>
+
+<ul>
+
+<li>Início de uma alteração importante de rumo;</li>
+
+<li>Entrada em um canal estreito;</li>
+
+<li>Passagem por uma área de restrição operacional;</li>
+
+<li>Início de uma fase crítica da manobra;</li>
+
+<li>Limite operacional definido no plano de navegação.</li>
+
+</ul>
+
+<p>
+Esses exemplos representam aplicações
+operacionais do requisito, e não uma lista
+taxativa de pontos críticos estabelecida
+pela resolução.
+</p>
+
+
+<h3>Datum geodésico diferente</h3>
+
+<p>
+O item 11.4.13 estabelece que o sistema
+de posicionamento e a System Database
+devem utilizar o mesmo datum geodésico.
+</p>
+
+<p>
+Quando essa condição não for atendida,
+o ECDIS deve emitir uma advertência.
+</p>
+
+<p>
+Uma incompatibilidade entre referenciais
+geodésicos pode produzir deslocamentos
+sistemáticos entre a posição apresentada
+do navio e os objetos cartográficos.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 380"
+    width="100%"
+    role="img"
+    aria-label="Representação conceitual de incompatibilidade de datum"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="380"
+    rx="12"
+    fill="#102335"
+/>
+
+<text
+    x="380"
+    y="34"
+    fill="#ffffff"
+    font-size="20"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    GEODETIC DATUM MISMATCH
+</text>
+
+<rect
+    x="35"
+    y="65"
+    width="325"
+    height="240"
+    rx="8"
+    fill="#b3d8e4"
+/>
+
+<rect
+    x="400"
+    y="65"
+    width="325"
+    height="240"
+    rx="8"
+    fill="#b3d8e4"
+/>
+
+<g stroke="#769eaf" stroke-width="1">
+
+<path d="M 100 65 V 305 M 165 65 V 305 M 230 65 V 305 M 295 65 V 305"/>
+
+<path d="M 35 125 H 360 M 35 185 H 360 M 35 245 H 360"/>
+
+<path d="M 465 65 V 305 M 530 65 V 305 M 595 65 V 305 M 660 65 V 305"/>
+
+<path d="M 400 125 H 725 M 400 185 H 725 M 400 245 H 725"/>
+
+</g>
+
+<path
+    d="M 35 65 H 120 L 150 125 L 105 210 L 130 305 H 35 Z"
+    fill="#bdb185"
+    stroke="#635d42"
+    stroke-width="2"
+/>
+
+<path
+    d="M 400 65 H 485 L 515 125 L 470 210 L 495 305 H 400 Z"
+    fill="#bdb185"
+    stroke="#635d42"
+    stroke-width="2"
+/>
+
+<circle
+    cx="230"
+    cy="185"
+    r="10"
+    fill="#237444"
+/>
+
+<circle
+    cx="595"
+    cy="185"
+    r="10"
+    fill="#237444"
+/>
+
+<circle
+    cx="545"
+    cy="145"
+    r="10"
+    fill="#b52e3a"
+/>
+
+<line
+    x1="595"
+    y1="185"
+    x2="545"
+    y2="145"
+    stroke="#b52e3a"
+    stroke-width="3"
+    stroke-dasharray="5 4"
+/>
+
+<text
+    x="197"
+    y="333"
+    fill="#a8e4bd"
+    font-size="17"
+    text-anchor="middle"
+>
+    Referenciais compatíveis
+</text>
+
+<text
+    x="562"
+    y="333"
+    fill="#ffaaaa"
+    font-size="17"
+    text-anchor="middle"
+>
+    Deslocamento sistemático
+</text>
+
+<text
+    x="380"
+    y="361"
+    fill="#d4e0ea"
+    font-size="13"
+    text-anchor="middle"
+>
+    Deslocamento exagerado para fins didáticos
+</text>
+
+</svg>
+
+<figcaption>
+A incompatibilidade entre referenciais pode
+comprometer a correspondência espacial entre
+a posição do navio e a informação cartográfica.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção do Prático</h3>
+
+<p>
+Um erro sistemático de posicionamento pode
+ser especialmente crítico durante a navegação
+em canais estreitos, nas proximidades de
+estruturas portuárias e durante a aproximação
+a berços de atracação.
+</p>
+
+<p>
+A precisão aparente da posição apresentada
+na tela não elimina a necessidade de
+verificação por meios independentes.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), itens 11.4.11,
+11.4.12 e 11.4.13.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     ALERTAS CONFIGURÁVEIS
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="alertas-configuraveis-ecdis"
+    data-topico-id="alertas-configuraveis-ecdis"
+>
+
+<h2>Condições com classificação selecionável</h2>
+
+<div class="widget">
+
+<p>
+Nem todas as situações potencialmente
+perigosas possuem uma única classificação
+de alerta determinada pela MSC.530(106).
+</p>
+
+<p>
+Para determinadas condições, a resolução
+prevê que o navegante possa selecionar
+entre Warning, Caution ou Indication.
+</p>
+
+
+<h3>Áreas com condições especiais</h3>
+
+<p>
+Conforme o item 11.4.4, o ECDIS deve
+fornecer uma advertência, precaução
+ou indicação, conforme selecionado
+pelo navegante, associada a uma
+indicação gráfica.
+</p>
+
+<p>
+A condição está relacionada à aproximação
+prevista do navio, mantendo seu rumo e
+velocidade atuais, em relação aos limites
+de categorias selecionáveis de áreas
+proibidas ou áreas geográficas sujeitas
+a condições especiais.
+</p>
+
+<p>
+As categorias aplicáveis estão relacionadas
+aos padrões da IHO e ao Apêndice 4
+da resolução.
+</p>
+
+
+<h3>Aproximação de perigos e auxílios à navegação</h3>
+
+<p>
+O item 11.4.6 estabelece requisito
+semelhante para a aproximação prevista
+de determinadas categorias de perigos
+e auxílios à navegação.
+</p>
+
+<p>
+Entre os exemplos de perigos apresentados
+pela resolução encontram-se:
+</p>
+
+<ul>
+
+<li>Obstruction — Obstrução;</li>
+
+<li>Wreck — Casco soçobrado ou naufrágio;</li>
+
+<li>Rock — Rocha.</li>
+
+</ul>
+
+<p>
+Para os perigos mencionados, deve ser
+observada a condição de serem menos
+profundos que o contorno de segurança
+selecionado pelo navegante.
+</p>
+
+<p>
+A avaliação considera as categorias
+selecionadas, a distância de aproximação
+estabelecida e o intervalo de tempo
+ou distância configurado.
+</p>
+
+
+<h3>Deseleção de categorias</h3>
+
+<p>
+A MSC.530(106) estabelece que deve
+existir uma indicação permanente quando
+qualquer categoria selecionável aplicável
+a esses requisitos for deselecionada.
+</p>
+
+<p>
+Os detalhes das categorias deselecionadas
+devem estar disponíveis mediante solicitação
+do navegante.
+</p>
+
+
+<div class="destaque">
+
+<h3>Permanent Indication</h3>
+
+<p>
+A indicação permanente permite que o
+navegante reconheça que determinadas
+funções ou categorias de monitoramento
+não estão sendo consideradas.
+</p>
+
+<p>
+Ela não substitui a proteção que deixou
+de ser proporcionada pela função desativada.
+</p>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção PSCPP</h3>
+
+<p>
+A aproximação de uma área com condições
+especiais ou de um perigo enquadrado
+no item 11.4.6 não é necessariamente
+classificada como Alarm.
+</p>
+
+<p>
+A resolução prevê, para essas condições,
+Warning, Caution ou Indication,
+conforme a seleção do navegante.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), itens 11.4.4 e 11.4.6,
+Apêndices 4 e 5.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     INDICAÇÕES
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="indicacoes-ecdis"
+    data-topico-id="indicacoes-ecdis"
+>
+
+<h2>Indicações previstas pela MSC.530(106)</h2>
+
+<div class="widget">
+
+<p>
+As indicações informam condições relevantes
+do sistema, da apresentação cartográfica,
+do planejamento e do monitoramento da rota.
+</p>
+
+<p>
+O Apêndice 5 relaciona, entre outras,
+as seguintes condições.
+</p>
+
+
+<h3>Default Safety Contour</h3>
+
+<p>
+Utilização do contorno de segurança padrão.
+</p>
+
+<p>
+<strong>Referência:</strong> item 5.8.3.
+</p>
+
+<hr>
+
+
+<h3>Information Overscale</h3>
+
+<p>
+Apresentação da informação em escala
+maior que aquela para a qual foi compilada.
+</p>
+
+<p>
+<strong>Referência:</strong> item 6.1.1.
+</p>
+
+<hr>
+
+
+<h3>Larger Scale ENC Available</h3>
+
+<p>
+Existência de uma ENC de maior escala
+disponível para a área apresentada.
+</p>
+
+<p>
+<strong>Referência:</strong> item 6.1.2.
+</p>
+
+<hr>
+
+
+<h3>Information Not Displayed Due to Scale Minimum</h3>
+
+<p>
+Existência de informações que não estão
+sendo apresentadas em razão dos critérios
+de escala mínima.
+</p>
+
+<p>
+<strong>Referência:</strong> item 6.1.3.
+</p>
+
+<hr>
+
+
+<h3>Different Reference System</h3>
+
+<p>
+Utilização de sistema de referência
+diferente nas informações adicionais
+de navegação apresentadas.
+</p>
+
+<p>
+<strong>Referência:</strong> item 7.3.
+</p>
+
+<hr>
+
+
+<h3>No ENC Available</h3>
+
+<p>
+Ausência de ENC disponível para a
+área correspondente.
+</p>
+
+<p>
+<strong>Referência:</strong> item 8.5.
+</p>
+
+<hr>
+
+
+<h3>Customized Display</h3>
+
+<p>
+Condição de apresentação personalizada
+prevista nos requisitos de apresentação
+do ECDIS.
+</p>
+
+<p>
+<strong>Referência:</strong> item 10.5.
+</p>
+
+<hr>
+
+
+<h3>Route Planning Indications</h3>
+
+<p>
+Indicações gráficas relacionadas à
+proximidade da rota planejada em relação
+ao contorno de segurança, áreas especiais
+e objetos pontuais selecionados.
+</p>
+
+<p>
+<strong>Referência:</strong>
+itens 11.3.4 e 11.3.5 do corpo da resolução.
+</p>
+
+<hr>
+
+
+<h3>Route Monitoring Indications</h3>
+
+<p>
+Indicações gráficas relacionadas à
+proximidade da pernada atual ou seguinte
+da rota em relação ao contorno de
+segurança, áreas especiais ou perigos,
+conforme os requisitos aplicáveis.
+</p>
+
+<p>
+<strong>Referência:</strong>
+itens 11.4.7 e 11.4.8.
+</p>
+
+<hr>
+
+
+<h3>System Test Failure</h3>
+
+<p>
+Indicação de falha identificada durante
+um teste das funções do sistema.
+</p>
+
+<p>
+<strong>Referência:</strong> item 13.1.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Precisão normativa</h3>
+
+<p>
+Não confundir Different Reference System,
+relacionado ao item 7.3 e classificado
+como indicação, com Different Geodetic Datum,
+relacionado ao item 11.4.13 e classificado
+como Warning.
+</p>
+
+<p>
+Embora ambos estejam relacionados à
+compatibilidade das informações,
+constituem requisitos normativos distintos.
+</p>
+
+</div>
+
+
+<div class="destaque">
+
+<h3>Nota sobre a publicação original</h3>
+
+<p>
+Na edição de 2022 da MSC.530(106),
+a tabela do Apêndice 5 apresenta
+referências aos itens 11.3.6 e 11.3.7
+para determinadas indicações de
+planejamento da rota.
+</p>
+
+<p>
+Entretanto, a descrição correspondente
+a essas condições encontra-se nos itens
+11.3.4 e 11.3.5 do corpo da resolução.
+</p>
+
+<p>
+Essa divergência interna de numeração
+deve ser considerada durante a consulta
+à publicação original, sem alterar
+o conteúdo dos requisitos técnicos.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), Apêndice 5,
+página 19 do Anexo 22.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     TESTES E FALHAS
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="testes-falhas-ecdis"
+    data-topico-id="testes-falhas-ecdis"
+>
+
+<h2>Testes de desempenho e falhas do equipamento</h2>
+
+<div class="widget">
+
+<p>
+<strong>Performance Tests, Malfunctions,
+Alerts and Indications.</strong>
+</p>
+
+<p>
+A Seção 13 da MSC.530(106) estabelece
+requisitos relacionados à capacidade
+de testar as principais funções do
+ECDIS e identificar falhas.
+</p>
+
+
+<h3>Performance Tests — Testes de desempenho</h3>
+
+<p>
+O item 13.1 estabelece que o ECDIS
+deve possuir meios para a realização
+de testes a bordo de suas principais
+funções.
+</p>
+
+<p>
+Esses testes podem ser realizados:
+</p>
+
+<ul>
+
+<li>Automaticamente;</li>
+
+<li>Manualmente.</li>
+
+</ul>
+
+<p>
+Quando uma falha for identificada,
+o teste deve apresentar informações
+que permitam identificar o módulo
+defeituoso.
+</p>
+
+
+<h3>Malfunction — Mau funcionamento</h3>
+
+<p>
+O item 13.2 estabelece que o ECDIS
+deve fornecer uma advertência ou
+indicação apropriada de mau funcionamento
+do sistema.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 410"
+    width="100%"
+    role="img"
+    aria-label="Diagnóstico conceitual de falhas do ECDIS"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="410"
+    rx="12"
+    fill="#112235"
+/>
+
+<text
+    x="380"
+    y="34"
+    fill="#ffffff"
+    font-size="21"
+    text-anchor="middle"
+    font-weight="bold"
+>
+    ECDIS — PERFORMANCE TEST
+</text>
+
+<rect
+    x="220"
+    y="60"
+    width="320"
+    height="55"
+    rx="8"
+    fill="#304d67"
+    stroke="#a5c6e4"
+/>
+
+<text
+    x="380"
+    y="94"
+    fill="#ffffff"
+    font-size="18"
+    text-anchor="middle"
+>
+    Automatic / Manual Test
+</text>
+
+<g stroke="#a5c6e4" stroke-width="2" fill="none">
+
+<path d="M 380 115 V 140 H 130 V 165"/>
+
+<path d="M 380 140 V 165"/>
+
+<path d="M 380 140 H 630 V 165"/>
+
+</g>
+
+<rect
+    x="30"
+    y="165"
+    width="200"
+    height="90"
+    rx="8"
+    fill="#24573e"
+    stroke="#79dba5"
+/>
+
+<rect
+    x="280"
+    y="165"
+    width="200"
+    height="90"
+    rx="8"
+    fill="#852f37"
+    stroke="#ff9090"
+/>
+
+<rect
+    x="530"
+    y="165"
+    width="200"
+    height="90"
+    rx="8"
+    fill="#24573e"
+    stroke="#79dba5"
+/>
+
+<g fill="#ffffff" font-size="17" text-anchor="middle">
+
+<text x="130" y="198">Módulo A</text>
+
+<text x="130" y="230">PASS</text>
+
+<text x="380" y="198">Módulo B</text>
+
+<text x="380" y="230">FAIL</text>
+
+<text x="630" y="198">Módulo C</text>
+
+<text x="630" y="230">PASS</text>
+
+</g>
+
+<line
+    x1="380"
+    y1="255"
+    x2="380"
+    y2="285"
+    stroke="#ff9090"
+    stroke-width="3"
+/>
+
+<rect
+    x="175"
+    y="285"
+    width="410"
+    height="75"
+    rx="8"
+    fill="#304d67"
+    stroke="#ff9090"
+    stroke-width="2"
+/>
+
+<text
+    x="380"
+    y="315"
+    fill="#ffffff"
+    font-size="18"
+    text-anchor="middle"
+>
+    Identificação do módulo defeituoso
+</text>
+
+<text
+    x="380"
+    y="340"
+    fill="#ffbaba"
+    font-size="15"
+    text-anchor="middle"
+>
+    System Test Failure
+</text>
+
+<text
+    x="380"
+    y="390"
+    fill="#b7c8da"
+    font-size="13"
+    text-anchor="middle"
+>
+    Arquitetura hipotética para fins didáticos
+</text>
+
+</svg>
+
+<figcaption>
+Representação conceitual da identificação de
+um módulo defeituoso durante um teste das
+principais funções do ECDIS.
+A resolução não determina essa arquitetura
+específica de módulos.
+</figcaption>
+
+</figure>
+
+
+<div class="destaque">
+
+<h3>Distinção entre os requisitos</h3>
+
+<ul>
+
+<li>
+<strong>System Test Failure:</strong>
+Indication — item 13.1.
+</li>
+
+<li>
+<strong>Malfunction of ECDIS:</strong>
+Warning ou Indication — item 13.2.
+</li>
+
+</ul>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção PSCPP</h3>
+
+<p>
+A MSC.530(106) não estabelece que todo
+mau funcionamento do ECDIS deva gerar
+um Alarm.
+</p>
+
+<p>
+O requisito do item 13.2 prevê uma
+advertência ou indicação apropriada.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), Seção 13 e Apêndice 5.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     ANOMALIAS DO ECDIS
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="anomalias-ecdis"
+    data-topico-id="anomalias-ecdis"
+>
+
+<h2>ECDIS Anomalies — Anomalias operacionais</h2>
+
+<div class="widget">
+
+<p>
+O Bridge Procedures Guide, em seu
+item 5.1.4, destaca que historicamente
+foram identificadas anomalias de
+funcionamento do ECDIS, posteriormente
+tratadas por meio de atualizações
+de software.
+</p>
+
+<p>
+A evolução dos padrões do ECDIS
+e das ENCs contribuiu para reduzir
+a ocorrência dessas anomalias.
+</p>
+
+<p>
+Entretanto, comandantes e oficiais
+encarregados do quarto de navegação
+devem permanecer conscientes de que
+elas ainda podem ocorrer.
+</p>
+
+
+<h3>Natureza das anomalias</h3>
+
+<p>
+Uma anomalia pode ser compreendida
+como um comportamento inesperado
+do sistema em relação ao seu
+funcionamento previsto.
+</p>
+
+<p>
+Para fins didáticos, é importante
+distinguir quatro origens possíveis
+de problemas observados na tela.
+</p>
+
+
+<h3>1. Anomalia de software</h3>
+
+<p>
+Comportamento incorreto relacionado
+ao processamento ou à apresentação
+das informações pelo programa
+do equipamento.
+</p>
+
+<p>
+Exemplos conceituais incluem a
+interpretação inadequada de determinados
+dados cartográficos ou o funcionamento
+inesperado de uma função do sistema.
+</p>
+
+
+<h3>2. Problema na informação de entrada</h3>
+
+<p>
+Informações incorretas ou inconsistentes
+provenientes de sensores podem
+comprometer a informação apresentada,
+mesmo quando o ECDIS está processando
+os dados conforme previsto.
+</p>
+
+<p>
+Nesse caso, a origem do problema
+pode estar fora do ECDIS.
+</p>
+
+
+<h3>3. Configuração inadequada</h3>
+
+<p>
+A seleção incorreta dos parâmetros
+de segurança, das categorias de
+apresentação ou das funções de
+monitoramento pode comprometer a
+segurança da navegação.
+</p>
+
+<p>
+O equipamento pode estar funcionando
+corretamente, mas utilizando critérios
+inadequados à situação operacional.
+</p>
+
+
+<h3>4. Interpretação inadequada</h3>
+
+<p>
+O navegante pode interpretar de
+maneira incorreta uma informação
+que está sendo apresentada corretamente.
+</p>
+
+<p>
+Essa situação está relacionada
+ao conhecimento técnico, ao
+treinamento e à familiarização
+com o equipamento.
+</p>
+
+
+<div class="destaque">
+
+<h3>Distinção importante</h3>
+
+<p>
+Nem todo problema observado durante
+a utilização do ECDIS constitui
+uma anomalia de software.
+</p>
+
+<p>
+Falhas de sensores, limitações
+cartográficas, configurações incorretas
+e erros de interpretação devem ser
+investigados separadamente.
+</p>
+
+</div>
+
+
+<h3>Procedimentos previstos no SMS</h3>
+
+<p>
+Segundo o Bridge Procedures Guide,
+o Safety Management System do navio
+deve conter procedimentos destinados
+a assegurar verificações da apresentação
+dos dados e do desempenho do ECDIS
+nas seguintes circunstâncias:
+</p>
+
+<ul>
+
+<li>
+Após uma atualização de software;
+</li>
+
+<li>
+Após um upgrade do ECDIS;
+</li>
+
+<li>
+Sempre que o comandante ou os oficiais
+de quarto tiverem dúvidas quanto
+ao desempenho do equipamento.
+</li>
+
+</ul>
+
+
+<h3>Treinamento e familiarização</h3>
+
+<p>
+O Bridge Procedures Guide destaca
+a importância de dois componentes
+complementares de preparação:
+</p>
+
+<ul>
+
+<li>
+<strong>Generic ECDIS Training:</strong>
+treinamento geral sobre os fundamentos
+e a operação do ECDIS;
+</li>
+
+<li>
+<strong>Equipment-specific Familiarisation:</strong>
+familiarização com o equipamento
+específico instalado a bordo.
+</li>
+
+</ul>
+
+<p>
+O conhecimento dos requisitos gerais
+não garante que o navegante esteja
+familiarizado com a interface,
+os menus, as configurações e os
+procedimentos do modelo instalado.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção do Prático</h3>
+
+<p>
+O prático poderá encontrar equipamentos
+de diferentes fabricantes, versões
+de software e gerações de padrões
+de desempenho.
+</p>
+
+<p>
+A troca de informações entre comandante
+e prático deve permitir a identificação
+das configurações relevantes, das
+limitações conhecidas e das eventuais
+deficiências do equipamento utilizado
+durante a manobra.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+Bridge Procedures Guide, 6ª edição,
+item 5.1.4, página 92.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     CONFIABILIDADE DA INFORMAÇÃO
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="confiabilidade-informacao-ecdis"
+    data-topico-id="confiabilidade-informacao-ecdis"
+>
+
+<h2>Integridade funcional e confiabilidade da informação</h2>
+
+<div class="widget">
+
+<p>
+Um dos aspectos mais importantes
+da utilização do ECDIS consiste
+em reconhecer que o funcionamento
+normal do equipamento não garante,
+isoladamente, a correção de todas
+as informações apresentadas.
+</p>
+
+<p>
+A confiabilidade operacional depende
+da combinação de diversos elementos:
+</p>
+
+<ul>
+
+<li>Qualidade dos dados hidrográficos;</li>
+
+<li>Atualização das informações cartográficas;</li>
+
+<li>Integridade dos dados dos sensores;</li>
+
+<li>Compatibilidade dos referenciais;</li>
+
+<li>Processamento correto das informações;</li>
+
+<li>Configuração adequada do equipamento;</li>
+
+<li>Interpretação correta pelo navegante.</li>
+
+</ul>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 510"
+    width="100%"
+    role="img"
+    aria-label="Cadeia de confiabilidade operacional do ECDIS"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="510"
+    rx="12"
+    fill="#112235"
+/>
+
+<text
+    x="380"
+    y="35"
+    fill="#ffffff"
+    font-size="20"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    ECDIS — INFORMATION INTEGRITY
+</text>
+
+<g stroke="#89abc7" stroke-width="2" fill="none">
+
+<path d="M 185 135 V 165 H 380 V 190"/>
+
+<path d="M 575 135 V 165 H 380"/>
+
+<path d="M 380 255 V 280"/>
+
+<path d="M 380 345 V 370"/>
+
+<path d="M 380 435 V 455"/>
+
+</g>
+
+<rect
+    x="45"
+    y="65"
+    width="280"
+    height="70"
+    rx="8"
+    fill="#294e69"
+/>
+
+<rect
+    x="435"
+    y="65"
+    width="280"
+    height="70"
+    rx="8"
+    fill="#294e69"
+/>
+
+<rect
+    x="180"
+    y="190"
+    width="400"
+    height="65"
+    rx="8"
+    fill="#304d67"
+/>
+
+<rect
+    x="180"
+    y="280"
+    width="400"
+    height="65"
+    rx="8"
+    fill="#304d67"
+/>
+
+<rect
+    x="180"
+    y="370"
+    width="400"
+    height="65"
+    rx="8"
+    fill="#304d67"
+/>
+
+<rect
+    x="180"
+    y="455"
+    width="400"
+    height="40"
+    rx="8"
+    fill="#24573e"
+/>
+
+<g
+    fill="#ffffff"
+    font-size="18"
+    text-anchor="middle"
+>
+
+<text x="185" y="93">Dados cartográficos</text>
+
+<text x="185" y="118" font-size="14">ENC / ENDS</text>
+
+<text x="575" y="93">Dados dos sensores</text>
+
+<text x="575" y="118" font-size="14">Position / Heading / Speed</text>
+
+<text x="380" y="228">Processamento do ECDIS</text>
+
+<text x="380" y="318">Configuração e apresentação</text>
+
+<text x="380" y="408">Interpretação pelo navegante</text>
+
+<text x="380" y="481">Decisão operacional</text>
+
+</g>
+
+<g fill="#ffb1b1" font-size="13">
+
+<text x="590" y="215">Software</text>
+
+<text x="590" y="235">e hardware</text>
+
+<text x="590" y="305">Parâmetros</text>
+
+<text x="590" y="325">inadequados</text>
+
+<text x="590" y="395">Erro de</text>
+
+<text x="590" y="415">interpretação</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Modelo didático da cadeia de confiabilidade
+da informação utilizada para a tomada de
+decisões no ECDIS.
+</figcaption>
+
+</figure>
+
+
+<h3>Ausência de alertas</h3>
+
+<p>
+A ausência de alertas não significa,
+necessariamente, que todas as condições
+de segurança estejam sendo atendidas.
+</p>
+
+<p>
+Uma situação perigosa pode não ser
+identificada pelo sistema quando:
+</p>
+
+<ul>
+
+<li>
+O perigo não está representado
+nos dados cartográficos disponíveis;
+</li>
+
+<li>
+Os parâmetros de monitoramento
+foram configurados inadequadamente;
+</li>
+
+<li>
+Uma categoria relevante foi
+deselecionada;
+</li>
+
+<li>
+A informação de posicionamento
+está incorreta, mas permanece
+disponível para o sistema;
+</li>
+
+<li>
+A qualidade hidrográfica da área
+é insuficiente para identificar
+determinados perigos.
+</li>
+
+</ul>
+
+
+<div class="destaque">
+
+<h3>Ausência de falha detectada</h3>
+
+<p>
+Um sensor pode continuar transmitindo
+informações incorretas sem que ocorra
+uma interrupção de sua comunicação
+com o ECDIS.
+</p>
+
+<p>
+A disponibilidade de uma informação
+não constitui prova de sua exatidão.
+</p>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Aplicação operacional</h3>
+
+<p>
+A comparação entre fontes independentes
+de informação é especialmente importante
+quando a posição apresentada pelo ECDIS
+não corresponde às observações visuais,
+às informações do radar ou às demais
+referências disponíveis.
+</p>
+
+<p>
+Essa discrepância deve ser investigada
+antes de se assumir que uma determinada
+fonte está correta.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), itens 11.4.10,
+11.4.11 e Seção 13;
+Bridge Procedures Guide, item 5.1.4.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     FATORES HUMANOS
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="fatores-humanos-alertas-ecdis"
+    data-topico-id="fatores-humanos-alertas-ecdis"
+>
+
+<h2>Fatores humanos no gerenciamento dos alertas</h2>
+
+<div class="widget">
+
+<p>
+A utilização de sistemas eletrônicos
+de navegação modifica a distribuição
+da carga de trabalho da equipe
+do passadiço.
+</p>
+
+<p>
+Embora o ECDIS tenha sido desenvolvido
+para contribuir para a segurança
+e reduzir a carga de trabalho do
+navegante, sua utilização inadequada
+pode introduzir novos riscos.
+</p>
+
+
+<h3>Alarm Fatigue — Fadiga de alarmes</h3>
+
+<p>
+Condição na qual a exposição repetitiva
+a alertas pode reduzir a capacidade
+do operador de reconhecer e responder
+adequadamente às informações relevantes.
+</p>
+
+<p>
+A emissão frequente de alertas pouco
+úteis para a situação operacional
+pode favorecer:
+</p>
+
+<ul>
+
+<li>Distração da equipe do passadiço;</li>
+
+<li>Perda de atenção aos alertas relevantes;</li>
+
+<li>Reconhecimento automático de alertas;</li>
+
+<li>Deseleção inadequada de funções;</li>
+
+<li>Aumento da carga cognitiva.</li>
+
+</ul>
+
+
+<h3>Automation Bias — Viés de automação</h3>
+
+<p>
+Tendência de atribuir confiança excessiva
+às informações produzidas por sistemas
+automatizados, mesmo quando outras
+evidências indicam uma possível
+inconsistência.
+</p>
+
+
+<h3>Over-reliance — Dependência excessiva</h3>
+
+<p>
+Condição na qual o navegante passa
+a depender excessivamente de uma
+determinada tecnologia, reduzindo
+a utilização de meios independentes
+de verificação.
+</p>
+
+
+<h3>Alert Acknowledgement — Reconhecimento do alerta</h3>
+
+<p>
+O reconhecimento de um alerta
+representa uma interação do operador
+com a informação apresentada
+pelo sistema.
+</p>
+
+<p>
+Esse reconhecimento não significa
+que a condição que originou o alerta
+tenha sido eliminada.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 390"
+    width="100%"
+    role="img"
+    aria-label="Reconhecimento e tratamento de uma condição de alerta"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="390"
+    rx="12"
+    fill="#112235"
+/>
+
+<text
+    x="380"
+    y="35"
+    fill="#ffffff"
+    font-size="20"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    ALERT ACKNOWLEDGEMENT
+</text>
+
+<rect
+    x="170"
+    y="60"
+    width="420"
+    height="60"
+    rx="8"
+    fill="#852f37"
+/>
+
+<text
+    x="380"
+    y="96"
+    fill="#ffffff"
+    font-size="18"
+    text-anchor="middle"
+>
+    Condição que gera o alerta
+</text>
+
+<path
+    d="M 380 120 V 150"
+    stroke="#ffffff"
+    stroke-width="3"
+/>
+
+<path
+    d="M 372 140 L 380 150 L 388 140"
+    stroke="#ffffff"
+    stroke-width="3"
+    fill="none"
+/>
+
+<rect
+    x="170"
+    y="150"
+    width="420"
+    height="60"
+    rx="8"
+    fill="#304d67"
+/>
+
+<text
+    x="380"
+    y="186"
+    fill="#ffffff"
+    font-size="18"
+    text-anchor="middle"
+>
+    Reconhecimento pelo operador
+</text>
+
+<path
+    d="M 380 210 V 235 H 190 V 260"
+    stroke="#ffffff"
+    stroke-width="2"
+    fill="none"
+/>
+
+<path
+    d="M 380 235 H 570 V 260"
+    stroke="#ffffff"
+    stroke-width="2"
+    fill="none"
+/>
+
+<rect
+    x="35"
+    y="260"
+    width="310"
+    height="80"
+    rx="8"
+    fill="#852f37"
+/>
+
+<rect
+    x="415"
+    y="260"
+    width="310"
+    height="80"
+    rx="8"
+    fill="#24573e"
+/>
+
+<g fill="#ffffff" font-size="17" text-anchor="middle">
+
+<text x="190" y="292">Somente reconhecimento</text>
+
+<text x="190" y="317">Condição pode permanecer</text>
+
+<text x="570" y="292">Tratamento da causa</text>
+
+<text x="570" y="317">Verificação do resultado</text>
+
+</g>
+
+<text
+    x="380"
+    y="370"
+    fill="#e9c96c"
+    font-size="16"
+    text-anchor="middle"
+    font-weight="bold"
+>
+    Reconhecer não significa solucionar
+</text>
+
+</svg>
+
+<figcaption>
+Distinção conceitual entre o reconhecimento
+de um alerta e o tratamento da condição
+que determinou sua emissão.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção do Prático</h3>
+
+<p>
+A ocorrência repetitiva de alertas
+durante uma manobra não deve ser
+tratada simplesmente pela desativação
+indiscriminada das funções de segurança.
+</p>
+
+<p>
+A equipe do passadiço deve avaliar
+a causa, a relevância operacional
+e a adequação dos parâmetros
+configurados, observando os
+procedimentos do navio.
+</p>
+
+</div>
+
+<p>
+<strong>Nota bibliográfica:</strong>
+os conceitos de Alarm Fatigue,
+Automation Bias e Over-reliance são
+apresentados como complementação
+didática de fatores humanos.
+Não constituem classificações de
+alertas estabelecidas pelo Apêndice 5
+da MSC.530(106).
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     CONSOLIDAÇÃO NORMATIVA
+========================================= -->
+
+<section>
+
+<h2>📋 Consolidação normativa — Apêndice 5</h2>
+
+<div class="widget">
+
+<p>
+O quadro a seguir reúne as principais
+condições associadas aos alertas
+do ECDIS, conforme a edição de 2022
+da MSC.530(106).
+</p>
+
+
+<h3>ALARM</h3>
+
+<ul>
+
+<li>
+<strong>11.4.3:</strong>
+aproximação prevista a distância inferior
+à estabelecida do contorno de segurança.
+</li>
+
+<li>
+<strong>11.4.5:</strong>
+desvio da rota além do limite estabelecido.
+</li>
+
+</ul>
+
+<hr>
+
+
+<h3>WARNING</h3>
+
+<ul>
+
+<li>
+<strong>11.4.11:</strong>
+perda das informações provenientes
+das fontes de posição, proa ou velocidade.
+</li>
+
+<li>
+<strong>11.4.12:</strong>
+aproximação de ponto crítico da rota.
+</li>
+
+<li>
+<strong>11.4.13:</strong>
+datum geodésico diferente.
+</li>
+
+</ul>
+
+<hr>
+
+
+<h3>WARNING, CAUTION OR INDICATION</h3>
+
+<ul>
+
+<li>
+<strong>11.4.4:</strong>
+aproximação prevista de área com
+condições especiais.
+</li>
+
+<li>
+<strong>11.4.6:</strong>
+aproximação prevista de categorias
+selecionadas de perigos ou auxílios
+à navegação, conforme os critérios
+estabelecidos.
+</li>
+
+</ul>
+
+<hr>
+
+
+<h3>WARNING OR INDICATION</h3>
+
+<ul>
+
+<li>
+<strong>13.2:</strong>
+mau funcionamento do ECDIS.
+</li>
+
+</ul>
+
+<hr>
+
+
+<h3>INDICATION</h3>
+
+<ul>
+
+<li>Contorno de segurança padrão;</li>
+
+<li>Informação em overscale;</li>
+
+<li>ENC de maior escala disponível;</li>
+
+<li>Informação não apresentada por escala mínima;</li>
+
+<li>Sistema de referência diferente;</li>
+
+<li>Ausência de ENC disponível;</li>
+
+<li>Apresentação personalizada;</li>
+
+<li>Indicações de planejamento da rota;</li>
+
+<li>Indicações de monitoramento da rota;</li>
+
+<li>Falha em teste do sistema.</li>
+
+</ul>
+
+
+<div class="destaque">
+
+<h3>Memorização para o PSCPP</h3>
+
+<p>
+<strong>Alarm:</strong>
+Safety Contour e Off-track.
+</p>
+
+<p>
+<strong>Warning:</strong>
+Sensor Input Loss, Critical Point
+e Different Geodetic Datum.
+</p>
+
+<p>
+<strong>Warning / Caution / Indication:</strong>
+Special Areas e Selected Dangers.
+</p>
+
+<p>
+<strong>Warning / Indication:</strong>
+ECDIS Malfunction.
+</p>
+
+<p>
+<strong>Indication:</strong>
+condições informativas de apresentação,
+planejamento, monitoramento e testes.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     FIXAÇÃO DO CONHECIMENTO
+========================================= -->
+
+<section>
+
+<h2>🎯 Pontos de atenção para o PSCPP</h2>
+
+<div class="widget">
+
+<ol>
+
+<li>
+Indication não constitui uma quarta
+prioridade de alerta.
+</li>
+
+<li>
+O alarme associado à Safety Contour
+possui caráter preditivo.
+</li>
+
+<li>
+O desvio da rota além do limite
+estabelecido está associado a Alarm.
+</li>
+
+<li>
+A perda das informações de posição,
+proa ou velocidade está associada
+a Warning.
+</li>
+
+<li>
+Alertas recebidos dessas fontes
+e repetidos pelo ECDIS são apresentados
+como indicações.
+</li>
+
+<li>
+A aproximação de um ponto crítico
+da rota está associada a Warning.
+</li>
+
+<li>
+Different Geodetic Datum está associado
+a Warning.
+</li>
+
+<li>
+Different Reference System, conforme
+o item 7.3, está associado a Indication.
+</li>
+
+<li>
+A aproximação de áreas especiais
+e determinadas categorias de perigos
+pode estar associada a Warning,
+Caution ou Indication.
+</li>
+
+<li>
+O mau funcionamento do ECDIS pode
+estar associado a Warning ou Indication.
+</li>
+
+<li>
+Uma falha identificada durante
+um teste do sistema está associada
+a Indication.
+</li>
+
+<li>
+Os testes das principais funções
+podem ser automáticos ou manuais.
+</li>
+
+<li>
+O teste deve fornecer informações
+que permitam identificar o módulo
+defeituoso.
+</li>
+
+<li>
+O reconhecimento de um alerta
+não significa a eliminação da
+condição que o originou.
+</li>
+
+<li>
+O Bridge Procedures Guide recomenda
+verificações da apresentação e do
+desempenho após atualizações de software,
+upgrades ou quando houver dúvidas
+quanto ao funcionamento do equipamento.
+</li>
+
+</ol>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     TERMINOLOGIA TÉCNICA
+========================================= -->
+
+<section>
+
+<h2>🌐 Terminologia técnica — Parte 8</h2>
+
+<div class="widget">
+
+<div class="termos-tecnicos">
+
+<ul>
+
+<li>
+<strong>Alert:</strong>
+alerta.
+</li>
+
+<li>
+<strong>Alarm:</strong>
+alarme.
+</li>
+
+<li>
+<strong>Warning:</strong>
+advertência.
+</li>
+
+<li>
+<strong>Caution:</strong>
+precaução.
+</li>
+
+<li>
+<strong>Indication:</strong>
+indicação.
+</li>
+
+<li>
+<strong>Permanent Indication:</strong>
+indicação permanente.
+</li>
+
+<li>
+<strong>Bridge Alert Management — BAM:</strong>
+gerenciamento de alertas do passadiço.
+</li>
+
+<li>
+<strong>Off-track Alarm:</strong>
+alarme de desvio da rota.
+</li>
+
+<li>
+<strong>Critical Point:</strong>
+ponto crítico.
+</li>
+
+<li>
+<strong>Sensor Input Loss:</strong>
+perda das informações de entrada
+provenientes de sensores.
+</li>
+
+<li>
+<strong>Geodetic Datum Mismatch:</strong>
+incompatibilidade de datum geodésico.
+</li>
+
+<li>
+<strong>Malfunction:</strong>
+mau funcionamento.
+</li>
+
+<li>
+<strong>Performance Test:</strong>
+teste de desempenho.
+</li>
+
+<li>
+<strong>System Test Failure:</strong>
+falha em teste do sistema.
+</li>
+
+<li>
+<strong>Faulty Module:</strong>
+módulo defeituoso.
+</li>
+
+<li>
+<strong>ECDIS Anomaly:</strong>
+anomalia de funcionamento do ECDIS.
+</li>
+
+<li>
+<strong>Alert Acknowledgement:</strong>
+reconhecimento de alerta.
+</li>
+
+<li>
+<strong>Alarm Fatigue:</strong>
+fadiga de alarmes.
+</li>
+
+<li>
+<strong>Automation Bias:</strong>
+viés de automação.
+</li>
+
+<li>
+<strong>Over-reliance:</strong>
+dependência excessiva.
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     REFERÊNCIAS DA PARTE 8
+========================================= -->
+
+<section>
+
+<h2>📚 Referências bibliográficas — Parte 8</h2>
+
+<div class="widget">
+
+<h3>IMO — Resolution MSC.530(106)</h3>
+
+<p>
+Performance Standards for Electronic
+Chart Display and Information Systems
+(ECDIS), adotada em 7 de novembro de 2022.
+</p>
+
+<ul>
+
+<li>Item 1.7 — Alerts and Indications;</li>
+
+<li>Itens 11.4.3 a 11.4.13 — Route Monitoring;</li>
+
+<li>Seção 13 — Performance Tests, Malfunctions, Alerts and Indications;</li>
+
+<li>Apêndice 4 — Áreas com condições especiais;</li>
+
+<li>Apêndice 5 — Alerts and Indicators, página 19 do Anexo 22.</li>
+
+</ul>
+
+
+<h3>ICS — Bridge Procedures Guide</h3>
+
+<p>
+6ª edição, 2022.
+</p>
+
+<ul>
+
+<li>
+Capítulo 5 — Operation and Maintenance
+of Bridge Equipment;
+</li>
+
+<li>
+Item 5.1.4 — ECDIS Anomalies,
+página 92.
+</li>
+
+</ul>
+
+
+<h3>Referências normativas citadas pela MSC.530(106)</h3>
+
+<ul>
+
+<li>
+IMO Resolution MSC.302(87) —
+Performance Standards for Bridge
+Alert Management.
+</li>
+
+<li>
+IMO Resolution A.1021(26) —
+Code on Alerts and Indicators, 2009.
+</li>
+
+</ul>
+
+<p>
+As duas últimas resoluções são
+referências normativas complementares
+expressamente citadas pelo Apêndice 5
+da MSC.530(106).
+</p>
+
+
+<h3>Conteúdo programático PSCPP</h3>
+
+<ul>
+
+<li>
+31.3 — Vantagens e desvantagens de um ECDIS;
+</li>
+
+<li>
+31.6 — Regulamentação IMO para
+desempenho padrão ECDIS;
+</li>
+
+<li>
+36.3.1.4 — Anomalias do ECDIS.
+</li>
+
+</ul>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     ENCERRAMENTO DA PARTE 8
+========================================= -->
+
+<section class="dashboard">
+
+<h2>⚓ Síntese da Parte 8</h2>
+
+<p>
+O gerenciamento adequado dos alertas
+do ECDIS exige conhecimento das
+condições que determinam sua emissão,
+de suas prioridades e das limitações
+associadas às informações utilizadas
+pelo sistema.
+</p>
+
+<p>
+A segurança da navegação não pode
+ser avaliada exclusivamente pela
+ausência de alarmes.
+</p>
+
+<p>
+A confiabilidade operacional depende
+da qualidade dos dados, da integridade
+dos sensores, da configuração do
+equipamento e da capacidade do
+navegante de interpretar e verificar
+as informações disponíveis.
+</p>
+
+</section>
+
+
+<!-- =====================================================
+     FIM DA PARTE 8
+
+     PRÓXIMA PARTE:
+
+     PARTE 9 — ATUALIZAÇÕES, BACKUP E RESILIÊNCIA
+
+     OFFICIAL UPDATES
+     MANUAL UPDATES
+     UPDATE RECORDS
+     SOFTWARE UPDATES
+     DATA PROTECTION
+     CYBER SECURITY
+     BACKUP ARRANGEMENTS
+     POWER SUPPLY
+     CONTINGENCY PROCEDURES
+
+     NÃO FECHAR MAIN, BODY OU HTML.
+
+     OS SCRIPTS SERÃO INSERIDOS
+     NA ÚLTIMA PARTE.
+===================================================== -->
