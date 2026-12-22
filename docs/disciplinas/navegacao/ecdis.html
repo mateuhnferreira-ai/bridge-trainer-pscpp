@@ -4480,3 +4480,5170 @@ as incertezas cartográficas.
      NA ÚLTIMA PARTE.
 ===================================================== -->
 
+
+<!-- =====================================================
+     PARTE 2 — CARTOGRAFIA ELETRÔNICA
+     E ARQUITETURA DOS DADOS
+
+     BRIDGE TRAINER PSCPP
+
+     REFERÊNCIA PRINCIPAL:
+     MSC.530(106)
+
+     SEÇÕES 2.3, 3.2, 3.3, 3.4 E 4
+     APÊNDICES 1 E 7
+===================================================== -->
+
+<section class="abertura-parte">
+
+<div class="widget">
+
+<h2>
+PARTE 2 — CARTOGRAFIA ELETRÔNICA
+E ARQUITETURA DOS DADOS
+</h2>
+
+<p>
+A compreensão da arquitetura dos dados
+cartográficos é indispensável para interpretar
+corretamente as funcionalidades e limitações
+do ECDIS.
+</p>
+
+<p>
+A MSC.530(106) introduz uma arquitetura
+mais abrangente que aquela tradicionalmente
+associada à relação entre ENC e SENC,
+incorporando os conceitos de ENDS
+e System Database.
+</p>
+
+<p>
+Nesta parte serão estudadas as diferenças
+entre os formatos cartográficos, os requisitos
+de origem e integridade dos dados,
+os padrões técnicos da IHO e as limitações
+operacionais do modo RCDS.
+</p>
+
+<p>
+<strong>Referências principais:</strong>
+MSC.530(106), seções 2.3, 3.2 a 3.4,
+4 e Apêndices 1 e 7;
+Navegação: A Ciência e a Arte, Volume I,
+Capítulo 2;
+NORMAM-511/DHN, Capítulo 3.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 8 — CARTOGRAFIA ELETRÔNICA
+========================================= -->
+
+<section
+class="topico-aula"
+id="cartografia-eletronica"
+data-topico-id="cartografia-eletronica"
+>
+
+<h2>
+8. Fundamentos da cartografia eletrônica
+</h2>
+
+<div class="widget">
+
+<p>
+As cartas náuticas digitais podem apresentar
+diferenças fundamentais quanto à estrutura
+dos dados utilizados para representar
+as informações cartográficas.
+</p>
+
+<p>
+As duas formas tradicionais de representação
+são a cartografia raster e a cartografia
+vetorial.
+</p>
+
+<p>
+Essa distinção não se limita à qualidade
+visual da imagem apresentada na tela.
+</p>
+
+<p>
+Ela influencia diretamente a capacidade
+do equipamento de interpretar objetos,
+consultar atributos, selecionar informações
+e executar verificações automáticas
+relacionadas à segurança da navegação.
+</p>
+
+
+<h3>
+8.1. Raster Data — Dados raster
+</h3>
+
+<p>
+Uma representação raster é constituída
+por uma matriz de elementos de imagem,
+denominados pixels.
+</p>
+
+<p>
+Cada pixel possui informações relacionadas
+à sua posição na imagem e às características
+visuais que representa.
+</p>
+
+<p>
+No contexto da cartografia náutica,
+a representação raster reproduz
+a aparência gráfica da carta,
+preservando seus elementos visuais.
+</p>
+
+<p>
+Entretanto, os símbolos apresentados
+na imagem não constituem necessariamente
+objetos individualmente interpretáveis
+pelo sistema.
+</p>
+
+<p>
+Uma sondagem, uma boia, um contorno
+batimétrico ou um perigo à navegação
+podem ser visualmente identificados
+pelo operador, sem que o equipamento
+consiga interpretar automaticamente
+seus significados cartográficos.
+</p>
+
+
+<h3>
+8.2. Vector Data — Dados vetoriais
+</h3>
+
+<p>
+Na representação vetorial, os elementos
+cartográficos são estruturados como
+objetos associados a informações
+geométricas e descritivas.
+</p>
+
+<p>
+A geometria permite representar
+a localização e a extensão espacial
+dos elementos.
+</p>
+
+<p>
+Os atributos permitem descrever
+suas características.
+</p>
+
+<p>
+Dessa forma, uma informação cartográfica
+não se limita à aparência gráfica
+de determinado símbolo.
+</p>
+
+<p>
+O equipamento pode acessar informações
+associadas ao objeto e utilizá-las
+em funções específicas de navegação.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 760 540"
+    width="100%"
+    role="img"
+    aria-labelledby="ecdis-raster-vector-titulo"
+>
+
+<title id="ecdis-raster-vector-titulo">
+Comparação entre representação raster
+e representação vetorial
+</title>
+
+<defs>
+
+<pattern
+    id="ecdis-raster-grid"
+    width="12"
+    height="12"
+    patternUnits="userSpaceOnUse"
+>
+
+<path
+    d="M12 0 H0 V12"
+    fill="none"
+    stroke="#526d82"
+    stroke-width="0.6"
+    opacity="0.5"
+/>
+
+</pattern>
+
+</defs>
+
+<rect
+    x="5" y="5"
+    width="750" height="530"
+    rx="16"
+    fill="#f1f5f9"
+    stroke="#94a3b8"
+/>
+
+<g font-family="Arial, sans-serif">
+
+<text
+    x="380" y="35"
+    text-anchor="middle"
+    font-size="22"
+    font-weight="bold"
+    fill="#17324d"
+>
+RASTER × VECTOR
+</text>
+
+<text
+    x="195" y="70"
+    text-anchor="middle"
+    font-size="18"
+    font-weight="bold"
+    fill="#17324d"
+>
+REPRESENTAÇÃO RASTER
+</text>
+
+<text
+    x="565" y="70"
+    text-anchor="middle"
+    font-size="18"
+    font-weight="bold"
+    fill="#17324d"
+>
+REPRESENTAÇÃO VETORIAL
+</text>
+
+<!-- PAINEL RASTER -->
+
+<rect
+    x="25" y="90"
+    width="340" height="245"
+    rx="6"
+    fill="#cce7f3"
+    stroke="#526d82"
+/>
+
+<path
+    d="M25 90 H145
+       V126 H169 V162
+       H133 V198 H157
+       V234 H109 V270
+       H145 V335 H25 Z"
+    fill="#e8d7a4"
+    stroke="#9c874f"
+    stroke-width="2"
+/>
+
+<path
+    d="M205 90 V126 H229
+       V162 H193 V198
+       H217 V234 H181
+       V270 H205 V335"
+    fill="none"
+    stroke="#326c9c"
+    stroke-width="3"
+/>
+
+<text x="250" y="150"
+    font-size="21" fill="#17324d">
+12
+</text>
+
+<text x="280" y="245"
+    font-size="21" fill="#17324d">
+18
+</text>
+
+<circle
+    cx="280" cy="195"
+    r="8"
+    fill="#b91c1c"
+/>
+
+<rect
+    x="25" y="90"
+    width="340" height="245"
+    fill="url(#ecdis-raster-grid)"
+/>
+
+<!-- PAINEL VETORIAL -->
+
+<rect
+    x="395" y="90"
+    width="340" height="245"
+    rx="6"
+    fill="#cce7f3"
+    stroke="#526d82"
+/>
+
+<path
+    d="M395 90 H515
+       L539 145 L503 195
+       L527 235 L479 270
+       L515 335 H395 Z"
+    fill="#e8d7a4"
+    stroke="#9c874f"
+    stroke-width="2"
+/>
+
+<path
+    d="M575 90 L599 145
+       L563 195 L587 235
+       L551 270 L575 335"
+    fill="none"
+    stroke="#326c9c"
+    stroke-width="3"
+/>
+
+<g fill="#326c9c">
+
+<circle cx="575" cy="90" r="4"/>
+<circle cx="599" cy="145" r="4"/>
+<circle cx="563" cy="195" r="4"/>
+<circle cx="587" cy="235" r="4"/>
+<circle cx="551" cy="270" r="4"/>
+<circle cx="575" cy="335" r="4"/>
+
+</g>
+
+<text x="620" y="150"
+    font-size="21" fill="#17324d">
+12
+</text>
+
+<text x="650" y="245"
+    font-size="21" fill="#17324d">
+18
+</text>
+
+<circle
+    cx="650" cy="195"
+    r="8"
+    fill="#b91c1c"
+/>
+
+<rect
+    x="605" y="180"
+    width="115" height="70"
+    rx="5"
+    fill="#ffffff"
+    stroke="#526d82"
+    opacity="0.95"
+/>
+
+<text x="615" y="198"
+    font-size="12"
+    font-weight="bold"
+    fill="#17324d">
+Objeto
+</text>
+
+<text x="615" y="217"
+    font-size="12"
+    fill="#17324d">
+Tipo: boia
+</text>
+
+<text x="615" y="235"
+    font-size="12"
+    fill="#17324d">
+Atributos
+</text>
+
+<!-- EXPLICAÇÕES -->
+
+<rect
+    x="25" y="355"
+    width="340" height="145"
+    rx="8"
+    fill="#e2e8f0"
+    stroke="#94a3b8"
+/>
+
+<text x="195" y="383"
+    text-anchor="middle"
+    font-size="18"
+    font-weight="bold"
+    fill="#17324d">
+Matriz de pixels
+</text>
+
+<text x="195" y="413"
+    text-anchor="middle"
+    font-size="15"
+    fill="#17324d">
+Representação gráfica da carta
+</text>
+
+<text x="195" y="440"
+    text-anchor="middle"
+    font-size="15"
+    fill="#17324d">
+Interpretação predominantemente
+</text>
+
+<text x="195" y="462"
+    text-anchor="middle"
+    font-size="15"
+    fill="#17324d">
+visual pelo operador
+</text>
+
+<rect
+    x="395" y="355"
+    width="340" height="145"
+    rx="8"
+    fill="#ccfbf1"
+    stroke="#146b70"
+/>
+
+<text x="565" y="383"
+    text-anchor="middle"
+    font-size="18"
+    font-weight="bold"
+    fill="#134e4a">
+Objetos estruturados
+</text>
+
+<text x="565" y="413"
+    text-anchor="middle"
+    font-size="15"
+    fill="#134e4a">
+Geometria e atributos
+</text>
+
+<text x="565" y="440"
+    text-anchor="middle"
+    font-size="15"
+    fill="#134e4a">
+Possibilidade de interpretação
+</text>
+
+<text x="565" y="462"
+    text-anchor="middle"
+    font-size="15"
+    fill="#134e4a">
+automatizada pelo sistema
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 7 — Diferença conceitual entre
+representação raster e vetorial.
+Os símbolos e contornos são esquemáticos
+e não reproduzem a simbologia oficial da IHO.
+</figcaption>
+
+</figure>
+
+
+<h3>
+8.3. Geometria dos objetos cartográficos
+</h3>
+
+<p>
+Para fins didáticos, os objetos cartográficos
+podem ser compreendidos a partir de três
+formas fundamentais de representação espacial:
+pontos, linhas e áreas.
+</p>
+
+<figure class="figura-aula">
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 740 300"
+    width="100%"
+    role="img"
+    aria-labelledby="ecdis-geometria-titulo"
+>
+
+<title id="ecdis-geometria-titulo">
+Representação conceitual de pontos,
+linhas e áreas
+</title>
+
+<rect
+    x="5" y="5"
+    width="730" height="290"
+    rx="15"
+    fill="#f1f5f9"
+    stroke="#94a3b8"
+/>
+
+<g
+    font-family="Arial, sans-serif"
+    text-anchor="middle"
+>
+
+<rect
+    x="25" y="25"
+    width="220" height="175"
+    rx="10"
+    fill="#dbeafe"
+    stroke="#94a3b8"
+/>
+
+<rect
+    x="260" y="25"
+    width="220" height="175"
+    rx="10"
+    fill="#dbeafe"
+    stroke="#94a3b8"
+/>
+
+<rect
+    x="495" y="25"
+    width="220" height="175"
+    rx="10"
+    fill="#dbeafe"
+    stroke="#94a3b8"
+/>
+
+<circle
+    cx="135" cy="110"
+    r="13"
+    fill="#b91c1c"
+/>
+
+<line
+    x1="105" y1="110"
+    x2="165" y2="110"
+    stroke="#526d82"
+    stroke-dasharray="4 4"
+/>
+
+<line
+    x1="135" y1="80"
+    x2="135" y2="140"
+    stroke="#526d82"
+    stroke-dasharray="4 4"
+/>
+
+<path
+    d="M280 150 L320 65
+       L375 110 L455 55"
+    fill="none"
+    stroke="#174a70"
+    stroke-width="5"
+/>
+
+<g fill="#174a70">
+
+<circle cx="280" cy="150" r="5"/>
+<circle cx="320" cy="65" r="5"/>
+<circle cx="375" cy="110" r="5"/>
+<circle cx="455" cy="55" r="5"/>
+
+</g>
+
+<polygon
+    points="520,150 540,60
+            630,45 690,105
+            650,175 560,180"
+    fill="#5eead4"
+    fill-opacity="0.6"
+    stroke="#146b70"
+    stroke-width="3"
+/>
+
+<text x="135" y="230"
+    font-size="20"
+    font-weight="bold"
+    fill="#17324d">
+POINT
+</text>
+
+<text x="370" y="230"
+    font-size="20"
+    font-weight="bold"
+    fill="#17324d">
+LINE
+</text>
+
+<text x="605" y="230"
+    font-size="20"
+    font-weight="bold"
+    fill="#17324d">
+AREA
+</text>
+
+<text x="135" y="260"
+    font-size="15"
+    fill="#52617a">
+Exemplo: boia
+</text>
+
+<text x="370" y="260"
+    font-size="15"
+    fill="#52617a">
+Exemplo: contorno
+</text>
+
+<text x="605" y="260"
+    font-size="15"
+    fill="#52617a">
+Exemplo: área de profundidade
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 8 — Formas geométricas fundamentais
+utilizadas na representação de informações
+cartográficas vetoriais.
+</figcaption>
+
+</figure>
+
+<p>
+A geometria de um objeto permite
+representar sua localização espacial.
+</p>
+
+<p>
+Entretanto, para que o equipamento
+interprete adequadamente o objeto,
+também é necessário conhecer
+suas características descritivas.
+</p>
+
+<p>
+Por exemplo, duas áreas geometricamente
+semelhantes podem representar condições
+completamente distintas de navegação,
+dependendo dos atributos associados
+a cada uma delas.
+</p>
+
+
+<h3>
+8.4. Object Attributes — Atributos
+</h3>
+
+<p>
+Os atributos representam informações
+associadas aos objetos cartográficos.
+</p>
+
+<p>
+Dependendo do objeto e da especificação
+de produto aplicável, podem descrever:
+</p>
+
+<ul>
+
+<li>
+Profundidade.
+</li>
+
+<li>
+Características de auxílios à navegação.
+</li>
+
+<li>
+Natureza de determinado perigo.
+</li>
+
+<li>
+Limites de uma área.
+</li>
+
+<li>
+Restrições aplicáveis à navegação.
+</li>
+
+<li>
+Características de qualidade dos dados.
+</li>
+
+</ul>
+
+<p>
+A possibilidade de interpretar
+essas informações constitui uma
+das principais diferenças funcionais
+entre a cartografia vetorial
+e a representação raster.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Geometria, atributo e apresentação
+</h3>
+
+<p>
+A geometria determina onde
+o objeto está localizado.
+</p>
+
+<p>
+Os atributos descrevem suas
+características.
+</p>
+
+<p>
+As regras de apresentação determinam
+como a informação será representada
+na tela, considerando os padrões
+aplicáveis e as configurações
+do equipamento.
+</p>
+
+<p>
+Esses três conceitos não devem
+ser confundidos.
+</p>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+Uma carta vetorial não é necessariamente
+uma ENC oficial.
+</p>
+
+<p>
+Da mesma forma, uma imagem digitalizada
+de uma carta náutica não é necessariamente
+uma RNC oficial.
+</p>
+
+<p>
+O formato de representação e a condição
+de produto cartográfico oficial
+são características distintas.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Raster Data</strong> —
+Dados representados por uma matriz de pixels.
+</li>
+
+<li>
+<strong>Vector Data</strong> —
+Dados representados por objetos estruturados.
+</li>
+
+<li>
+<strong>Pixel</strong> —
+Elemento individual de uma imagem digital.
+</li>
+
+<li>
+<strong>Feature</strong> —
+Feição ou objeto representado na base de dados.
+</li>
+
+<li>
+<strong>Attribute</strong> —
+Característica descritiva de um objeto.
+</li>
+
+<li>
+<strong>Geometry</strong> —
+Representação espacial de um objeto.
+</li>
+
+<li>
+<strong>Portrayal</strong> —
+Representação ou apresentação gráfica
+das informações.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+Navegação: A Ciência e a Arte,
+Volume I, Capítulo 2;
+MSC.530(106), seções 3.2 a 3.4
+e Apêndice 7.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 9 — ENC
+========================================= -->
+
+<section
+class="topico-aula"
+id="electronic-navigational-chart"
+data-topico-id="electronic-navigational-chart"
+>
+
+<h2>
+9. ENC — Electronic Navigational Chart
+</h2>
+
+<div class="widget">
+
+<p>
+A Electronic Navigational Chart (ENC)
+constitui a base cartográfica
+fundamental utilizada pelo ECDIS.
+</p>
+
+<p>
+A seção 3.2 da MSC.530(106)
+estabelece sua definição normativa.
+</p>
+
+<p>
+Uma ENC é uma base de dados
+padronizada quanto ao conteúdo,
+à estrutura e ao formato,
+emitida para utilização com ECDIS
+por autoridade governamental,
+serviço hidrográfico autorizado
+ou outra instituição governamental
+competente, em conformidade
+com os padrões da IHO.
+</p>
+
+<p>
+A resolução estabelece que a ENC
+contém as informações cartográficas
+náuticas necessárias à navegação segura.
+</p>
+
+
+<h3>
+9.1. Elementos da definição normativa
+</h3>
+
+<p>
+A caracterização de uma ENC
+envolve requisitos simultâneos.
+</p>
+
+<div class="destaque">
+
+<h3>
+Content, Structure and Format
+</h3>
+
+<ul>
+
+<li>
+<strong>Content:</strong>
+conteúdo padronizado.
+</li>
+
+<li>
+<strong>Structure:</strong>
+estrutura padronizada dos dados.
+</li>
+
+<li>
+<strong>Format:</strong>
+formato padronizado.
+</li>
+
+</ul>
+
+<p>
+A padronização permite que as
+informações sejam interpretadas
+por sistemas compatíveis,
+independentemente das diferenças
+entre fabricantes.
+</p>
+
+</div>
+
+<p>
+Além da padronização técnica,
+a definição exige origem oficial
+e conformidade com os padrões
+da IHO.
+</p>
+
+
+<h3>
+9.2. Origem oficial da ENC
+</h3>
+
+<p>
+A emissão de uma ENC deve ocorrer
+por uma das autoridades previstas
+na definição normativa ou sob
+sua autorização.
+</p>
+
+<p>
+No contexto brasileiro,
+a Diretoria de Hidrografia e
+Navegação (DHN) exerce as
+atribuições pertinentes à
+cartografia náutica oficial.
+</p>
+
+<p>
+A distribuição comercial de
+uma ENC não altera sua origem
+oficial, desde que o produto
+seja distribuído de acordo
+com os mecanismos autorizados.
+</p>
+
+<p>
+Por outro lado, a produção de
+uma base cartográfica privada
+não a transforma automaticamente
+em uma ENC oficial, mesmo quando
+apresenta características
+gráficas semelhantes.
+</p>
+
+
+<h3>
+9.3. Informações cartográficas
+</h3>
+
+<p>
+Uma ENC pode conter informações
+relacionadas aos seguintes
+elementos da navegação:
+</p>
+
+<ul>
+
+<li>
+Linha de costa.
+</li>
+
+<li>
+Áreas de profundidade.
+</li>
+
+<li>
+Contornos batimétricos.
+</li>
+
+<li>
+Sondagens.
+</li>
+
+<li>
+Perigos submersos.
+</li>
+
+<li>
+Canais de navegação.
+</li>
+
+<li>
+Auxílios à navegação.
+</li>
+
+<li>
+Áreas sujeitas a condições especiais.
+</li>
+
+<li>
+Informações de qualidade cartográfica.
+</li>
+
+</ul>
+
+<p>
+A apresentação dessas informações
+depende dos dados disponíveis,
+das regras de apresentação,
+da escala e das configurações
+selecionadas pelo operador.
+</p>
+
+
+<h3>
+9.4. ENC Cells — Células ENC
+</h3>
+
+<p>
+A cartografia eletrônica vetorial
+é organizada em conjuntos de dados
+que cobrem determinadas áreas
+geográficas.
+</p>
+
+<p>
+No contexto das ENC estruturadas
+segundo o padrão S-57,
+esses conjuntos são tradicionalmente
+denominados células.
+</p>
+
+<p>
+Uma célula não deve ser compreendida
+simplesmente como uma imagem
+equivalente a uma folha
+de carta náutica em papel.
+</p>
+
+<p>
+Ela constitui um conjunto
+estruturado de informações
+cartográficas.
+</p>
+
+<p>
+Diferentes células podem abranger
+uma mesma região geográfica,
+atendendo a diferentes propósitos
+de navegação e níveis de detalhamento.
+</p>
+
+
+<h3>
+9.5. Navigational Purpose
+</h3>
+
+<p>
+Na organização tradicional
+das ENC S-57, as células
+são classificadas de acordo
+com o propósito de navegação.
+</p>
+
+<p>
+São utilizadas seis categorias,
+denominadas Usage Bands
+ou Navigational Purpose.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 740 490"
+    width="100%"
+    role="img"
+    aria-labelledby="ecdis-usage-titulo"
+>
+
+<title id="ecdis-usage-titulo">
+Propósitos de navegação das ENC S-57
+</title>
+
+<rect
+    x="5" y="5"
+    width="730" height="480"
+    rx="16"
+    fill="#f1f5f9"
+    stroke="#94a3b8"
+/>
+
+<g font-family="Arial, sans-serif">
+
+<text
+    x="370" y="35"
+    text-anchor="middle"
+    font-size="21"
+    font-weight="bold"
+    fill="#17324d"
+>
+ENC — NAVIGATIONAL PURPOSE
+</text>
+
+<!-- REPRESENTAÇÃO GEOGRÁFICA -->
+
+<rect
+    x="25" y="60"
+    width="320" height="375"
+    rx="8"
+    fill="#cce7f3"
+    stroke="#526d82"
+/>
+
+<path
+    d="M25 60 H115
+       L155 125 L120 190
+       L175 245 L140 300
+       L195 375 L170 435
+       H25 Z"
+    fill="#e8d7a4"
+    stroke="#9c874f"
+    stroke-width="2"
+/>
+
+<path
+    d="M145 300 L210 320
+       L230 365 L195 375"
+    fill="#cce7f3"
+    stroke="#9c874f"
+    stroke-width="2"
+/>
+
+<rect
+    x="35" y="70"
+    width="300" height="355"
+    fill="none"
+    stroke="#52617a"
+    stroke-width="2"
+    stroke-dasharray="8 5"
+/>
+
+<rect
+    x="80" y="130"
+    width="235" height="285"
+    fill="none"
+    stroke="#174a70"
+    stroke-width="2"
+/>
+
+<rect
+    x="115" y="210"
+    width="185" height="190"
+    fill="none"
+    stroke="#2563eb"
+    stroke-width="2"
+/>
+
+<rect
+    x="140" y="270"
+    width="135" height="120"
+    fill="none"
+    stroke="#146b70"
+    stroke-width="2"
+/>
+
+<rect
+    x="175" y="315"
+    width="85" height="65"
+    fill="none"
+    stroke="#a16207"
+    stroke-width="2"
+/>
+
+<rect
+    x="195" y="345"
+    width="40" height="25"
+    fill="none"
+    stroke="#b91c1c"
+    stroke-width="3"
+/>
+
+<!-- CATEGORIAS -->
+
+<g font-size="16" fill="#17324d">
+
+<rect x="370" y="65"
+    width="340" height="52"
+    rx="6" fill="#e2e8f0"/>
+
+<text x="385" y="86" font-weight="bold">
+1 — Overview
+</text>
+
+<text x="385" y="106">
+Visão geral
+</text>
+
+<rect x="370" y="125"
+    width="340" height="52"
+    rx="6" fill="#dbeafe"/>
+
+<text x="385" y="146" font-weight="bold">
+2 — General
+</text>
+
+<text x="385" y="166">
+Navegação geral
+</text>
+
+<rect x="370" y="185"
+    width="340" height="52"
+    rx="6" fill="#bfdbfe"/>
+
+<text x="385" y="206" font-weight="bold">
+3 — Coastal
+</text>
+
+<text x="385" y="226">
+Navegação costeira
+</text>
+
+<rect x="370" y="245"
+    width="340" height="52"
+    rx="6" fill="#ccfbf1"/>
+
+<text x="385" y="266" font-weight="bold">
+4 — Approach
+</text>
+
+<text x="385" y="286">
+Aproximação
+</text>
+
+<rect x="370" y="305"
+    width="340" height="52"
+    rx="6" fill="#fef3c7"/>
+
+<text x="385" y="326" font-weight="bold">
+5 — Harbour
+</text>
+
+<text x="385" y="346">
+Porto
+</text>
+
+<rect x="370" y="365"
+    width="340" height="52"
+    rx="6" fill="#fee2e2"/>
+
+<text x="385" y="386" font-weight="bold">
+6 — Berthing
+</text>
+
+<text x="385" y="406">
+Atracação
+</text>
+
+</g>
+
+<text
+    x="370" y="465"
+    text-anchor="middle"
+    font-size="13"
+    fill="#52617a"
+>
+Representação hipotética da cobertura cartográfica
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 9 — Representação conceitual dos seis
+propósitos de navegação tradicionalmente
+utilizados nas ENC S-57.
+Os limites das células são hipotéticos.
+Não representam escalas obrigatórias
+nem uma distribuição geográfica universal.
+</figcaption>
+
+</figure>
+
+<p>
+A classificação está relacionada
+à finalidade para a qual
+o conjunto de dados foi produzido.
+</p>
+
+<p>
+Não deve ser interpretada
+como garantia de que toda região
+geográfica possua cobertura
+em todas as seis categorias.
+</p>
+
+<p>
+Também não deve ser confundida
+com as categorias de qualidade
+hidrográfica CATZOC.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Navigational Purpose × CATZOC
+</h3>
+
+<p>
+O Navigational Purpose está relacionado
+à finalidade da informação cartográfica.
+</p>
+
+<p>
+O CATZOC está relacionado à qualidade
+dos dados hidrográficos que fundamentam
+a informação cartográfica.
+</p>
+
+<p>
+Uma ENC destinada à navegação portuária
+não possui necessariamente a melhor
+categoria de qualidade hidrográfica
+em toda a sua área de cobertura.
+</p>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção do Prático
+</h3>
+
+<p>
+Durante a aproximação de um porto,
+é necessário considerar se a
+informação cartográfica disponível
+é apropriada à operação pretendida.
+</p>
+
+<p>
+A ampliação gráfica de uma ENC
+de menor detalhamento não cria
+novas informações hidrográficas
+nem substitui uma ENC apropriada
+à navegação em águas restritas.
+</p>
+
+<p>
+Os requisitos de escala e as
+indicações de overscale serão
+estudados na Parte 3.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>ENC</strong> —
+Electronic Navigational Chart.
+</li>
+
+<li>
+<strong>ENC Cell</strong> —
+Célula de carta náutica eletrônica.
+</li>
+
+<li>
+<strong>Data Set</strong> —
+Conjunto de dados.
+</li>
+
+<li>
+<strong>Navigational Purpose</strong> —
+Propósito de navegação.
+</li>
+
+<li>
+<strong>Usage Band</strong> —
+Categoria de utilização da ENC S-57.
+</li>
+
+<li>
+<strong>Coverage</strong> —
+Cobertura cartográfica.
+</li>
+
+<li>
+<strong>Hydrographic Office</strong> —
+Serviço hidrográfico.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seção 3.2 e Apêndice 1;
+Navegação: A Ciência e a Arte,
+Volume I, Capítulo 2;
+NORMAM-511/DHN, Capítulo 3.
+</p>
+
+<p>
+A classificação em seis propósitos
+de navegação pertence à organização
+tradicional das ENC S-57 e não
+constitui uma classificação criada
+pela MSC.530(106).
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 10 — RNC
+========================================= -->
+
+<section
+class="topico-aula"
+id="raster-navigational-chart"
+data-topico-id="raster-navigational-chart"
+>
+
+<h2>
+10. RNC — Raster Navigational Chart
+</h2>
+
+<div class="widget">
+
+<p>
+RNC significa
+<strong>Raster Navigational Chart</strong>.
+</p>
+
+<p>
+Sua definição encontra-se
+no Apêndice 7 da MSC.530(106),
+que estabelece os padrões
+aplicáveis à operação em
+modo RCDS.
+</p>
+
+<p>
+A RNC corresponde a uma reprodução
+digital raster de uma carta
+náutica em papel, emitida por
+um serviço hidrográfico
+autorizado ou sob sua autoridade.
+</p>
+
+<p>
+A definição normativa também
+abrange suas atualizações.
+</p>
+
+
+<h3>
+10.1. Características fundamentais
+</h3>
+
+<p>
+A RNC preserva a apresentação
+cartográfica da carta original,
+incluindo os símbolos, as
+sondagens, os contornos,
+as abreviaturas e as notas
+que integram sua representação.
+</p>
+
+<p>
+Por possuir estrutura raster,
+as informações cartográficas
+não são necessariamente
+individualizadas em objetos
+interpretáveis pelo equipamento.
+</p>
+
+<p>
+Isso não impede que o sistema
+apresente informações adicionais,
+como a posição do navio,
+a derrota planejada e outros
+elementos de navegação.
+</p>
+
+<p>
+Entretanto, a capacidade de
+apresentar esses elementos
+não transforma a estrutura
+raster da carta em uma
+base de dados vetorial.
+</p>
+
+
+<h3>
+10.2. Georreferenciamento
+</h3>
+
+<p>
+Para que a posição do navio
+seja apresentada sobre uma RNC,
+é necessário estabelecer
+a relação entre as coordenadas
+geográficas e a posição
+correspondente na imagem.
+</p>
+
+<p>
+Essa relação permite associar
+a informação proveniente
+do sistema de posicionamento
+à representação cartográfica.
+</p>
+
+<p>
+O referencial geodésico da carta
+constitui um elemento importante
+nesse processo.
+</p>
+
+<p>
+A existência de diferenças entre
+o referencial da carta e o
+referencial das informações
+de posicionamento pode produzir
+discrepâncias na apresentação
+da posição do navio.
+</p>
+
+<p>
+Os requisitos específicos
+de referenciais geodésicos
+no modo RCDS serão abordados
+no tópico correspondente.
+</p>
+
+
+<h3>
+10.3. Comparação técnica entre ENC e RNC
+</h3>
+
+<div class="destaque">
+
+<h3>
+ENC — Electronic Navigational Chart
+</h3>
+
+<ul>
+
+<li>
+Base de dados cartográficos estruturados.
+</li>
+
+<li>
+Objetos associados a atributos.
+</li>
+
+<li>
+Possibilidade de apresentação seletiva.
+</li>
+
+<li>
+Possibilidade de interpretação automatizada
+de informações cartográficas.
+</li>
+
+<li>
+Base cartográfica do ENDS.
+</li>
+
+</ul>
+
+</div>
+
+
+<div class="destaque">
+
+<h3>
+RNC — Raster Navigational Chart
+</h3>
+
+<ul>
+
+<li>
+Reprodução digital raster
+da carta náutica em papel.
+</li>
+
+<li>
+Apresentação cartográfica
+predominantemente fixa.
+</li>
+
+<li>
+Interpretação visual dos elementos
+cartográficos pelo operador.
+</li>
+
+<li>
+Limitações quanto à interpretação
+automática dos perigos representados
+na imagem.
+</li>
+
+<li>
+Utilização em modo RCDS,
+quando disponível e aplicável.
+</li>
+
+</ul>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+Uma RNC oficial não deve ser
+confundida com uma fotografia,
+um arquivo PDF ou uma imagem
+digitalizada informalmente
+de uma carta náutica.
+</p>
+
+<p>
+Sua condição de produto oficial
+depende da origem e dos requisitos
+técnicos aplicáveis.
+</p>
+
+<p>
+A ausência de estrutura vetorial
+não significa ausência de
+valor cartográfico oficial.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>RNC</strong> —
+Raster Navigational Chart.
+</li>
+
+<li>
+<strong>Paper Chart</strong> —
+Carta náutica em papel.
+</li>
+
+<li>
+<strong>Digital Facsimile</strong> —
+Reprodução digital.
+</li>
+
+<li>
+<strong>Georeferencing</strong> —
+Georreferenciamento.
+</li>
+
+<li>
+<strong>Geodetic Datum</strong> —
+Referencial geodésico.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), Apêndice 7,
+seção 3;
+Navegação: A Ciência e A Arte,
+Volume I, Capítulo 2;
+NORMAM-511/DHN, Capítulo 3.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 11 — ENDS
+========================================= -->
+
+<section
+class="topico-aula"
+id="electronic-navigational-data-service"
+data-topico-id="electronic-navigational-data-service"
+>
+
+<h2>
+11. ENDS — Electronic Navigational Data Service
+</h2>
+
+<div class="widget">
+
+<p>
+O conceito de ENDS constitui
+um dos elementos fundamentais
+para compreender a arquitetura
+de dados adotada pela
+MSC.530(106).
+</p>
+
+<p>
+A sigla ENDS corresponde a
+<strong>
+Electronic Navigational Data Service
+</strong>.
+</p>
+
+<p>
+A seção 3.3 define o ENDS
+como uma base de dados
+de finalidade específica,
+compilada a partir de
+informações de cartas
+e publicações náuticas.
+</p>
+
+<p>
+Seu conteúdo, sua estrutura
+e seu formato são padronizados.
+</p>
+
+<p>
+A emissão deve ocorrer por
+autoridade governamental,
+serviço hidrográfico autorizado
+ou outra instituição governamental
+competente, ou sob sua autorização,
+em conformidade com os
+padrões da IHO.
+</p>
+
+
+<h3>
+11.1. Finalidade do ENDS
+</h3>
+
+<p>
+O ENDS é concebido para atender
+às necessidades da navegação
+marítima e aos requisitos
+de dotação de cartas e
+publicações náuticas previstos
+nas regras V/19 e V/27
+da SOLAS.
+</p>
+
+<p>
+Portanto, seu conceito é
+mais abrangente que aquele
+associado exclusivamente
+à informação cartográfica
+da ENC.
+</p>
+
+<p>
+O ENDS contempla informações
+provenientes de cartas
+e publicações náuticas,
+organizadas segundo os
+padrões aplicáveis.
+</p>
+
+
+<h3>
+11.2. Navigational Base Layer
+</h3>
+
+<p>
+A última frase da seção 3.3
+da MSC.530(106) estabelece
+expressamente:
+</p>
+
+<div class="destaque">
+
+<h3>
+Definição normativa
+</h3>
+
+<p>
+<strong>
+The navigational base layer of ENDS
+is the electronic navigational chart (ENC).
+</strong>
+</p>
+
+<p>
+A camada cartográfica de base
+do ENDS é a carta náutica
+eletrônica ENC.
+</p>
+
+</div>
+
+<p>
+A introdução do ENDS não elimina
+a ENC da arquitetura do ECDIS.
+</p>
+
+<p>
+Ao contrário, a resolução
+estabelece a ENC como
+a camada fundamental
+de navegação do ENDS.
+</p>
+
+<p>
+Outras informações oficiais
+podem complementar essa
+camada de base, conforme
+as especificações aplicáveis.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 740 450"
+    width="100%"
+    role="img"
+    aria-labelledby="ecdis-ends-titulo"
+>
+
+<title id="ecdis-ends-titulo">
+Arquitetura conceitual do ENDS
+</title>
+
+<rect
+    x="5" y="5"
+    width="730" height="440"
+    rx="16"
+    fill="#f1f5f9"
+    stroke="#94a3b8"
+/>
+
+<g font-family="Arial, sans-serif">
+
+<text
+    x="370" y="38"
+    text-anchor="middle"
+    font-size="22"
+    font-weight="bold"
+    fill="#17324d"
+>
+ELECTRONIC NAVIGATIONAL DATA SERVICE
+</text>
+
+<!-- CAMADA SUPERIOR -->
+
+<polygon
+    points="80,120 470,65
+            660,140 270,195"
+    fill="#a7f3d0"
+    fill-opacity="0.85"
+    stroke="#146b70"
+    stroke-width="2"
+/>
+
+<text
+    x="370" y="130"
+    text-anchor="middle"
+    font-size="17"
+    font-weight="bold"
+    fill="#134e4a"
+>
+Dados de publicações náuticas
+</text>
+
+<!-- CAMADA INTERMEDIÁRIA -->
+
+<polygon
+    points="80,205 470,150
+            660,225 270,280"
+    fill="#93c5fd"
+    fill-opacity="0.85"
+    stroke="#174a70"
+    stroke-width="2"
+/>
+
+<text
+    x="370" y="215"
+    text-anchor="middle"
+    font-size="17"
+    font-weight="bold"
+    fill="#17324d"
+>
+Outros dados náuticos oficiais
+</text>
+
+<!-- CAMADA ENC -->
+
+<polygon
+    points="80,290 470,235
+            660,310 270,365"
+    fill="#cce7f3"
+    stroke="#174a70"
+    stroke-width="3"
+/>
+
+<polygon
+    points="80,290 230,270
+            300,300 260,330
+            270,365"
+    fill="#e8d7a4"
+    stroke="#9c874f"
+/>
+
+<path
+    d="M320 260 L380 285
+       L340 310 L420 345"
+    fill="none"
+    stroke="#326c9c"
+    stroke-width="3"
+/>
+
+<text
+    x="480" y="310"
+    text-anchor="middle"
+    font-size="25"
+    font-weight="bold"
+    fill="#17324d"
+>
+ENC
+</text>
+
+<rect
+    x="155" y="385"
+    width="430" height="40"
+    rx="8"
+    fill="#17324d"
+/>
+
+<text
+    x="370" y="411"
+    text-anchor="middle"
+    font-size="17"
+    font-weight="bold"
+    fill="#ffffff"
+>
+NAVIGATIONAL BASE LAYER
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 10 — Representação conceitual
+da ENC como camada de base do ENDS.
+A disposição das camadas é didática
+e não estabelece uma ordem obrigatória
+de apresentação na tela.
+Fonte conceitual: MSC.530(106), seção 3.3.
+</figcaption>
+
+</figure>
+
+
+<h3>
+11.3. ENDS não é um sensor de navegação
+</h3>
+
+<p>
+É necessário distinguir os
+dados oficiais que integram
+a arquitetura cartográfica
+das informações operacionais
+recebidas pelo equipamento
+durante a navegação.
+</p>
+
+<p>
+A posição instantânea do navio,
+o aproamento, a velocidade,
+os alvos radar e as informações
+AIS podem ser apresentados
+pelo ECDIS.
+</p>
+
+<p>
+Entretanto, não devem ser
+classificados automaticamente
+como componentes do ENDS.
+</p>
+
+<p>
+Essas informações possuem
+origens e funções distintas
+da base de dados definida
+na seção 3.3.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Precisão normativa — PSCPP
+</h3>
+
+<p>
+A ENC é a camada de base
+do ENDS.
+</p>
+
+<p>
+Não é correto inverter
+essa relação e afirmar
+que o ENDS constitui
+uma camada da ENC.
+</p>
+
+<p>
+Também não é correto
+considerar ENDS como
+simples sinônimo de ENC.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>ENDS</strong> —
+Electronic Navigational Data Service.
+</li>
+
+<li>
+<strong>Special-purpose Database</strong> —
+Base de dados de finalidade específica.
+</li>
+
+<li>
+<strong>Navigational Base Layer</strong> —
+Camada de base de navegação.
+</li>
+
+<li>
+<strong>Nautical Publication Data</strong> —
+Dados de publicações náuticas.
+</li>
+
+<li>
+<strong>Carriage Requirements</strong> —
+Requisitos regulamentares de dotação.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), Anexo 22,
+página 4, seção 3.3.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 12 — SYSTEM DATABASE E SENC
+========================================= -->
+
+<section
+class="topico-aula"
+id="system-database-senc"
+data-topico-id="system-database-senc"
+>
+
+<h2>
+12. System Database, SENC e SRNC
+</h2>
+
+<div class="widget">
+
+<p>
+As informações cartográficas
+distribuídas ao navio precisam
+ser disponibilizadas em uma
+estrutura que permita sua
+utilização pelo equipamento.
+</p>
+
+<p>
+A compreensão dessa transformação
+é essencial para distinguir
+a base de dados oficial
+da base de dados utilizada
+internamente pelo ECDIS.
+</p>
+
+
+<h3>
+12.1. System Database
+</h3>
+
+<p>
+A seção 3.4 da MSC.530(106)
+define System Database como
+uma base de dados no formato
+interno do ECDIS do fabricante,
+resultante da transformação
+sem perdas do conteúdo
+do ENDS e de suas atualizações.
+</p>
+
+<p>
+Essa é a base de dados
+acessada pelo equipamento
+para gerar a apresentação
+e executar outras funções
+de navegação.
+</p>
+
+<p>
+A resolução estabelece que
+a System Database é equivalente
+ao ENDS atualizado.
+</p>
+
+
+<h3>
+12.2. Lossless Transformation
+</h3>
+
+<p>
+A expressão
+<strong>lossless transformation</strong>
+significa transformação sem perdas.
+</p>
+
+<p>
+A conversão para o formato
+interno do fabricante não deve
+resultar na perda do conteúdo
+informacional que integra
+o ENDS.
+</p>
+
+<p>
+O formato interno pode ser
+diferente daquele utilizado
+na distribuição dos dados.
+</p>
+
+<p>
+Entretanto, essa diferença
+de formato não autoriza
+a supressão ou alteração
+indevida das informações
+oficiais.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 740 440"
+    width="100%"
+    role="img"
+    aria-labelledby="ecdis-systemdb-titulo"
+>
+
+<title id="ecdis-systemdb-titulo">
+Transformação do ENDS em System Database
+</title>
+
+<defs>
+
+<marker
+    id="ecdis-p2-db-seta"
+    markerWidth="10"
+    markerHeight="10"
+    refX="8"
+    refY="3"
+    orient="auto"
+>
+
+<path
+    d="M0 0 L0 6 L9 3 Z"
+    fill="#526d82"
+/>
+
+</marker>
+
+</defs>
+
+<rect
+    x="5" y="5"
+    width="730" height="430"
+    rx="16"
+    fill="#f1f5f9"
+    stroke="#94a3b8"
+/>
+
+<g
+    font-family="Arial, sans-serif"
+    text-anchor="middle"
+>
+
+<rect
+    x="35" y="30"
+    width="315" height="85"
+    rx="10"
+    fill="#174a70"
+/>
+
+<text x="192" y="63"
+    font-size="22"
+    font-weight="bold"
+    fill="#ffffff">
+ENDS
+</text>
+
+<text x="192" y="91"
+    font-size="16"
+    fill="#ffffff">
+Dados oficiais padronizados
+</text>
+
+<rect
+    x="390" y="30"
+    width="315" height="85"
+    rx="10"
+    fill="#146b70"
+/>
+
+<text x="547" y="63"
+    font-size="20"
+    font-weight="bold"
+    fill="#ffffff">
+OFFICIAL UPDATES
+</text>
+
+<text x="547" y="91"
+    font-size="16"
+    fill="#ffffff">
+Atualizações oficiais
+</text>
+
+<g
+    fill="none"
+    stroke="#526d82"
+    stroke-width="3"
+    marker-end="url(#ecdis-p2-db-seta)"
+>
+
+<path d="M192 115 V140 H370 V165"/>
+
+<path d="M547 115 V140 H370 V165"/>
+
+</g>
+
+<rect
+    x="145" y="170"
+    width="450" height="65"
+    rx="10"
+    fill="#fef3c7"
+    stroke="#a16207"
+    stroke-width="2"
+/>
+
+<text x="370" y="195"
+    font-size="19"
+    font-weight="bold"
+    fill="#78350f">
+LOSSLESS TRANSFORMATION
+</text>
+
+<text x="370" y="218"
+    font-size="15"
+    fill="#78350f">
+Transformação sem perdas
+</text>
+
+<path
+    d="M370 235 V270"
+    fill="none"
+    stroke="#526d82"
+    stroke-width="3"
+    marker-end="url(#ecdis-p2-db-seta)"
+/>
+
+<rect
+    x="100" y="275"
+    width="540" height="80"
+    rx="10"
+    fill="#17324d"
+/>
+
+<text x="370" y="307"
+    font-size="23"
+    font-weight="bold"
+    fill="#ffffff">
+SYSTEM DATABASE
+</text>
+
+<text x="370" y="335"
+    font-size="16"
+    fill="#ffffff">
+Formato interno do fabricante
+</text>
+
+<path
+    d="M370 355 V380"
+    fill="none"
+    stroke="#526d82"
+    stroke-width="3"
+    marker-end="url(#ecdis-p2-db-seta)"
+/>
+
+<text x="370" y="405"
+    font-size="17"
+    font-weight="bold"
+    fill="#17324d">
+DISPLAY AND NAVIGATIONAL FUNCTIONS
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 11 — Transformação conceitual
+do ENDS e de suas atualizações
+em System Database.
+Fonte: MSC.530(106), seção 3.4.
+</figcaption>
+
+</figure>
+
+
+<h3>
+12.3. SENC — System Electronic Navigational Chart
+</h3>
+
+<p>
+SENC é a sigla de
+<strong>
+System Electronic Navigational Chart
+</strong>.
+</p>
+
+<p>
+Trata-se da terminologia
+tradicionalmente utilizada
+nos padrões de desempenho
+anteriores do ECDIS.
+</p>
+
+<p>
+O conceito está associado
+à transformação da ENC
+e de suas atualizações
+para uma estrutura de dados
+utilizável internamente
+pelo equipamento.
+</p>
+
+<p>
+A SENC permite que as
+informações cartográficas
+sejam acessadas para
+a geração da apresentação
+e a execução das funções
+de navegação.
+</p>
+
+<p>
+Na MSC.530(106), a arquitetura
+normativa passa a utilizar
+o conceito de System Database,
+cuja origem está relacionada
+ao ENDS e não exclusivamente
+à ENC.
+</p>
+
+
+<h3>
+12.4. Evolução da arquitetura
+</h3>
+
+<figure class="figura-aula">
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 740 480"
+    width="100%"
+    role="img"
+    aria-labelledby="ecdis-senc-evolucao-titulo"
+>
+
+<title id="ecdis-senc-evolucao-titulo">
+Comparação entre a arquitetura tradicional
+e a arquitetura da MSC.530(106)
+</title>
+
+<defs>
+
+<marker
+    id="ecdis-p2-evolucao-seta"
+    markerWidth="10"
+    markerHeight="10"
+    refX="8"
+    refY="3"
+    orient="auto"
+>
+
+<path
+    d="M0 0 L0 6 L9 3 Z"
+    fill="#526d82"
+/>
+
+</marker>
+
+</defs>
+
+<rect
+    x="5" y="5"
+    width="730" height="470"
+    rx="16"
+    fill="#f1f5f9"
+    stroke="#94a3b8"
+/>
+
+<g
+    font-family="Arial, sans-serif"
+    text-anchor="middle"
+>
+
+<text x="190" y="35"
+    font-size="18"
+    font-weight="bold"
+    fill="#17324d">
+ARQUITETURA TRADICIONAL
+</text>
+
+<text x="550" y="35"
+    font-size="18"
+    font-weight="bold"
+    fill="#17324d">
+MSC.530(106)
+</text>
+
+<rect
+    x="30" y="65"
+    width="320" height="75"
+    rx="10"
+    fill="#174a70"
+/>
+
+<text x="190" y="95"
+    font-size="22"
+    font-weight="bold"
+    fill="#ffffff">
+ENC
+</text>
+
+<text x="190" y="120"
+    font-size="15"
+    fill="#ffffff">
+E suas atualizações
+</text>
+
+<rect
+    x="390" y="65"
+    width="320" height="75"
+    rx="10"
+    fill="#146b70"
+/>
+
+<text x="550" y="95"
+    font-size="22"
+    font-weight="bold"
+    fill="#ffffff">
+ENDS
+</text>
+
+<text x="550" y="120"
+    font-size="15"
+    fill="#ffffff">
+E suas atualizações
+</text>
+
+<g
+    stroke="#526d82"
+    stroke-width="3"
+    fill="none"
+    marker-end="url(#ecdis-p2-evolucao-seta)"
+>
+
+<path d="M190 140 V180"/>
+
+<path d="M550 140 V180"/>
+
+</g>
+
+<rect
+    x="30" y="185"
+    width="320" height="85"
+    rx="10"
+    fill="#dbeafe"
+    stroke="#174a70"
+/>
+
+<text x="190" y="220"
+    font-size="19"
+    font-weight="bold"
+    fill="#17324d">
+TRANSFORMAÇÃO
+</text>
+
+<text x="190" y="245"
+    font-size="15"
+    fill="#17324d">
+Para utilização pelo sistema
+</text>
+
+<rect
+    x="390" y="185"
+    width="320" height="85"
+    rx="10"
+    fill="#ccfbf1"
+    stroke="#146b70"
+/>
+
+<text x="550" y="220"
+    font-size="18"
+    font-weight="bold"
+    fill="#134e4a">
+LOSSLESS TRANSFORMATION
+</text>
+
+<text x="550" y="245"
+    font-size="15"
+    fill="#134e4a">
+Transformação sem perdas
+</text>
+
+<g
+    stroke="#526d82"
+    stroke-width="3"
+    fill="none"
+    marker-end="url(#ecdis-p2-evolucao-seta)"
+>
+
+<path d="M190 270 V310"/>
+
+<path d="M550 270 V310"/>
+
+</g>
+
+<rect
+    x="30" y="315"
+    width="320" height="75"
+    rx="10"
+    fill="#17324d"
+/>
+
+<text x="190" y="345"
+    font-size="23"
+    font-weight="bold"
+    fill="#ffffff">
+SENC
+</text>
+
+<text x="190" y="370"
+    font-size="15"
+    fill="#ffffff">
+Base interna de cartas
+</text>
+
+<rect
+    x="390" y="315"
+    width="320" height="75"
+    rx="10"
+    fill="#17324d"
+/>
+
+<text x="550" y="345"
+    font-size="22"
+    font-weight="bold"
+    fill="#ffffff">
+SYSTEM DATABASE
+</text>
+
+<text x="550" y="370"
+    font-size="15"
+    fill="#ffffff">
+Base interna derivada do ENDS
+</text>
+
+<text x="370" y="425"
+    font-size="15"
+    font-weight="bold"
+    fill="#17324d">
+Ambas destinadas às funções de navegação
+</text>
+
+<text x="370" y="448"
+    font-size="13"
+    fill="#52617a">
+Comparação conceitual simplificada
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 12 — Comparação conceitual entre
+a arquitetura tradicional ENC–SENC
+e a arquitetura ENDS–System Database
+adotada pela MSC.530(106).
+O esquema não reproduz integralmente
+as definições dos padrões anteriores.
+</figcaption>
+
+</figure>
+
+<p>
+A evolução terminológica não deve
+ser compreendida apenas como
+uma mudança de nomenclatura.
+</p>
+
+<p>
+O conceito de ENDS incorpora
+uma abrangência informacional
+que inclui dados de cartas
+e publicações náuticas.
+</p>
+
+<p>
+Consequentemente, a System Database
+definida pela MSC.530(106)
+está relacionada à transformação
+desse conjunto mais abrangente
+de dados oficiais.
+</p>
+
+
+<h3>
+12.5. SRNC — System Raster Navigational Chart
+</h3>
+
+<p>
+O conceito de SRNC é utilizado
+no contexto da operação
+em modo RCDS.
+</p>
+
+<p>
+SRNC significa
+<strong>
+System Raster Navigational Chart
+</strong>.
+</p>
+
+<p>
+Corresponde à base de dados
+resultante da transformação
+da RNC pelo sistema RCDS,
+incluindo suas atualizações.
+</p>
+
+<p>
+Essa é a base acessada
+pelo equipamento para gerar
+a apresentação e executar
+as funções de navegação
+pertinentes ao modo raster.
+</p>
+
+<p>
+A transformação de uma RNC
+em SRNC não significa que
+os elementos cartográficos
+tenham sido convertidos
+em objetos vetoriais.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Síntese das relações
+</h3>
+
+<ul>
+
+<li>
+<strong>ENC:</strong>
+base cartográfica eletrônica oficial.
+</li>
+
+<li>
+<strong>ENDS:</strong>
+base de dados de cartas
+e publicações náuticas,
+tendo a ENC como camada
+de base.
+</li>
+
+<li>
+<strong>SENC:</strong>
+conceito tradicional de base
+cartográfica utilizada
+internamente pelo ECDIS.
+</li>
+
+<li>
+<strong>System Database:</strong>
+base interna resultante
+da transformação sem perdas
+do ENDS e de suas atualizações.
+</li>
+
+<li>
+<strong>RNC:</strong>
+reprodução raster oficial
+da carta náutica.
+</li>
+
+<li>
+<strong>SRNC:</strong>
+base interna associada
+à utilização da RNC
+em modo RCDS.
+</li>
+
+</ul>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A MSC.530(106) estabelece
+que a System Database
+é equivalente ao ENDS
+atualizado.
+</p>
+
+<p>
+Não estabelece que o
+formato interno do fabricante
+deva ser idêntico ao formato
+original de distribuição
+dos dados.
+</p>
+
+<p>
+Equivalência de conteúdo
+e identidade de formato
+são conceitos distintos.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>System Database</strong> —
+Base de dados interna do ECDIS.
+</li>
+
+<li>
+<strong>SENC</strong> —
+System Electronic Navigational Chart.
+</li>
+
+<li>
+<strong>SRNC</strong> —
+System Raster Navigational Chart.
+</li>
+
+<li>
+<strong>Manufacturer's Internal Format</strong> —
+Formato interno do fabricante.
+</li>
+
+<li>
+<strong>Lossless Transformation</strong> —
+Transformação sem perdas.
+</li>
+
+<li>
+<strong>Display Generation</strong> —
+Geração da apresentação.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), Anexo 22,
+página 4, seções 3.3 e 3.4;
+Apêndice 7, seção 3;
+Navegação: A Ciência e A Arte,
+Volume I, Capítulo 2.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 13 — PADRÕES IHO
+========================================= -->
+
+<section
+class="topico-aula"
+id="padroes-iho-ecdis"
+data-topico-id="padroes-iho-ecdis"
+>
+
+<h2>
+13. Padrões técnicos da IHO
+</h2>
+
+<div class="widget">
+
+<p>
+A International Hydrographic Organization
+(IHO), ou Organização Hidrográfica
+Internacional, estabelece padrões
+técnicos relacionados à produção,
+estruturação, distribuição e
+apresentação de informações
+hidrográficas e cartográficas.
+</p>
+
+<p>
+A seção 2.3 da MSC.530(106)
+estabelece que os requisitos
+relacionados à estrutura,
+ao formato, à criptografia
+e à apresentação do ENDS
+encontram-se no âmbito
+dos padrões pertinentes
+da IHO.
+</p>
+
+<p>
+O Apêndice 1 relaciona
+documentos de referência
+aplicáveis ao ECDIS.
+</p>
+
+<p>
+Para o PSCPP, é fundamental
+compreender a finalidade
+de cada padrão, evitando
+confundir especificações
+de dados com regras
+de apresentação ou
+mecanismos de proteção.
+</p>
+
+
+<h3>
+13.1. IHO S-32 — Hydrographic Dictionary
+</h3>
+
+<p>
+O Hydrographic Dictionary
+constitui uma referência
+terminológica relacionada
+à hidrografia e às
+disciplinas associadas.
+</p>
+
+<p>
+A seção 3.7 da MSC.530(106)
+indica expressamente
+a publicação S-32
+como fonte de informações
+adicionais sobre definições
+relacionadas ao ECDIS.
+</p>
+
+
+<h3>
+13.2. IHO S-57
+</h3>
+
+<p>
+Transfer Standard for
+Digital Hydrographic Data.
+</p>
+
+<p>
+O padrão S-57 está associado
+à transferência e à
+estruturação tradicional
+dos dados hidrográficos
+digitais.
+</p>
+
+<p>
+Constitui a base da arquitetura
+tradicional de produção
+e distribuição das ENC
+S-57.
+</p>
+
+<p>
+Sua finalidade está relacionada
+à organização e ao intercâmbio
+dos dados, e não exclusivamente
+à aparência gráfica da carta
+apresentada no equipamento.
+</p>
+
+
+<h3>
+13.3. IHO S-52
+</h3>
+
+<p>
+Specifications for Chart Content
+and Display Aspects of ECDIS.
+</p>
+
+<p>
+O padrão S-52 está associado
+ao conteúdo cartográfico
+e aos aspectos de apresentação
+das informações no ECDIS
+tradicional.
+</p>
+
+<p>
+Abrange especificações
+relacionadas à representação
+gráfica das informações
+cartográficas, incluindo
+cores e símbolos.
+</p>
+
+<p>
+A apresentação de um objeto
+cartográfico não depende
+apenas de sua geometria
+e de seus atributos.
+</p>
+
+<p>
+Depende também das regras
+de apresentação aplicáveis.
+</p>
+
+<p>
+Essas regras serão estudadas
+na Parte 3, em conjunto
+com as seções 5, 9 e 10
+da MSC.530(106).
+</p>
+
+
+<h3>
+13.4. IHO S-63
+</h3>
+
+<p>
+IHO Data Protection Scheme.
+</p>
+
+<p>
+O padrão S-63 está associado
+à proteção dos dados
+cartográficos eletrônicos
+no contexto tradicional
+de distribuição de ENC.
+</p>
+
+<p>
+Entre os conceitos relacionados
+ao esquema de proteção
+encontram-se a autenticação
+dos dados, a criptografia
+e o controle de acesso
+aos produtos protegidos.
+</p>
+
+<p>
+O mecanismo de proteção
+não deve ser confundido
+com a atualização do conteúdo
+hidrográfico da carta.
+</p>
+
+<p>
+Um conjunto de dados
+autenticado pode necessitar
+de atualizações posteriores.
+</p>
+
+
+<h3>
+13.5. IHO S-61
+</h3>
+
+<p>
+Product Specification for
+Raster Navigational Charts.
+</p>
+
+<p>
+A S-61 está associada
+à especificação de produto
+das cartas náuticas raster.
+</p>
+
+<p>
+Sua finalidade deve ser
+distinguida daquela dos
+padrões associados às
+cartas eletrônicas vetoriais.
+</p>
+
+
+<h3>
+13.6. IHO S-100
+</h3>
+
+<p>
+Universal Hydrographic
+Data Model.
+</p>
+
+<p>
+O S-100 constitui um modelo
+de dados hidrográficos
+mais abrangente, concebido
+para permitir o desenvolvimento
+de diferentes produtos
+e serviços de informações
+marítimas.
+</p>
+
+<p>
+Não deve ser compreendido
+simplesmente como uma
+nova versão gráfica
+de uma carta náutica.
+</p>
+
+<p>
+Sua finalidade está relacionada
+à estruturação de diferentes
+tipos de informações,
+possibilitando o desenvolvimento
+de especificações de produto
+compatíveis com uma arquitetura
+comum.
+</p>
+
+
+<h3>
+13.7. IHO S-101
+</h3>
+
+<p>
+Electronic Navigational Chart
+Product Specification.
+</p>
+
+<p>
+A S-101 constitui uma
+especificação de produto
+para ENC desenvolvida
+no contexto do modelo S-100.
+</p>
+
+<p>
+É importante distinguir
+o modelo geral de dados
+da especificação de
+um produto específico.
+</p>
+
+<div class="destaque">
+
+<h3>
+S-100 × S-101
+</h3>
+
+<p>
+O S-100 estabelece uma
+estrutura geral para
+o desenvolvimento de
+produtos de informações
+hidrográficas.
+</p>
+
+<p>
+A S-101 estabelece uma
+especificação de produto
+para cartas náuticas
+eletrônicas.
+</p>
+
+<p>
+Portanto, os dois conceitos
+não são equivalentes.
+</p>
+
+</div>
+
+
+<figure class="figura-aula">
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 740 470"
+    width="100%"
+    role="img"
+    aria-labelledby="ecdis-iho-titulo"
+>
+
+<title id="ecdis-iho-titulo">
+Finalidades dos padrões IHO relacionados
+à cartografia eletrônica
+</title>
+
+<rect
+    x="5" y="5"
+    width="730" height="460"
+    rx="16"
+    fill="#f1f5f9"
+    stroke="#94a3b8"
+/>
+
+<g
+    font-family="Arial, sans-serif"
+    text-anchor="middle"
+>
+
+<text x="370" y="35"
+    font-size="22"
+    font-weight="bold"
+    fill="#17324d">
+PADRÕES IHO
+</text>
+
+<rect
+    x="25" y="60"
+    width="220" height="105"
+    rx="10"
+    fill="#174a70"
+/>
+
+<text x="135" y="92"
+    font-size="24"
+    font-weight="bold"
+    fill="#ffffff">
+S-57
+</text>
+
+<text x="135" y="120"
+    font-size="15"
+    fill="#ffffff">
+Estrutura e transferência
+</text>
+
+<text x="135" y="142"
+    font-size="15"
+    fill="#ffffff">
+de dados tradicionais
+</text>
+
+<rect
+    x="260" y="60"
+    width="220" height="105"
+    rx="10"
+    fill="#146b70"
+/>
+
+<text x="370" y="92"
+    font-size="24"
+    font-weight="bold"
+    fill="#ffffff">
+S-52
+</text>
+
+<text x="370" y="120"
+    font-size="15"
+    fill="#ffffff">
+Apresentação
+</text>
+
+<text x="370" y="142"
+    font-size="15"
+    fill="#ffffff">
+cartográfica
+</text>
+
+<rect
+    x="495" y="60"
+    width="220" height="105"
+    rx="10"
+    fill="#52617a"
+/>
+
+<text x="605" y="92"
+    font-size="24"
+    font-weight="bold"
+    fill="#ffffff">
+S-63
+</text>
+
+<text x="605" y="120"
+    font-size="15"
+    fill="#ffffff">
+Proteção
+</text>
+
+<text x="605" y="142"
+    font-size="15"
+    fill="#ffffff">
+dos dados
+</text>
+
+<rect
+    x="25" y="185"
+    width="335" height="80"
+    rx="10"
+    fill="#e2e8f0"
+    stroke="#52617a"
+/>
+
+<text x="192" y="215"
+    font-size="22"
+    font-weight="bold"
+    fill="#17324d">
+S-61
+</text>
+
+<text x="192" y="242"
+    font-size="15"
+    fill="#17324d">
+Especificação de produto RNC
+</text>
+
+<rect
+    x="380" y="185"
+    width="335" height="80"
+    rx="10"
+    fill="#e2e8f0"
+    stroke="#52617a"
+/>
+
+<text x="547" y="215"
+    font-size="22"
+    font-weight="bold"
+    fill="#17324d">
+S-32
+</text>
+
+<text x="547" y="242"
+    font-size="15"
+    fill="#17324d">
+Dicionário hidrográfico
+</text>
+
+<rect
+    x="25" y="285"
+    width="690" height="150"
+    rx="12"
+    fill="#ccfbf1"
+    stroke="#146b70"
+    stroke-width="2"
+/>
+
+<text x="370" y="315"
+    font-size="23"
+    font-weight="bold"
+    fill="#134e4a">
+S-100
+</text>
+
+<text x="370" y="340"
+    font-size="16"
+    fill="#134e4a">
+Modelo universal de dados hidrográficos
+</text>
+
+<rect
+    x="145" y="355"
+    width="450" height="60"
+    rx="8"
+    fill="#146b70"
+/>
+
+<text x="370" y="380"
+    font-size="21"
+    font-weight="bold"
+    fill="#ffffff">
+S-101
+</text>
+
+<text x="370" y="400"
+    font-size="14"
+    fill="#ffffff">
+Especificação de produto ENC
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 13 — Síntese conceitual das finalidades
+de padrões IHO relacionados à cartografia
+eletrônica. A figura não representa uma
+lista exaustiva dos padrões aplicáveis.
+</figcaption>
+
+</figure>
+
+
+<h3>
+13.8. Interoperability — Interoperabilidade
+</h3>
+
+<p>
+A interoperabilidade está relacionada
+à possibilidade de utilização
+coordenada de diferentes produtos
+e conjuntos de dados,
+segundo regras técnicas
+compatíveis.
+</p>
+
+<p>
+No contexto do ECDIS,
+a apresentação simultânea
+de diferentes informações
+não deve produzir uma
+combinação que comprometa
+a interpretação dos dados
+essenciais à navegação.
+</p>
+
+<p>
+A seção 4.3 da MSC.530(106)
+estabelece que a apresentação
+do conteúdo do ENDS deve
+estar em conformidade
+com os padrões da IHO,
+incluindo as regras
+de interoperabilidade.
+</p>
+
+<p>
+Esse requisito demonstra
+que a integração de dados
+não consiste simplesmente
+em sobrepor informações
+independentes na tela.
+</p>
+
+<p>
+A integração deve respeitar
+as regras técnicas aplicáveis
+à apresentação e à utilização
+coordenada das informações.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+Não confundir as seguintes
+finalidades:
+</p>
+
+<ul>
+
+<li>
+S-57: estruturação e transferência
+tradicional dos dados.
+</li>
+
+<li>
+S-52: aspectos de conteúdo
+e apresentação cartográfica.
+</li>
+
+<li>
+S-63: proteção dos dados.
+</li>
+
+<li>
+S-61: especificação de produto RNC.
+</li>
+
+<li>
+S-100: modelo geral de dados
+hidrográficos.
+</li>
+
+<li>
+S-101: especificação de produto ENC
+baseada no S-100.
+</li>
+
+</ul>
+
+<p>
+A MSC.530(106) estabelece
+os requisitos de desempenho
+do ECDIS, enquanto os padrões
+IHO estabelecem requisitos
+técnicos específicos
+dos dados e de sua apresentação.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Transfer Standard</strong> —
+Padrão de transferência.
+</li>
+
+<li>
+<strong>Product Specification</strong> —
+Especificação de produto.
+</li>
+
+<li>
+<strong>Presentation Library</strong> —
+Biblioteca de apresentação.
+</li>
+
+<li>
+<strong>Data Protection Scheme</strong> —
+Esquema de proteção dos dados.
+</li>
+
+<li>
+<strong>Universal Hydrographic Data Model</strong> —
+Modelo universal de dados hidrográficos.
+</li>
+
+<li>
+<strong>Interoperability</strong> —
+Interoperabilidade.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seções 2.3,
+3.7, 4.3 e Apêndice 1.
+</p>
+
+<p>
+As descrições dos padrões IHO
+constituem uma síntese conceitual.
+O estudo integral de cada
+especificação técnica não
+integra o escopo desta aula.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 14 — INTEGRIDADE DOS DADOS
+========================================= -->
+
+<section
+class="topico-aula"
+id="integridade-dados-ecdis"
+data-topico-id="integridade-dados-ecdis"
+>
+
+<h2>
+14. Provision and Updating — Integridade dos dados
+</h2>
+
+<div class="widget">
+
+<p>
+O Módulo A da MSC.530(106)
+é dedicado à base de dados
+utilizada pelo ECDIS.
+</p>
+
+<p>
+A seção 4 estabelece
+requisitos relativos à
+disponibilização, adequação,
+integridade e atualização
+das informações.
+</p>
+
+<p>
+Neste tópico serão estudados
+os princípios fundamentais
+de integridade dos dados.
+</p>
+
+<p>
+Os procedimentos específicos
+de atualização, registros,
+verificação e manutenção
+serão desenvolvidos
+na Parte 9.
+</p>
+
+
+<h3>
+14.1. Origem dos dados — Seção 4.1
+</h3>
+
+<p>
+As informações do ENDS
+utilizadas pelo ECDIS
+devem ser emitidas por
+autoridades governamentais,
+serviços hidrográficos
+autorizados ou outras
+instituições governamentais
+competentes, ou sob
+sua autorização.
+</p>
+
+<p>
+Também devem estar em
+conformidade com os
+padrões IHO relacionados
+no Apêndice 1.
+</p>
+
+
+<h3>
+14.2. Adequação à viagem — Seção 4.2
+</h3>
+
+<p>
+O conteúdo da System Database
+deve ser adequado e atualizado
+para a viagem pretendida,
+de modo a atender às
+regras V/19 e V/27 da SOLAS.
+</p>
+
+<p>
+Esse requisito envolve
+dois aspectos distintos:
+</p>
+
+<ul>
+
+<li>
+Adequação das informações
+à viagem pretendida.
+</li>
+
+<li>
+Atualização das informações
+utilizadas.
+</li>
+
+</ul>
+
+<p>
+A disponibilidade de uma
+base de dados atualizada
+não demonstra, isoladamente,
+que ela possua cobertura
+apropriada para toda
+a viagem.
+</p>
+
+<p>
+Da mesma forma, uma base
+de dados com cobertura
+geográfica adequada pode
+estar desatualizada.
+</p>
+
+
+<h3>
+14.3. Proteção do conteúdo — Seção 4.3
+</h3>
+
+<p>
+A MSC.530(106) estabelece
+que não deve ser possível
+alterar o conteúdo do ENDS
+ou as informações da
+System Database transformadas
+a partir do ENDS.
+</p>
+
+<p>
+A finalidade desse requisito
+é preservar a integridade
+das informações oficiais
+utilizadas pelo equipamento.
+</p>
+
+<p>
+A resolução também estabelece
+que a apresentação do
+conteúdo do ENDS deve
+respeitar os padrões IHO,
+incluindo as regras
+de interoperabilidade.
+</p>
+
+
+<h3>
+14.4. Alteração dos dados versus
+configuração da apresentação
+</h3>
+
+<p>
+A proteção das informações
+oficiais não impede que
+o operador utilize os
+recursos de configuração
+previstos no ECDIS.
+</p>
+
+<p>
+Por exemplo, selecionar
+uma escala diferente,
+consultar um objeto
+cartográfico ou modificar
+um parâmetro de segurança
+não significa alterar
+a informação hidrográfica
+oficial.
+</p>
+
+<p>
+O equipamento também
+deve permitir a inclusão
+de atualizações manuais,
+conforme a seção 4.5.
+</p>
+
+<p>
+Essas atualizações devem
+ser distinguíveis das
+informações oficiais
+do ENDS e de suas
+atualizações oficiais.
+</p>
+
+<p>
+Portanto, a proteção
+do conteúdo oficial
+e a possibilidade de
+inserção de informações
+manuais são requisitos
+compatíveis.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 740 450"
+    width="100%"
+    role="img"
+    aria-labelledby="ecdis-integridade-titulo"
+>
+
+<title id="ecdis-integridade-titulo">
+Separação entre dados oficiais,
+configuração e informações manuais
+</title>
+
+<defs>
+
+<marker
+    id="ecdis-p2-integridade-seta"
+    markerWidth="10"
+    markerHeight="10"
+    refX="8"
+    refY="3"
+    orient="auto"
+>
+
+<path
+    d="M0 0 L0 6 L9 3 Z"
+    fill="#526d82"
+/>
+
+</marker>
+
+</defs>
+
+<rect
+    x="5" y="5"
+    width="730" height="440"
+    rx="16"
+    fill="#f1f5f9"
+    stroke="#94a3b8"
+/>
+
+<g
+    font-family="Arial, sans-serif"
+    text-anchor="middle"
+>
+
+<rect
+    x="25" y="30"
+    width="220" height="115"
+    rx="10"
+    fill="#174a70"
+/>
+
+<text x="135" y="60"
+    font-size="17"
+    font-weight="bold"
+    fill="#ffffff">
+DADOS OFICIAIS
+</text>
+
+<text x="135" y="88"
+    font-size="15"
+    fill="#ffffff">
+ENDS / System Database
+</text>
+
+<text x="135" y="115"
+    font-size="15"
+    fill="#ffffff">
+Conteúdo protegido
+</text>
+
+<rect
+    x="260" y="30"
+    width="220" height="115"
+    rx="10"
+    fill="#146b70"
+/>
+
+<text x="370" y="60"
+    font-size="17"
+    font-weight="bold"
+    fill="#ffffff">
+CONFIGURAÇÃO
+</text>
+
+<text x="370" y="88"
+    font-size="15"
+    fill="#ffffff">
+Escala e apresentação
+</text>
+
+<text x="370" y="115"
+    font-size="15"
+    fill="#ffffff">
+Parâmetros de segurança
+</text>
+
+<rect
+    x="495" y="30"
+    width="220" height="115"
+    rx="10"
+    fill="#a16207"
+/>
+
+<text x="605" y="60"
+    font-size="17"
+    font-weight="bold"
+    fill="#ffffff">
+DADOS MANUAIS
+</text>
+
+<text x="605" y="88"
+    font-size="15"
+    fill="#ffffff">
+Informações inseridas
+</text>
+
+<text x="605" y="115"
+    font-size="15"
+    fill="#ffffff">
+Identificação distinta
+</text>
+
+<g
+    stroke="#526d82"
+    stroke-width="3"
+    fill="none"
+    marker-end="url(#ecdis-p2-integridade-seta)"
+>
+
+<path d="M135 145 V180 H220 V220"/>
+
+<path d="M370 145 V220"/>
+
+<path d="M605 145 V180 H520 V220"/>
+
+</g>
+
+<rect
+    x="95" y="225"
+    width="550" height="105"
+    rx="12"
+    fill="#17324d"
+/>
+
+<text x="370" y="265"
+    font-size="23"
+    font-weight="bold"
+    fill="#ffffff">
+APRESENTAÇÃO ECDIS
+</text>
+
+<text x="370" y="295"
+    font-size="16"
+    fill="#ffffff">
+Informações interpretadas pelo operador
+</text>
+
+<rect
+    x="55" y="355"
+    width="630" height="60"
+    rx="8"
+    fill="#fee2e2"
+    stroke="#b91c1c"
+/>
+
+<text x="370" y="380"
+    font-size="16"
+    font-weight="bold"
+    fill="#991b1b">
+A CONFIGURAÇÃO NÃO AUTORIZA
+</text>
+
+<text x="370" y="402"
+    font-size="16"
+    font-weight="bold"
+    fill="#991b1b">
+A ALTERAÇÃO DO CONTEÚDO OFICIAL
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 14 — Distinção conceitual entre
+informações oficiais protegidas,
+configurações de apresentação e
+informações inseridas manualmente.
+Fonte: MSC.530(106), seções 4.3 e 4.5.
+</figcaption>
+
+</figure>
+
+
+<h3>
+14.5. Proteção, atualização e qualidade
+</h3>
+
+<p>
+A integridade de uma base
+de dados não deve ser
+confundida com a qualidade
+hidrográfica das informações
+que ela contém.
+</p>
+
+<p>
+A proteção do conteúdo
+oficial busca impedir
+alterações indevidas.
+</p>
+
+<p>
+A atualização busca incorporar
+as modificações oficiais
+pertinentes.
+</p>
+
+<p>
+A qualidade hidrográfica
+está relacionada às
+características dos dados
+que fundamentam a informação
+cartográfica.
+</p>
+
+<p>
+Uma informação pode estar
+corretamente protegida,
+autenticada e atualizada,
+mas ainda apresentar
+limitações decorrentes
+da qualidade do levantamento
+hidrográfico original.
+</p>
+
+<p>
+Essas limitações serão
+estudadas na Parte 5,
+dedicada ao CATZOC
+e à confiabilidade
+cartográfica.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+O requisito de proteção
+do conteúdo oficial
+não significa que o
+operador esteja impedido
+de inserir informações
+manuais no equipamento.
+</p>
+
+<p>
+A MSC.530(106) prevê
+expressamente essa
+possibilidade, exigindo
+a distinção entre
+as informações manuais
+e os dados oficiais.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Provision</strong> —
+Disponibilização.
+</li>
+
+<li>
+<strong>Updating</strong> —
+Atualização.
+</li>
+
+<li>
+<strong>Official Update</strong> —
+Atualização oficial.
+</li>
+
+<li>
+<strong>Manual Update</strong> —
+Atualização manual.
+</li>
+
+<li>
+<strong>Data Integrity</strong> —
+Integridade dos dados.
+</li>
+
+<li>
+<strong>Data Authentication</strong> —
+Autenticação dos dados.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), Anexo 22,
+página 5, seções 4.1 a 4.5.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 15 — MODO RCDS
+========================================= -->
+
+<section
+class="topico-aula"
+id="rcds-mode"
+data-topico-id="rcds-mode"
+>
+
+<h2>
+15. RCDS — Raster Chart Display System
+</h2>
+
+<div class="widget">
+
+<p>
+O modo RCDS possui requisitos
+de desempenho específicos,
+estabelecidos pelo Apêndice 7
+da MSC.530(106).
+</p>
+
+<p>
+Sua compreensão exige distinguir
+as funcionalidades que permanecem
+disponíveis no modo raster
+daquelas que dependem
+da estrutura dos dados
+cartográficos vetoriais.
+</p>
+
+
+<h3>
+15.1. RCDS Mode of Operation
+</h3>
+
+<p>
+O modo RCDS corresponde
+à utilização do equipamento
+ECDIS com cartas náuticas
+raster RNC.
+</p>
+
+<p>
+O equipamento pode continuar
+apresentando informações
+de posicionamento e outros
+elementos relacionados
+à navegação.
+</p>
+
+<p>
+Entretanto, as funcionalidades
+associadas à interpretação
+automática dos objetos
+cartográficos não são
+necessariamente equivalentes
+àquelas disponíveis
+no modo ECDIS.
+</p>
+
+<p>
+O Apêndice 7 estabelece
+quais requisitos do corpo
+principal da resolução
+permanecem aplicáveis,
+quais são modificados
+e quais não se aplicam
+ao modo RCDS.
+</p>
+
+
+<h3>
+15.2. Apresentação da informação raster
+</h3>
+
+<p>
+A natureza raster da carta
+impõe limitações à
+apresentação seletiva
+de informações cartográficas.
+</p>
+
+<p>
+A imagem da carta não
+possui necessariamente
+a mesma estrutura de
+objetos e atributos
+disponível na ENC.
+</p>
+
+<p>
+Consequentemente, determinados
+requisitos relativos à
+seleção das informações
+e à interpretação automática
+dos elementos cartográficos
+não se aplicam da mesma
+maneira ao modo RCDS.
+</p>
+
+<p>
+O Apêndice 7 estabelece
+que a RNC e suas atualizações
+devem ser claramente
+distinguíveis das demais
+informações apresentadas.
+</p>
+
+<p>
+Também deve existir
+uma indicação permanente
+quando o equipamento
+estiver operando
+em modo RCDS.
+</p>
+
+
+<h3>
+15.3. Chart-up Orientation
+</h3>
+
+<p>
+A seção 8.1 do Apêndice 7
+estabelece que deve ser
+sempre possível apresentar
+a SRNC na orientação
+<strong>chart-up</strong>.
+</p>
+
+<p>
+Nessa orientação, a
+apresentação respeita
+a orientação original
+da carta raster.
+</p>
+
+<p>
+Outras orientações são
+permitidas.
+</p>
+
+<p>
+Portanto, não é correto
+afirmar que o modo RCDS
+deve operar exclusivamente
+em chart-up.
+</p>
+
+
+<h3>
+15.4. Chart Notes — Notas da carta
+</h3>
+
+<p>
+A seção 10.6 do Apêndice 7
+estabelece que o RCDS
+deve ser capaz de apresentar,
+de maneira simples e rápida,
+as notas da carta que
+não estejam localizadas
+na parte da carta
+atualmente apresentada.
+</p>
+
+<p>
+Esse requisito é importante
+porque a apresentação
+de apenas uma parcela
+da carta raster pode
+excluir visualmente
+notas relevantes para
+a navegação.
+</p>
+
+<p>
+A ausência de uma nota
+na área atualmente visível
+não significa que ela
+seja inaplicável à região
+em que o navio navega.
+</p>
+
+
+<h3>
+15.5. Limitações no Route Planning
+</h3>
+
+<p>
+O Apêndice 7 estabelece
+que os requisitos
+das seções 11.3.1
+a 11.3.3 do corpo
+principal permanecem
+aplicáveis ao modo RCDS.
+</p>
+
+<p>
+Entretanto, as seções
+11.3.4 a 11.3.7
+não se aplicam.
+</p>
+
+<p>
+A seção 11.3.8 permanece
+aplicável.
+</p>
+
+<p>
+Essa diferenciação
+é particularmente importante
+porque parte das verificações
+automáticas da derrota
+no modo ECDIS depende
+da interpretação estruturada
+das informações cartográficas.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Consequência operacional
+</h3>
+
+<p>
+A possibilidade de elaborar
+e apresentar uma derrota
+sobre uma RNC não demonstra
+que o equipamento possua
+as mesmas capacidades
+de verificação automática
+dos perigos cartográficos
+disponíveis no modo ECDIS.
+</p>
+
+</div>
+
+
+<h3>
+15.6. Limitações no Route Monitoring
+</h3>
+
+<p>
+O Apêndice 7 também estabelece
+requisitos específicos
+para o monitoramento
+da derrota em modo RCDS.
+</p>
+
+<p>
+Determinados requisitos
+do modo ECDIS permanecem
+aplicáveis, enquanto
+outros são excluídos
+ou modificados.
+</p>
+
+<p>
+Entre as funcionalidades
+que permanecem previstas
+encontram-se o monitoramento
+do desvio da derrota,
+a identificação de falhas
+do sistema de posicionamento
+e a advertência de
+aproximação de um
+ponto crítico.
+</p>
+
+<p>
+Por outro lado, não se
+deve presumir que a
+interpretação automática
+de contornos batimétricos
+e perigos representados
+na imagem raster seja
+equivalente àquela
+realizada com dados
+vetoriais.
+</p>
+
+
+<h3>
+15.7. Referenciais geodésicos
+</h3>
+
+<p>
+A seção 11.4.13 do
+Apêndice 7 estabelece
+requisitos específicos
+relacionados aos
+referenciais geodésicos
+dos dados de posição.
+</p>
+
+<p>
+O RCDS deve aceitar
+somente dados de posição
+referenciados ao WGS 84
+ou ao PE-90.
+</p>
+
+<p>
+Deve fornecer uma
+advertência quando os
+dados de posicionamento
+não estiverem referenciados
+a um desses sistemas.
+</p>
+
+<p>
+Caso a RNC apresentada
+não possa ser referenciada
+ao WGS 84 ou ao PE-90,
+deve existir uma indicação
+contínua dessa condição.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Warning × Continuous Indication
+</h3>
+
+<p>
+Dados de posição não
+referenciados ao WGS 84
+ou ao PE-90:
+<strong>warning</strong>.
+</p>
+
+<p>
+RNC que não pode ser
+referenciada ao WGS 84
+ou ao PE-90:
+<strong>continuous indication</strong>.
+</p>
+
+<p>
+A resolução distingue
+as duas condições.
+</p>
+
+</div>
+
+
+<h3>
+15.8. Manual Alignment
+</h3>
+
+<p>
+A seção 11.4.20 do
+Apêndice 7 estabelece
+que o RCDS deve permitir
+ao operador alinhar
+manualmente a SRNC
+com os dados de posição.
+</p>
+
+<p>
+A resolução apresenta
+como exemplo a necessidade
+de compensar erros
+cartográficos locais.
+</p>
+
+<p>
+Esse recurso deve ser
+compreendido como uma
+funcionalidade específica
+do sistema, não como
+autorização para alterar
+indiscriminadamente
+o conteúdo hidrográfico
+oficial.
+</p>
+
+<p>
+Qualquer utilização
+operacional dessa
+funcionalidade exige
+avaliação criteriosa
+das fontes de informação
+e dos procedimentos
+aplicáveis.
+</p>
+
+
+<h3>
+15.9. Mariner-entered Features
+</h3>
+
+<p>
+A seção 11.4.21 do
+Apêndice 7 estabelece
+que deve ser possível
+ativar uma advertência
+automática associada
+a elementos inseridos
+pelo navegante.
+</p>
+
+<p>
+Essa funcionalidade
+abrange situações em
+que o navio cruza
+um ponto ou uma linha,
+ou se encontra dentro
+dos limites de um
+elemento inserido
+pelo navegante,
+considerando um
+tempo ou uma distância
+especificados.
+</p>
+
+<p>
+A funcionalidade permite
+estabelecer verificações
+associadas a informações
+inseridas pelo operador.
+</p>
+
+<p>
+Entretanto, não transforma
+os elementos da imagem
+raster em objetos
+cartográficos vetoriais
+automaticamente interpretáveis.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 740 450"
+    width="100%"
+    role="img"
+    aria-labelledby="ecdis-rcds-feature-titulo"
+>
+
+<title id="ecdis-rcds-feature-titulo">
+Elemento inserido pelo navegante
+em modo RCDS
+</title>
+
+<defs>
+
+<marker
+    id="ecdis-p2-rcds-seta"
+    markerWidth="10"
+    markerHeight="10"
+    refX="8"
+    refY="3"
+    orient="auto"
+>
+
+<path
+    d="M0 0 L0 6 L9 3 Z"
+    fill="#17324d"
+/>
+
+</marker>
+
+</defs>
+
+<rect
+    x="5" y="5"
+    width="730" height="440"
+    rx="16"
+    fill="#f1f5f9"
+    stroke="#94a3b8"
+/>
+
+<rect
+    x="25" y="25"
+    width="690" height="320"
+    rx="8"
+    fill="#cce7f3"
+    stroke="#526d82"
+/>
+
+<path
+    d="M25 25 H140
+       L175 100 L125 185
+       L160 260 L140 345
+       H25 Z"
+    fill="#e8d7a4"
+    stroke="#9c874f"
+    stroke-width="2"
+/>
+
+<path
+    d="M215 25 L250 100
+       L200 185 L235 260
+       L215 345"
+    fill="none"
+    stroke="#326c9c"
+    stroke-width="2"
+/>
+
+<!-- DERROTA -->
+
+<path
+    d="M350 320 L350 45"
+    stroke="#7c3aed"
+    stroke-width="3"
+    stroke-dasharray="10 6"
+    fill="none"
+/>
+
+<!-- ÁREA INSERIDA -->
+
+<rect
+    x="285" y="55"
+    width="280" height="110"
+    fill="#dc2626"
+    fill-opacity="0.13"
+    stroke="#b91c1c"
+    stroke-width="3"
+    stroke-dasharray="8 5"
+/>
+
+<!-- NAVIO -->
+
+<path
+    d="M350 220
+       L335 265
+       L350 275
+       L365 265 Z"
+    fill="#17324d"
+/>
+
+<!-- VETOR -->
+
+<path
+    d="M350 220 V180"
+    fill="none"
+    stroke="#17324d"
+    stroke-width="3"
+    marker-end="url(#ecdis-p2-rcds-seta)"
+/>
+
+<g font-family="Arial, sans-serif">
+
+<text x="425" y="90"
+    text-anchor="middle"
+    font-size="17"
+    font-weight="bold"
+    fill="#991b1b">
+ÁREA INSERIDA
+</text>
+
+<text x="425" y="115"
+    text-anchor="middle"
+    font-size="15"
+    fill="#991b1b">
+PELO NAVEGANTE
+</text>
+
+<text x="380" y="255"
+    font-size="16"
+    font-weight="bold"
+    fill="#17324d">
+Own ship
+</text>
+
+<text x="380" y="285"
+    font-size="15"
+    fill="#17324d">
+Aproximação
+</text>
+
+<text x="520" y="320"
+    font-size="15"
+    fill="#7c3aed">
+Planned route
+</text>
+
+<rect
+    x="65" y="365"
+    width="610" height="60"
+    rx="8"
+    fill="#fef3c7"
+    stroke="#a16207"
+/>
+
+<text x="370" y="390"
+    text-anchor="middle"
+    font-size="18"
+    font-weight="bold"
+    fill="#78350f">
+WARNING
+</text>
+
+<text x="370" y="411"
+    text-anchor="middle"
+    font-size="14"
+    fill="#78350f">
+Approach to mariner-entered feature
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 15 — Representação conceitual
+da aproximação de uma área inserida
+pelo navegante no modo RCDS.
+Fonte: MSC.530(106), Apêndice 7,
+seção 11.4.21.
+</figcaption>
+
+</figure>
+
+
+<h3>
+15.10. Alertas e indicações no modo RCDS
+</h3>
+
+<p>
+A Tabela 1 do Apêndice 7
+relaciona os alertas
+e indicações específicos
+da operação em modo RCDS.
+</p>
+
+<p>
+Para fins de precisão
+normativa, é necessário
+distinguir as categorias
+apresentadas pela resolução.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Alarm — Alarme
+</h3>
+
+<p>
+<strong>Deviation from route:</strong>
+desvio da derrota.
+</p>
+
+<p>
+Referência: seção 11.4.5.
+</p>
+
+</div>
+
+
+<div class="destaque">
+
+<h3>
+Warning — Advertência
+</h3>
+
+<ul>
+
+<li>
+<strong>
+Approach to mariner-entered feature:
+</strong>
+aproximação de elemento
+inserido pelo navegante.
+</li>
+
+<li>
+<strong>Position system failure:</strong>
+falha do sistema de posicionamento.
+</li>
+
+<li>
+<strong>Approach to critical point:</strong>
+aproximação de ponto crítico.
+</li>
+
+</ul>
+
+<p>
+Referências: seções 11.4.21,
+11.4.11 e 11.4.12.
+</p>
+
+</div>
+
+
+<div class="destaque">
+
+<h3>
+Warning or Indication
+</h3>
+
+<ul>
+
+<li>
+<strong>Different geodetic datum:</strong>
+referencial geodésico diferente.
+</li>
+
+<li>
+<strong>Malfunction of RCDS mode:</strong>
+mau funcionamento do modo RCDS.
+</li>
+
+</ul>
+
+<p>
+Referências: seções 11.4.13
+e 13.2.
+</p>
+
+</div>
+
+
+<div class="destaque">
+
+<h3>
+Indication — Indicação
+</h3>
+
+<ul>
+
+<li>
+Equipamento ECDIS operando
+em modo raster.
+</li>
+
+<li>
+Disponibilidade de informações
+de maior escala ou condição
+de overscale.
+</li>
+
+<li>
+Disponibilidade de RNC
+de maior escala para
+a área do navio.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+A classificação geral
+dos alertas do ECDIS
+será estudada na Parte 8.
+</p>
+
+<p>
+Neste tópico foram
+apresentadas apenas
+as condições específicas
+relacionadas ao modo RCDS,
+evitando repetir
+posteriormente toda
+a análise do Apêndice 7.
+</p>
+
+
+<h3>
+15.11. Aplicação regulamentar do modo RCDS
+</h3>
+
+<p>
+A utilização do modo RCDS
+deve considerar as
+condições estabelecidas
+no Apêndice 7 e os
+requisitos regulamentares
+aplicáveis à navegação.
+</p>
+
+<p>
+A operação em modo raster
+não deve ser considerada
+automaticamente equivalente
+à operação com ENC.
+</p>
+
+<p>
+Quando exigido pelas
+condições regulamentares
+aplicáveis, deve ser
+utilizado um conjunto
+apropriado de cartas
+náuticas em papel
+atualizadas.
+</p>
+
+<p>
+A disponibilidade de uma
+RNC oficial não elimina,
+por si só, essa necessidade.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção do Prático
+</h3>
+
+<p>
+Ao identificar que um
+equipamento está operando
+em modo RCDS, o navegante
+deve reconhecer que
+determinadas verificações
+automáticas relacionadas
+aos perigos cartográficos
+não possuem a mesma
+abrangência daquelas
+disponíveis no modo ECDIS.
+</p>
+
+<p>
+A avaliação da segurança
+da derrota deve considerar
+as limitações do modo
+de operação, os recursos
+de navegação disponíveis
+e os procedimentos
+aplicáveis ao navio.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>RCDS</strong> —
+Raster Chart Display System.
+</li>
+
+<li>
+<strong>Chart-up</strong> —
+Orientação original da carta.
+</li>
+
+<li>
+<strong>Chart Notes</strong> —
+Notas da carta.
+</li>
+
+<li>
+<strong>Manual Alignment</strong> —
+Alinhamento manual.
+</li>
+
+<li>
+<strong>Mariner-entered Feature</strong> —
+Elemento inserido pelo navegante.
+</li>
+
+<li>
+<strong>Critical Point</strong> —
+Ponto crítico.
+</li>
+
+<li>
+<strong>Continuous Indication</strong> —
+Indicação contínua.
+</li>
+
+<li>
+<strong>Position System Failure</strong> —
+Falha do sistema de posicionamento.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência principal:</strong>
+MSC.530(106), Apêndice 7,
+seções 5, 8, 10, 11 e 12,
+e Tabela 1, página 28 do Anexo 22.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     CONSOLIDAÇÃO DA PARTE 2
+========================================= -->
+
+<section>
+
+<h2>
+📌 Consolidação normativa — Parte 2
+</h2>
+
+<div class="widget">
+
+<ul>
+
+<li>
+A distinção entre raster e vetor
+está relacionada à estrutura
+da informação cartográfica,
+não apenas à sua aparência.
+</li>
+
+<li>
+Uma carta vetorial não constitui
+necessariamente uma ENC oficial.
+</li>
+
+<li>
+A ENC é padronizada quanto
+ao conteúdo, à estrutura
+e ao formato.
+</li>
+
+<li>
+A ENC constitui a camada
+de base de navegação do ENDS.
+</li>
+
+<li>
+O ENDS incorpora dados
+de cartas e publicações
+náuticas.
+</li>
+
+<li>
+A System Database resulta
+da transformação sem perdas
+do ENDS e de suas atualizações.
+</li>
+
+<li>
+A System Database é equivalente
+ao ENDS atualizado.
+</li>
+
+<li>
+SENC e System Database
+pertencem a contextos
+normativos distintos
+e não devem ser tratados
+como definições integralmente
+equivalentes.
+</li>
+
+<li>
+A SRNC constitui a base
+de dados interna associada
+à operação com RNC.
+</li>
+
+<li>
+O S-100 é um modelo
+geral de dados hidrográficos,
+enquanto a S-101 constitui
+uma especificação de produto ENC.
+</li>
+
+<li>
+A proteção do conteúdo
+oficial não impede
+a inserção de atualizações
+manuais devidamente
+distinguíveis.
+</li>
+
+<li>
+A integridade dos dados
+não elimina as limitações
+de qualidade hidrográfica.
+</li>
+
+<li>
+O modo RCDS possui
+requisitos de desempenho
+específicos, estabelecidos
+no Apêndice 7.
+</li>
+
+<li>
+A indicação de operação
+em modo RCDS deve
+estar sempre presente.
+</li>
+
+<li>
+O RCDS deve aceitar
+dados de posição
+referenciados ao
+WGS 84 ou PE-90.
+</li>
+
+<li>
+O desvio da derrota
+no modo RCDS está
+associado à categoria
+Alarm.
+</li>
+
+<li>
+A aproximação de
+elementos inseridos
+pelo navegante está
+associada à categoria
+Warning.
+</li>
+
+</ul>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FIM DA PARTE 2
+
+     TÓPICOS DESENVOLVIDOS:
+
+     8. CARTOGRAFIA ELETRÔNICA
+     9. ENC
+     10. RNC
+     11. ENDS
+     12. SYSTEM DATABASE, SENC E SRNC
+     13. PADRÕES IHO
+     14. INTEGRIDADE DOS DADOS
+     15. MODO RCDS
+
+     PRÓXIMA PARTE:
+
+     PARTE 3 — APRESENTAÇÃO CARTOGRÁFICA
+     E CONFIGURAÇÃO DA TELA
+
+     DISPLAY BASE
+     STANDARD DISPLAY
+     ALL OTHER INFORMATION
+     SCALE
+     OVERSCALE
+     SCAMIN
+     DISPLAY MODES
+     COLOURS AND SYMBOLS
+     DISPLAY REQUIREMENTS
+
+     REFERÊNCIA PRINCIPAL:
+
+     MSC.530(106)
+     SEÇÕES 5, 6, 8, 9 E 10
+     APÊNDICE 2
+
+     NÃO FECHAR MAIN, BODY OU HTML.
+===================================================== -->
