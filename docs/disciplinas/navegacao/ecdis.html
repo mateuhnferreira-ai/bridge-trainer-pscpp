@@ -28253,3 +28253,5632 @@ U — Unassessed.
      NÃO FECHAR MAIN, BODY OU HTML.
 ===================================================== -->
   
+
+<!-- =====================================================
+     PARTE 6 — ROUTE PLANNING
+
+     BRIDGE TRAINER PSCPP
+
+     REFERÊNCIAS PRINCIPAIS:
+
+     MSC.530(106)
+     SEÇÕES 11.1, 11.2 E 11.3
+     APÊNDICE 4
+
+     BRIDGE PROCEDURES GUIDE
+     6ª EDIÇÃO
+     SEÇÕES 3.4.3, 3.4.4, 3.4.6,
+     3.4.9, 3.4.10 E 6.2.1
+
+     CONTEÚDO PROGRAMÁTICO:
+
+     III — NAVEGAÇÃO EM ÁGUAS RESTRITAS
+
+     31.4 — PLANEJAMENTO E EXECUÇÃO
+            DA NAVEGAÇÃO
+
+     31.6 — REGULAMENTAÇÃO IMO PARA
+            DESEMPENHO PADRÃO ECDIS
+
+     35.1.8 — A SEGURANÇA REDUZIDA
+              DEVE SER MARCADA NO ECDIS
+
+     35.1.9 — PLANO DE NAVEGAÇÃO
+              DE PRATICAGEM NO ECDIS
+
+     36.2.4.4 — PLANEJAMENTO DE PASSAGEM
+                USANDO ECDIS
+===================================================== -->
+
+
+<section class="abertura-parte">
+
+<div class="widget">
+
+<h2>
+PARTE 6 — ROUTE PLANNING
+</h2>
+
+<p>
+O ECDIS proporciona ferramentas destinadas
+à elaboração, modificação, avaliação
+e verificação de derrotas,
+permitindo integrar informações
+cartográficas e parâmetros
+de segurança da navegação.
+</p>
+
+<p>
+Entretanto, a capacidade de elaborar
+e verificar automaticamente uma derrota
+não transfere ao equipamento
+a responsabilidade pela avaliação
+da segurança da passagem.
+</p>
+
+<p>
+Nesta parte serão estudados
+os requisitos de desempenho
+estabelecidos pela MSC.530(106)
+e os procedimentos recomendados
+pelo Bridge Procedures Guide
+para a utilização dessas ferramentas.
+</p>
+
+<div class="destaque">
+
+<h3>
+Princípio fundamental
+</h3>
+
+<p>
+Uma derrota aceita pelo sistema
+não é necessariamente
+uma derrota segura.
+</p>
+
+<p>
+A verificação automática
+deve complementar,
+e não substituir,
+a avaliação do navegante.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 50 — REQUISITOS GERAIS
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-route-planning"
+data-topico-id="ecdis-route-planning"
+>
+
+<h2>
+50. Route Planning — Requisitos gerais
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11 da MSC.530(106)
+estabelece requisitos relacionados
+a três funções operacionais
+fundamentais do ECDIS:
+</p>
+
+<ul>
+
+<li>
+<strong>Route Planning</strong> —
+Planejamento da derrota.
+</li>
+
+<li>
+<strong>Route Monitoring</strong> —
+Monitoramento da derrota.
+</li>
+
+<li>
+<strong>Voyage Recording</strong> —
+Registro da viagem.
+</li>
+
+</ul>
+
+<p>
+A seção 11.1 estabelece
+que o planejamento e o monitoramento
+devem poder ser realizados
+de maneira simples e confiável.
+</p>
+
+
+<h3>
+50.1. Distinção entre planejamento
+e monitoramento
+</h3>
+
+<p>
+Durante o planejamento,
+o navegante elabora
+e avalia uma derrota
+que poderá ser executada
+posteriormente.
+</p>
+
+<p>
+Durante o monitoramento,
+o equipamento acompanha
+a posição do próprio navio
+em relação à derrota selecionada
+e às informações relevantes
+para a segurança da navegação.
+</p>
+
+<p>
+As duas funções estão relacionadas,
+mas possuem requisitos
+de desempenho distintos.
+</p>
+
+
+<h3>
+50.2. Utilização dos dados de maior escala
+</h3>
+
+<p>
+A seção 11.2 estabelece
+que o ECDIS deve utilizar
+os dados de maior escala
+disponíveis na System Database
+para a área considerada,
+nos seguintes casos:
+</p>
+
+<ul>
+
+<li>
+Alertas ou indicações
+relacionados ao cruzamento
+do Safety Contour.
+</li>
+
+<li>
+Alertas ou indicações
+relacionados à entrada
+em áreas proibidas.
+</li>
+
+<li>
+Alertas e indicações
+previstos no Apêndice 5.
+</li>
+
+</ul>
+
+<p>
+O requisito refere-se
+aos dados disponíveis
+na base de dados do sistema,
+e não simplesmente
+à escala selecionada
+pelo operador para apresentação.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 390"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p6-escala-titulo"
+>
+
+<title id="ecdis-p6-escala-titulo">
+Escala de apresentação e escala
+dos dados utilizados nas verificações
+</title>
+
+<rect x="5" y="5"
+width="750" height="380"
+rx="12" fill="#f1f5f9"
+stroke="#94a3b8"/>
+
+<g font-family="Arial, sans-serif"
+text-anchor="middle"
+fill="#17324d">
+
+<text x="380" y="35"
+font-size="22" font-weight="bold">
+DISPLAY SCALE × DATA SCALE
+</text>
+
+<rect x="30" y="65"
+width="330" height="210"
+fill="#dcebf2"
+stroke="#526d82"/>
+
+<rect x="400" y="65"
+width="330" height="210"
+fill="#dcebf2"
+stroke="#526d82"/>
+
+<path d="M30 65 H115
+L165 150 L110 275 H30 Z"
+fill="#c9b58e"/>
+
+<path d="M400 65 H460
+L485 105 L475 140
+L530 170 L485 205
+L460 275 H400 Z"
+fill="#c9b58e"/>
+
+<line x1="250" y1="85"
+x2="250" y2="255"
+stroke="#9d174d"
+stroke-width="3"
+stroke-dasharray="8 5"/>
+
+<line x1="600" y1="85"
+x2="600" y2="255"
+stroke="#9d174d"
+stroke-width="3"
+stroke-dasharray="8 5"/>
+
+<circle cx="575" cy="165"
+r="7" fill="#b91c1c"/>
+
+<circle cx="575" cy="165"
+r="25" fill="none"
+stroke="#b91c1c"
+stroke-dasharray="5 4"/>
+
+<text x="195" y="95"
+font-size="17" font-weight="bold">
+1:100.000
+</text>
+
+<text x="565" y="95"
+font-size="17" font-weight="bold">
+1:10.000
+</text>
+
+<text x="195" y="305"
+font-size="16">
+Escala de apresentação
+</text>
+
+<text x="565" y="305"
+font-size="16">
+Dados de maior escala
+</text>
+
+<text x="380" y="345"
+font-size="17" font-weight="bold">
+A verificação não deve depender apenas do zoom.
+</text>
+
+<text x="380" y="370"
+font-size="13">
+Exemplo conceitual — MSC.530(106), seção 11.2.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 59 — Distinção entre a escala
+de apresentação selecionada pelo usuário
+e os dados de maior escala disponíveis
+na base de dados do ECDIS.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A seção 11.2 utiliza
+a expressão:
+</p>
+
+<p>
+<strong>
+The largest scale data available
+in the system database.
+</strong>
+</p>
+
+<p>
+A resolução não determina
+que os alertas sejam calculados
+exclusivamente com base
+na escala visualizada pelo operador.
+</p>
+
+<p>
+Entretanto, o equipamento
+não pode utilizar informações
+cartográficas que não estejam
+disponíveis na sua base de dados.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seções 11.1 e 11.2.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 51 — GEOMETRIA DA DERROTA
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-route-design"
+data-topico-id="ecdis-route-design"
+>
+
+<h2>
+51. Route Design — Geometria da derrota
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.3.1 da MSC.530(106)
+estabelece que deve ser possível
+elaborar derrotas contendo
+segmentos retos e curvos.
+</p>
+
+<p>
+Essa funcionalidade possui
+especial importância
+na navegação em águas restritas,
+onde a trajetória do navio
+durante uma alteração de rumo
+não corresponde necessariamente
+à interseção geométrica
+de dois segmentos retos.
+</p>
+
+
+<h3>
+51.1. Straight Segments
+</h3>
+
+<p>
+Os segmentos retos
+representam trechos da derrota
+entre posições planejadas.
+</p>
+
+<p>
+Cada trecho da derrota
+é normalmente denominado
+<strong>Leg</strong>.
+</p>
+
+
+<h3>
+51.2. Curved Segments
+</h3>
+
+<p>
+Os segmentos curvos
+permitem representar
+transições entre trechos
+com diferentes direções.
+</p>
+
+<p>
+O planejamento dessas transições
+deve considerar a capacidade
+de manobra do navio
+e o espaço disponível
+para a execução da guinada.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 430"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p6-geometria-titulo"
+>
+
+<title id="ecdis-p6-geometria-titulo">
+Segmentos retos e curvos
+em uma derrota planejada
+</title>
+
+<rect x="5" y="5"
+width="750" height="420"
+rx="12" fill="#f1f5f9"
+stroke="#94a3b8"/>
+
+<rect x="25" y="60"
+width="710" height="305"
+fill="#e0edf4"
+stroke="#94a3b8"/>
+
+<!-- DERROTA GEOMÉTRICA -->
+
+<path d="M85 310 H410 V85"
+fill="none"
+stroke="#64748b"
+stroke-width="2"
+stroke-dasharray="7 5"/>
+
+<!-- DERROTA COM SEGMENTO CURVO -->
+
+<path d="M85 310 H300
+A110 110 0 0 0 410 200
+V85"
+fill="none"
+stroke="#9d174d"
+stroke-width="5"/>
+
+<!-- CENTRO DA CURVATURA -->
+
+<circle cx="300" cy="200"
+r="5" fill="#17324d"/>
+
+<line x1="300" y1="200"
+x2="300" y2="310"
+stroke="#2563eb"
+stroke-width="2"
+stroke-dasharray="5 4"/>
+
+<line x1="300" y1="200"
+x2="410" y2="200"
+stroke="#2563eb"
+stroke-width="2"
+stroke-dasharray="5 4"/>
+
+<g fill="#ffffff"
+stroke="#17324d"
+stroke-width="2">
+
+<circle cx="85" cy="310" r="7"/>
+<circle cx="410" cy="310" r="7"/>
+<circle cx="410" cy="85" r="7"/>
+
+</g>
+
+<g fill="#146b70">
+
+<circle cx="300" cy="310" r="6"/>
+<circle cx="410" cy="200" r="6"/>
+
+</g>
+
+<g font-family="Arial, sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+STRAIGHT AND CURVED SEGMENTS
+</text>
+
+<text x="55" y="340"
+font-size="15">WP 01</text>
+
+<text x="425" y="340"
+font-size="15">WP 02</text>
+
+<text x="425" y="90"
+font-size="15">WP 03</text>
+
+<text x="150" y="290"
+font-size="16">Straight leg</text>
+
+<text x="245" y="250"
+font-size="18"
+fill="#2563eb">R</text>
+
+<text x="445" y="245"
+font-size="16">Curved segment</text>
+
+<line x1="440" y1="250"
+x2="380" y2="270"
+stroke="#17324d"/>
+
+<text x="440" y="185"
+font-size="15">Fim da curva</text>
+
+<text x="210" y="340"
+font-size="15">Início da curva</text>
+
+<text x="380" y="390"
+text-anchor="middle"
+font-size="16">
+Linha tracejada: geometria dos waypoints.
+</text>
+
+<text x="380" y="412"
+text-anchor="middle"
+font-size="16">
+Linha contínua: trajetória planejada com curva.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 60 — Representação conceitual
+de uma derrota contendo segmentos
+retos e curvos.
+</figcaption>
+
+</figure>
+
+
+<h3>
+51.3. Turn Radius
+</h3>
+
+<p>
+O raio de guinada utilizado
+no planejamento deve ser compatível
+com as características do navio
+e com as condições previstas
+para a manobra.
+</p>
+
+<p>
+O Bridge Procedures Guide,
+na seção 3.4.4,
+inclui o Turn Radius
+entre as informações
+relacionadas às características
+do navio que devem ser verificadas.
+</p>
+
+<p>
+A existência de uma curva
+graficamente representada
+no ECDIS não demonstra
+que o navio seja capaz
+de executá-la nas condições
+reais da passagem.
+</p>
+
+
+<h3>
+51.4. Relação entre velocidade,
+raio e taxa de guinada
+</h3>
+
+<p>
+Para compreender a geometria
+de uma trajetória circular,
+pode-se utilizar a relação cinemática:
+</p>
+
+<div class="destaque">
+
+<p>
+<strong>
+ω = V / R
+</strong>
+</p>
+
+<ul>
+
+<li>
+ω — velocidade angular
+em radianos por segundo.
+</li>
+
+<li>
+V — velocidade tangencial
+em metros por segundo.
+</li>
+
+<li>
+R — raio da trajetória
+em metros.
+</li>
+
+</ul>
+
+<p>
+Utilizando velocidade em nós,
+raio em milhas náuticas
+e taxa angular em graus por minuto:
+</p>
+
+<p>
+<strong>
+ROT ≈ 0,955 × V / R
+</strong>
+</p>
+
+</div>
+
+<p>
+Essa expressão é uma relação
+cinemática complementar,
+não uma fórmula de desempenho
+estabelecida pela MSC.530(106).
+</p>
+
+
+<h3>
+51.5. Exemplo numérico
+</h3>
+
+<p>
+Considere uma trajetória circular
+planejada com:
+</p>
+
+<ul>
+
+<li>Velocidade: 8 nós.</li>
+
+<li>Raio: 0,25 milha náutica.</li>
+
+</ul>
+
+<p>
+ROT ≈ 0,955 × 8 / 0,25
+</p>
+
+<p>
+<strong>
+ROT ≈ 30,6°/min
+</strong>
+</p>
+
+<p>
+O resultado representa
+a taxa angular da trajetória
+circular idealizada.
+</p>
+
+<p>
+Na presença de corrente,
+ângulo de deriva
+ou outras influências,
+a taxa de alteração
+da direção da trajetória
+pode diferir da taxa
+de alteração do aproamento.
+</p>
+
+<p>
+Portanto, esse cálculo
+não substitui a avaliação
+das características
+de manobrabilidade do navio.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção do Prático
+</h3>
+
+<p>
+O raio planejado no ECDIS
+não deve ser confundido
+com uma garantia
+do raio efetivamente
+descrito pelo navio.
+</p>
+
+<p>
+A resolução exige
+a possibilidade de planejar
+segmentos curvos,
+mas não estabelece
+um raio universal de guinada.
+</p>
+
+</div>
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Route Leg</strong> —
+Trecho da derrota.
+</li>
+
+<li>
+<strong>Straight Segment</strong> —
+Segmento reto.
+</li>
+
+<li>
+<strong>Curved Segment</strong> —
+Segmento curvo.
+</li>
+
+<li>
+<strong>Turn Radius</strong> —
+Raio de guinada.
+</li>
+
+<li>
+<strong>Rate of Turn — ROT</strong> —
+Taxa de guinada.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seção 11.3.1;
+Bridge Procedures Guide,
+6ª edição, seção 3.4.4.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 52 — WAYPOINTS
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-waypoints"
+data-topico-id="ecdis-waypoints"
+>
+
+<h2>
+52. Waypoint Management
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.3.2 da MSC.530(106)
+estabelece que deve ser possível
+modificar uma derrota planejada
+por meios alfanuméricos
+e gráficos.
+</p>
+
+<p>
+A resolução identifica
+expressamente três operações:
+</p>
+
+<ul>
+
+<li>
+Adicionar waypoints à derrota.
+</li>
+
+<li>
+Excluir waypoints da derrota.
+</li>
+
+<li>
+Modificar a posição
+de um waypoint.
+</li>
+
+</ul>
+
+
+<h3>
+52.1. Alphanumeric Adjustment
+</h3>
+
+<p>
+A modificação alfanumérica
+permite trabalhar com os valores
+associados às posições planejadas,
+como latitude e longitude.
+</p>
+
+<p>
+É especialmente útil
+quando as posições são obtidas
+de documentos,
+planos previamente elaborados
+ou informações de navegação
+que fornecem coordenadas.
+</p>
+
+
+<h3>
+52.2. Graphical Adjustment
+</h3>
+
+<p>
+A modificação gráfica
+permite alterar a geometria
+da derrota diretamente
+na apresentação cartográfica.
+</p>
+
+<p>
+A alteração de um waypoint
+pode modificar simultaneamente
+os trechos que chegam
+e que partem daquela posição.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 350"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p6-waypoint-titulo"
+>
+
+<title id="ecdis-p6-waypoint-titulo">
+Alteração gráfica de um waypoint
+</title>
+
+<rect x="5" y="5"
+width="750" height="340"
+rx="12" fill="#f1f5f9"
+stroke="#94a3b8"/>
+
+<rect x="25" y="60"
+width="710" height="230"
+fill="#dcebf2"
+stroke="#94a3b8"/>
+
+<!-- DERROTA ORIGINAL -->
+
+<polyline
+points="100,235 380,100 660,235"
+fill="none"
+stroke="#64748b"
+stroke-width="3"
+stroke-dasharray="8 5"/>
+
+<!-- DERROTA MODIFICADA -->
+
+<polyline
+points="100,235 380,195 660,235"
+fill="none"
+stroke="#9d174d"
+stroke-width="4"/>
+
+<line x1="380" y1="115"
+x2="380" y2="175"
+stroke="#2563eb"
+stroke-width="3"/>
+
+<path d="M380 185 L372 170
+H388 Z"
+fill="#2563eb"/>
+
+<g fill="#ffffff"
+stroke="#17324d"
+stroke-width="2">
+
+<circle cx="100" cy="235" r="7"/>
+<circle cx="380" cy="100" r="7"/>
+<circle cx="380" cy="195" r="7"/>
+<circle cx="660" cy="235" r="7"/>
+
+</g>
+
+<g font-family="Arial, sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+GRAPHICAL WAYPOINT ADJUSTMENT
+</text>
+
+<text x="65" y="265"
+font-size="16">WP 01</text>
+
+<text x="395" y="95"
+font-size="16">WP 02 original</text>
+
+<text x="395" y="190"
+font-size="16">WP 02 modificado</text>
+
+<text x="620" y="265"
+font-size="16">WP 03</text>
+
+<text x="380" y="320"
+text-anchor="middle"
+font-size="16">
+A alteração modifica os dois trechos adjacentes.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 61 — Efeito da alteração
+da posição de um waypoint
+sobre os segmentos adjacentes.
+</figcaption>
+
+</figure>
+
+
+<h3>
+52.3. Consequências da modificação
+</h3>
+
+<p>
+A alteração da posição
+de um waypoint pode modificar:
+</p>
+
+<ul>
+
+<li>
+Os rumos planejados.
+</li>
+
+<li>
+As distâncias dos trechos.
+</li>
+
+<li>
+A geometria das guinadas.
+</li>
+
+<li>
+A proximidade de perigos.
+</li>
+
+<li>
+A passagem por áreas especiais.
+</li>
+
+<li>
+Os horários estimados
+de chegada aos pontos seguintes.
+</li>
+
+</ul>
+
+<p>
+Por esse motivo,
+a seção 3.4.9
+do Bridge Procedures Guide
+destaca a importância
+de executar uma verificação
+completa da derrota
+após sua modificação.
+</p>
+
+
+<h3>
+52.4. Transferência de posições
+</h3>
+
+<p>
+A seção 3.4.10
+do Bridge Procedures Guide
+orienta que, durante a transferência
+de posições e informações
+sobre perigos entre cartas
+e equipamentos diferentes,
+sejam consideradas
+as correções necessárias
+relacionadas ao datum geodésico.
+</p>
+
+<p>
+A coincidência dos valores
+numéricos de latitude e longitude
+não garante a coincidência
+da posição geográfica
+quando os sistemas de referência
+são diferentes.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A MSC.530(106) exige
+as duas formas de modificação:
+alfanumérica e gráfica.
+</p>
+
+<p>
+Não limita o ajuste
+da derrota à alteração
+manual de coordenadas,
+nem exclusivamente
+à manipulação gráfica.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seção 11.3.2;
+Bridge Procedures Guide,
+seções 3.4.9 e 3.4.10,
+página 55.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 53 — DERROTAS ALTERNATIVAS
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-alternative-routes"
+data-topico-id="ecdis-alternative-routes"
+>
+
+<h2>
+53. Alternative Routes
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.3.3 da MSC.530(106)
+estabelece que deve ser possível
+planejar uma ou mais
+derrotas alternativas,
+além da derrota selecionada.
+</p>
+
+<p>
+A derrota selecionada
+deve ser claramente distinguível
+das demais.
+</p>
+
+
+<h3>
+53.1. Finalidade operacional
+</h3>
+
+<p>
+A elaboração de derrotas
+alternativas permite
+avaliar diferentes opções
+de navegação,
+considerando mudanças
+nas condições previstas.
+</p>
+
+<p>
+Em águas restritas,
+essas alternativas podem estar
+relacionadas à disponibilidade
+de canais,
+restrições temporárias,
+áreas de fundeio
+ou modificações
+das condições de acesso.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 420"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p6-alternativas-titulo"
+>
+
+<title id="ecdis-p6-alternativas-titulo">
+Derrota selecionada e derrotas alternativas
+</title>
+
+<rect x="5" y="5"
+width="750" height="410"
+rx="12" fill="#f1f5f9"
+stroke="#94a3b8"/>
+
+<rect x="25" y="60"
+width="710" height="300"
+fill="#dcebf2"
+stroke="#526d82"/>
+
+<ellipse cx="385" cy="205"
+rx="95" ry="55"
+fill="#c9b58e"
+stroke="#735c35"/>
+
+<polyline
+points="65,300 225,260 270,105
+510,105 690,65"
+fill="none"
+stroke="#9d174d"
+stroke-width="5"/>
+
+<polyline
+points="65,300 260,315 520,315
+650,200 690,65"
+fill="none"
+stroke="#64748b"
+stroke-width="3"
+stroke-dasharray="9 5"/>
+
+<polyline
+points="65,300 120,100 520,80 690,65"
+fill="none"
+stroke="#2563eb"
+stroke-width="2"
+stroke-dasharray="5 5"/>
+
+<g font-family="Arial, sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+SELECTED AND ALTERNATIVE ROUTES
+</text>
+
+<text x="385" y="210"
+text-anchor="middle"
+font-size="16">
+Área não navegável
+</text>
+
+<text x="315" y="130"
+font-size="16"
+font-weight="bold"
+fill="#9d174d">
+Derrota selecionada
+</text>
+
+<text x="330" y="340"
+font-size="16">
+Alternativa 1
+</text>
+
+<text x="135" y="85"
+font-size="16"
+fill="#2563eb">
+Alternativa 2
+</text>
+
+<text x="380" y="390"
+text-anchor="middle"
+font-size="15">
+Cores ilustrativas; não constituem simbologia oficial.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 62 — Distinção visual
+entre uma derrota selecionada
+e duas derrotas alternativas.
+</figcaption>
+
+</figure>
+
+
+<h3>
+53.2. Seleção não equivale à aprovação
+</h3>
+
+<p>
+A seleção de uma derrota
+no equipamento
+não constitui, por si só,
+a aprovação operacional
+da passagem.
+</p>
+
+<p>
+As derrotas alternativas
+devem ser avaliadas
+considerando os requisitos
+de segurança aplicáveis
+às condições em que
+poderão ser utilizadas.
+</p>
+
+
+<h3>
+53.3. Reutilização de derrotas
+</h3>
+
+<p>
+O Bridge Procedures Guide
+orienta que uma derrota
+anteriormente utilizada
+seja novamente verificada
+antes de sua reutilização.
+</p>
+
+<p>
+Mudanças nas informações
+cartográficas,
+nas características do navio
+ou nas condições da passagem
+podem tornar inadequado
+um planejamento anterior.
+</p>
+
+<p>
+O guia também recomenda
+retirar da apresentação
+as derrotas antigas
+ou anteriores,
+evitando confusão visual.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A possibilidade de elaborar
+derrotas alternativas
+não elimina o requisito
+de distinguir claramente
+a derrota selecionada.
+</p>
+
+<p>
+Uma derrota utilizada
+com sucesso em viagem anterior
+não deve ser considerada
+automaticamente segura
+para uma nova viagem.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seção 11.3.3;
+Bridge Procedures Guide,
+seção 3.4.4.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 54 — PROXIMIDADE DO SAFETY CONTOUR
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-planning-safety-contour"
+data-topico-id="ecdis-planning-safety-contour"
+>
+
+<h2>
+54. Route Planning — Safety Contour Indication
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.3.4 da MSC.530(106)
+estabelece que deve ser fornecida
+uma indicação gráfica
+quando o navegante planejar
+uma derrota que passe
+a uma distância inferior
+à especificada pelo usuário
+em relação ao Safety Contour
+do próprio navio.
+</p>
+
+<p>
+O requisito não se limita
+à identificação de um cruzamento
+efetivo do contorno.
+</p>
+
+<p>
+A proximidade inferior
+à distância especificada
+também constitui condição
+para a indicação gráfica.
+</p>
+
+
+<h3>
+54.1. Distância especificada pelo usuário
+</h3>
+
+<p>
+A distância utilizada
+na verificação
+é um parâmetro selecionado
+pelo usuário.
+</p>
+
+<p>
+A seção 11.3.4 não estabelece
+um valor universal
+para essa distância.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 410"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p6-proximidade-titulo"
+>
+
+<title id="ecdis-p6-proximidade-titulo">
+Indicação gráfica por proximidade
+do Safety Contour
+</title>
+
+<rect x="5" y="5"
+width="750" height="400"
+rx="12" fill="#f1f5f9"
+stroke="#94a3b8"/>
+
+<rect x="25" y="60"
+width="710" height="285"
+fill="#ffffff"
+stroke="#526d82"/>
+
+<rect x="25" y="60"
+width="220" height="285"
+fill="#a5cfe8"/>
+
+<rect x="245" y="60"
+width="120" height="285"
+fill="#e6a23c"
+fill-opacity="0.25"/>
+
+<line x1="245" y1="60"
+x2="245" y2="345"
+stroke="#17324d"
+stroke-width="5"/>
+
+<line x1="365" y1="60"
+x2="365" y2="345"
+stroke="#b45309"
+stroke-width="2"
+stroke-dasharray="7 5"/>
+
+<polyline
+points="500,325 315,200 500,80"
+fill="none"
+stroke="#9d174d"
+stroke-width="4"/>
+
+<circle cx="315" cy="200"
+r="9" fill="#b91c1c"
+stroke="#ffffff"
+stroke-width="2"/>
+
+<g font-family="Arial, sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="21" font-weight="bold">
+SAFETY CONTOUR PROXIMITY
+</text>
+
+<text x="135" y="190"
+text-anchor="middle"
+font-size="18">
+Águas rasas
+</text>
+
+<text x="260" y="90"
+font-size="15">Safety Contour</text>
+
+<line x1="245" y1="280"
+x2="365" y2="280"
+stroke="#17324d"
+stroke-width="2"/>
+
+<path d="M245 280 L255 275
+V285 Z"
+fill="#17324d"/>
+
+<path d="M365 280 L355 275
+V285 Z"
+fill="#17324d"/>
+
+<text x="305" y="305"
+text-anchor="middle"
+font-size="14">60 m</text>
+
+<line x1="245" y1="200"
+x2="305" y2="200"
+stroke="#b91c1c"
+stroke-width="2"/>
+
+<text x="275" y="190"
+text-anchor="middle"
+font-size="14">35 m</text>
+
+<text x="420" y="190"
+font-size="17"
+font-weight="bold"
+fill="#991b1b">
+Indicação gráfica
+</text>
+
+<line x1="410" y1="195"
+x2="325" y2="200"
+stroke="#b91c1c"/>
+
+<text x="380" y="375"
+text-anchor="middle"
+font-size="17" font-weight="bold">
+A derrota não precisa cruzar o contorno.
+</text>
+
+<text x="380" y="395"
+text-anchor="middle"
+font-size="13">
+Representação conceitual da seção 11.3.4.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 63 — Derrota planejada
+a uma distância inferior
+à especificada pelo usuário
+em relação ao Safety Contour,
+sem cruzamento efetivo do contorno.
+</figcaption>
+
+</figure>
+
+
+<h3>
+54.2. Exemplo de aplicação
+</h3>
+
+<p>
+Considere uma distância
+de verificação configurada
+em 60 metros.
+</p>
+
+<p>
+Caso determinado trecho
+da derrota passe a 35 metros
+do Safety Contour,
+a condição prevista
+na seção 11.3.4 estará presente.
+</p>
+
+<p>
+O ECDIS deverá fornecer
+uma indicação gráfica,
+ainda que a derrota
+permaneça do lado
+considerado navegável
+do contorno.
+</p>
+
+
+<h3>
+54.3. Consideração da exatidão hidrográfica
+</h3>
+
+<p>
+Conforme estudado na Parte 5,
+a seção 11.3.6 estabelece
+a possibilidade de selecionar
+a consideração das informações
+de exatidão hidrográfica
+relevantes nessa indicação.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A seção 11.3.4
+estabelece uma
+<strong>Graphical Indication</strong>
+durante o planejamento.
+</p>
+
+<p>
+Não deve ser confundida
+com o requisito de alarme
+durante o monitoramento
+previsto na seção 11.4.3.
+</p>
+
+<p>
+Indication e Alarm
+não são termos equivalentes
+na classificação normativa.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106),
+seções 11.3.4 e 11.3.6.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 55 — ÁREAS E OBJETOS PONTUAIS
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-planning-areas-objects"
+data-topico-id="ecdis-planning-areas-objects"
+>
+
+<h2>
+55. Route Planning — Areas and Point Objects
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.3.5 da MSC.530(106)
+amplia a verificação
+da derrota planejada
+para outras categorias
+de informações cartográficas.
+</p>
+
+<p>
+O requisito abrange
+tanto áreas geográficas
+quanto objetos pontuais.
+</p>
+
+
+<h3>
+55.1. Áreas geográficas
+</h3>
+
+<p>
+Deve ser fornecida
+uma indicação gráfica
+quando a derrota planejada
+passar a uma distância inferior
+à especificada pelo usuário
+em relação ao limite
+de uma categoria selecionável
+de área proibida
+ou de área geográfica
+para a qual existam
+condições especiais.
+</p>
+
+
+<h3>
+55.2. Point Objects
+</h3>
+
+<p>
+Também deve ser fornecida
+uma indicação gráfica
+quando a derrota planejada
+passar a uma distância inferior
+à especificada pelo usuário
+em relação a uma categoria
+selecionável de objetos pontuais.
+</p>
+
+<p>
+A resolução apresenta
+como exemplos:
+</p>
+
+<ul>
+
+<li>
+Auxílios fixos à navegação.
+</li>
+
+<li>
+Auxílios flutuantes à navegação.
+</li>
+
+<li>
+Perigos isolados.
+</li>
+
+</ul>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 420"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p6-objetos-titulo"
+>
+
+<title id="ecdis-p6-objetos-titulo">
+Verificação de áreas e objetos pontuais
+</title>
+
+<rect x="5" y="5"
+width="750" height="410"
+rx="12" fill="#f1f5f9"
+stroke="#94a3b8"/>
+
+<rect x="25" y="60"
+width="710" height="300"
+fill="#dcebf2"
+stroke="#526d82"/>
+
+<!-- ÁREA ESPECIAL -->
+
+<rect x="70" y="90"
+width="200" height="140"
+fill="#e6a23c"
+fill-opacity="0.2"
+stroke="#b45309"
+stroke-width="2"
+stroke-dasharray="7 4"/>
+
+<rect x="95" y="115"
+width="150" height="90"
+fill="#e6a23c"
+fill-opacity="0.4"
+stroke="#b45309"
+stroke-width="2"/>
+
+<!-- OBJETO PONTUAL -->
+
+<circle cx="545" cy="235"
+r="60" fill="#b91c1c"
+fill-opacity="0.12"
+stroke="#b91c1c"
+stroke-dasharray="6 4"/>
+
+<circle cx="545" cy="235"
+r="7" fill="#b91c1c"/>
+
+<!-- DERROTA -->
+
+<polyline
+points="40,310 285,215 500,205 720,100"
+fill="none"
+stroke="#9d174d"
+stroke-width="4"/>
+
+<circle cx="285" cy="215"
+r="8" fill="#b91c1c"/>
+
+<circle cx="500" cy="205"
+r="8" fill="#b91c1c"/>
+
+<g font-family="Arial, sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+AREAS AND POINT OBJECTS
+</text>
+
+<text x="170" y="155"
+text-anchor="middle"
+font-size="16">Área especial</text>
+
+<text x="170" y="180"
+text-anchor="middle"
+font-size="14">Limite geográfico</text>
+
+<text x="545" y="315"
+text-anchor="middle"
+font-size="16">Perigo pontual</text>
+
+<text x="305" y="185"
+font-size="15">Derrota planejada</text>
+
+<text x="380" y="390"
+text-anchor="middle"
+font-size="16">
+A verificação considera limites de áreas e objetos.
+</text>
+
+<text x="380" y="408"
+text-anchor="middle"
+font-size="12">
+Faixas e círculos são representações didáticas.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 64 — Verificação conceitual
+da proximidade da derrota
+em relação a uma área especial
+e a um objeto pontual.
+</figcaption>
+
+</figure>
+
+
+<h3>
+55.3. Categorias selecionáveis
+</h3>
+
+<p>
+As categorias selecionáveis
+utilizadas nessa verificação
+devem corresponder
+às seleções do usuário
+para a apresentação dos objetos
+e devem estar fundamentadas
+nos padrões da IHO.
+</p>
+
+<p>
+Esse requisito estabelece
+uma relação entre
+a seleção das categorias
+de apresentação
+e as categorias consideradas
+na funcionalidade prevista
+pela seção 11.3.5.
+</p>
+
+
+<h3>
+55.4. Permanent Indication
+</h3>
+
+<p>
+A MSC.530(106) estabelece
+que deve existir
+uma indicação permanente
+quando qualquer categoria
+selecionável estiver desmarcada.
+</p>
+
+<p>
+Os detalhes das categorias
+desmarcadas devem estar
+disponíveis sob demanda.
+</p>
+
+<div class="destaque">
+
+<h3>
+Dois requisitos distintos
+</h3>
+
+<ul>
+
+<li>
+Indicação permanente
+da existência de categorias
+desmarcadas.
+</li>
+
+<li>
+Disponibilidade sob demanda
+dos detalhes dessas categorias.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+A resolução não determina
+que todos os detalhes
+das categorias desmarcadas
+permaneçam continuamente
+exibidos na tela.
+</p>
+
+<p>
+O requisito permanente
+refere-se à indicação
+da condição de desmarcação.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 380"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p6-selecao-titulo"
+>
+
+<title id="ecdis-p6-selecao-titulo">
+Indicação permanente de categorias desmarcadas
+</title>
+
+<rect x="5" y="5"
+width="750" height="370"
+rx="12" fill="#f1f5f9"
+stroke="#94a3b8"/>
+
+<g font-family="Arial, sans-serif">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="21" font-weight="bold"
+fill="#17324d">
+USER-SELECTABLE CATEGORIES
+</text>
+
+<rect x="25" y="65"
+width="340" height="250"
+rx="8" fill="#ffffff"
+stroke="#94a3b8"/>
+
+<rect x="395" y="65"
+width="340" height="250"
+rx="8" fill="#ffffff"
+stroke="#94a3b8"/>
+
+<g fill="#17324d"
+font-size="17">
+
+<text x="45" y="100"
+font-weight="bold">
+Categorias selecionáveis
+</text>
+
+<text x="85" y="145">
+Restricted areas
+</text>
+
+<text x="85" y="185">
+Isolated dangers
+</text>
+
+<text x="85" y="225">
+Floating aids
+</text>
+
+<text x="85" y="265">
+Military practice areas
+</text>
+
+</g>
+
+<g fill="#146b70">
+
+<rect x="45" y="128"
+width="22" height="22" rx="3"/>
+
+<rect x="45" y="168"
+width="22" height="22" rx="3"/>
+
+<rect x="45" y="208"
+width="22" height="22" rx="3"/>
+
+</g>
+
+<g fill="none"
+stroke="#ffffff"
+stroke-width="3">
+
+<path d="M49 138 L54 144 L63 132"/>
+
+<path d="M49 178 L54 184 L63 172"/>
+
+<path d="M49 218 L54 224 L63 212"/>
+
+</g>
+
+<rect x="45" y="248"
+width="22" height="22"
+rx="3" fill="#ffffff"
+stroke="#b45309"
+stroke-width="2"/>
+
+<rect x="415" y="90"
+width="300" height="80"
+rx="6" fill="#fef3c7"
+stroke="#b45309"/>
+
+<g fill="#92400e"
+text-anchor="middle">
+
+<text x="565" y="120"
+font-size="17" font-weight="bold">
+PERMANENT INDICATION
+</text>
+
+<text x="565" y="145"
+font-size="16">
+Categoria desmarcada
+</text>
+
+</g>
+
+<rect x="415" y="190"
+width="300" height="95"
+rx="6" fill="#e2e8f0"/>
+
+<g fill="#17324d"
+text-anchor="middle">
+
+<text x="565" y="220"
+font-size="17" font-weight="bold">
+Details on demand
+</text>
+
+<text x="565" y="250"
+font-size="15">
+Military practice areas
+</text>
+
+<text x="380" y="350"
+font-size="14">
+Interface hipotética — não representa modelo comercial.
+</text>
+
+</g>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 65 — Representação didática
+da indicação permanente
+de uma categoria desmarcada
+e da disponibilidade
+dos respectivos detalhes sob demanda.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+Não confundir
+uma categoria desmarcada
+com a inexistência
+de objetos daquela categoria
+na região navegada.
+</p>
+
+<p>
+A ausência de uma indicação
+relacionada a determinado objeto
+pode depender
+das seleções efetuadas
+pelo usuário.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seção 11.3.5.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 56 — APÊNDICE 4
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-special-conditions-areas"
+data-topico-id="ecdis-special-conditions-areas"
+>
+
+<h2>
+56. Areas for Which Special Conditions Exist
+</h2>
+
+<div class="widget">
+
+<p>
+O Apêndice 4 da MSC.530(106)
+apresenta as áreas
+para as quais existem
+condições especiais
+e que devem ser detectadas
+pelo ECDIS,
+com fornecimento
+de alerta ou indicação
+nas condições previstas
+pela resolução.
+</p>
+
+
+<h3>
+56.1. Relação das áreas
+</h3>
+
+<div class="destaque">
+
+<h4>
+1. Traffic Separation Zone
+</h4>
+
+<p>
+Zona de separação de tráfego.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<h4>
+2. Inshore Traffic Zone
+</h4>
+
+<p>
+Zona de tráfego costeiro.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<h4>
+3. Restricted Area
+</h4>
+
+<p>
+Área restrita.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<h4>
+4. Caution Area
+</h4>
+
+<p>
+Área de precaução.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<h4>
+5. Offshore Production Area
+</h4>
+
+<p>
+Área de produção offshore.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<h4>
+6. Areas to be Avoided
+</h4>
+
+<p>
+Áreas a serem evitadas.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<h4>
+7. User Defined Areas to be Avoided
+</h4>
+
+<p>
+Áreas a serem evitadas
+definidas pelo usuário.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<h4>
+8. Military Practice Area
+</h4>
+
+<p>
+Área de exercícios militares.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<h4>
+9. Seaplane Landing Area
+</h4>
+
+<p>
+Área de pouso de hidroaviões.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<h4>
+10. Submarine Transit Lane
+</h4>
+
+<p>
+Faixa de trânsito de submarinos.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<h4>
+11. Anchorage Area
+</h4>
+
+<p>
+Área de fundeio.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<h4>
+12. Marine Farm/Aquaculture
+</h4>
+
+<p>
+Área de cultivo marinho
+ou aquicultura.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<h4>
+13. Particularly Sensitive Sea Area
+— PSSA
+</h4>
+
+<p>
+Área marítima particularmente sensível.
+</p>
+
+</div>
+
+
+<h3>
+56.2. Interpretação operacional
+</h3>
+
+<p>
+A inclusão de determinada área
+no Apêndice 4
+não significa necessariamente
+que toda navegação
+em seu interior seja proibida.
+</p>
+
+<p>
+As condições aplicáveis
+dependem da natureza
+da área e das regras
+que disciplinam sua utilização.
+</p>
+
+<p>
+Uma área de fundeio,
+por exemplo,
+possui finalidade operacional
+diferente de uma área
+de exercícios militares
+ou de uma área a ser evitada.
+</p>
+
+<p>
+A indicação produzida
+pelo ECDIS deve motivar
+a avaliação das informações
+e das condições aplicáveis.
+</p>
+
+
+<h3>
+56.3. Precisão das referências normativas
+</h3>
+
+<p>
+O texto introdutório
+do Apêndice 4
+da MSC.530(106)
+faz referência expressa
+às seções 11.3.7 e 11.4.4.
+</p>
+
+<p>
+Entretanto, no corpo
+da resolução,
+a seção 11.3.5
+contém o requisito específico
+de indicação gráfica
+relacionado à proximidade
+de áreas geográficas
+com condições especiais.
+</p>
+
+<p>
+A seção 11.3.7
+trata da verificação
+completa da derrota.
+</p>
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção à redação da resolução
+</h3>
+
+<p>
+Existe uma diferença
+entre a referência cruzada
+apresentada no Apêndice 4
+e a localização do requisito
+específico de proximidade
+de áreas no corpo da resolução.
+</p>
+
+<p>
+Para questões de reprodução literal,
+deve-se preservar
+a numeração efetivamente
+apresentada na publicação.
+</p>
+
+<p>
+Para questões conceituais,
+deve-se identificar
+o conteúdo de cada seção
+separadamente.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106),
+Apêndice 4 e seções
+11.3.5, 11.3.7 e 11.4.4.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 57 — CROSS TRACK LIMIT
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-cross-track-limit"
+data-topico-id="ecdis-cross-track-limit"
+>
+
+<h2>
+57. Cross Track Limit — Limite de desvio lateral
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.3.8 da MSC.530(106)
+estabelece que deve ser possível
+ao navegante especificar
+um limite de desvio lateral
+em relação à derrota planejada.
+</p>
+
+<p>
+A ultrapassagem desse limite
+deve estar associada
+à ativação automática
+de um Off-track Alarm.
+</p>
+
+
+<h3>
+57.1. Cross Track Distance — XTD
+</h3>
+
+<p>
+O Bridge Procedures Guide
+orienta que seja estabelecida
+uma distância transversal
+máxima aceitável
+para cada trecho da derrota.
+</p>
+
+<p>
+Esse valor deve ser adequado
+à região navegada
+e atender aos requisitos
+estabelecidos no SMS.
+</p>
+
+
+<h3>
+57.2. Cross Track Error — XTE
+</h3>
+
+<p>
+O Cross Track Error
+representa o afastamento
+transversal da posição
+do navio em relação
+à trajetória de referência.
+</p>
+
+<p>
+Deve-se distinguir
+o desvio efetivamente existente
+do limite de desvio
+estabelecido no planejamento.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 420"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p6-xtd-titulo"
+>
+
+<title id="ecdis-p6-xtd-titulo">
+Diferença entre Cross Track Distance
+e Cross Track Error
+</title>
+
+<rect x="5" y="5"
+width="750" height="410"
+rx="12" fill="#f1f5f9"
+stroke="#94a3b8"/>
+
+<rect x="25" y="60"
+width="710" height="300"
+fill="#dcebf2"
+stroke="#94a3b8"/>
+
+<!-- CORREDOR -->
+
+<rect x="45" y="110"
+width="670" height="200"
+fill="#146b70"
+fill-opacity="0.12"/>
+
+<line x1="45" y1="110"
+x2="715" y2="110"
+stroke="#146b70"
+stroke-width="2"
+stroke-dasharray="7 4"/>
+
+<line x1="45" y1="310"
+x2="715" y2="310"
+stroke="#146b70"
+stroke-width="2"
+stroke-dasharray="7 4"/>
+
+<line x1="45" y1="210"
+x2="715" y2="210"
+stroke="#9d174d"
+stroke-width="4"/>
+
+<!-- NAVIO -->
+
+<path d="M440 140
+L455 152 L440 164
+L400 164 L400 140 Z"
+fill="#17324d"
+stroke="#ffffff"
+stroke-width="2"/>
+
+<!-- XTE -->
+
+<line x1="425" y1="152"
+x2="425" y2="210"
+stroke="#2563eb"
+stroke-width="3"/>
+
+<!-- XTD -->
+
+<line x1="160" y1="110"
+x2="160" y2="210"
+stroke="#17324d"
+stroke-width="2"/>
+
+<line x1="160" y1="210"
+x2="160" y2="310"
+stroke="#17324d"
+stroke-width="2"/>
+
+<g font-family="Arial, sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+CROSS TRACK LIMIT × CROSS TRACK ERROR
+</text>
+
+<text x="175" y="160"
+font-size="17">XTD</text>
+
+<text x="175" y="265"
+font-size="17">XTD</text>
+
+<text x="440" y="190"
+font-size="17"
+fill="#2563eb"
+font-weight="bold">
+XTE
+</text>
+
+<text x="550" y="200"
+font-size="16">Planned route</text>
+
+<text x="500" y="95"
+font-size="15">Limite lateral</text>
+
+<text x="500" y="335"
+font-size="15">Limite lateral</text>
+
+<text x="380" y="390"
+text-anchor="middle"
+font-size="17" font-weight="bold">
+XTD: limite planejado — XTE: desvio existente.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 66 — Distinção entre
+a distância transversal máxima
+planejada e o desvio transversal
+da posição do próprio navio.
+</figcaption>
+
+</figure>
+
+
+<h3>
+57.3. Configuração por trecho
+</h3>
+
+<p>
+Uma derrota pode atravessar
+regiões com diferentes
+restrições de espaço.
+</p>
+
+<p>
+O Bridge Procedures Guide
+recomenda que o XTD
+seja adequado a cada trecho.
+</p>
+
+<p>
+A utilização indiscriminada
+de um único valor
+para toda a viagem
+pode resultar em limites
+inadequados para determinadas
+regiões navegadas.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 400"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p6-corredores-titulo"
+>
+
+<title id="ecdis-p6-corredores-titulo">
+Corredores de navegação
+com diferentes larguras por trecho
+</title>
+
+<rect x="5" y="5"
+width="750" height="390"
+rx="12" fill="#f1f5f9"
+stroke="#94a3b8"/>
+
+<rect x="25" y="60"
+width="710" height="285"
+fill="#dcebf2"
+stroke="#94a3b8"/>
+
+<!-- MARGENS DO CANAL -->
+
+<path d="M25 60 H735 V155
+H495 L265 100 H25 Z"
+fill="#c9b58e"/>
+
+<path d="M25 345 H735 V250
+H495 L265 305 H25 Z"
+fill="#c9b58e"/>
+
+<!-- CORREDOR PLANEJADO -->
+
+<path d="M40 125 H265
+L495 180 H720 V225
+H495 L265 280 H40 Z"
+fill="#146b70"
+fill-opacity="0.18"
+stroke="#146b70"
+stroke-width="2"
+stroke-dasharray="6 4"/>
+
+<line x1="40" y1="202.5"
+x2="720" y2="202.5"
+stroke="#9d174d"
+stroke-width="4"/>
+
+<g font-family="Arial, sans-serif"
+fill="#17324d"
+text-anchor="middle">
+
+<text x="380" y="35"
+font-size="22" font-weight="bold">
+LEG-SPECIFIC CROSS TRACK DISTANCE
+</text>
+
+<text x="145" y="165"
+font-size="17">Leg 1</text>
+
+<text x="380" y="165"
+font-size="17">Leg 2</text>
+
+<text x="610" y="170"
+font-size="17">Leg 3</text>
+
+<text x="145" y="250"
+font-size="16">XTD maior</text>
+
+<text x="610" y="240"
+font-size="15">XTD menor</text>
+
+<text x="380" y="375"
+font-size="16" font-weight="bold">
+Os limites devem refletir as condições de cada trecho.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 67 — Representação conceitual
+da redução da largura
+do corredor planejado
+em uma região de maior restrição lateral.
+</figcaption>
+
+</figure>
+
+
+<h3>
+57.4. Exemplo numérico
+</h3>
+
+<p>
+Considere um limite
+de desvio lateral
+de 40 metros.
+</p>
+
+<p>
+Durante o monitoramento,
+o navio apresenta
+um desvio transversal
+de 25 metros.
+</p>
+
+<p>
+O limite ainda não foi ultrapassado.
+</p>
+
+<p>
+Caso o desvio aumente
+para 45 metros,
+estará presente a condição
+de ultrapassagem
+do limite especificado.
+</p>
+
+<p>
+O requisito de alarme
+durante essa condição
+é tratado pela seção 11.4.5,
+que será aprofundada
+na Parte 7.
+</p>
+
+
+<h3>
+57.5. XTD não equivale à distância
+de um perigo
+</h3>
+
+<p>
+O limite de desvio lateral
+é estabelecido em relação
+à derrota planejada.
+</p>
+
+<p>
+A distância de segurança
+em relação ao Safety Contour,
+aos limites de áreas
+e aos objetos pontuais
+possui referências geométricas
+diferentes.
+</p>
+
+<p>
+Esses parâmetros não devem
+ser tratados como equivalentes,
+ainda que determinados
+equipamentos possam relacioná-los
+em suas ferramentas
+de planejamento e verificação.
+</p>
+
+
+<h3>
+57.6. Dimensões do navio
+e margem residual
+</h3>
+
+<p>
+A avaliação de um corredor
+de navegação deve considerar
+que a posição de referência
+do navio não representa
+necessariamente
+toda a extensão ocupada
+pelo seu casco.
+</p>
+
+<p>
+Como exercício geométrico
+simplificado,
+considere:
+</p>
+
+<ul>
+
+<li>
+Distância da derrota
+até um limite lateral: 50 m.
+</li>
+
+<li>
+Boca do navio: 32 m.
+</li>
+
+<li>
+Desvio lateral considerado: 20 m.
+</li>
+
+</ul>
+
+<p>
+Admitindo alinhamento
+do navio com a derrota
+e posição de referência
+sobre seu plano diametral:
+</p>
+
+<p>
+Semiboca = 32 / 2 = 16 m.
+</p>
+
+<p>
+Margem geométrica = 50 − 20 − 16.
+</p>
+
+<p>
+<strong>
+Margem geométrica = 14 m.
+</strong>
+</p>
+
+<p>
+O resultado não inclui
+ângulo de deriva,
+incertezas de posicionamento,
+incertezas hidrográficas,
+efeitos de margem
+ou outras condições operacionais.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 410"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p6-margem-titulo"
+>
+
+<title id="ecdis-p6-margem-titulo">
+Margem lateral considerando
+desvio e semiboca do navio
+</title>
+
+<rect x="5" y="5"
+width="750" height="400"
+rx="12" fill="#f1f5f9"
+stroke="#94a3b8"/>
+
+<rect x="25" y="60"
+width="710" height="285"
+fill="#dcebf2"
+stroke="#94a3b8"/>
+
+<rect x="25" y="60"
+width="710" height="30"
+fill="#c9b58e"/>
+
+<line x1="25" y1="90"
+x2="735" y2="90"
+stroke="#17324d"
+stroke-width="3"/>
+
+<!-- DERROTA: 50 M DO LIMITE -->
+
+<line x1="45" y1="290"
+x2="715" y2="290"
+stroke="#9d174d"
+stroke-width="3"
+stroke-dasharray="8 5"/>
+
+<!-- NAVIO: SEMIBOCA 16 M -->
+
+<path d="M270 146 H510
+L575 210 L510 274
+H270 Z"
+fill="#526d82"
+stroke="#17324d"
+stroke-width="2"/>
+
+<line x1="270" y1="210"
+x2="575" y2="210"
+stroke="#ffffff"
+stroke-dasharray="7 5"/>
+
+<circle cx="410" cy="210"
+r="6" fill="#ffffff"
+stroke="#17324d"/>
+
+<!-- COTAS -->
+
+<g stroke="#17324d"
+stroke-width="2">
+
+<line x1="95" y1="90"
+x2="95" y2="290"/>
+
+<line x1="95" y1="90"
+x2="110" y2="90"/>
+
+<line x1="95" y1="290"
+x2="110" y2="290"/>
+
+<line x1="630" y1="90"
+x2="630" y2="146"/>
+
+<line x1="630" y1="146"
+x2="630" y2="210"/>
+
+<line x1="630" y1="210"
+x2="630" y2="290"/>
+
+</g>
+
+<g font-family="Arial, sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="21" font-weight="bold">
+GEOMETRIC LATERAL CLEARANCE
+</text>
+
+<text x="120" y="190"
+font-size="17">50 m</text>
+
+<text x="645" y="120"
+font-size="16"
+fill="#146b70"
+font-weight="bold">14 m</text>
+
+<text x="645" y="180"
+font-size="16">16 m</text>
+
+<text x="645" y="255"
+font-size="16">20 m</text>
+
+<text x="380" y="315"
+text-anchor="middle"
+font-size="16">Derrota planejada</text>
+
+<text x="380" y="370"
+text-anchor="middle"
+font-size="18" font-weight="bold">
+50 − 20 − 16 = 14 m
+</text>
+
+<text x="380" y="390"
+text-anchor="middle"
+font-size="13">
+Modelo geométrico simplificado, não critério de autorização.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 68 — Relação geométrica
+entre distância lateral disponível,
+desvio da derrota e semiboca do navio.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção do Prático
+</h3>
+
+<p>
+Permanecer dentro
+do limite de desvio
+não significa necessariamente
+que todo o casco
+esteja afastado dos perigos
+por uma margem adequada.
+</p>
+
+<p>
+O limite deve ser estabelecido
+considerando as características
+do navio e as condições
+da passagem.
+</p>
+
+</div>
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Cross Track Distance — XTD</strong> —
+Distância transversal utilizada
+como limite planejado.
+</li>
+
+<li>
+<strong>Cross Track Error — XTE</strong> —
+Desvio transversal existente.
+</li>
+
+<li>
+<strong>Cross Track Limit</strong> —
+Limite de desvio lateral.
+</li>
+
+<li>
+<strong>Off-track Alarm</strong> —
+Alarme de desvio da derrota.
+</li>
+
+<li>
+<strong>Lateral Clearance</strong> —
+Margem de afastamento lateral.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106),
+seções 11.3.8 e 11.4.5;
+Bridge Procedures Guide,
+seção 3.4.4.
+</p>
+
+<p>
+Os exemplos geométricos
+são complementações didáticas.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 58 — COMPLETE ROUTE CHECK
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-complete-route-check"
+data-topico-id="ecdis-complete-route-check"
+>
+
+<h2>
+58. Complete Route Check
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 11.3.7 da MSC.530(106)
+estabelece que deve ser possível
+executar uma verificação
+completa da derrota.
+</p>
+
+<p>
+Essa funcionalidade
+deve apoiar os processos
+de avaliação e planejamento
+de acordo com as partes
+aplicáveis da resolução
+IMO A.893(21).
+</p>
+
+<p>
+A resolução A.893(21)
+corresponde às diretrizes
+para planejamento da viagem,
+denominadas:
+</p>
+
+<p>
+<strong>
+Guidelines for Voyage Planning.
+</strong>
+</p>
+
+
+<h3>
+58.1. Apresentação dos objetos detectados
+</h3>
+
+<p>
+A MSC.530(106) estabelece
+que os objetos detectados
+devem estar disponíveis
+para revisão:
+</p>
+
+<ul>
+
+<li>
+Em forma gráfica.
+</li>
+
+<li>
+Em forma textual,
+sob demanda.
+</li>
+
+</ul>
+
+<p>
+A disponibilidade
+dos objetos detectados
+permite ao navegante
+examinar os resultados
+da verificação.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 420"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p6-check-titulo"
+>
+
+<title id="ecdis-p6-check-titulo">
+Revisão gráfica e textual
+dos objetos detectados
+</title>
+
+<rect x="5" y="5"
+width="750" height="410"
+rx="12" fill="#f1f5f9"
+stroke="#94a3b8"/>
+
+<rect x="25" y="60"
+width="390" height="300"
+fill="#dcebf2"
+stroke="#526d82"/>
+
+<rect x="430" y="60"
+width="305" height="300"
+rx="5" fill="#ffffff"
+stroke="#94a3b8"/>
+
+<polyline
+points="55,320 165,250 250,150 390,85"
+fill="none"
+stroke="#9d174d"
+stroke-width="4"/>
+
+<rect x="100" y="110"
+width="130" height="105"
+fill="#e6a23c"
+fill-opacity="0.25"
+stroke="#b45309"
+stroke-dasharray="5 4"/>
+
+<circle cx="275" cy="165"
+r="7" fill="#b91c1c"/>
+
+<path d="M25 60 H65
+L90 220 L60 360 H25 Z"
+fill="#a5cfe8"
+stroke="#17324d"
+stroke-width="2"/>
+
+<g fill="#b91c1c"
+stroke="#ffffff"
+stroke-width="2">
+
+<circle cx="165" cy="250" r="13"/>
+<circle cx="250" cy="150" r="13"/>
+<circle cx="70" cy="310" r="13"/>
+
+</g>
+
+<g font-family="Arial, sans-serif"
+font-size="14"
+font-weight="bold"
+fill="#ffffff"
+text-anchor="middle">
+
+<text x="165" y="255">1</text>
+<text x="250" y="155">2</text>
+<text x="70" y="315">3</text>
+
+</g>
+
+<g font-family="Arial, sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+COMPLETE ROUTE CHECK
+</text>
+
+<text x="450" y="95"
+font-size="18" font-weight="bold">
+Detected objects
+</text>
+
+<line x1="445" y1="110"
+x2="720" y2="110"
+stroke="#94a3b8"/>
+
+<text x="450" y="145"
+font-size="16" font-weight="bold">
+1. Restricted area
+</text>
+
+<text x="450" y="170"
+font-size="14">
+Revisar condições aplicáveis
+</text>
+
+<line x1="445" y1="190"
+x2="720" y2="190"
+stroke="#cbd5e1"/>
+
+<text x="450" y="225"
+font-size="16" font-weight="bold">
+2. Isolated danger
+</text>
+
+<text x="450" y="250"
+font-size="14">
+Revisar proximidade
+</text>
+
+<line x1="445" y1="270"
+x2="720" y2="270"
+stroke="#cbd5e1"/>
+
+<text x="450" y="305"
+font-size="16" font-weight="bold">
+3. Safety contour
+</text>
+
+<text x="450" y="330"
+font-size="14">
+Revisar distância configurada
+</text>
+
+<text x="380" y="390"
+text-anchor="middle"
+font-size="15">
+Interface hipotética para demonstrar o requisito normativo.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 69 — Representação conceitual
+da revisão gráfica e textual
+dos objetos detectados
+durante uma verificação de derrota.
+</figcaption>
+
+</figure>
+
+
+<h3>
+58.2. Dependência da configuração
+</h3>
+
+<p>
+O Bridge Procedures Guide
+destaca que a eficácia
+da função de Route Scanning
+depende da configuração
+adequada do ECDIS.
+</p>
+
+<p>
+Os valores de Safety Depth
+e Safety Contour
+devem refletir os requisitos
+de UKC aplicáveis.
+</p>
+
+<p>
+Também devem ser considerados
+os limites transversais
+estabelecidos para os trechos
+e as categorias de objetos
+selecionadas.
+</p>
+
+
+<h3>
+58.3. Revisão individual dos resultados
+</h3>
+
+<p>
+A seção 3.4.6
+do Bridge Procedures Guide
+orienta que o oficial
+examine cada item
+identificado pela verificação.
+</p>
+
+<p>
+Quando necessário,
+a derrota deve ser modificada.
+</p>
+
+<p>
+A identificação de um objeto
+não constitui necessariamente
+uma determinação automática
+de que a passagem
+é proibida ou insegura.
+</p>
+
+<p>
+O resultado deve ser interpretado
+considerando as características
+do objeto,
+as condições aplicáveis
+e o planejamento da passagem.
+</p>
+
+
+<h3>
+58.4. Ausência de objetos detectados
+</h3>
+
+<p>
+Uma verificação
+sem objetos detectados
+não comprova isoladamente
+a segurança da derrota.
+</p>
+
+<p>
+A funcionalidade opera
+com base nas informações
+disponíveis no equipamento
+e nos parâmetros
+utilizados na verificação.
+</p>
+
+<p>
+Não pode identificar
+automaticamente todos
+os perigos que não estejam
+representados nos dados
+cartográficos disponíveis.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A seção 11.3.7 estabelece
+a possibilidade de executar
+uma verificação completa
+da derrota.
+</p>
+
+<p>
+Os objetos detectados
+devem estar disponíveis
+em forma gráfica
+e, sob demanda,
+em forma textual.
+</p>
+
+<p>
+A verificação completa
+apoia o processo de planejamento,
+mas não substitui
+a avaliação do navegante.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seção 11.3.7;
+Bridge Procedures Guide,
+seção 3.4.6,
+páginas 53 e 54.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 59 — INSPEÇÃO VISUAL
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-visual-route-inspection"
+data-topico-id="ecdis-visual-route-inspection"
+>
+
+<h2>
+59. Visual Inspection and Route Scanning
+</h2>
+
+<div class="widget">
+
+<p>
+O Bridge Procedures Guide
+estabelece uma distinção
+operacional importante
+entre a inspeção visual
+da derrota
+e a verificação automatizada
+realizada pelo ECDIS.
+</p>
+
+
+<h3>
+59.1. Optimum Scale — Escala ótima
+</h3>
+
+<p>
+A seção 3.4.6 orienta
+que a derrota seja
+visualmente inspecionada
+na escala ótima,
+identificada no guia
+pela relação 1:1,
+para a ENC ou RNC utilizada.
+</p>
+
+<p>
+Essa relação refere-se
+à apresentação na escala
+apropriada ao produto
+cartográfico utilizado.
+</p>
+
+<p>
+Não significa uma representação
+do ambiente marítimo
+em tamanho físico real
+na tela do equipamento.
+</p>
+
+
+<h3>
+59.2. Inspeção visual e verificação automática
+</h3>
+
+<p>
+Quando a derrota estiver
+traçada sobre uma ENC,
+o Bridge Procedures Guide
+orienta que a função
+de Route Scanning
+seja utilizada adicionalmente
+à inspeção visual.
+</p>
+
+<p>
+Portanto, os dois procedimentos
+são complementares.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 410"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p6-inspecao-titulo"
+>
+
+<title id="ecdis-p6-inspecao-titulo">
+Complementaridade entre inspeção visual
+e verificação automática
+</title>
+
+<rect x="5" y="5"
+width="750" height="400"
+rx="12" fill="#f1f5f9"
+stroke="#94a3b8"/>
+
+<g font-family="Arial, sans-serif"
+text-anchor="middle">
+
+<text x="380" y="35"
+font-size="22" font-weight="bold"
+fill="#17324d">
+ROUTE VALIDATION
+</text>
+
+<rect x="30" y="65"
+width="330" height="90"
+rx="8" fill="#477a9b"/>
+
+<rect x="400" y="65"
+width="330" height="90"
+rx="8" fill="#146b70"/>
+
+<g fill="#ffffff"
+font-size="19"
+font-weight="bold">
+
+<text x="195" y="100">
+VISUAL INSPECTION
+</text>
+
+<text x="565" y="100">
+ROUTE SCANNING
+</text>
+
+</g>
+
+<g fill="#ffffff"
+font-size="15">
+
+<text x="195" y="130">
+Inspeção na escala ótima
+</text>
+
+<text x="565" y="130">
+Verificação automatizada
+</text>
+
+</g>
+
+<path d="M195 155 V190 H380
+M565 155 V190 H380 V220"
+fill="none"
+stroke="#526d82"
+stroke-width="3"/>
+
+<rect x="140" y="220"
+width="480" height="65"
+rx="8" fill="#17324d"/>
+
+<text x="380" y="260"
+font-size="19"
+font-weight="bold"
+fill="#ffffff">
+REVISÃO DOS RESULTADOS
+</text>
+
+<line x1="380" y1="285"
+x2="380" y2="315"
+stroke="#526d82"
+stroke-width="3"/>
+
+<rect x="140" y="315"
+width="480" height="65"
+rx="8" fill="#ffffff"
+stroke="#94a3b8"/>
+
+<text x="380" y="340"
+font-size="18"
+font-weight="bold"
+fill="#17324d">
+Avaliação e aprovação
+</text>
+
+<text x="380" y="363"
+font-size="15"
+fill="#17324d">
+Responsabilidade do navegante e do comandante
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 70 — Complementaridade
+entre inspeção visual,
+verificação automatizada
+e avaliação humana da derrota.
+</figcaption>
+
+</figure>
+
+
+<h3>
+59.3. Pick Report
+</h3>
+
+<p>
+O Bridge Procedures Guide,
+na seção 3.4.4,
+recomenda selecionar
+os símbolos cartográficos
+das ENC para obter
+informações adicionais
+relevantes à segurança
+da navegação.
+</p>
+
+<p>
+Essa operação é denominada
+<strong>Pick Report</strong>.
+</p>
+
+<p>
+A apresentação gráfica
+de um objeto pode não exibir
+simultaneamente todos
+os atributos associados
+a ele na base de dados.
+</p>
+
+<p>
+A consulta aos atributos
+permite compreender melhor
+a natureza do objeto
+e as informações disponíveis.
+</p>
+
+
+<h3>
+59.4. Diferença entre ENC e RNC
+</h3>
+
+<p>
+A inspeção visual
+é recomendada tanto
+para ENC quanto para RNC.
+</p>
+
+<p>
+Entretanto, a recomendação
+de utilização adicional
+do Route Scanning
+é expressamente associada
+pelo BPG às derrotas
+traçadas sobre ENC.
+</p>
+
+<p>
+As limitações funcionais
+do RCDS foram apresentadas
+na Parte 2.
+</p>
+
+<p>
+O Apêndice 7 da MSC.530(106)
+determina que as seções
+11.3.4 a 11.3.7
+não se aplicam
+ao modo RCDS.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A verificação automatizada
+não substitui a inspeção visual.
+</p>
+
+<p>
+A inspeção visual
+também não elimina
+a necessidade de utilizar
+a função de verificação
+quando aplicável.
+</p>
+
+<p>
+O BPG recomenda
+a utilização conjunta
+dos dois procedimentos
+para derrotas traçadas
+sobre ENC.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+Bridge Procedures Guide,
+seções 3.4.4 e 3.4.6;
+MSC.530(106),
+Apêndice 7.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 60 — DADOS TEMPORAIS
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-planning-time-dependent-data"
+data-topico-id="ecdis-planning-time-dependent-data"
+>
+
+<h2>
+60. ETA and Time-dependent Information
+</h2>
+
+<div class="widget">
+
+<p>
+O planejamento realizado
+com ECDIS pode envolver
+informações cuja validade
+ou aplicação depende
+do instante previsto
+para a passagem.
+</p>
+
+<p>
+O Bridge Procedures Guide
+destaca a importância
+da correta configuração
+dos horários estimados
+de chegada.
+</p>
+
+
+<h3>
+60.1. Estimated Time of Arrival — ETA
+</h3>
+
+<p>
+O ETA pode ser configurado
+manualmente ou mediante
+as ferramentas
+de planejamento da derrota.
+</p>
+
+<p>
+O BPG alerta que
+uma configuração incorreta
+do ETA pode afetar
+as informações de maré
+e outras informações
+dependentes do tempo
+associadas à derrota.
+</p>
+
+
+<h3>
+60.2. Dados de corrente e maré
+</h3>
+
+<p>
+O guia recomenda aplicar
+informações de corrente
+e maré à derrota
+quando esses dados
+estiverem integrados
+ao ECDIS e atualizados.
+</p>
+
+<p>
+A disponibilidade
+de uma informação
+no equipamento
+não demonstra,
+por si só,
+que ela esteja atualizada
+ou seja apropriada
+para o horário previsto.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 400"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p6-eta-titulo"
+>
+
+<title id="ecdis-p6-eta-titulo">
+Influência do ETA sobre
+a altura de maré considerada
+</title>
+
+<rect x="5" y="5"
+width="750" height="390"
+rx="12" fill="#f1f5f9"
+stroke="#94a3b8"/>
+
+<g font-family="Arial, sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+ETA AND TIDAL INFORMATION
+</text>
+
+<rect x="85" y="65"
+width="620" height="245"
+fill="#ffffff"
+stroke="#94a3b8"/>
+
+<g stroke="#dbe3eb">
+
+<line x1="85" y1="125" x2="705" y2="125"/>
+<line x1="85" y1="185" x2="705" y2="185"/>
+<line x1="85" y1="245" x2="705" y2="245"/>
+
+</g>
+
+<path d="M85 270
+C180 270 200 100 335 95
+C470 90 520 270 705 270"
+fill="none"
+stroke="#2563eb"
+stroke-width="4"/>
+
+<line x1="230" y1="65"
+x2="230" y2="310"
+stroke="#146b70"
+stroke-width="2"
+stroke-dasharray="6 4"/>
+
+<line x1="515" y1="65"
+x2="515" y2="310"
+stroke="#b91c1c"
+stroke-width="2"
+stroke-dasharray="6 4"/>
+
+<text x="230" y="85"
+text-anchor="middle"
+font-size="15"
+font-weight="bold"
+fill="#146b70">
+ETA inicial
+</text>
+
+<text x="515" y="85"
+text-anchor="middle"
+font-size="15"
+font-weight="bold"
+fill="#991b1b">
+ETA alterado
+</text>
+
+<text x="395" y="340"
+text-anchor="middle"
+font-size="16">
+Tempo
+</text>
+
+<text x="35" y="190"
+transform="rotate(-90 35 190)"
+text-anchor="middle"
+font-size="16">
+Altura da maré
+</text>
+
+<text x="380" y="375"
+text-anchor="middle"
+font-size="15">
+A alteração do horário pode modificar a condição prevista.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 71 — Relação conceitual
+entre o horário estimado
+de passagem e as informações
+de maré consideradas no planejamento.
+</figcaption>
+
+</figure>
+
+
+<h3>
+60.3. Aplicação à praticagem
+</h3>
+
+<p>
+Uma alteração no horário
+de embarque do prático,
+na velocidade de aproximação
+ou na disponibilidade
+do canal de acesso
+pode modificar os horários
+previstos para os trechos
+subsequentes.
+</p>
+
+<p>
+Quando a segurança
+da passagem depender
+de condições temporais,
+essas informações
+devem ser reavaliadas.
+</p>
+
+<p>
+A utilização de dados
+temporais integrados
+não elimina a necessidade
+de confirmar sua validade
+e sua aplicabilidade.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+O BPG associa expressamente
+a configuração incorreta
+do ETA à possibilidade
+de utilização inadequada
+das informações de maré
+e de outras informações
+dependentes do tempo.
+</p>
+
+<p>
+A orientação sobre aplicação
+de dados de corrente e maré
+está condicionada
+à integração desses dados
+com o ECDIS
+e à sua atualização.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+Bridge Procedures Guide,
+seção 3.4.4,
+páginas 48 e 49.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 61 — PILOTAGE PASSAGE PLAN
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-pilotage-passage-plan"
+data-topico-id="ecdis-pilotage-passage-plan"
+>
+
+<h2>
+61. Pilotage Passage Plan on ECDIS
+</h2>
+
+<div class="widget">
+
+<p>
+A seção 3.4.3
+do Bridge Procedures Guide
+estabelece que o planejamento
+da passagem em águas
+de praticagem deve conter
+informações adicionais
+relacionadas às particularidades
+dessa fase da navegação.
+</p>
+
+<p>
+A orientação não se limita
+às situações em que
+um prático esteja embarcado.
+</p>
+
+
+<h3>
+61.1. Situações contempladas
+</h3>
+
+<p>
+O guia contempla
+as seguintes situações:
+</p>
+
+<ul>
+
+<li>
+Navegação em área
+de praticagem não obrigatória,
+sem prático embarcado.
+</li>
+
+<li>
+Navegação em águas
+de praticagem,
+com prático embarcado.
+</li>
+
+<li>
+Navegação em águas
+de praticagem conduzida
+por oficial portador
+de PEC apropriado e válido.
+</li>
+
+</ul>
+
+
+<h3>
+61.2. Informações adicionais
+</h3>
+
+<p>
+Entre as informações
+que podem ser necessárias
+ao planejamento dessa fase,
+o BPG apresenta:
+</p>
+
+<ul>
+
+<li>
+Derrotas recomendadas
+e informações sobre canais.
+</li>
+
+<li>
+Procedimentos de praticagem,
+incluindo pontos
+e meios de embarque.
+</li>
+
+<li>
+Condições locais,
+regras e restrições
+à navegação.
+</li>
+
+<li>
+Procedimentos de comunicação
+e reporte.
+</li>
+
+<li>
+Informações sobre o berço,
+rebocadores e fundeadouros.
+</li>
+
+<li>
+Planejamento de contingências.
+</li>
+
+</ul>
+
+
+<h3>
+61.3. Voyage Notes and Action Points
+</h3>
+
+<p>
+A seção 3.4.4 destaca
+que a utilização eficaz
+das ferramentas
+de planejamento,
+das notas da viagem
+e dos pontos de ação
+contribui para a elaboração
+de um plano abrangente.
+</p>
+
+<p>
+Esses recursos podem ser
+utilizados para associar
+informações operacionais
+a determinados trechos
+ou posições da derrota,
+conforme as funcionalidades
+do equipamento.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 480"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p6-pilotage-titulo"
+>
+
+<title id="ecdis-p6-pilotage-titulo">
+Exemplo conceitual de informações
+de praticagem associadas à derrota
+</title>
+
+<rect x="5" y="5"
+width="750" height="470"
+rx="12" fill="#f1f5f9"
+stroke="#94a3b8"/>
+
+<rect x="25" y="60"
+width="710" height="350"
+fill="#dcebf2"
+stroke="#94a3b8"/>
+
+<!-- MARGENS -->
+
+<path d="M25 60 H735 V110
+L540 160 L330 105 H25 Z"
+fill="#c9b58e"/>
+
+<path d="M25 410 H735 V280
+L540 300 L330 350 H25 Z"
+fill="#c9b58e"/>
+
+<!-- BERÇO -->
+
+<rect x="645" y="110"
+width="90" height="85"
+fill="#94a3b8"
+stroke="#526d82"/>
+
+<!-- DERROTA -->
+
+<path d="M55 300
+L220 250 L380 220
+Q470 220 510 190
+L650 165"
+fill="none"
+stroke="#9d174d"
+stroke-width="4"/>
+
+<g fill="#ffffff"
+stroke="#17324d"
+stroke-width="2">
+
+<circle cx="85" cy="290" r="7"/>
+<circle cx="220" cy="250" r="7"/>
+<circle cx="380" cy="220" r="7"/>
+<circle cx="510" cy="190" r="7"/>
+<circle cx="650" cy="165" r="7"/>
+
+</g>
+
+<g font-family="Arial, sans-serif"
+fill="#17324d">
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22" font-weight="bold">
+PILOTAGE PASSAGE PLAN
+</text>
+
+<text x="45" y="325"
+font-size="15">Pilot boarding</text>
+
+<line x1="220" y1="250"
+x2="220" y2="170"
+stroke="#17324d"/>
+
+<rect x="135" y="125"
+width="170" height="45"
+rx="5" fill="#ffffff"
+stroke="#94a3b8"/>
+
+<text x="220" y="153"
+text-anchor="middle"
+font-size="15">
+Reporting point
+</text>
+
+<line x1="380" y1="220"
+x2="380" y2="290"
+stroke="#17324d"/>
+
+<rect x="295" y="290"
+width="170" height="45"
+rx="5" fill="#ffffff"
+stroke="#94a3b8"/>
+
+<text x="380" y="318"
+text-anchor="middle"
+font-size="15">
+Speed restriction
+</text>
+
+<line x1="510" y1="190"
+x2="510" y2="235"
+stroke="#17324d"/>
+
+<rect x="450" y="235"
+width="150" height="45"
+rx="5" fill="#ffffff"
+stroke="#94a3b8"/>
+
+<text x="525" y="263"
+text-anchor="middle"
+font-size="15">
+Tug rendezvous
+</text>
+
+<text x="690" y="145"
+text-anchor="middle"
+font-size="16"
+font-weight="bold">
+Berth
+</text>
+
+<text x="380" y="440"
+text-anchor="middle"
+font-size="16" font-weight="bold">
+Informações operacionais associadas à derrota.
+</text>
+
+<text x="380" y="460"
+text-anchor="middle"
+font-size="13">
+Exemplo hipotético, sem correspondência com porto real.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 72 — Exemplo didático
+de informações e pontos de ação
+associados a um plano
+de navegação de praticagem.
+</figcaption>
+
+</figure>
+
+
+<h3>
+61.4. Master/Pilot Information Exchange
+</h3>
+
+<p>
+A seção 6.2.1
+do Bridge Procedures Guide
+estabelece que o comandante
+deve estar preparado
+para aceitar modificações
+necessárias ao planejamento
+quando o prático embarcar,
+após discussão apropriada.
+</p>
+
+<p>
+As alterações acordadas
+também devem ser comunicadas
+ao oficial de quarto.
+</p>
+
+<p>
+O processo de avaliação
+e planejamento anterior
+ao embarque
+não substitui
+uma troca completa
+de informações
+entre comandante e prático.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Distinção operacional
+</h3>
+
+<p>
+O Pilotage Passage Plan
+representa o planejamento
+da passagem.
+</p>
+
+<p>
+O Master/Pilot Information Exchange
+permite discutir e atualizar
+esse planejamento
+considerando as informações
+disponíveis no momento
+do embarque do prático.
+</p>
+
+</div>
+
+
+<h3>
+61.5. Integração das alterações ao ECDIS
+</h3>
+
+<p>
+Quando as alterações acordadas
+afetarem a derrota,
+o planejamento deve refletir
+as novas condições.
+</p>
+
+<p>
+A seção 3.4.9 do BPG
+destaca a importância
+de executar uma nova
+verificação completa
+após a modificação
+da derrota.
+</p>
+
+<p>
+A alteração gráfica
+não deve ser considerada
+a última etapa
+do processo de revisão.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção do Prático
+</h3>
+
+<p>
+O planejamento preparado
+antes do embarque
+do prático pode necessitar
+de modificações.
+</p>
+
+<p>
+A existência de um plano
+previamente elaborado
+no ECDIS não substitui
+o Master/Pilot Information Exchange.
+</p>
+
+<p>
+As modificações acordadas
+devem ser comunicadas
+à equipe responsável
+pela execução da passagem.
+</p>
+
+</div>
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Pilotage Passage Plan</strong> —
+Plano de passagem em águas de praticagem.
+</li>
+
+<li>
+<strong>Voyage Notes</strong> —
+Notas da viagem.
+</li>
+
+<li>
+<strong>Action Points</strong> —
+Pontos de ação.
+</li>
+
+<li>
+<strong>Reporting Point</strong> —
+Ponto de comunicação ou reporte.
+</li>
+
+<li>
+<strong>Pilot Boarding Point</strong> —
+Ponto de embarque do prático.
+</li>
+
+<li>
+<strong>Master/Pilot Information Exchange — MPX</strong> —
+Troca de informações entre comandante e prático.
+</li>
+
+<li>
+<strong>Pilotage Exemption Certificate — PEC</strong> —
+Certificado de isenção de praticagem.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+Bridge Procedures Guide,
+seções 3.4.3, 3.4.4,
+3.4.9 e 6.2.1.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 62 — REDUÇÃO DAS MARGENS
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-reduced-safety"
+data-topico-id="ecdis-reduced-safety"
+>
+
+<h2>
+62. Reduced Safety — Identificação de margens reduzidas
+</h2>
+
+<div class="widget">
+
+<p>
+O item 35.1.8
+do conteúdo programático
+do PSCPP estabelece
+expressamente o seguinte assunto:
+</p>
+
+<div class="destaque">
+
+<p>
+<strong>
+A segurança reduzida
+deve ser marcada no ECDIS.
+</strong>
+</p>
+
+</div>
+
+<p>
+A identificação de regiões
+nas quais as margens
+de segurança são reduzidas
+possui importância especial
+durante o planejamento
+de passagens em águas restritas.
+</p>
+
+<p>
+Essas regiões podem exigir
+maior atenção
+da equipe de navegação
+durante a execução
+da passagem.
+</p>
+
+
+<h3>
+62.1. Condições que podem exigir
+atenção adicional
+</h3>
+
+<p>
+Como aplicação operacional
+dos conceitos estudados
+nas partes anteriores,
+podem ser consideradas:
+</p>
+
+<ul>
+
+<li>
+Regiões com pequena
+margem de UKC.
+</li>
+
+<li>
+Trechos com reduzida
+margem lateral.
+</li>
+
+<li>
+Passagens dependentes
+de condições de maré.
+</li>
+
+<li>
+Regiões com elevada
+incerteza hidrográfica.
+</li>
+
+<li>
+Trechos com restrições
+significativas à manobra.
+</li>
+
+</ul>
+
+<p>
+Esses exemplos representam
+situações didáticas
+de aplicação dos conceitos
+de segurança da navegação.
+</p>
+
+<p>
+Não constituem
+uma lista normativa
+exaustiva estabelecida
+pela MSC.530(106).
+</p>
+
+
+<h3>
+62.2. Marcação e comunicação
+</h3>
+
+<p>
+As ferramentas de notas
+e pontos de ação
+mencionadas pelo BPG
+podem auxiliar
+na identificação
+de condições relevantes
+ao longo da derrota.
+</p>
+
+<p>
+A forma específica
+de introdução
+e apresentação dessas informações
+depende das funcionalidades
+do equipamento
+e dos procedimentos aplicáveis.
+</p>
+
+<p>
+A informação introduzida
+pelo navegante
+deve ser distinguida
+da informação cartográfica oficial.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 400"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p6-reduced-titulo"
+>
+
+<title id="ecdis-p6-reduced-titulo">
+Identificação didática de trecho
+com margem de segurança reduzida
+</title>
+
+<rect x="5" y="5"
+width="750" height="390"
+rx="12" fill="#f1f5f9"
+stroke="#94a3b8"/>
+
+<rect x="25" y="60"
+width="710" height="280"
+fill="#dcebf2"
+stroke="#94a3b8"/>
+
+<path d="M25 60 H735 V100
+L490 165 H300 L25 100 Z"
+fill="#c9b58e"/>
+
+<path d="M25 340 H735 V300
+L490 235 H300 L25 300 Z"
+fill="#c9b58e"/>
+
+<rect x="300" y="165"
+width="190" height="70"
+fill="#e6a23c"
+fill-opacity="0.4"
+stroke="#b45309"
+stroke-dasharray="6 4"/>
+
+<line x1="45" y1="200"
+x2="715" y2="200"
+stroke="#9d174d"
+stroke-width="4"/>
+
+<line x1="395" y1="235"
+x2="395" y2="265"
+stroke="#b45309"
+stroke-width="2"/>
+
+<rect x="260" y="265"
+width="270" height="55"
+rx="6" fill="#fef3c7"
+stroke="#b45309"/>
+
+<g font-family="Arial, sans-serif"
+text-anchor="middle"
+fill="#17324d">
+
+<text x="380" y="35"
+font-size="21" font-weight="bold">
+REDUCED SAFETY MARGIN
+</text>
+
+<text x="395" y="190"
+font-size="15"
+font-weight="bold"
+fill="#92400e">
+Trecho crítico
+</text>
+
+<text x="395" y="287"
+font-size="16"
+font-weight="bold"
+fill="#92400e">
+Margem lateral reduzida
+</text>
+
+<text x="395" y="308"
+font-size="14">
+Atenção adicional durante a passagem
+</text>
+
+<text x="380" y="370"
+font-size="15">
+Exemplo de anotação operacional introduzida pelo usuário.
+</text>
+
+<text x="380" y="387"
+font-size="12">
+Não constitui símbolo obrigatório da IMO ou da IHO.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 73 — Exemplo conceitual
+de identificação de um trecho
+com margem lateral reduzida.
+</figcaption>
+
+</figure>
+
+
+<h3>
+62.3. Marcação não elimina o risco
+</h3>
+
+<p>
+A identificação
+de uma margem reduzida
+não constitui uma medida
+suficiente para tornar
+a passagem segura.
+</p>
+
+<p>
+A marcação deve contribuir
+para a compreensão
+das condições operacionais,
+mas não substitui
+a avaliação da viabilidade
+da passagem.
+</p>
+
+<p>
+Caso as margens
+sejam insuficientes,
+a simples introdução
+de uma anotação no ECDIS
+não corrige essa condição.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Limitação bibliográfica
+</h3>
+
+<p>
+A redação apresentada
+no início deste tópico
+corresponde ao item 35.1.8
+do conteúdo programático.
+</p>
+
+<p>
+Não foi localizado,
+nas seções consultadas
+da MSC.530(106)
+e do Bridge Procedures Guide,
+um requisito literal equivalente
+que determine uma simbologia
+ou um procedimento único
+para a marcação
+da segurança reduzida.
+</p>
+
+<p>
+Por esse motivo,
+os exemplos apresentados
+neste tópico devem ser
+compreendidos como
+aplicações operacionais,
+e não como reprodução
+de um requisito normativo
+específico.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+Conteúdo programático do PSCPP,
+item 35.1.8;
+Bridge Procedures Guide,
+seções 3.4.3 e 3.4.4,
+como referências complementares.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 63 — FINALIZAÇÃO DO PLANO
+========================================= -->
+
+<section
+class="topico-aula"
+id="ecdis-route-finalisation"
+data-topico-id="ecdis-route-finalisation"
+>
+
+<h2>
+63. Finalising the Passage Plan
+</h2>
+
+<div class="widget">
+
+<p>
+O Bridge Procedures Guide
+orienta que o plano
+de passagem concluído
+seja verificado e aprovado
+pelo comandante.
+</p>
+
+<p>
+O planejamento deve ser
+suficientemente detalhado
+para apoiar a navegação,
+sem apresentar excesso
+de informações
+que possa dificultar
+a identificação
+dos elementos críticos.
+</p>
+
+
+<h3>
+63.1. Save, Back Up and Lock
+</h3>
+
+<p>
+A seção 3.4.4 estabelece
+que o plano de passagem
+deve ser:
+</p>
+
+<ul>
+
+<li>
+<strong>Saved</strong> —
+Salvo.
+</li>
+
+<li>
+<strong>Backed Up</strong> —
+Submetido a cópia de segurança.
+</li>
+
+<li>
+<strong>Locked</strong> —
+Bloqueado contra
+edições não autorizadas.
+</li>
+
+</ul>
+
+<p>
+Esses procedimentos
+contribuem para preservar
+a disponibilidade
+e a integridade
+do planejamento concluído.
+</p>
+
+<p>
+O bloqueio do plano
+não significa que alterações
+operacionalmente necessárias
+estejam proibidas.
+</p>
+
+<p>
+Sua finalidade é evitar
+modificações não autorizadas.
+</p>
+
+
+<h3>
+63.2. Amendments to Routes
+</h3>
+
+<p>
+A seção 3.4.9 orienta
+que o planejamento
+seja atualizado
+quando a derrota pretendida
+for modificada
+em razão de mudanças
+nas circunstâncias
+ou condições da passagem.
+</p>
+
+<p>
+Essa orientação aplica-se
+tanto antes quanto
+durante a viagem.
+</p>
+
+<p>
+O BPG destaca
+a importância de executar
+uma verificação completa
+da derrota após a alteração.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 560"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p6-fluxo-titulo"
+>
+
+<title id="ecdis-p6-fluxo-titulo">
+Fluxo de elaboração, verificação
+e revisão da derrota
+</title>
+
+<defs>
+
+<marker id="ecdis-p6-arrow"
+markerWidth="8"
+markerHeight="8"
+refX="7"
+refY="4"
+orient="auto">
+
+<path d="M0 0 L8 4 L0 8 Z"
+fill="#526d82"/>
+
+</marker>
+
+</defs>
+
+<rect x="5" y="5"
+width="750" height="550"
+rx="12" fill="#f1f5f9"
+stroke="#94a3b8"/>
+
+<g font-family="Arial, sans-serif"
+text-anchor="middle">
+
+<text x="380" y="35"
+font-size="22"
+font-weight="bold"
+fill="#17324d">
+ROUTE PLANNING WORKFLOW
+</text>
+
+<rect x="170" y="55"
+width="420" height="55"
+rx="7" fill="#17324d"/>
+
+<text x="380" y="89"
+font-size="18" fill="#ffffff"
+font-weight="bold">
+Elaboração da derrota
+</text>
+
+<line x1="380" y1="110"
+x2="380" y2="130"
+stroke="#526d82"
+stroke-width="2"
+marker-end="url(#ecdis-p6-arrow)"/>
+
+<rect x="170" y="135"
+width="420" height="55"
+rx="7" fill="#477a9b"/>
+
+<text x="380" y="169"
+font-size="18" fill="#ffffff"
+font-weight="bold">
+Configuração dos parâmetros
+</text>
+
+<line x1="380" y1="190"
+x2="380" y2="210"
+stroke="#526d82"
+stroke-width="2"
+marker-end="url(#ecdis-p6-arrow)"/>
+
+<rect x="170" y="215"
+width="420" height="55"
+rx="7" fill="#146b70"/>
+
+<text x="380" y="238"
+font-size="17" fill="#ffffff"
+font-weight="bold">
+Route Check
+</text>
+
+<text x="380" y="258"
+font-size="15" fill="#ffffff">
+e inspeção visual
+</text>
+
+<line x1="380" y1="270"
+x2="380" y2="290"
+stroke="#526d82"
+stroke-width="2"
+marker-end="url(#ecdis-p6-arrow)"/>
+
+<path d="M380 295 L510 345
+L380 395 L250 345 Z"
+fill="#ffffff"
+stroke="#526d82"
+stroke-width="2"/>
+
+<text x="380" y="340"
+font-size="16"
+font-weight="bold"
+fill="#17324d">
+Alterações
+</text>
+
+<text x="380" y="360"
+font-size="16"
+fill="#17324d">
+necessárias?
+</text>
+
+<path d="M510 345 H680
+V82 H590"
+fill="none"
+stroke="#526d82"
+stroke-width="2"
+marker-end="url(#ecdis-p6-arrow)"/>
+
+<text x="570" y="335"
+font-size="16"
+font-weight="bold"
+fill="#17324d">
+SIM
+</text>
+
+<line x1="380" y1="395"
+x2="380" y2="420"
+stroke="#526d82"
+stroke-width="2"
+marker-end="url(#ecdis-p6-arrow)"/>
+
+<text x="410" y="412"
+font-size="15"
+font-weight="bold"
+fill="#17324d">
+NÃO
+</text>
+
+<rect x="170" y="425"
+width="420" height="55"
+rx="7" fill="#17324d"/>
+
+<text x="380" y="458"
+font-size="18" fill="#ffffff"
+font-weight="bold">
+Revisão e aprovação
+</text>
+
+<line x1="380" y1="480"
+x2="380" y2="500"
+stroke="#526d82"
+stroke-width="2"
+marker-end="url(#ecdis-p6-arrow)"/>
+
+<rect x="170" y="505"
+width="420" height="40"
+rx="7" fill="#146b70"/>
+
+<text x="380" y="531"
+font-size="17" fill="#ffffff"
+font-weight="bold">
+Save — Back Up — Lock
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 74 — Síntese didática
+do processo de elaboração,
+verificação, revisão
+e finalização da derrota,
+com retorno às etapas anteriores
+quando necessárias alterações.
+</figcaption>
+
+</figure>
+
+
+<h3>
+63.3. Verificação final
+dos elementos do ECDIS
+</h3>
+
+<p>
+Com base nas orientações
+do Bridge Procedures Guide,
+a revisão deve considerar
+os seguintes elementos:
+</p>
+
+<ul>
+
+<li>
+Disponibilidade das cartas
+necessárias e atualizadas.
+</li>
+
+<li>
+Utilização da escala
+cartográfica apropriada.
+</li>
+
+<li>
+Correção dos dados
+e dimensões do navio.
+</li>
+
+<li>
+Adequação dos raios
+de guinada planejados.
+</li>
+
+<li>
+Configuração dos parâmetros
+de segurança.
+</li>
+
+<li>
+Adequação dos limites
+transversais de cada trecho.
+</li>
+
+<li>
+Consideração da qualidade
+das informações hidrográficas.
+</li>
+
+<li>
+Correção dos horários
+estimados de passagem.
+</li>
+
+<li>
+Revisão dos objetos
+identificados na verificação.
+</li>
+
+<li>
+Inspeção visual
+na escala apropriada.
+</li>
+
+<li>
+Preservação do plano aprovado.
+</li>
+
+</ul>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+Após modificar uma derrota,
+não basta verificar
+apenas o waypoint alterado.
+</p>
+
+<p>
+O Bridge Procedures Guide
+destaca expressamente
+a importância de realizar
+um Full Route Check
+após a modificação.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+Bridge Procedures Guide,
+seções 3.4.4, 3.4.6
+e 3.4.9.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     CONSOLIDAÇÃO NORMATIVA — PARTE 6
+========================================= -->
+
+<section>
+
+<h2>
+📌 Consolidação normativa — Route Planning
+</h2>
+
+<div class="widget">
+
+<h3>
+MSC.530(106) — Seção 11
+</h3>
+
+<div class="destaque">
+
+<p>
+<strong>11.1</strong>
+</p>
+
+<p>
+Planejamento e monitoramento
+de maneira simples e confiável.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p>
+<strong>11.2</strong>
+</p>
+
+<p>
+Utilização dos dados
+de maior escala disponíveis
+na System Database
+para os alertas e indicações
+especificados.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p>
+<strong>11.3.1</strong>
+</p>
+
+<p>
+Planejamento de segmentos
+retos e curvos.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p>
+<strong>11.3.2</strong>
+</p>
+
+<p>
+Modificação alfanumérica
+e gráfica da derrota,
+incluindo adição,
+exclusão e alteração
+da posição de waypoints.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p>
+<strong>11.3.3</strong>
+</p>
+
+<p>
+Uma ou mais derrotas alternativas
+e distinção clara
+da derrota selecionada.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p>
+<strong>11.3.4</strong>
+</p>
+
+<p>
+Indicação gráfica
+por proximidade
+do Safety Contour.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p>
+<strong>11.3.5</strong>
+</p>
+
+<p>
+Indicações gráficas
+relacionadas a áreas
+e objetos pontuais,
+categorias selecionáveis,
+indicação permanente
+de categorias desmarcadas
+e detalhes sob demanda.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p>
+<strong>11.3.6</strong>
+</p>
+
+<p>
+Possibilidade de considerar
+a exatidão hidrográfica
+nas indicações
+das seções 11.3.4 e 11.3.5.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p>
+<strong>11.3.7</strong>
+</p>
+
+<p>
+Verificação completa
+da derrota,
+com revisão gráfica
+dos objetos detectados
+e revisão textual sob demanda.
+</p>
+
+</div>
+
+<div class="destaque">
+
+<p>
+<strong>11.3.8</strong>
+</p>
+
+<p>
+Especificação do limite
+de desvio transversal
+associado ao Off-track Alarm.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     DISTINÇÕES IMPORTANTES PARA O PSCPP
+========================================= -->
+
+<section>
+
+<h2>
+🎯 Pontos de atenção para o PSCPP
+</h2>
+
+<div class="widget">
+
+<div class="atencao-pratico">
+
+<h3>
+Não confundir
+</h3>
+
+<ul>
+
+<li>
+Escala de apresentação
+com escala dos dados
+utilizados nas verificações.
+</li>
+
+<li>
+Waypoint com trajetória
+efetivamente descrita
+durante a guinada.
+</li>
+
+<li>
+Derrota selecionada
+com derrota aprovada.
+</li>
+
+<li>
+Proximidade do Safety Contour
+com cruzamento obrigatório
+do Safety Contour.
+</li>
+
+<li>
+Indicação gráfica
+durante o planejamento
+com alarme durante
+o monitoramento.
+</li>
+
+<li>
+Área com condições especiais
+com área necessariamente
+proibida à navegação.
+</li>
+
+<li>
+Categoria desmarcada
+com inexistência
+de objetos cartográficos.
+</li>
+
+<li>
+Cross Track Distance
+com Cross Track Error.
+</li>
+
+<li>
+Limite de desvio lateral
+com distância de segurança
+em relação a um perigo.
+</li>
+
+<li>
+Route Scanning
+com inspeção visual.
+</li>
+
+<li>
+Verificação sem objetos detectados
+com garantia de segurança.
+</li>
+
+<li>
+Plano de praticagem
+com Master/Pilot Information Exchange.
+</li>
+
+<li>
+Bloqueio contra edição
+não autorizada
+com impossibilidade
+de modificar o plano.
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     SÍNTESE OPERACIONAL — PARTE 6
+========================================= -->
+
+<section>
+
+<h2>
+⚓ Síntese operacional
+</h2>
+
+<div class="widget">
+
+<p>
+O Route Planning constitui
+uma das principais funções
+operacionais do ECDIS.
+</p>
+
+<p>
+A MSC.530(106) estabelece
+requisitos que permitem
+elaborar e modificar derrotas,
+avaliar sua proximidade
+em relação a elementos
+relevantes à segurança,
+verificar os objetos detectados
+e estabelecer limites
+de desvio transversal.
+</p>
+
+<p>
+O Bridge Procedures Guide
+complementa esses requisitos
+com orientações
+sobre a configuração,
+inspeção visual,
+verificação automatizada,
+aprovação e preservação
+do plano de passagem.
+</p>
+
+<div class="destaque">
+
+<h3>
+Princípio a memorizar
+</h3>
+
+<p>
+O ECDIS verifica a derrota
+com base nos dados disponíveis
+e nos parâmetros configurados.
+</p>
+
+<p>
+Cabe ao navegante avaliar
+se esses dados,
+parâmetros e resultados
+são adequados
+às condições reais
+da passagem.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FIM DA PARTE 6
+
+     TÓPICOS DESENVOLVIDOS:
+
+     50. ROUTE PLANNING
+     51. ROUTE DESIGN
+     52. WAYPOINT MANAGEMENT
+     53. ALTERNATIVE ROUTES
+     54. SAFETY CONTOUR INDICATION
+     55. AREAS AND POINT OBJECTS
+     56. SPECIAL CONDITIONS AREAS
+     57. CROSS TRACK LIMIT
+     58. COMPLETE ROUTE CHECK
+     59. VISUAL INSPECTION AND ROUTE SCANNING
+     60. ETA AND TIME-DEPENDENT INFORMATION
+     61. PILOTAGE PASSAGE PLAN
+     62. REDUCED SAFETY
+     63. FINALISING THE PASSAGE PLAN
+
+     FIGURAS 59 A 74
+
+     PRÓXIMA PARTE:
+
+     PARTE 7 — ROUTE MONITORING,
+     VOYAGE RECORDING E INTEGRAÇÃO
+
+     MSC.530(106):
+
+     SEÇÃO 7 — DISPLAY OF OTHER
+               NAVIGATIONAL INFORMATION
+
+     SEÇÃO 11.4 — ROUTE MONITORING
+
+     SEÇÃO 11.5 — VOYAGE RECORDING
+
+     SEÇÃO 15 — CONNECTIONS
+                WITH OTHER EQUIPMENT
+
+     APÊNDICE 3 — NAVIGATIONAL
+                  ELEMENTS AND PARAMETERS
+
+     INTEGRAÇÃO COM:
+
+     RADAR
+     ARPA
+     AIS
+     GNSS
+     GYROCOMPASS
+     SPEED AND DISTANCE MEASURING EQUIPMENT
+
+     REFERÊNCIAS COMPLEMENTARES:
+
+     MSC.192(79)
+     A.1106(29)
+     BRIDGE PROCEDURES GUIDE
+
+     NÃO FECHAR MAIN, BODY OU HTML.
+===================================================== -->
+
+
+    
