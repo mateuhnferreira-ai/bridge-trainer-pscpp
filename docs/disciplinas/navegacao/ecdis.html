@@ -17007,4 +17007,6006 @@ Alarm ou Warning.
 ===================================================== -->
 
 
+<!-- =====================================================
+     PARTE 4 — PARÂMETROS DE SEGURANÇA
+     E PREVENÇÃO DE ENCALHE
+
+     BRIDGE TRAINER PSCPP
+
+     REFERÊNCIAS PRINCIPAIS:
+
+     MSC.530(106)
+     SEÇÕES 5.8, 5.9, 5.10,
+     11.2, 11.3.4 E 11.4.3
+     APÊNDICES 2 E 5
+
+     BRIDGE PROCEDURES GUIDE
+     6ª EDIÇÃO
+     CAPÍTULO 3
+     SEÇÕES 3.4.4 E 3.4.5
+     PÁGINAS 48 A 53
+
+     CONTEÚDO PROGRAMÁTICO:
+
+     III — NAVEGAÇÃO EM ÁGUAS RESTRITAS
+
+     31.1 — ECDIS
+     31.3 — VANTAGENS E DESVANTAGENS
+     31.4 — PLANEJAMENTO E EXECUÇÃO
+     31.6 — PADRÕES DE DESEMPENHO IMO
+     36.2.4.4 — PLANEJAMENTO DE PASSAGEM
+                UTILIZANDO ECDIS
+===================================================== -->
+
+
+<section class="abertura-parte">
+
+<div class="widget">
+
+<h2>
+PARTE 4 — PARÂMETROS DE SEGURANÇA
+E PREVENÇÃO DE ENCALHE
+</h2>
+
+<p>
+Uma das principais vantagens do ECDIS
+em relação à carta náutica tradicional
+é a possibilidade de adaptar a apresentação
+cartográfica às características do próprio
+navio e às condições da navegação.
+</p>
+
+<p>
+Essa adaptação permite estabelecer
+referências gráficas de segurança,
+destacar sondagens relevantes
+e configurar verificações automáticas
+relacionadas ao risco de encalhe.
+</p>
+
+<p>
+Entretanto, a eficiência dessas funções
+depende diretamente da qualidade dos dados
+cartográficos, dos parâmetros selecionados
+e da correta interpretação das informações
+pelo navegante.
+</p>
+
+<div class="destaque">
+
+<h3>
+Princípio fundamental
+</h3>
+
+<p>
+O ECDIS não determina autonomamente
+se determinada profundidade é segura
+para o navio.
+</p>
+
+<p>
+O equipamento processa as informações
+disponíveis segundo os parâmetros
+selecionados e as regras aplicáveis
+à sua operação.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 28 — FUNDAMENTOS BATIMÉTRICOS
+========================================= -->
+
+<section
+class="topico-aula"
+id="fundamentos-batimetricos-ecdis"
+data-topico-id="fundamentos-batimetricos-ecdis"
+>
+
+<h2>
+28. Bathymetric Contours — Contornos batimétricos
+</h2>
+
+<div class="widget">
+
+<p>
+As cartas eletrônicas vetoriais
+representam as profundidades
+por meio de diferentes objetos
+cartográficos.
+</p>
+
+<p>
+Entre os elementos relevantes
+para a configuração dos parâmetros
+de segurança encontram-se:
+</p>
+
+<ul>
+
+<li>
+Depth Contours — contornos batimétricos.
+</li>
+
+<li>
+Depth Areas — áreas de profundidade.
+</li>
+
+<li>
+Spot Soundings — sondagens pontuais.
+</li>
+
+<li>
+Underwater Dangers — perigos submarinos.
+</li>
+
+</ul>
+
+
+<h3>
+28.1. Depth Contour
+</h3>
+
+<p>
+Um contorno batimétrico,
+também denominado isóbata,
+representa uma linha associada
+a determinada profundidade.
+</p>
+
+<p>
+Os contornos delimitam regiões
+cartográficas com diferentes
+intervalos de profundidade.
+</p>
+
+<p>
+Por exemplo, uma isóbata de 10 metros
+estabelece uma referência entre
+áreas cartográficas associadas
+a profundidades inferiores
+e superiores a esse valor.
+</p>
+
+<p>
+A representação está condicionada
+à qualidade, à resolução
+e à generalização dos dados
+hidrográficos utilizados.
+</p>
+
+
+<h3>
+28.2. Depth Area
+</h3>
+
+<p>
+Uma área de profundidade
+representa uma região associada
+a determinado intervalo batimétrico.
+</p>
+
+<p>
+Uma região delimitada pelas
+isóbatas de 10 e 15 metros
+pode conter diferentes valores
+de profundidade dentro desse intervalo.
+</p>
+
+<p>
+A representação de uma área
+de profundidade não significa
+que todas as suas posições
+tenham sido individualmente sondadas.
+</p>
+
+
+<h3>
+28.3. Spot Sounding
+</h3>
+
+<p>
+Uma sondagem pontual representa
+um valor de profundidade
+associado a determinada
+posição geográfica.
+</p>
+
+<p>
+Diferentemente dos contornos,
+as sondagens pontuais podem
+fornecer valores intermediários
+entre as isóbatas disponíveis.
+</p>
+
+<p>
+Essa distinção será fundamental
+para compreender a diferença
+entre Safety Depth
+e Safety Contour.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 430"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p4-batimetria-titulo"
+>
+
+<title id="ecdis-p4-batimetria-titulo">
+Contornos batimétricos,
+áreas de profundidade
+e sondagens pontuais
+</title>
+
+<rect
+x="5" y="5"
+width="750" height="420"
+rx="14"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<rect
+x="25" y="60"
+width="710" height="310"
+fill="#ffffff"
+stroke="#526d82"
+/>
+
+<path
+d="M25 60 H170
+L190 150 L160 250 L185 370 H25 Z"
+fill="#75b8df"
+/>
+
+<path
+d="M170 60 H310
+L330 150 L300 250 L325 370 H185
+L160 250 L190 150 Z"
+fill="#b4d9ef"
+/>
+
+<path
+d="M310 60 H470
+L490 150 L460 250 L485 370 H325
+L300 250 L330 150 Z"
+fill="#e2edf3"
+/>
+
+<g
+fill="none"
+stroke="#526d82"
+stroke-width="2"
+>
+
+<path d="M170 60 L190 150 L160 250 L185 370"/>
+<path d="M310 60 L330 150 L300 250 L325 370"/>
+<path d="M470 60 L490 150 L460 250 L485 370"/>
+
+</g>
+
+<g
+font-family="Arial, sans-serif"
+fill="#17324d"
+font-size="17"
+text-anchor="middle"
+>
+
+<text x="380" y="32"
+font-size="22"
+font-weight="bold">
+REPRESENTAÇÃO BATIMÉTRICA
+</text>
+
+<text x="170" y="83">5 m</text>
+<text x="310" y="83">10 m</text>
+<text x="470" y="83">15 m</text>
+
+<text x="95" y="150">3,2</text>
+<text x="110" y="275">4,1</text>
+
+<text x="245" y="145">7,4</text>
+<text x="250" y="275">8,6</text>
+
+<text x="395" y="145">11,8</text>
+<text x="400" y="275">13,2</text>
+
+<text x="600" y="145">17,4</text>
+<text x="640" y="275">19,1</text>
+
+<text x="95" y="345">0–5 m</text>
+<text x="245" y="345">5–10 m</text>
+<text x="395" y="345">10–15 m</text>
+<text x="610" y="345">15 m ou mais</text>
+
+<text x="380" y="405"
+font-size="15">
+Contornos delimitam áreas; sondagens representam valores pontuais.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 32 — Representação esquemática
+dos contornos batimétricos,
+das áreas de profundidade
+e das sondagens pontuais.
+</figcaption>
+
+</figure>
+
+
+<h3>
+28.4. Disponibilidade dos contornos
+</h3>
+
+<p>
+Os contornos disponíveis dependem
+dos dados cartográficos utilizados.
+</p>
+
+<p>
+O Bridge Procedures Guide apresenta
+exemplos com intervalos de 5 metros,
+como 5, 10, 15 e 20 metros.
+</p>
+
+<p>
+Esses intervalos não constituem
+uma regra universal aplicável
+a todas as ENC.
+</p>
+
+<p>
+Determinadas cartas podem apresentar
+contornos intermediários,
+especialmente em regiões
+portuárias e canais navegáveis.
+</p>
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+O valor de profundidade calculado
+pelo navegante não necessariamente
+corresponde a uma isóbata existente
+na System Database.
+</p>
+
+<p>
+Essa diferença é a origem
+do mecanismo de seleção
+do próximo contorno mais profundo
+previsto na MSC.530(106).
+</p>
+
+</div>
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Bathymetry</strong> —
+Batimetria.
+</li>
+
+<li>
+<strong>Depth Contour</strong> —
+Contorno batimétrico ou isóbata.
+</li>
+
+<li>
+<strong>Depth Area</strong> —
+Área de profundidade.
+</li>
+
+<li>
+<strong>Contour Interval</strong> —
+Intervalo entre contornos.
+</li>
+
+<li>
+<strong>Spot Sounding</strong> —
+Sondagem pontual.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+Bridge Procedures Guide,
+6ª edição, seção 3.4.4,
+página 49, figura 3.6.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 29 — SAFETY CONTOUR
+========================================= -->
+
+<section
+class="topico-aula"
+id="safety-contour"
+data-topico-id="safety-contour"
+>
+
+<h2>
+29. Safety Contour — Contorno de segurança
+</h2>
+
+<div class="widget">
+
+<p>
+O Safety Contour constitui
+uma das principais referências
+gráficas utilizadas pelo ECDIS
+para a prevenção de encalhe.
+</p>
+
+<p>
+Sua finalidade é estabelecer
+uma separação cartográfica
+entre águas consideradas
+seguras e inseguras
+segundo o parâmetro selecionado.
+</p>
+
+<p>
+Essa classificação é relativa
+às configurações do equipamento
+e não constitui uma garantia
+absoluta de segurança.
+</p>
+
+
+<h3>
+29.1. Requisito normativo — Seção 5.8
+</h3>
+
+<p>
+A MSC.530(106) estabelece
+que deve ser possível
+ao navegante selecionar
+um contorno de segurança
+a partir das informações
+fornecidas pela System Database.
+</p>
+
+<p>
+O ECDIS deve destacar
+o Safety Contour
+em relação aos demais
+contornos apresentados.
+</p>
+
+<p>
+O contorno de segurança
+do próprio navio integra
+o Display Base,
+conforme o Apêndice 2,
+item 1.2.
+</p>
+
+
+<h3>
+29.2. Valor padrão — Default Safety Contour
+</h3>
+
+<p>
+Caso o navegante não especifique
+um contorno de segurança,
+o valor padrão deve ser
+de 30 metros.
+</p>
+
+<div class="destaque">
+
+<h3>
+MSC.530(106) — Seção 5.8.1
+</h3>
+
+<p>
+<strong>Default Safety Contour = 30 m</strong>
+</p>
+
+<p>
+Esse valor não representa
+uma recomendação universal
+de profundidade segura
+para todos os navios.
+</p>
+
+<p>
+Trata-se de um requisito
+de funcionamento do equipamento
+na ausência de uma seleção
+realizada pelo navegante.
+</p>
+
+</div>
+
+
+<h3>
+29.3. Next Deeper Contour
+</h3>
+
+<p>
+Caso o contorno especificado
+pelo navegante, ou o contorno
+padrão de 30 metros,
+não esteja disponível
+na System Database apresentada,
+o ECDIS deve utilizar
+o próximo contorno mais profundo.
+</p>
+
+<p>
+A resolução não estabelece
+a seleção do contorno
+numericamente mais próximo.
+</p>
+
+<p>
+O critério normativo é
+a seleção do próximo
+contorno mais profundo.
+</p>
+
+
+<h3>
+29.4. Exemplo numérico
+</h3>
+
+<p>
+Considere uma ENC contendo
+os seguintes contornos:
+</p>
+
+<ul>
+
+<li>5 metros.</li>
+
+<li>10 metros.</li>
+
+<li>15 metros.</li>
+
+<li>20 metros.</li>
+
+<li>30 metros.</li>
+
+</ul>
+
+<p>
+O navegante determina
+uma profundidade de segurança
+de 11,7 metros.
+</p>
+
+<p>
+Como não existe um contorno
+de 11,7 metros,
+o ECDIS deve utilizar
+o próximo contorno mais profundo
+disponível.
+</p>
+
+<div class="destaque">
+
+<p>
+<strong>
+Safety Contour selecionado: 11,7 m.
+</strong>
+</p>
+
+<p>
+<strong>
+Safety Contour apresentado: 15 m.
+</strong>
+</p>
+
+<p>
+O contorno de 10 metros
+não deve ser utilizado
+como substituição automática,
+embora esteja numericamente
+mais próximo de 11,7 metros.
+</p>
+
+</div>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 380"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p4-next-contour-titulo"
+>
+
+<title id="ecdis-p4-next-contour-titulo">
+Seleção do próximo contorno
+mais profundo disponível
+</title>
+
+<rect
+x="5" y="5"
+width="750" height="370"
+rx="14"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+fill="#17324d"
+>
+
+<text x="380" y="35"
+font-size="22"
+font-weight="bold">
+NEXT DEEPER CONTOUR
+</text>
+
+<rect
+x="35" y="75"
+width="690" height="160"
+rx="8"
+fill="#ffffff"
+stroke="#526d82"
+/>
+
+<rect x="35" y="75"
+width="115" height="160"
+fill="#75b8df"/>
+
+<rect x="150" y="75"
+width="115" height="160"
+fill="#a5d0e9"/>
+
+<rect x="265" y="75"
+width="115" height="160"
+fill="#d2e7f3"/>
+
+<g
+stroke="#526d82"
+stroke-width="2"
+>
+
+<line x1="150" y1="75" x2="150" y2="235"/>
+<line x1="265" y1="75" x2="265" y2="235"/>
+<line x1="495" y1="75" x2="495" y2="235"/>
+<line x1="725" y1="75" x2="725" y2="235"/>
+
+</g>
+
+<line
+x1="380" y1="75"
+x2="380" y2="235"
+stroke="#17324d"
+stroke-width="6"
+/>
+
+<line
+x1="304" y1="75"
+x2="304" y2="235"
+stroke="#b91c1c"
+stroke-width="2"
+stroke-dasharray="7 5"
+/>
+
+<g font-size="17">
+
+<text x="150" y="65">5 m</text>
+<text x="265" y="65">10 m</text>
+<text x="380" y="65" font-weight="bold">15 m</text>
+<text x="495" y="65">20 m</text>
+<text x="710" y="65">30 m</text>
+
+</g>
+
+<path
+d="M304 235 V265 H200"
+fill="none"
+stroke="#b91c1c"
+stroke-width="2"
+/>
+
+<text
+x="180" y="285"
+font-size="16"
+fill="#991b1b"
+>
+11,7 m calculados
+</text>
+
+<path
+d="M380 235 V265 H530"
+fill="none"
+stroke="#17324d"
+stroke-width="2"
+/>
+
+<text
+x="550" y="285"
+font-size="17"
+font-weight="bold"
+>
+15 m apresentados
+</text>
+
+<rect
+x="45" y="310"
+width="670" height="45"
+rx="8"
+fill="#17324d"
+/>
+
+<text
+x="380" y="338"
+font-size="17"
+fill="#ffffff"
+>
+O próximo contorno mais profundo deve ser utilizado.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 33 — Seleção do próximo
+contorno mais profundo disponível.
+A linha tracejada vermelha representa
+apenas o valor calculado,
+não uma isóbata existente na ENC.
+</figcaption>
+
+</figure>
+
+
+<h3>
+29.5. Alteração dos dados de origem
+</h3>
+
+<p>
+A seção 5.8.2 estabelece
+que, caso o Safety Contour
+em utilização deixe de estar
+disponível devido a uma
+alteração nos dados de origem,
+o equipamento deve utilizar
+o próximo contorno mais profundo.
+</p>
+
+<p>
+Essa situação pode ocorrer,
+por exemplo, quando o navio
+passa para uma área coberta
+por dados cartográficos
+com diferentes contornos.
+</p>
+
+<p>
+Considere uma primeira ENC
+que possua uma isóbata
+de 12 metros.
+</p>
+
+<p>
+Ao utilizar dados de outra ENC
+na qual os contornos relevantes
+sejam 10 e 15 metros,
+o contorno anteriormente
+utilizado pode deixar
+de estar disponível.
+</p>
+
+<p>
+Nessa condição,
+o próximo contorno
+mais profundo disponível
+deve ser utilizado.
+</p>
+
+
+<h3>
+29.6. Indicação ao navegante
+</h3>
+
+<p>
+A seção 5.8.3 estabelece
+que deve ser fornecida
+uma indicação nas situações
+descritas nos itens
+5.8.1 e 5.8.2.
+</p>
+
+<p>
+O operador deve ser informado
+da utilização do contorno
+padrão ou da substituição
+do contorno nas condições
+previstas pela resolução.
+</p>
+
+<p>
+O termo normativo utilizado
+nesse requisito é Indication.
+</p>
+
+
+<h3>
+29.7. Apresentação permanente dos parâmetros
+</h3>
+
+<p>
+A seção 5.8.4 estabelece
+que o navegante deve poder
+selecionar uma apresentação
+permanente das configurações
+de Safety Contour
+e Safety Depth.
+</p>
+
+<p>
+Deve-se distinguir
+a apresentação permanente
+do contorno cartográfico,
+integrante do Display Base,
+da apresentação permanente
+dos valores configurados
+pelo operador.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<ul>
+
+<li>
+O valor padrão do Safety Contour
+é de 30 metros.
+</li>
+
+<li>
+O contorno substituto deve ser
+o próximo mais profundo,
+e não simplesmente o mais próximo.
+</li>
+
+<li>
+A alteração dos dados de origem
+também pode exigir substituição
+do contorno.
+</li>
+
+<li>
+A substituição nas condições
+previstas deve gerar uma indicação.
+</li>
+
+<li>
+A apresentação permanente
+dos valores configurados
+deve ser selecionável.
+</li>
+
+</ul>
+
+</div>
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Safety Contour</strong> —
+Contorno de segurança.
+</li>
+
+<li>
+<strong>Default Safety Contour</strong> —
+Contorno de segurança padrão.
+</li>
+
+<li>
+<strong>Next Deeper Contour</strong> —
+Próximo contorno mais profundo.
+</li>
+
+<li>
+<strong>Source Data</strong> —
+Dados de origem.
+</li>
+
+<li>
+<strong>Safety Settings</strong> —
+Configurações de segurança.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), seção 5.8,
+itens 5.8.1 a 5.8.4,
+página 6 do Anexo 22;
+Apêndice 2, item 1.2.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 30 — SAFETY DEPTH
+========================================= -->
+
+<section
+class="topico-aula"
+id="safety-depth"
+data-topico-id="safety-depth"
+>
+
+<h2>
+30. Safety Depth — Profundidade de segurança
+</h2>
+
+<div class="widget">
+
+<p>
+O Safety Depth é um parâmetro
+utilizado pelo ECDIS
+para destacar sondagens pontuais
+consideradas relevantes
+em relação à profundidade
+de segurança selecionada.
+</p>
+
+
+<h3>
+30.1. Requisito normativo — Seção 5.9
+</h3>
+
+<p>
+A MSC.530(106) estabelece
+que deve ser possível
+ao navegante selecionar
+uma profundidade de segurança.
+</p>
+
+<p>
+O ECDIS deve destacar
+as sondagens iguais
+ou inferiores ao Safety Depth,
+sempre que as sondagens pontuais
+estiverem selecionadas
+para apresentação.
+</p>
+
+<div class="destaque">
+
+<h3>
+Condição de destaque
+</h3>
+
+<p>
+<strong>
+Sondagem ≤ Safety Depth
+</strong>
+</p>
+
+<p>
+A condição inclui
+expressamente as sondagens
+iguais ao valor selecionado.
+</p>
+
+<p>
+O requisito está condicionado
+à seleção das sondagens
+pontuais para apresentação.
+</p>
+
+</div>
+
+
+<h3>
+30.2. Exemplo de aplicação
+</h3>
+
+<p>
+Considere um Safety Depth
+configurado em 11,7 metros.
+</p>
+
+<p>
+As seguintes sondagens
+devem receber destaque,
+quando selecionadas
+para apresentação:
+</p>
+
+<ul>
+
+<li>9,8 metros.</li>
+
+<li>10,5 metros.</li>
+
+<li>11,2 metros.</li>
+
+<li>11,7 metros.</li>
+
+</ul>
+
+<p>
+Sondagens superiores
+a 11,7 metros,
+como 11,8 e 12,4 metros,
+não satisfazem essa condição
+específica de destaque.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 380"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p4-depth-titulo"
+>
+
+<title id="ecdis-p4-depth-titulo">
+Destaque de sondagens
+segundo o Safety Depth
+</title>
+
+<rect
+x="5" y="5"
+width="750" height="370"
+rx="14"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<rect
+x="25" y="65"
+width="710" height="230"
+rx="8"
+fill="#e2edf3"
+stroke="#526d82"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+>
+
+<text x="380" y="35"
+font-size="22"
+font-weight="bold"
+fill="#17324d">
+SAFETY DEPTH = 11,7 m
+</text>
+
+<g
+font-size="28"
+font-weight="bold"
+fill="#111827"
+>
+
+<text x="125" y="135">9,8</text>
+<text x="310" y="135">10,5</text>
+<text x="495" y="135">11,2</text>
+<text x="660" y="135">11,7</text>
+
+</g>
+
+<g
+font-size="28"
+fill="#64748b"
+>
+
+<text x="125" y="240">11,8</text>
+<text x="310" y="240">12,4</text>
+<text x="495" y="240">13,6</text>
+<text x="660" y="240">15,2</text>
+
+</g>
+
+<rect
+x="30" y="315"
+width="340" height="40"
+rx="6"
+fill="#17324d"
+/>
+
+<text x="200" y="340"
+font-size="16"
+fill="#ffffff">
+≤ 11,7 m — destaque
+</text>
+
+<rect
+x="390" y="315"
+width="340" height="40"
+rx="6"
+fill="#cbd5e1"
+/>
+
+<text x="560" y="340"
+font-size="16"
+fill="#334155">
+&gt; 11,7 m — sem esse destaque
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 34 — Representação didática
+do destaque de sondagens iguais
+ou inferiores ao Safety Depth.
+A apresentação gráfica real
+depende das regras IHO aplicáveis.
+</figcaption>
+
+</figure>
+
+
+<h3>
+30.3. Apresentação gráfica
+</h3>
+
+<p>
+O Bridge Procedures Guide,
+na página 51,
+descreve a diferenciação
+das sondagens por meio
+de sua apresentação
+em preto ou cinza.
+</p>
+
+<p>
+A finalidade é permitir
+que o navegante identifique
+mais facilmente as profundidades
+relacionadas ao limite selecionado.
+</p>
+
+<p>
+A MSC.530(106), entretanto,
+estabelece o requisito funcional
+de destaque, sem determinar
+na seção 5.9 uma cor específica.
+</p>
+
+<p>
+A apresentação efetiva
+deve observar as regras
+de apresentação da IHO
+e o esquema de cores utilizado.
+</p>
+
+
+<h3>
+30.4. Safety Depth e alarmes
+</h3>
+
+<p>
+O Safety Depth não constitui,
+por si só, o contorno
+utilizado pela função
+de alarme de aproximação
+do Safety Contour.
+</p>
+
+<p>
+Sua alteração não cria
+uma nova isóbata
+correspondente ao valor
+numérico selecionado.
+</p>
+
+<p>
+O Bridge Procedures Guide
+distingue expressamente
+o Safety Depth
+do Safety Contour,
+explicando que o primeiro
+não aciona, por si só,
+um alarme nem estabelece
+um contorno diferente
+na apresentação.
+</p>
+
+<p>
+Isso não impede que
+outros objetos ou condições
+associados à mesma região
+sejam detectados por outras
+funções de verificação
+do equipamento.
+</p>
+
+
+<h3>
+30.5. Ausência de sondagens na apresentação
+</h3>
+
+<p>
+Como estudado na Parte 3,
+as sondagens pontuais
+pertencem à categoria
+All Other Information.
+</p>
+
+<p>
+Caso não estejam selecionadas
+para apresentação,
+o operador pode não visualizar
+o destaque associado
+ao Safety Depth.
+</p>
+
+<p>
+A existência de um valor
+corretamente configurado
+não garante que as sondagens
+estejam visíveis na tela.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A MSC.530(106) estabelece
+o destaque das sondagens
+iguais ou inferiores
+ao Safety Depth.
+</p>
+
+<p>
+Não apenas das sondagens
+estritamente inferiores.
+</p>
+
+<p>
+O requisito aplica-se
+quando as sondagens pontuais
+estão selecionadas
+para apresentação.
+</p>
+
+</div>
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Safety Depth</strong> —
+Profundidade de segurança.
+</li>
+
+<li>
+<strong>Highlighted Sounding</strong> —
+Sondagem destacada.
+</li>
+
+<li>
+<strong>Equal to or Less Than</strong> —
+Igual ou inferior a.
+</li>
+
+<li>
+<strong>Spot Soundings Selected for Display</strong> —
+Sondagens pontuais selecionadas
+para apresentação.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seção 5.9,
+página 6 do Anexo 22;
+Bridge Procedures Guide,
+6ª edição, página 51.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 31 — SAFETY DEPTH X CONTOUR
+========================================= -->
+
+<section
+class="topico-aula"
+id="safety-depth-versus-contour"
+data-topico-id="safety-depth-versus-contour"
+>
+
+<h2>
+31. Safety Depth × Safety Contour
+</h2>
+
+<div class="widget">
+
+<p>
+Embora ambos os parâmetros
+estejam relacionados
+à segurança batimétrica,
+suas funções no ECDIS
+são diferentes.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Safety Depth
+</h3>
+
+<ul>
+
+<li>
+Parâmetro numérico
+de profundidade.
+</li>
+
+<li>
+Relacionado ao destaque
+das sondagens pontuais.
+</li>
+
+<li>
+Não cria uma nova isóbata.
+</li>
+
+<li>
+Não constitui, por si só,
+o parâmetro de alarme
+de aproximação do Safety Contour.
+</li>
+
+</ul>
+
+</div>
+
+
+<div class="destaque">
+
+<h3>
+Safety Contour
+</h3>
+
+<ul>
+
+<li>
+Contorno batimétrico
+utilizado como referência
+de segurança.
+</li>
+
+<li>
+Integra o Display Base.
+</li>
+
+<li>
+Separa águas consideradas
+seguras e inseguras
+segundo a configuração.
+</li>
+
+<li>
+Participa das verificações
+automáticas de aproximação
+do contorno.
+</li>
+
+<li>
+Depende dos contornos
+disponíveis na base de dados.
+</li>
+
+</ul>
+
+</div>
+
+
+<h3>
+31.1. Configuração simultânea
+</h3>
+
+<p>
+Considere os seguintes parâmetros:
+</p>
+
+<ul>
+
+<li>
+Safety Depth: 11,7 metros.
+</li>
+
+<li>
+Safety Contour especificado:
+11,7 metros.
+</li>
+
+<li>
+Contornos disponíveis:
+5, 10, 15 e 20 metros.
+</li>
+
+</ul>
+
+<p>
+O Safety Depth permanece
+configurado em 11,7 metros.
+</p>
+
+<p>
+O Safety Contour apresentado
+corresponde à isóbata
+de 15 metros.
+</p>
+
+<p>
+Assim, uma sondagem
+de 13,2 metros pode estar
+localizada no lado
+considerado inseguro
+do Safety Contour,
+sem receber o destaque
+específico do Safety Depth.
+</p>
+
+<p>
+Essa situação não constitui
+necessariamente uma falha
+do equipamento.
+</p>
+
+<p>
+Ela decorre da diferença
+entre a função dos dois
+parâmetros e a disponibilidade
+dos contornos cartográficos.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 440"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p4-comparacao-titulo"
+>
+
+<title id="ecdis-p4-comparacao-titulo">
+Comparação entre Safety Depth
+e Safety Contour
+</title>
+
+<rect
+x="5" y="5"
+width="750" height="430"
+rx="14"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<rect
+x="25" y="70"
+width="710" height="300"
+fill="#ffffff"
+stroke="#526d82"
+/>
+
+<rect
+x="25" y="70"
+width="180" height="300"
+fill="#75b8df"
+/>
+
+<rect
+x="205" y="70"
+width="245" height="300"
+fill="#c6e2f2"
+/>
+
+<line
+x1="205" y1="70"
+x2="205" y2="370"
+stroke="#526d82"
+stroke-width="2"
+/>
+
+<line
+x1="450" y1="70"
+x2="450" y2="370"
+stroke="#17324d"
+stroke-width="6"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+>
+
+<text x="380" y="30"
+font-size="21"
+font-weight="bold"
+fill="#17324d">
+SAFETY DEPTH × SAFETY CONTOUR
+</text>
+
+<text x="205" y="60"
+font-size="17"
+fill="#17324d">
+10 m
+</text>
+
+<text x="450" y="60"
+font-size="17"
+font-weight="bold"
+fill="#17324d">
+15 m
+</text>
+
+<g
+font-size="25"
+font-weight="bold"
+fill="#111827"
+>
+
+<text x="115" y="155">8,6</text>
+<text x="275" y="155">10,8</text>
+<text x="275" y="245">11,7</text>
+
+</g>
+
+<g font-size="25" fill="#64748b">
+
+<text x="385" y="155">12,4</text>
+<text x="385" y="245">13,2</text>
+<text x="590" y="155">16,8</text>
+<text x="590" y="245">18,4</text>
+
+</g>
+
+<text x="235" y="335"
+font-size="16"
+font-weight="bold"
+fill="#17324d">
+Lado inseguro do contorno
+</text>
+
+<text x="590" y="335"
+font-size="16"
+fill="#17324d">
+Lado seguro
+</text>
+
+<text x="380" y="400"
+font-size="16"
+font-weight="bold"
+fill="#17324d">
+Safety Depth: 11,7 m | Safety Contour: 15 m
+</text>
+
+<text x="380" y="420"
+font-size="13"
+fill="#52617a">
+Valores intermediários não criam novas isóbatas.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 35 — Uma sondagem pode ser
+superior ao Safety Depth e,
+simultaneamente, estar localizada
+no lado inseguro do Safety Contour.
+</figcaption>
+
+</figure>
+
+
+<h3>
+31.2. Consequência operacional
+</h3>
+
+<p>
+Em canais com poucos contornos
+batimétricos disponíveis,
+a seleção automática
+do próximo contorno
+mais profundo pode produzir
+uma classificação cartográfica
+mais conservadora que
+a profundidade mínima
+calculada para o navio.
+</p>
+
+<p>
+Isso pode resultar em uma derrota
+situada em uma região
+classificada pelo equipamento
+como insegura segundo
+o contorno apresentado.
+</p>
+
+<p>
+A existência de sondagens
+superiores ao Safety Depth
+não autoriza automaticamente
+a navegação nessa região.
+</p>
+
+<p>
+A avaliação deve considerar
+a cobertura batimétrica,
+a qualidade hidrográfica,
+os limites do canal,
+as exigências de UKC
+e os procedimentos operacionais
+aplicáveis.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção do Prático
+</h3>
+
+<p>
+Não se deve reduzir
+arbitrariamente o Safety Contour
+para eliminar alertas
+ou modificar a aparência
+da carta.
+</p>
+
+<p>
+Qualquer alteração deve decorrer
+de uma avaliação fundamentada
+da segurança da navegação
+e dos procedimentos
+estabelecidos no SMS.
+</p>
+
+<p>
+Uma região visualmente branca
+ou classificada como segura
+não constitui garantia
+de ausência de perigos.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seções 5.8 e 5.9;
+Bridge Procedures Guide,
+6ª edição, páginas 49 a 51.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 32 — SHALLOW E DEEP CONTOURS
+========================================= -->
+
+<section
+class="topico-aula"
+id="shallow-deep-contours"
+data-topico-id="shallow-deep-contours"
+>
+
+<h2>
+32. Shallow Contour e Deep Contour
+</h2>
+
+<div class="widget">
+
+<p>
+Além do Safety Contour
+e do Safety Depth,
+os sistemas ECDIS podem utilizar
+outros parâmetros de apresentação
+batimétrica.
+</p>
+
+<p>
+O Bridge Procedures Guide
+descreve o Shallow Contour
+e o Deep Contour
+como parâmetros adicionais
+para a interpretação
+das áreas de profundidade.
+</p>
+
+
+<h3>
+32.1. Shallow Contour
+</h3>
+
+<p>
+O Shallow Contour,
+ou contorno de águas rasas,
+é utilizado para destacar
+regiões de profundidade reduzida.
+</p>
+
+<p>
+O Bridge Procedures Guide
+relaciona sua configuração
+à profundidade abaixo da qual
+o navio pode tocar o fundo,
+considerando seu calado.
+</p>
+
+<p>
+Na página 49,
+a publicação estabelece
+que o valor do Shallow Contour
+deve ser igual ou superior
+ao menor calado do navio.
+</p>
+
+<p>
+Essa formulação deve ser
+compreendida no contexto
+da apresentação cartográfica
+descrita pelo guia.
+</p>
+
+<p>
+Para a avaliação efetiva
+do risco de encalhe,
+deve ser considerada
+a parte mais profunda
+do casco, incluindo
+os efeitos do trim
+e das condições dinâmicas.
+</p>
+
+
+<h3>
+32.2. Exemplo apresentado pelo BPG
+</h3>
+
+<p>
+O Bridge Procedures Guide
+apresenta um navio
+com calado de 8 metros.
+</p>
+
+<p>
+Considerando os contornos
+utilizados em seu exemplo,
+o equipamento apresenta
+o contorno de 10 metros.
+</p>
+
+<p>
+Esse comportamento não deve
+ser confundido com
+o requisito específico
+de substituição do
+Safety Contour,
+estabelecido na seção 5.8
+da MSC.530(106).
+</p>
+
+
+<h3>
+32.3. Deep Contour
+</h3>
+
+<p>
+O Deep Contour,
+ou contorno de águas profundas,
+pode ser utilizado
+como referência adicional
+para distinguir regiões
+batimétricas mais profundas.
+</p>
+
+<p>
+O Bridge Procedures Guide
+relaciona uma de suas aplicações
+à identificação de regiões
+nas quais o navio pode
+experimentar efeitos
+de águas rasas.
+</p>
+
+<p>
+A publicação apresenta
+como exemplo um navio
+com calado de 10 metros
+e Deep Contour configurado
+em 30 metros.
+</p>
+
+<div class="destaque">
+
+<h3>
+Exemplo do Bridge Procedures Guide
+</h3>
+
+<p>
+Calado: 10 m.
+</p>
+
+<p>
+Deep Contour: 30 m.
+</p>
+
+<p>
+Relação profundidade/calado:
+</p>
+
+<p>
+<strong>
+h/T = 30/10 = 3
+</strong>
+</p>
+
+<p>
+Esse exemplo não estabelece
+uma regra universal
+segundo a qual o Deep Contour
+deve ser sempre igual
+a três vezes o calado.
+</p>
+
+</div>
+
+
+<h3>
+32.4. Four Shades Presentation
+</h3>
+
+<p>
+Na apresentação tradicional
+com quatro tonalidades
+de profundidade,
+os parâmetros batimétricos
+permitem distinguir visualmente
+diferentes regiões.
+</p>
+
+<p>
+O Shallow Contour,
+o Safety Contour
+e o Deep Contour
+funcionam como referências
+para essa diferenciação.
+</p>
+
+<p>
+A aparência efetiva
+depende da configuração
+e das regras de apresentação
+aplicáveis ao equipamento.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 430"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p4-fourshades-titulo"
+>
+
+<title id="ecdis-p4-fourshades-titulo">
+Representação conceitual
+de quatro tonalidades batimétricas
+</title>
+
+<rect
+x="5" y="5"
+width="750" height="420"
+rx="14"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+fill="#17324d"
+>
+
+<text x="380" y="32"
+font-size="22"
+font-weight="bold">
+FOUR SHADES PRESENTATION
+</text>
+
+<rect
+x="25" y="95"
+width="710" height="240"
+fill="#ffffff"
+stroke="#526d82"
+/>
+
+<rect
+x="25" y="95"
+width="175" height="240"
+fill="#69acd5"
+/>
+
+<rect
+x="200" y="95"
+width="175" height="240"
+fill="#b0d6ec"
+/>
+
+<rect
+x="375" y="95"
+width="175" height="240"
+fill="#e5ebef"
+/>
+
+<line
+x1="200" y1="95"
+x2="200" y2="335"
+stroke="#526d82"
+stroke-width="2"
+/>
+
+<line
+x1="375" y1="95"
+x2="375" y2="335"
+stroke="#17324d"
+stroke-width="6"
+/>
+
+<line
+x1="550" y1="95"
+x2="550" y2="335"
+stroke="#526d82"
+stroke-width="2"
+/>
+
+<g font-size="15" font-weight="bold">
+
+<text x="200" y="60">Shallow</text>
+<text x="200" y="80">Contour</text>
+
+<text x="375" y="60">Safety</text>
+<text x="375" y="80">Contour</text>
+
+<text x="550" y="60">Deep</text>
+<text x="550" y="80">Contour</text>
+
+</g>
+
+<g font-size="18">
+
+<text x="112" y="185">Águas</text>
+<text x="112" y="208">muito rasas</text>
+
+<text x="287" y="185">Águas</text>
+<text x="287" y="208">rasas</text>
+
+<text x="462" y="185">Águas</text>
+<text x="462" y="208">intermediárias</text>
+
+<text x="642" y="185">Águas</text>
+<text x="642" y="208">profundas</text>
+
+</g>
+
+<g font-size="16">
+
+<text x="112" y="295">0–10 m</text>
+<text x="287" y="295">10–15 m</text>
+<text x="462" y="295">15–30 m</text>
+<text x="642" y="295">30 m ou mais</text>
+
+</g>
+
+<path
+d="M25 355 V365 H375 V355"
+fill="none"
+stroke="#17324d"
+stroke-width="2"
+/>
+
+<path
+d="M375 355 V365 H735 V355"
+fill="none"
+stroke="#17324d"
+stroke-width="2"
+/>
+
+<text x="200" y="390"
+font-size="15">
+Lado inseguro do contorno
+</text>
+
+<text x="555" y="390"
+font-size="15">
+Lado seguro do contorno
+</text>
+
+<text x="380" y="415"
+font-size="13">
+Valores e tonalidades exclusivamente ilustrativos.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 36 — Relação conceitual
+entre Shallow Contour,
+Safety Contour e Deep Contour
+em uma apresentação
+com quatro tonalidades.
+</figcaption>
+
+</figure>
+
+
+<h3>
+32.5. Two Shades Presentation
+</h3>
+
+<p>
+Na apresentação tradicional
+com duas tonalidades
+de profundidade,
+a diferenciação visual
+concentra-se na separação
+estabelecida pelo Safety Contour.
+</p>
+
+<p>
+A escolha entre duas
+ou quatro tonalidades
+não altera, por si só,
+a profundidade real,
+o Safety Depth configurado
+ou a qualidade hidrográfica.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 330"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p4-shades-titulo"
+>
+
+<title id="ecdis-p4-shades-titulo">
+Comparação entre apresentações
+com duas e quatro tonalidades
+</title>
+
+<rect
+x="5" y="5"
+width="750" height="320"
+rx="14"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<!-- DUAS TONALIDADES -->
+
+<rect x="25" y="65"
+width="350" height="200"
+fill="#ffffff"
+stroke="#526d82"/>
+
+<rect x="25" y="65"
+width="175" height="200"
+fill="#a5cfe8"/>
+
+<line x1="200" y1="65"
+x2="200" y2="265"
+stroke="#17324d"
+stroke-width="5"/>
+
+<!-- QUATRO TONALIDADES -->
+
+<rect x="395" y="65"
+width="340" height="200"
+fill="#ffffff"
+stroke="#526d82"/>
+
+<rect x="395" y="65"
+width="85" height="200"
+fill="#69acd5"/>
+
+<rect x="480" y="65"
+width="85" height="200"
+fill="#b0d6ec"/>
+
+<rect x="565" y="65"
+width="85" height="200"
+fill="#e5ebef"/>
+
+<line x1="565" y1="65"
+x2="565" y2="265"
+stroke="#17324d"
+stroke-width="5"/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+fill="#17324d"
+>
+
+<text x="200" y="35"
+font-size="20"
+font-weight="bold">
+TWO SHADES
+</text>
+
+<text x="565" y="35"
+font-size="20"
+font-weight="bold">
+FOUR SHADES
+</text>
+
+<text x="110" y="165"
+font-size="15">
+Insegura
+</text>
+
+<text x="285" y="165"
+font-size="15">
+Segura
+</text>
+
+<text x="437" y="165"
+font-size="16">
+1
+</text>
+
+<text x="522" y="165"
+font-size="16">
+2
+</text>
+
+<text x="607" y="165"
+font-size="16">
+3
+</text>
+
+<text x="692" y="165"
+font-size="16">
+4
+</text>
+
+<text x="380" y="300"
+font-size="16">
+Linha espessa — Safety Contour
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 37 — Comparação esquemática
+entre apresentações com duas
+e quatro tonalidades batimétricas.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Distinção entre as referências
+</h3>
+
+<p>
+A MSC.530(106) estabelece
+requisitos específicos
+para Safety Contour
+e Safety Depth.
+</p>
+
+<p>
+O Bridge Procedures Guide
+apresenta orientações
+complementares sobre
+Shallow Contour
+e Deep Contour.
+</p>
+
+<p>
+Não se deve atribuir
+à seção 5.8 da resolução
+uma exigência de configuração
+do Deep Contour em três
+vezes o calado.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Shallow Contour</strong> —
+Contorno de águas rasas.
+</li>
+
+<li>
+<strong>Deep Contour</strong> —
+Contorno de águas profundas.
+</li>
+
+<li>
+<strong>Two Shades</strong> —
+Duas tonalidades.
+</li>
+
+<li>
+<strong>Four Shades</strong> —
+Quatro tonalidades.
+</li>
+
+<li>
+<strong>Depth-to-Draught Ratio</strong> —
+Relação profundidade/calado.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+Bridge Procedures Guide,
+6ª edição, páginas 49 a 51,
+figuras 3.6 e 3.7.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 33 — ISOLATED DANGERS
+========================================= -->
+
+<section
+class="topico-aula"
+id="isolated-dangers-ecdis"
+data-topico-id="isolated-dangers-ecdis"
+>
+
+<h2>
+33. Isolated Dangers — Perigos isolados
+</h2>
+
+<div class="widget">
+
+<p>
+A classificação de determinada
+região como água segura
+segundo o Safety Contour
+não elimina a possibilidade
+de existência de perigos
+isolados dentro dessa região.
+</p>
+
+<p>
+Entre esses perigos
+podem encontrar-se:
+</p>
+
+<ul>
+
+<li>Rochas submarinas.</li>
+
+<li>Destroços de naufrágios.</li>
+
+<li>Obstruções submarinas.</li>
+
+<li>Estruturas fixas perigosas.</li>
+
+</ul>
+
+
+<h3>
+33.1. Requisito do Apêndice 2
+</h3>
+
+<p>
+O item 1.3 do Apêndice 2
+da MSC.530(106)
+inclui no Display Base
+os perigos submarinos isolados
+que possuam profundidades
+inferiores ao Safety Contour
+e estejam localizados
+dentro das águas seguras
+definidas por esse contorno.
+</p>
+
+<p>
+Existem, portanto,
+duas condições relevantes:
+</p>
+
+<ul>
+
+<li>
+Profundidade inferior
+ao Safety Contour.
+</li>
+
+<li>
+Localização dentro
+das águas seguras
+definidas pelo contorno.
+</li>
+
+</ul>
+
+<p>
+A inclusão de outros perigos
+isolados nessas águas,
+como estruturas fixas
+e cabos aéreos,
+é tratada no item 1.4
+do mesmo apêndice.
+</p>
+
+
+<h3>
+33.2. Exemplo operacional
+</h3>
+
+<p>
+Considere uma região
+situada no lado seguro
+de um Safety Contour
+de 15 metros.
+</p>
+
+<p>
+Nessa região encontra-se
+um naufrágio com profundidade
+mínima cartografada
+de 8 metros.
+</p>
+
+<p>
+Embora as profundidades
+da região circundante
+sejam superiores a 15 metros,
+o naufrágio constitui
+um perigo submarino isolado
+com profundidade inferior
+ao contorno selecionado.
+</p>
+
+<p>
+A representação desse perigo
+deve atender às regras
+de apresentação pertinentes.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 430"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p4-danger-titulo"
+>
+
+<title id="ecdis-p4-danger-titulo">
+Perigo submarino isolado
+dentro das águas consideradas seguras
+</title>
+
+<rect
+x="5" y="5"
+width="750" height="420"
+rx="14"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<rect
+x="25" y="55"
+width="710" height="310"
+fill="#ffffff"
+stroke="#526d82"
+/>
+
+<path
+d="M25 55 H230
+L255 135 L220 235 L250 365 H25 Z"
+fill="#a5cfe8"
+/>
+
+<path
+d="M230 55
+L255 135 L220 235 L250 365"
+fill="none"
+stroke="#17324d"
+stroke-width="5"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+fill="#17324d"
+>
+
+<text x="380" y="32"
+font-size="21"
+font-weight="bold">
+ISOLATED UNDERWATER DANGER
+</text>
+
+<text x="125" y="150"
+font-size="18">
+Águas rasas
+</text>
+
+<text x="125" y="230"
+font-size="25">
+12,4
+</text>
+
+<text x="380" y="115"
+font-size="22"
+fill="#64748b">
+18,6
+</text>
+
+<text x="625" y="115"
+font-size="22"
+fill="#64748b">
+21,2
+</text>
+
+<text x="380" y="310"
+font-size="22"
+fill="#64748b">
+17,8
+</text>
+
+<text x="625" y="310"
+font-size="22"
+fill="#64748b">
+19,5
+</text>
+
+<circle
+cx="505" cy="205"
+r="24"
+fill="#ffffff"
+stroke="#7c3aed"
+stroke-width="4"
+/>
+
+<circle cx="505" cy="197"
+r="5" fill="#17324d"/>
+
+<circle cx="505" cy="213"
+r="5" fill="#17324d"/>
+
+<text x="505" y="250"
+font-size="20"
+font-weight="bold"
+fill="#991b1b">
+8 m
+</text>
+
+<text x="505" y="275"
+font-size="16">
+Perigo isolado
+</text>
+
+<path
+d="M255 135 H325 V80"
+fill="none"
+stroke="#526d82"
+stroke-width="1.5"
+/>
+
+<text x="380" y="75"
+font-size="15">
+Safety Contour: 15 m
+</text>
+
+<text x="380" y="400"
+font-size="16"
+font-weight="bold">
+Águas consideradas seguras podem conter perigos isolados.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 38 — Perigo submarino
+isolado dentro da região
+considerada segura
+pelo Safety Contour.
+O símbolo utilizado é esquemático.
+</figcaption>
+
+</figure>
+
+
+<h3>
+33.3. Conditional Symbology
+</h3>
+
+<p>
+A representação de perigos
+submarinos pode depender
+dos atributos cartográficos
+do objeto e dos parâmetros
+de segurança selecionados.
+</p>
+
+<p>
+O Bridge Procedures Guide
+explica que o valor
+do Safety Contour
+influencia a apresentação
+do símbolo de perigo isolado
+para feições e obstruções
+submarinas que possam
+representar perigo à navegação.
+</p>
+
+<p>
+Assim, uma alteração
+do Safety Contour
+pode modificar a apresentação
+de determinados objetos.
+</p>
+
+<p>
+A alteração da simbologia
+não significa que a profundidade
+do objeto tenha sido modificada.
+</p>
+
+
+<h3>
+33.4. Limitações da interpretação
+</h3>
+
+<p>
+A ausência do símbolo
+de perigo isolado
+não deve ser interpretada
+como prova de inexistência
+de qualquer perigo submarino.
+</p>
+
+<p>
+A interpretação depende
+dos objetos existentes
+na base de dados,
+de seus atributos
+e das regras de apresentação.
+</p>
+
+<p>
+Além disso, a qualidade
+do levantamento hidrográfico
+influencia a confiança
+que pode ser atribuída
+à identificação de perigos.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+Para a condição específica
+do item 1.3 do Apêndice 2,
+a referência de profundidade
+é o Safety Contour,
+e não o Safety Depth.
+</p>
+
+<p>
+O perigo deve estar localizado
+dentro das águas seguras
+definidas pelo contorno.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Isolated Danger</strong> —
+Perigo isolado.
+</li>
+
+<li>
+<strong>Underwater Obstruction</strong> —
+Obstrução submarina.
+</li>
+
+<li>
+<strong>Wreck</strong> —
+Naufrágio ou destroço.
+</li>
+
+<li>
+<strong>Least Depth</strong> —
+Menor profundidade.
+</li>
+
+<li>
+<strong>Conditional Symbology</strong> —
+Simbologia condicional.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), Apêndice 2,
+itens 1.3 e 1.4;
+Bridge Procedures Guide,
+6ª edição, página 51.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 34 — CÁLCULO DOS PARÂMETROS
+========================================= -->
+
+<section
+class="topico-aula"
+id="calculo-parametros-seguranca-ecdis"
+data-topico-id="calculo-parametros-seguranca-ecdis"
+>
+
+<h2>
+34. Calculation of ECDIS Safety Settings
+</h2>
+
+<div class="widget">
+
+<p>
+A configuração dos parâmetros
+de segurança deve resultar
+da avaliação das características
+do navio e das condições
+previstas para a navegação.
+</p>
+
+<p>
+O Bridge Procedures Guide
+estabelece que o Safety Contour
+deve ser calculado
+antes da partida
+e introduzido no ECDIS.
+</p>
+
+<p>
+O oficial responsável
+deve considerar:
+</p>
+
+<ul>
+
+<li>Calado de navegação e trim.</li>
+
+<li>Squat previsto.</li>
+
+<li>UKC exigida pelo SMS.</li>
+
+<li>Altura de maré prevista.</li>
+
+<li>Qualidade dos dados hidrográficos.</li>
+
+</ul>
+
+
+<h3>
+34.1. Sailing Draught
+</h3>
+
+<p>
+O Sailing Draught
+corresponde ao calado
+associado à condição
+de carregamento
+em que o navio realizará
+a navegação.
+</p>
+
+<p>
+A avaliação deve considerar
+o trim e o ponto
+de maior imersão
+relevante à operação.
+</p>
+
+<p>
+Não se deve utilizar
+automaticamente o calado médio
+quando o calado máximo
+for determinante
+para a segurança.
+</p>
+
+
+<h3>
+34.2. Squat Allowance
+</h3>
+
+<p>
+A navegação em águas rasas
+ou confinadas pode produzir
+aumento da imersão
+e alteração do trim dinâmico.
+</p>
+
+<p>
+A margem associada ao squat
+deve considerar as condições
+previstas de velocidade,
+profundidade e confinamento.
+</p>
+
+<p>
+O valor introduzido
+na avaliação do ECDIS
+deve ser compatível
+com o planejamento operacional.
+</p>
+
+<p>
+Os fundamentos hidrodinâmicos
+e os métodos de estimativa
+do squat são tratados
+na disciplina de Manobrabilidade.
+</p>
+
+
+<h3>
+34.3. Under Keel Clearance — UKC
+</h3>
+
+<p>
+A UKC corresponde
+à distância vertical
+entre a parte inferior
+do navio e o fundo.
+</p>
+
+<p>
+Para o planejamento,
+deve ser considerada
+a folga mínima exigida
+pelos procedimentos
+aplicáveis à operação.
+</p>
+
+<p>
+É necessário verificar
+se a política de UKC
+já incorpora determinadas
+margens dinâmicas
+ou hidrográficas,
+evitando dupla contabilização.
+</p>
+
+
+<h3>
+34.4. Height of Tide
+</h3>
+
+<p>
+As profundidades cartografadas
+estão relacionadas
+ao nível de referência
+adotado pela carta.
+</p>
+
+<p>
+A altura da água
+em relação a esse nível
+influencia a profundidade
+disponível durante
+a passagem do navio.
+</p>
+
+<p>
+Quando a política operacional
+permite considerar
+uma altura positiva
+de maré, ela pode reduzir
+a profundidade cartografada
+mínima necessária.
+</p>
+
+<p>
+Entretanto, a utilização
+da maré deve considerar
+a confiabilidade da previsão,
+o horário da passagem,
+a compatibilidade dos níveis
+de referência e os limites
+estabelecidos no SMS.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 520"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p4-ukc-titulo"
+>
+
+<title id="ecdis-p4-ukc-titulo">
+Relação entre calado,
+squat, maré e UKC
+</title>
+
+<defs>
+
+<marker
+id="ecdis-p4-ukc-arrow"
+markerWidth="7"
+markerHeight="7"
+refX="3.5"
+refY="3.5"
+orient="auto-start-reverse"
+>
+
+<path d="M0 0 L7 3.5 L0 7 Z"
+fill="#17324d"/>
+
+</marker>
+
+</defs>
+
+<rect
+x="5" y="5"
+width="750" height="510"
+rx="14"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<!-- ÁGUA -->
+
+<rect
+x="25" y="100"
+width="710" height="320"
+fill="#b4d9ef"
+/>
+
+<!-- FUNDO -->
+
+<rect
+x="25" y="420"
+width="710" height="65"
+fill="#c4a675"
+/>
+
+<line
+x1="25" y1="420"
+x2="735" y2="420"
+stroke="#735c35"
+stroke-width="3"
+/>
+
+<!-- SUPERFÍCIE -->
+
+<line
+x1="25" y1="100"
+x2="735" y2="100"
+stroke="#2563eb"
+stroke-width="3"
+/>
+
+<!-- DATUM -->
+
+<line
+x1="25" y1="150"
+x2="735" y2="150"
+stroke="#146b70"
+stroke-width="2"
+stroke-dasharray="8 5"
+/>
+
+<!-- CASCO EM CONDIÇÃO ESTÁTICA -->
+
+<path
+d="M260 65 H500
+L480 270
+Q380 330 280 270 Z"
+fill="#526d82"
+stroke="#17324d"
+stroke-width="2"
+/>
+
+<!-- QUILHA ESTÁTICA -->
+
+<line
+x1="280" y1="300"
+x2="480" y2="300"
+stroke="#17324d"
+stroke-width="2"
+stroke-dasharray="6 4"
+/>
+
+<!-- POSIÇÃO DINÂMICA -->
+
+<path
+d="M280 300 Q380 360 480 300"
+fill="#17324d"
+fill-opacity="0.25"
+stroke="#b91c1c"
+stroke-width="2"
+stroke-dasharray="7 4"
+/>
+
+<!-- DIMENSÕES -->
+
+<g
+stroke="#17324d"
+stroke-width="1.8"
+marker-start="url(#ecdis-p4-ukc-arrow)"
+marker-end="url(#ecdis-p4-ukc-arrow)"
+>
+
+<line x1="90" y1="150"
+x2="90" y2="420"/>
+
+<line x1="170" y1="100"
+x2="170" y2="150"/>
+
+<line x1="565" y1="100"
+x2="565" y2="300"/>
+
+<line x1="565" y1="300"
+x2="565" y2="330"/>
+
+<line x1="565" y1="330"
+x2="565" y2="420"/>
+
+</g>
+
+<g
+font-family="Arial, sans-serif"
+fill="#17324d"
+>
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22"
+font-weight="bold">
+PROFUNDIDADE DISPONÍVEL E UKC
+</text>
+
+<text x="35" y="85"
+font-size="16">
+Superfície da água
+</text>
+
+<text x="35" y="143"
+font-size="15"
+fill="#146b70">
+Chart Datum
+</text>
+
+<text x="185" y="130"
+font-size="16">
+Maré
+</text>
+
+<text x="70" y="285"
+transform="rotate(-90 70 285)"
+text-anchor="middle"
+font-size="17"
+font-weight="bold">
+Profundidade cartografada
+</text>
+
+<text x="585" y="205"
+font-size="17">
+Calado
+</text>
+
+<text x="585" y="320"
+font-size="17"
+fill="#991b1b">
+Squat
+</text>
+
+<text x="585" y="380"
+font-size="17"
+font-weight="bold">
+UKC
+</text>
+
+<text x="380" y="460"
+text-anchor="middle"
+font-size="19"
+font-weight="bold">
+FUNDO MARINHO
+</text>
+
+<text x="380" y="505"
+text-anchor="middle"
+font-size="13">
+Corte transversal esquemático, sem escala.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 39 — Relação física entre
+profundidade cartografada,
+altura da água, calado,
+aumento dinâmico da imersão
+e folga sob a quilha.
+</figcaption>
+
+</figure>
+
+
+<h3>
+34.5. Modelo simplificado de cálculo
+</h3>
+
+<p>
+A relação entre os fatores
+pode ser representada
+por um balanço vertical
+simplificado.
+</p>
+
+<div class="destaque">
+
+<h3>
+Profundidade mínima cartografada
+</h3>
+
+<p>
+<strong>
+Dmin = T + S + UKCmin − H
+</strong>
+</p>
+
+<p>
+Onde:
+</p>
+
+<ul>
+
+<li>
+<strong>Dmin:</strong>
+profundidade mínima cartografada
+necessária.
+</li>
+
+<li>
+<strong>T:</strong>
+calado estático relevante.
+</li>
+
+<li>
+<strong>S:</strong>
+aumento de imersão
+considerado para o squat.
+</li>
+
+<li>
+<strong>UKCmin:</strong>
+folga mínima exigida.
+</li>
+
+<li>
+<strong>H:</strong>
+altura da água em relação
+ao datum cartográfico,
+considerada para o cálculo.
+</li>
+
+</ul>
+
+<p>
+Todas as grandezas
+devem ser expressas
+na mesma unidade.
+</p>
+
+</div>
+
+<p>
+Esse modelo é uma representação
+didática do balanço vertical
+utilizado na avaliação.
+</p>
+
+<p>
+Não constitui uma fórmula
+universal prescrita
+pela MSC.530(106).
+</p>
+
+<p>
+Outros fatores podem exigir
+margens adicionais,
+como movimentos induzidos
+por ondas, inclinação do navio,
+incertezas hidrográficas
+e variações do nível da água.
+</p>
+
+<p>
+Essas margens devem ser
+consideradas conforme
+o método de avaliação
+adotado e sem duplicar
+parcelas já incluídas
+na política de UKC.
+</p>
+
+
+<h3>
+34.6. Relação inversa — UKC estimada
+</h3>
+
+<p>
+A mesma relação pode
+ser reorganizada
+para estimar a folga
+sob a quilha.
+</p>
+
+<div class="destaque">
+
+<p>
+<strong>
+UKCestimada = D + H − T − S
+</strong>
+</p>
+
+<p>
+Onde D representa
+a profundidade cartografada
+considerada.
+</p>
+
+<p>
+O resultado corresponde
+a uma estimativa simplificada,
+antes da consideração
+de outras margens
+eventualmente necessárias.
+</p>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção do Prático
+</h3>
+
+<p>
+A profundidade medida
+pelo ecobatímetro
+não deve ser comparada
+diretamente com qualquer
+valor do ECDIS
+sem verificar o nível
+de referência utilizado.
+</p>
+
+<p>
+O ecobatímetro pode estar
+configurado para apresentar
+profundidade abaixo
+do transdutor,
+abaixo da quilha
+ou em relação à superfície,
+conforme sua instalação
+e configuração.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Sailing Draught</strong> —
+Calado de navegação.
+</li>
+
+<li>
+<strong>Squat Allowance</strong> —
+Margem associada ao squat.
+</li>
+
+<li>
+<strong>Under Keel Clearance</strong> —
+Folga sob a quilha.
+</li>
+
+<li>
+<strong>Chart Datum</strong> —
+Nível de referência cartográfico.
+</li>
+
+<li>
+<strong>Height of Tide</strong> —
+Altura de maré.
+</li>
+
+<li>
+<strong>Safety Management System — SMS</strong> —
+Sistema de gerenciamento
+da segurança.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+Bridge Procedures Guide,
+6ª edição, páginas 48, 50 e 53;
+Navegação: A Ciência e a Arte,
+Volume I, capítulos 2 e 10,
+como fundamentos complementares.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 35 — EXEMPLO NUMÉRICO DO BPG
+========================================= -->
+
+<section
+class="topico-aula"
+id="exemplo-calculo-safety-contour"
+data-topico-id="exemplo-calculo-safety-contour"
+>
+
+<h2>
+35. Exemplo numérico — Bridge Procedures Guide
+</h2>
+
+<div class="widget">
+
+<p>
+A página 53 do Bridge Procedures Guide,
+6ª edição,
+apresenta um exemplo
+de determinação do
+Safety Contour.
+</p>
+
+<p>
+O exemplo permite compreender
+a relação entre os parâmetros
+operacionais do navio
+e a configuração do ECDIS.
+</p>
+
+
+<h3>
+35.1. Dados fornecidos pela publicação
+</h3>
+
+<ul>
+
+<li>
+Calado de navegação: 10,0 m.
+</li>
+
+<li>
+Squat previsto: 0,7 m,
+à velocidade de 10 nós.
+</li>
+
+<li>
+Altura de maré: 1,0 m.
+</li>
+
+<li>
+UKC exigida pela companhia:
+10% do calado, continuamente.
+</li>
+
+<li>
+Categoria hidrográfica: CATZOC A1.
+</li>
+
+</ul>
+
+
+<h3>
+35.2. Determinação da UKC exigida
+</h3>
+
+<p>
+<strong>
+UKCmin = 0,10 × 10,0
+</strong>
+</p>
+
+<p>
+<strong>
+UKCmin = 1,0 m
+</strong>
+</p>
+
+
+<h3>
+35.3. Determinação da profundidade
+</h3>
+
+<p>
+O Bridge Procedures Guide
+adota, nesse exemplo,
+a decisão conservadora
+de não descontar
+a altura positiva de maré.
+</p>
+
+<p>
+Portanto:
+</p>
+
+<p>
+<strong>
+Dmin = 10,0 + 0,7 + 1,0
+</strong>
+</p>
+
+<div class="destaque">
+
+<h3>
+Resultado apresentado pelo BPG
+</h3>
+
+<p>
+<strong>
+Safety Contour calculado = 11,7 m
+</strong>
+</p>
+
+</div>
+
+<p>
+A publicação explica
+que a não utilização
+da altura positiva de maré
+constitui uma precaução
+adicional no exemplo.
+</p>
+
+<p>
+Essa decisão não deve
+ser interpretada como garantia
+de segurança diante
+de qualquer variação negativa
+do nível da água
+ou de outras condições
+não consideradas.
+</p>
+
+
+<h3>
+35.4. Aplicação da MSC.530(106)
+</h3>
+
+<p>
+Complementando o exemplo
+da publicação,
+considere hipoteticamente
+que a ENC disponibilize
+os seguintes contornos:
+</p>
+
+<ul>
+
+<li>5 m.</li>
+
+<li>10 m.</li>
+
+<li>15 m.</li>
+
+<li>20 m.</li>
+
+</ul>
+
+<p>
+O contorno calculado
+de 11,7 metros
+não está disponível.
+</p>
+
+<p>
+Aplicando a seção 5.8.1
+da MSC.530(106),
+o ECDIS deve apresentar
+o próximo contorno
+mais profundo.
+</p>
+
+<p>
+<strong>
+Safety Contour apresentado = 15 m
+</strong>
+</p>
+
+<p>
+Caso o Safety Depth
+também seja configurado
+em 11,7 metros,
+as sondagens iguais
+ou inferiores a esse valor
+devem ser destacadas,
+quando selecionadas
+para apresentação.
+</p>
+
+
+<h3>
+35.5. Comparação com utilização da maré
+</h3>
+
+<p>
+Como exercício complementar,
+considere que a altura
+positiva de maré
+de 1,0 metro pudesse
+ser integralmente considerada
+segundo a política operacional.
+</p>
+
+<p>
+Nesse caso hipotético:
+</p>
+
+<p>
+<strong>
+Dmin = 10,0 + 0,7 + 1,0 − 1,0
+</strong>
+</p>
+
+<p>
+<strong>
+Dmin = 10,7 m
+</strong>
+</p>
+
+<p>
+Mesmo com essa redução,
+caso os contornos disponíveis
+sejam 10 e 15 metros,
+o próximo contorno
+mais profundo continua
+sendo o de 15 metros.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 420"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p4-calculo-titulo"
+>
+
+<title id="ecdis-p4-calculo-titulo">
+Comparação entre profundidade
+calculada e contorno disponível
+</title>
+
+<rect
+x="5" y="5"
+width="750" height="410"
+rx="14"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<g
+font-family="Arial, sans-serif"
+fill="#17324d"
+>
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22"
+font-weight="bold">
+CÁLCULO × CONTORNO DISPONÍVEL
+</text>
+
+<!-- ESCALA: 40 PIXELS POR METRO -->
+
+<rect
+x="80" y="90"
+width="400" height="55"
+fill="#526d82"
+/>
+
+<rect
+x="480" y="90"
+width="28" height="55"
+fill="#e6a23c"
+/>
+
+<rect
+x="508" y="90"
+width="40" height="55"
+fill="#146b70"
+/>
+
+<text x="280" y="123"
+text-anchor="middle"
+font-size="18"
+fill="#ffffff">
+Calado: 10 m
+</text>
+
+<text x="548" y="75"
+text-anchor="middle"
+font-size="18"
+font-weight="bold">
+11,7 m
+</text>
+
+<rect
+x="80" y="190"
+width="428" height="48"
+fill="#7aa6c2"
+/>
+
+<text x="294" y="220"
+text-anchor="middle"
+font-size="17"
+fill="#17324d">
+Com crédito hipotético de maré
+</text>
+
+<text x="508" y="180"
+text-anchor="middle"
+font-size="17"
+font-weight="bold">
+10,7 m
+</text>
+
+<line
+x1="680" y1="65"
+x2="680" y2="300"
+stroke="#17324d"
+stroke-width="5"
+/>
+
+<text x="680" y="55"
+text-anchor="middle"
+font-size="18"
+font-weight="bold">
+15 m
+</text>
+
+<line
+x1="80" y1="300"
+x2="680" y2="300"
+stroke="#526d82"
+stroke-width="2"
+/>
+
+<g font-size="14" text-anchor="middle">
+
+<text x="80" y="325">0</text>
+<text x="280" y="325">5 m</text>
+<text x="480" y="325">10 m</text>
+<text x="680" y="325">15 m</text>
+
+</g>
+
+<rect x="80" y="350"
+width="18" height="18"
+fill="#e6a23c"/>
+
+<text x="108" y="364"
+font-size="15">
+Squat: 0,7 m
+</text>
+
+<rect x="300" y="350"
+width="18" height="18"
+fill="#146b70"/>
+
+<text x="328" y="364"
+font-size="15">
+UKC: 1 m
+</text>
+
+<text x="380" y="395"
+text-anchor="middle"
+font-size="16"
+font-weight="bold">
+Nos dois exemplos, o contorno disponível é 15 m.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 40 — Comparação entre
+o exemplo original do BPG
+e uma hipótese complementar
+com consideração da maré.
+A seleção de 15 metros
+decorre dos contornos
+hipoteticamente disponíveis.
+</figcaption>
+
+</figure>
+
+
+<h3>
+35.6. Influência da qualidade hidrográfica
+</h3>
+
+<p>
+O exemplo original
+considera uma região
+com CATZOC A1.
+</p>
+
+<p>
+O Bridge Procedures Guide
+explica que, ao navegar
+em uma região de CATZOC D,
+a menor qualidade
+das informações hidrográficas
+deve ser considerada
+na configuração
+do Safety Contour.
+</p>
+
+<p>
+A publicação não fornece
+nesse exemplo uma parcela
+numérica universal
+a ser acrescentada
+para todas as categorias.
+</p>
+
+<p>
+Os procedimentos relativos
+às diferentes categorias
+devem ser estabelecidos
+pela companhia no SMS.
+</p>
+
+<p>
+A análise detalhada
+das incertezas verticais
+e horizontais será realizada
+na Parte 5.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+O resultado de 11,7 metros
+é o apresentado pelo
+Bridge Procedures Guide.
+</p>
+
+<p>
+O valor de 15 metros
+constitui uma aplicação
+complementar da MSC.530(106)
+considerando contornos
+hipoteticamente disponíveis.
+</p>
+
+<p>
+O resultado de 10,7 metros
+é um exercício adicional
+com crédito de maré,
+não o resultado adotado
+pela publicação.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+Bridge Procedures Guide,
+6ª edição, página 53;
+MSC.530(106), seções 5.8 e 5.9.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 36 — DYNAMIC WATER LEVEL
+========================================= -->
+
+<section
+class="topico-aula"
+id="dynamic-water-level-adjustment"
+data-topico-id="dynamic-water-level-adjustment"
+>
+
+<h2>
+36. Dynamic Water Level Adjustment
+</h2>
+
+<div class="widget">
+
+<p>
+A profundidade disponível
+para a navegação
+pode variar ao longo do tempo
+em decorrência das alterações
+do nível da água.
+</p>
+
+<p>
+A possibilidade de incorporar
+informações dinâmicas
+relacionadas ao nível da água
+constitui uma característica
+relevante dos padrões
+mais recentes de ECDIS.
+</p>
+
+
+<h3>
+36.1. Requisito normativo — Seção 5.10
+</h3>
+
+<p>
+A MSC.530(106) estabelece
+que deve ser possível utilizar
+o ajuste dinâmico
+do nível da água
+e que deve ser fornecida
+uma indicação.
+</p>
+
+<div class="destaque">
+
+<h3>
+Requisito fundamental
+</h3>
+
+<p>
+<strong>
+Dynamic Water Level Adjustment
+</strong>
+</p>
+
+<p>
+Possibilidade de utilização
+do ajuste dinâmico
+do nível da água,
+acompanhada de indicação.
+</p>
+
+</div>
+
+<p>
+A seção 5.10 não estabelece,
+isoladamente, um algoritmo
+universal de correção,
+uma fonte específica
+de previsão de maré
+ou uma autorização
+automática para navegação
+com UKC reduzida.
+</p>
+
+
+<h3>
+36.2. Fundamento físico
+</h3>
+
+<p>
+Considerando uma profundidade
+cartografada D e uma altura
+da água H em relação
+ao mesmo datum,
+a profundidade disponível
+pode ser representada
+de maneira simplificada por:
+</p>
+
+<p>
+<strong>
+h = D + H
+</strong>
+</p>
+
+<p>
+Onde:
+</p>
+
+<ul>
+
+<li>
+h — profundidade disponível.
+</li>
+
+<li>
+D — profundidade cartografada.
+</li>
+
+<li>
+H — altura da água
+em relação ao datum.
+</li>
+
+</ul>
+
+<p>
+O valor H pode ser positivo
+ou negativo,
+dependendo das condições
+do nível da água.
+</p>
+
+
+<h3>
+36.3. Exemplo numérico
+</h3>
+
+<p>
+Considere uma profundidade
+cartografada de 12 metros.
+</p>
+
+<p>
+Na primeira condição,
+a altura da água
+é de 0,5 metro.
+</p>
+
+<p>
+<strong>
+h = 12 + 0,5 = 12,5 m
+</strong>
+</p>
+
+<p>
+Na segunda condição,
+a altura da água
+é de 1,5 metro.
+</p>
+
+<p>
+<strong>
+h = 12 + 1,5 = 13,5 m
+</strong>
+</p>
+
+<p>
+Na terceira condição,
+o nível da água encontra-se
+0,3 metro abaixo
+do datum cartográfico.
+</p>
+
+<p>
+<strong>
+h = 12 − 0,3 = 11,7 m
+</strong>
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 430"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p4-waterlevel-titulo"
+>
+
+<title id="ecdis-p4-waterlevel-titulo">
+Influência da variação
+do nível da água
+sobre a profundidade disponível
+</title>
+
+<rect
+x="5" y="5"
+width="750" height="420"
+rx="14"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<g
+font-family="Arial, sans-serif"
+text-anchor="middle"
+fill="#17324d"
+>
+
+<text x="380" y="32"
+font-size="22"
+font-weight="bold">
+DYNAMIC WATER LEVEL
+</text>
+
+<!-- CONDIÇÃO A -->
+
+<rect x="25" y="110"
+width="225" height="250"
+fill="#a5cfe8"/>
+
+<rect x="25" y="360"
+width="225" height="30"
+fill="#c4a675"/>
+
+<!-- CONDIÇÃO B -->
+
+<rect x="267" y="90"
+width="225" height="270"
+fill="#a5cfe8"/>
+
+<rect x="267" y="360"
+width="225" height="30"
+fill="#c4a675"/>
+
+<!-- CONDIÇÃO C -->
+
+<rect x="509" y="126"
+width="225" height="234"
+fill="#a5cfe8"/>
+
+<rect x="509" y="360"
+width="225" height="30"
+fill="#c4a675"/>
+
+<!-- DATUM COMUM -->
+
+<line
+x1="25" y1="120"
+x2="734" y2="120"
+stroke="#146b70"
+stroke-width="2"
+stroke-dasharray="7 4"
+/>
+
+<text x="137" y="70"
+font-size="18"
+font-weight="bold">
+H = +0,5 m
+</text>
+
+<text x="380" y="70"
+font-size="18"
+font-weight="bold">
+H = +1,5 m
+</text>
+
+<text x="622" y="70"
+font-size="18"
+font-weight="bold">
+H = −0,3 m
+</text>
+
+<text x="137" y="235"
+font-size="25"
+font-weight="bold">
+12,5 m
+</text>
+
+<text x="380" y="235"
+font-size="25"
+font-weight="bold">
+13,5 m
+</text>
+
+<text x="622" y="235"
+font-size="25"
+font-weight="bold">
+11,7 m
+</text>
+
+<text x="137" y="285"
+font-size="15">
+Profundidade disponível
+</text>
+
+<text x="380" y="285"
+font-size="15">
+Profundidade disponível
+</text>
+
+<text x="622" y="285"
+font-size="15">
+Profundidade disponível
+</text>
+
+<text x="380" y="380"
+font-size="16"
+font-weight="bold">
+FUNDO — PROFUNDIDADE CARTOGRAFADA DE 12 m
+</text>
+
+<text x="380" y="410"
+font-size="14"
+fill="#146b70">
+Linha tracejada — datum cartográfico comum
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 41 — Influência da variação
+do nível da água sobre
+a profundidade disponível,
+mantendo a mesma profundidade
+cartografada.
+</figcaption>
+
+</figure>
+
+
+<h3>
+36.4. Dados dinâmicos e arquitetura S-100
+</h3>
+
+<p>
+A evolução da arquitetura
+de dados hidrográficos
+permite integrar produtos
+com diferentes tipos
+de informações.
+</p>
+
+<p>
+Entre os produtos relacionados
+à navegação encontram-se
+aqueles destinados
+à representação batimétrica
+e às informações
+sobre o nível da água.
+</p>
+
+<p>
+A integração desses produtos
+pode apoiar a avaliação
+da profundidade disponível
+em função da posição
+e do tempo.
+</p>
+
+<p>
+Entretanto, a disponibilidade
+efetiva dessas funcionalidades
+depende da implementação
+do equipamento,
+dos produtos disponíveis
+e dos padrões técnicos
+aplicáveis.
+</p>
+
+
+<h3>
+36.5. Limitações operacionais
+</h3>
+
+<p>
+O ajuste dinâmico
+do nível da água
+não elimina a necessidade
+de considerar:
+</p>
+
+<ul>
+
+<li>
+A qualidade das informações
+batimétricas.
+</li>
+
+<li>
+A validade temporal
+dos dados de nível da água.
+</li>
+
+<li>
+A compatibilidade entre
+os níveis de referência.
+</li>
+
+<li>
+A incerteza das previsões.
+</li>
+
+<li>
+Os efeitos dinâmicos
+sobre o calado do navio.
+</li>
+
+<li>
+Os requisitos mínimos de UKC.
+</li>
+
+</ul>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção do Prático
+</h3>
+
+<p>
+A utilização de informações
+dinâmicas de nível da água
+não deve resultar
+em dupla contabilização
+da mesma altura de maré.
+</p>
+
+<p>
+Caso determinado sistema
+já incorpore uma correção
+dinâmica da profundidade,
+é necessário compreender
+como essa correção
+é utilizada nas verificações
+e na apresentação
+antes de aplicar
+outra correção manual.
+</p>
+
+<p>
+A seção 5.10 estabelece
+uma funcionalidade
+e uma indicação,
+não uma garantia
+automática de UKC.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Dynamic Water Level Adjustment</strong> —
+Ajuste dinâmico do nível da água.
+</li>
+
+<li>
+<strong>Water Level</strong> —
+Nível da água.
+</li>
+
+<li>
+<strong>Vertical Datum</strong> —
+Datum vertical.
+</li>
+
+<li>
+<strong>Available Water Depth</strong> —
+Profundidade disponível.
+</li>
+
+<li>
+<strong>Time-dependent Information</strong> —
+Informação dependente do tempo.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referência principal:</strong>
+MSC.530(106), seção 5.10,
+página 6 do Anexo 22.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 37 — PREVENÇÃO DE ENCALHE
+========================================= -->
+
+<section
+class="topico-aula"
+id="anti-grounding-ecdis"
+data-topico-id="anti-grounding-ecdis"
+>
+
+<h2>
+37. Anti-grounding Functions
+</h2>
+
+<div class="widget">
+
+<p>
+A prevenção de encalhe
+constitui uma das aplicações
+mais importantes
+dos parâmetros de segurança
+configurados no ECDIS.
+</p>
+
+<p>
+A MSC.530(106) distingue
+os requisitos aplicáveis
+ao planejamento
+daqueles aplicáveis
+ao monitoramento da derrota.
+</p>
+
+
+<h3>
+37.1. Route Planning — Seção 11.3.4
+</h3>
+
+<p>
+Durante o planejamento,
+deve ser fornecida
+uma indicação gráfica
+caso o navegante planeje
+uma derrota que passe
+a uma distância inferior
+àquela especificada
+pelo usuário
+em relação ao Safety Contour
+do próprio navio.
+</p>
+
+<p>
+O requisito não está limitado
+à existência de cruzamento
+efetivo do contorno.
+</p>
+
+<p>
+Uma derrota que permaneça
+do lado seguro,
+mas passe excessivamente
+próxima do Safety Contour,
+também pode satisfazer
+a condição de indicação.
+</p>
+
+
+<h3>
+37.2. Route Monitoring — Seção 11.4.3
+</h3>
+
+<p>
+Durante o monitoramento,
+deve ser possível selecionar
+uma função que forneça
+um alarme e a indicação
+gráfica correspondente
+caso o próprio navio,
+dentro de determinado
+tempo ou distância,
+passe mais próximo
+do Safety Contour
+do que a distância
+selecionada pelo usuário.
+</p>
+
+<p>
+A condição envolve
+dois elementos distintos:
+</p>
+
+<ul>
+
+<li>
+Horizonte de antecipação,
+definido por tempo
+ou distância.
+</li>
+
+<li>
+Distância mínima selecionada
+em relação ao Safety Contour.
+</li>
+
+</ul>
+
+<p>
+Essa distinção é importante
+porque a função pode atuar
+antes de um cruzamento
+efetivo do contorno.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 470"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p4-lookahead-titulo"
+>
+
+<title id="ecdis-p4-lookahead-titulo">
+Antecipação da aproximação
+do Safety Contour
+</title>
+
+<defs>
+
+<marker
+id="ecdis-p4-lookahead-arrow"
+markerWidth="9"
+markerHeight="9"
+refX="8"
+refY="3"
+orient="auto"
+>
+
+<path d="M0 0 L0 6 L9 3 Z"
+fill="#17324d"/>
+
+</marker>
+
+</defs>
+
+<rect
+x="5" y="5"
+width="750" height="460"
+rx="14"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<rect
+x="25" y="55"
+width="710" height="350"
+fill="#ffffff"
+stroke="#526d82"
+/>
+
+<!-- ÁGUAS INSEGURAS -->
+
+<path
+d="M25 55 H410
+L440 135 L375 220
+L310 310 L285 405 H25 Z"
+fill="#a5cfe8"
+/>
+
+<!-- SAFETY CONTOUR -->
+
+<path
+d="M410 55
+L440 135 L375 220
+L310 310 L285 405"
+fill="none"
+stroke="#17324d"
+stroke-width="5"
+/>
+
+<!-- LIMITE DE PROXIMIDADE ILUSTRATIVO -->
+
+<path
+d="M455 55
+L485 135 L420 220
+L355 310 L330 405"
+fill="none"
+stroke="#b91c1c"
+stroke-width="2"
+stroke-dasharray="8 5"
+/>
+
+<!-- NAVIO -->
+
+<g transform="translate(420 345)">
+
+<path
+d="M0 -28 L-12 18
+L0 25 L12 18 Z"
+fill="#17324d"
+/>
+
+</g>
+
+<!-- PROJEÇÃO -->
+
+<path
+d="M420 315 V115"
+stroke="#7c3aed"
+stroke-width="3"
+stroke-dasharray="8 5"
+marker-end="url(#ecdis-p4-lookahead-arrow)"
+/>
+
+<!-- ÁREA DE ANTECIPAÇÃO -->
+
+<path
+d="M420 345 L375 115
+H465 Z"
+fill="#e6a23c"
+fill-opacity="0.22"
+stroke="#a16207"
+stroke-width="1.5"
+stroke-dasharray="6 4"
+/>
+
+<circle
+cx="420" cy="220"
+r="10"
+fill="#b91c1c"
+stroke="#ffffff"
+stroke-width="2"
+/>
+
+<g
+font-family="Arial, sans-serif"
+fill="#17324d"
+>
+
+<text x="380" y="32"
+text-anchor="middle"
+font-size="22"
+font-weight="bold">
+ANTI-GROUNDING LOOK-AHEAD
+</text>
+
+<text x="120" y="190"
+font-size="18">
+Águas
+</text>
+
+<text x="120" y="215"
+font-size="18">
+inseguras
+</text>
+
+<text x="490" y="90"
+font-size="16">
+Safety Contour
+</text>
+
+<path
+d="M490 95 H465 L440 135"
+fill="none"
+stroke="#526d82"
+/>
+
+<text x="505" y="200"
+font-size="15"
+fill="#991b1b">
+Limite de proximidade
+</text>
+
+<path
+d="M505 205 H455 L420 220"
+fill="none"
+stroke="#b91c1c"
+/>
+
+<text x="480" y="295"
+font-size="16">
+Horizonte de
+</text>
+
+<text x="480" y="317"
+font-size="16">
+antecipação
+</text>
+
+<text x="450" y="375"
+font-size="15">
+Own Ship
+</text>
+
+<text x="380" y="440"
+text-anchor="middle"
+font-size="15"
+font-weight="bold">
+A função pode atuar antes do cruzamento efetivo do contorno.
+</text>
+
+<text x="380" y="457"
+text-anchor="middle"
+font-size="12">
+Geometria ilustrativa, não padronização de interface.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 42 — Representação conceitual
+da antecipação da aproximação
+do Safety Contour.
+A geometria da área de antecipação
+não constitui um formato
+universal obrigatório.
+</figcaption>
+
+</figure>
+
+
+<h3>
+37.3. Safety Frame e Look-ahead
+</h3>
+
+<p>
+Diferentes fabricantes
+podem implementar
+as funções de antecipação
+por meio de ferramentas
+denominadas Safety Frame,
+Look-ahead ou Anti-grounding Cone.
+</p>
+
+<p>
+Essas denominações
+estão relacionadas
+à implementação funcional
+e à interface do equipamento.
+</p>
+
+<p>
+A MSC.530(106)
+estabelece os requisitos
+de desempenho,
+não um único formato
+geométrico obrigatório
+para essas ferramentas.
+</p>
+
+
+<h3>
+37.4. Exemplo de horizonte temporal
+</h3>
+
+<p>
+Considere um navio
+com velocidade sobre o fundo
+de 10 nós.
+</p>
+
+<p>
+Adotando, para fins didáticos,
+um horizonte de antecipação
+de 6 minutos
+e movimento retilíneo uniforme:
+</p>
+
+<p>
+<strong>
+d = V × t
+</strong>
+</p>
+
+<p>
+Convertendo o tempo
+para horas:
+</p>
+
+<p>
+<strong>
+t = 6/60 = 0,1 h
+</strong>
+</p>
+
+<p>
+Portanto:
+</p>
+
+<p>
+<strong>
+d = 10 × 0,1 = 1 MN
+</strong>
+</p>
+
+<p>
+Como uma milha náutica
+corresponde a 1.852 metros:
+</p>
+
+<p>
+<strong>
+d = 1.852 m
+</strong>
+</p>
+
+<p>
+Esse resultado representa
+a distância percorrida
+nas condições simplificadas
+do exemplo.
+</p>
+
+<p>
+Não constitui uma definição
+do algoritmo interno
+de previsão utilizado
+por todos os equipamentos.
+</p>
+
+
+<h3>
+37.5. Influência da velocidade
+</h3>
+
+<p>
+Mantendo um horizonte
+temporal de 6 minutos:
+</p>
+
+<ul>
+
+<li>
+A 5 nós:
+0,5 MN ou 926 metros.
+</li>
+
+<li>
+A 10 nós:
+1 MN ou 1.852 metros.
+</li>
+
+<li>
+A 15 nós:
+1,5 MN ou 2.778 metros.
+</li>
+
+</ul>
+
+<p>
+Um mesmo horizonte temporal
+corresponde a diferentes
+distâncias percorridas
+quando a velocidade varia.
+</p>
+
+<p>
+A configuração deve considerar
+as características de manobra
+do navio e as condições
+da região navegada.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 350"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p4-tempo-titulo"
+>
+
+<title id="ecdis-p4-tempo-titulo">
+Distância percorrida
+em seis minutos
+para diferentes velocidades
+</title>
+
+<rect
+x="5" y="5"
+width="750" height="340"
+rx="14"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<g
+font-family="Arial, sans-serif"
+fill="#17324d"
+>
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22"
+font-weight="bold">
+HORIZONTE TEMPORAL DE 6 MINUTOS
+</text>
+
+<text x="35" y="110"
+font-size="17"
+font-weight="bold">
+5 nós
+</text>
+
+<rect x="130" y="80"
+width="170" height="45"
+rx="5"
+fill="#7aa6c2"/>
+
+<text x="315" y="110"
+font-size="17">
+926 m
+</text>
+
+<text x="35" y="190"
+font-size="17"
+font-weight="bold">
+10 nós
+</text>
+
+<rect x="130" y="160"
+width="340" height="45"
+rx="5"
+fill="#477a9b"/>
+
+<text x="485" y="190"
+font-size="17">
+1.852 m
+</text>
+
+<text x="35" y="270"
+font-size="17"
+font-weight="bold">
+15 nós
+</text>
+
+<rect x="130" y="240"
+width="510" height="45"
+rx="5"
+fill="#17324d"/>
+
+<text x="650" y="270"
+font-size="16">
+2.778 m
+</text>
+
+<text x="380" y="325"
+text-anchor="middle"
+font-size="14">
+Movimento retilíneo uniforme — exemplo didático.
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 43 — Influência da velocidade
+sobre a distância percorrida
+durante um mesmo horizonte
+temporal de antecipação.
+</figcaption>
+
+</figure>
+
+
+<h3>
+37.6. Deseleção do alarme
+</h3>
+
+<p>
+A seção 11.4.3 estabelece
+que deve existir
+uma indicação permanente
+quando o alarme
+do Safety Contour
+estiver deselecionado.
+</p>
+
+<p>
+A possibilidade de deseleção
+não significa que o operador
+esteja autorizado
+a desativar indiscriminadamente
+essa função.
+</p>
+
+<p>
+A configuração operacional
+deve observar os procedimentos
+de segurança aplicáveis.
+</p>
+
+
+<h3>
+37.7. Dados utilizados nas verificações
+</h3>
+
+<p>
+A seção 11.2 estabelece
+a utilização dos dados
+de maior escala disponíveis
+na System Database
+para as verificações
+especificadas pela resolução,
+incluindo aquelas relacionadas
+ao Safety Contour.
+</p>
+
+<p>
+A escala utilizada
+na apresentação
+não deve ser confundida
+com a escala dos dados
+utilizados nessas verificações.
+</p>
+
+
+<h3>
+37.8. Diferença entre BPG e MSC.530(106)
+</h3>
+
+<p>
+O Bridge Procedures Guide,
+na página 51,
+descreve o acionamento
+de um alarme
+quando o navio cruza
+o Safety Contour,
+bem como a existência
+de uma ferramenta
+de antecipação.
+</p>
+
+<p>
+A MSC.530(106)
+estabelece uma formulação
+mais específica
+na seção 11.4.3.
+</p>
+
+<p>
+O requisito considera
+a previsão de passagem
+a uma distância inferior
+à selecionada pelo usuário,
+dentro de um horizonte
+de tempo ou distância.
+</p>
+
+<p>
+Para questões que solicitem
+expressamente o conteúdo
+da MSC.530(106),
+deve-se utilizar
+a formulação dessa resolução.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Comparação normativa
+</h3>
+
+<p>
+<strong>Route Planning — 11.3.4:</strong>
+indicação gráfica.
+</p>
+
+<p>
+<strong>Route Monitoring — 11.4.3:</strong>
+alarme selecionável
+e indicação gráfica correspondente.
+</p>
+
+<p>
+<strong>Alarme deselecionado:</strong>
+indicação permanente.
+</p>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Atenção PSCPP
+</h3>
+
+<p>
+A MSC.530(106) não restringe
+o requisito de alarme
+à ocorrência de cruzamento
+efetivo do Safety Contour.
+</p>
+
+<p>
+A previsão de aproximação
+inferior à distância selecionada,
+dentro do horizonte estabelecido,
+constitui a condição normativa.
+</p>
+
+</div>
+
+
+<div class="termos-tecnicos">
+
+<h3>
+🌐 Termos técnicos
+</h3>
+
+<ul>
+
+<li>
+<strong>Anti-grounding</strong> —
+Prevenção de encalhe.
+</li>
+
+<li>
+<strong>Look-ahead</strong> —
+Antecipação da situação
+de navegação.
+</li>
+
+<li>
+<strong>Safety Frame</strong> —
+Área de verificação de segurança.
+</li>
+
+<li>
+<strong>Anti-grounding Cone</strong> —
+Cone de prevenção de encalhe.
+</li>
+
+<li>
+<strong>User-selected Distance</strong> —
+Distância selecionada pelo usuário.
+</li>
+
+<li>
+<strong>Deselected Alarm</strong> —
+Alarme deselecionado.
+</li>
+
+</ul>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seções 11.2,
+11.3.4 e 11.4.3;
+Apêndice 5;
+Bridge Procedures Guide,
+6ª edição, página 51.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     TÓPICO 38 — APLICAÇÃO OPERACIONAL
+========================================= -->
+
+<section
+class="topico-aula"
+id="aplicacao-operacional-safety-settings"
+data-topico-id="aplicacao-operacional-safety-settings"
+>
+
+<h2>
+38. Aplicação operacional dos parâmetros de segurança
+</h2>
+
+<div class="widget">
+
+<p>
+A utilização do ECDIS
+em águas restritas
+exige que os parâmetros
+de segurança sejam coerentes
+com as condições efetivas
+da passagem.
+</p>
+
+<p>
+Uma configuração adequada
+para navegação oceânica
+não deve ser automaticamente
+considerada adequada
+para uma aproximação portuária.
+</p>
+
+
+<h3>
+38.1. Estudo de caso
+</h3>
+
+<p>
+Considere um navio mercante
+que realizará a passagem
+por um canal dragado.
+</p>
+
+<p>
+Dados hipotéticos:
+</p>
+
+<ul>
+
+<li>
+Calado relevante: 12,0 m.
+</li>
+
+<li>
+Squat previsto: 0,8 m.
+</li>
+
+<li>
+UKC mínima exigida: 1,2 m.
+</li>
+
+<li>
+Altura positiva de maré
+considerada: 0,5 m.
+</li>
+
+<li>
+Contornos disponíveis:
+10, 15 e 20 metros.
+</li>
+
+<li>
+Profundidade cartografada
+em determinado ponto:
+13,8 metros.
+</li>
+
+</ul>
+
+<p>
+Para simplificar o exercício,
+não serão consideradas
+margens adicionais
+de incerteza hidrográfica
+ou movimentos induzidos
+por ondas.
+</p>
+
+
+<h3>
+38.2. Determinação da profundidade mínima
+</h3>
+
+<p>
+<strong>
+Dmin = T + S + UKCmin − H
+</strong>
+</p>
+
+<p>
+<strong>
+Dmin = 12,0 + 0,8 + 1,2 − 0,5
+</strong>
+</p>
+
+<p>
+<strong>
+Dmin = 13,5 m
+</strong>
+</p>
+
+
+<h3>
+38.3. Configuração dos parâmetros
+</h3>
+
+<p>
+Para o exercício,
+adota-se um Safety Depth
+de 13,5 metros.
+</p>
+
+<p>
+Como não existe
+um contorno de 13,5 metros,
+a aplicação da seção 5.8.1
+resulta no próximo contorno
+mais profundo disponível.
+</p>
+
+<div class="destaque">
+
+<p>
+<strong>
+Safety Depth = 13,5 m
+</strong>
+</p>
+
+<p>
+<strong>
+Safety Contour apresentado = 15 m
+</strong>
+</p>
+
+</div>
+
+
+<h3>
+38.4. Avaliação da UKC no ponto
+</h3>
+
+<p>
+A profundidade cartografada
+considerada é de 13,8 metros.
+</p>
+
+<p>
+A profundidade disponível
+estimada é:
+</p>
+
+<p>
+<strong>
+h = 13,8 + 0,5 = 14,3 m
+</strong>
+</p>
+
+<p>
+O calado dinâmico simplificado
+corresponde a:
+</p>
+
+<p>
+<strong>
+Tdin = 12,0 + 0,8 = 12,8 m
+</strong>
+</p>
+
+<p>
+Portanto:
+</p>
+
+<p>
+<strong>
+UKCestimada = 14,3 − 12,8
+</strong>
+</p>
+
+<p>
+<strong>
+UKCestimada = 1,5 m
+</strong>
+</p>
+
+<p>
+A diferença entre a UKC
+estimada e a UKC
+mínima exigida é:
+</p>
+
+<p>
+<strong>
+Margem residual = 1,5 − 1,2
+</strong>
+</p>
+
+<p>
+<strong>
+Margem residual = 0,3 m
+</strong>
+</p>
+
+
+<h3>
+38.5. Interpretação da apresentação
+</h3>
+
+<p>
+A sondagem de 13,8 metros
+é superior ao Safety Depth
+de 13,5 metros.
+</p>
+
+<p>
+Portanto, não satisfaz
+a condição específica
+de destaque estabelecida
+pela seção 5.9.
+</p>
+
+<p>
+Entretanto, caso esteja
+situada na área delimitada
+pelos contornos de 10
+e 15 metros,
+ela permanece no lado
+considerado inseguro
+do Safety Contour
+de 15 metros.
+</p>
+
+<p>
+Essa diferença demonstra
+por que o navegante
+deve compreender
+a relação entre os parâmetros
+e os dados cartográficos.
+</p>
+
+
+<h3>
+38.6. Redução da altura de maré
+</h3>
+
+<p>
+Considere agora
+que a altura da água
+seja de apenas 0,1 metro,
+em vez dos 0,5 metro
+inicialmente considerados.
+</p>
+
+<p>
+A nova profundidade
+disponível será:
+</p>
+
+<p>
+<strong>
+h = 13,8 + 0,1 = 13,9 m
+</strong>
+</p>
+
+<p>
+Mantendo o mesmo calado
+dinâmico:
+</p>
+
+<p>
+<strong>
+UKCestimada = 13,9 − 12,8
+</strong>
+</p>
+
+<p>
+<strong>
+UKCestimada = 1,1 m
+</strong>
+</p>
+
+<p>
+Esse valor é inferior
+à UKC mínima exigida
+de 1,2 metro.
+</p>
+
+<div class="atencao-pratico">
+
+<h3>
+⚠ Resultado operacional
+</h3>
+
+<p>
+A redução de 0,4 metro
+na altura da água
+eliminou a margem residual
+de 0,3 metro
+e produziu um déficit
+de 0,1 metro
+em relação à UKC exigida.
+</p>
+
+<p>
+A profundidade cartografada
+permaneceu inalterada.
+</p>
+
+<p>
+O que mudou foi
+a profundidade disponível
+durante a passagem.
+</p>
+
+</div>
+
+
+<figure class="figura-aula">
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 760 420"
+width="100%"
+role="img"
+aria-labelledby="ecdis-p4-ukc-caso-titulo"
+>
+
+<title id="ecdis-p4-ukc-caso-titulo">
+Comparação entre duas condições
+de folga sob a quilha
+</title>
+
+<rect
+x="5" y="5"
+width="750" height="410"
+rx="14"
+fill="#f1f5f9"
+stroke="#94a3b8"
+/>
+
+<g
+font-family="Arial, sans-serif"
+fill="#17324d"
+>
+
+<text x="380" y="35"
+text-anchor="middle"
+font-size="22"
+font-weight="bold">
+VARIAÇÃO DA UKC ESTIMADA
+</text>
+
+<text x="35" y="90"
+font-size="18"
+font-weight="bold">
+Condição inicial
+</text>
+
+<rect
+x="35" y="110"
+width="600" height="60"
+rx="6"
+fill="#e2e8f0"
+/>
+
+<rect
+x="35" y="110"
+width="450" height="60"
+rx="6"
+fill="#146b70"
+/>
+
+<text x="260" y="147"
+text-anchor="middle"
+font-size="20"
+fill="#ffffff">
+UKC = 1,5 m
+</text>
+
+<text x="35" y="220"
+font-size="18"
+font-weight="bold">
+Redução do nível da água
+</text>
+
+<rect
+x="35" y="240"
+width="600" height="60"
+rx="6"
+fill="#e2e8f0"
+/>
+
+<rect
+x="35" y="240"
+width="330" height="60"
+rx="6"
+fill="#b91c1c"
+/>
+
+<text x="200" y="277"
+text-anchor="middle"
+font-size="20"
+fill="#ffffff">
+UKC = 1,1 m
+</text>
+
+<line
+x1="395" y1="70"
+x2="395" y2="320"
+stroke="#17324d"
+stroke-width="3"
+stroke-dasharray="7 4"
+/>
+
+<text x="405" y="330"
+font-size="16"
+font-weight="bold">
+UKC mínima = 1,2 m
+</text>
+
+<text x="380" y="375"
+text-anchor="middle"
+font-size="17"
+font-weight="bold">
+Margem inicial: +0,3 m
+</text>
+
+<text x="380" y="400"
+text-anchor="middle"
+font-size="17"
+fill="#991b1b">
+Margem após redução: −0,1 m
+</text>
+
+</g>
+
+</svg>
+
+<figcaption>
+Figura 44 — Comparação da UKC
+estimada em duas condições
+de nível da água.
+Os valores não incluem
+margens adicionais de incerteza.
+</figcaption>
+
+</figure>
+
+
+<h3>
+38.7. Verificação durante a praticagem
+</h3>
+
+<p>
+A análise dos parâmetros
+de segurança deve integrar
+a avaliação operacional
+realizada pela equipe
+do passadiço.
+</p>
+
+<p>
+Entre os elementos
+a serem compreendidos
+encontram-se:
+</p>
+
+<ul>
+
+<li>
+Calados efetivos
+do navio.
+</li>
+
+<li>
+Margens de squat
+consideradas.
+</li>
+
+<li>
+Política de UKC
+aplicável.
+</li>
+
+<li>
+Altura da água
+considerada no planejamento.
+</li>
+
+<li>
+Safety Depth configurado.
+</li>
+
+<li>
+Safety Contour especificado
+e efetivamente apresentado.
+</li>
+
+<li>
+Disponibilidade e configuração
+das funções de antecipação.
+</li>
+
+<li>
+Qualidade dos dados
+hidrográficos.
+</li>
+
+</ul>
+
+<p>
+A avaliação não deve
+ser substituída
+pela simples constatação
+de ausência de alarmes.
+</p>
+
+
+<div class="destaque">
+
+<h3>
+Aplicação operacional
+</h3>
+
+<p>
+O ECDIS constitui
+uma ferramenta de apoio
+à decisão.
+</p>
+
+<p>
+A segurança da passagem
+depende da avaliação
+conjunta dos dados
+cartográficos,
+das condições ambientais,
+das características do navio
+e das limitações operacionais.
+</p>
+
+</div>
+
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), seções 5.8,
+5.9, 5.10 e 11.4.3;
+Bridge Procedures Guide,
+6ª edição, seções 3.4.4 e 3.4.5.
+</p>
+
+<p>
+Os valores deste estudo de caso
+são hipotéticos e foram elaborados
+para aplicação didática
+dos conceitos apresentados.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     CONSOLIDAÇÃO NORMATIVA — PARTE 4
+========================================= -->
+
+<section>
+
+<h2>
+📌 Consolidação normativa — Parte 4
+</h2>
+
+<div class="widget">
+
+<h3>
+MSC.530(106)
+</h3>
+
+<ul>
+
+<li>
+<strong>5.8:</strong>
+seleção e destaque
+do Safety Contour.
+</li>
+
+<li>
+<strong>5.8.1:</strong>
+valor padrão de 30 metros
+e utilização do próximo
+contorno mais profundo
+quando necessário.
+</li>
+
+<li>
+<strong>5.8.2:</strong>
+substituição pelo próximo
+contorno mais profundo
+quando o contorno utilizado
+deixar de estar disponível
+devido à alteração
+dos dados de origem.
+</li>
+
+<li>
+<strong>5.8.3:</strong>
+indicação nas condições
+previstas nos itens anteriores.
+</li>
+
+<li>
+<strong>5.8.4:</strong>
+possibilidade de selecionar
+a apresentação permanente
+das configurações
+de Safety Contour
+e Safety Depth.
+</li>
+
+<li>
+<strong>5.9:</strong>
+destaque das sondagens
+iguais ou inferiores
+ao Safety Depth,
+quando selecionadas
+para apresentação.
+</li>
+
+<li>
+<strong>5.10:</strong>
+possibilidade de utilização
+do ajuste dinâmico
+do nível da água
+e fornecimento de indicação.
+</li>
+
+<li>
+<strong>11.2:</strong>
+utilização dos dados
+de maior escala disponíveis
+nas verificações
+especificadas pela resolução.
+</li>
+
+<li>
+<strong>11.3.4:</strong>
+indicação gráfica
+durante o planejamento
+de derrota excessivamente
+próxima do Safety Contour.
+</li>
+
+<li>
+<strong>11.4.3:</strong>
+alarme selecionável
+e indicação gráfica
+durante o monitoramento,
+considerando a aproximação
+prevista do Safety Contour.
+</li>
+
+<li>
+<strong>11.4.3:</strong>
+indicação permanente
+quando o alarme
+do Safety Contour
+estiver deselecionado.
+</li>
+
+<li>
+<strong>Apêndice 2, item 1.2:</strong>
+Safety Contour integrante
+do Display Base.
+</li>
+
+<li>
+<strong>Apêndice 2, item 1.3:</strong>
+perigos submarinos isolados
+com profundidade inferior
+ao Safety Contour,
+situados dentro
+das águas seguras
+definidas pelo contorno.
+</li>
+
+</ul>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================================
+     PRECISÃO CONCEITUAL — PSCPP
+========================================= -->
+
+<section>
+
+<h2>
+🎯 Pontos de atenção para o PSCPP
+</h2>
+
+<div class="widget">
+
+<div class="atencao-pratico">
+
+<h3>
+Distinções fundamentais
+</h3>
+
+<ul>
+
+<li>
+Safety Depth não é
+Safety Contour.
+</li>
+
+<li>
+Safety Contour calculado
+não é necessariamente
+o contorno apresentado.
+</li>
+
+<li>
+Próximo contorno mais profundo
+não significa contorno
+numericamente mais próximo.
+</li>
+
+<li>
+O valor padrão de 30 metros
+não representa uma profundidade
+universalmente segura.
+</li>
+
+<li>
+O destaque das sondagens
+inclui os valores iguais
+ao Safety Depth.
+</li>
+
+<li>
+A profundidade cartografada
+não é necessariamente
+a profundidade disponível.
+</li>
+
+<li>
+A profundidade disponível
+não corresponde à UKC.
+</li>
+
+<li>
+A classificação cartográfica
+de água segura não garante
+ausência de perigos isolados.
+</li>
+
+<li>
+O Deep Contour de três vezes
+o calado é um exemplo
+do BPG, não uma exigência
+universal da IMO.
+</li>
+
+<li>
+O alarme de aproximação
+do Safety Contour
+não depende exclusivamente
+de seu cruzamento efetivo.
+</li>
+
+<li>
+A ausência de alarmes
+não comprova a segurança
+da navegação.
+</li>
+
+<li>
+A consideração da maré
+deve respeitar o método
+de avaliação e os procedimentos
+operacionais aplicáveis.
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FIM DA PARTE 4
+
+     TÓPICOS DESENVOLVIDOS:
+
+     28. BATHYMETRIC CONTOURS
+     29. SAFETY CONTOUR
+     30. SAFETY DEPTH
+     31. SAFETY DEPTH X SAFETY CONTOUR
+     32. SHALLOW CONTOUR E DEEP CONTOUR
+     33. ISOLATED DANGERS
+     34. CALCULATION OF SAFETY SETTINGS
+     35. EXEMPLO NUMÉRICO DO BPG
+     36. DYNAMIC WATER LEVEL ADJUSTMENT
+     37. ANTI-GROUNDING FUNCTIONS
+     38. APLICAÇÃO OPERACIONAL
+
+     FIGURAS 32 A 44
+
+     PRÓXIMA PARTE:
+
+     PARTE 5 — CATZOC,
+     PRECISÃO E CONFIABILIDADE
+     DOS DADOS HIDROGRÁFICOS
+
+     CATEGORY ZONE OF CONFIDENCE
+     POSITION ACCURACY
+     DEPTH ACCURACY
+     SEAFLOOR COVERAGE
+     HYDROGRAPHIC UNCERTAINTY
+     CATEGORIAS A1, A2, B, C, D E U
+     IMPLICAÇÕES PARA UKC
+     IMPLICAÇÕES PARA ROUTE PLANNING
+     IMPLICAÇÕES PARA ROUTE MONITORING
+
+     REFERÊNCIAS PRINCIPAIS:
+
+     MSC.530(106)
+     SEÇÕES 11.3.6, 11.4.9 E 12
+
+     BRIDGE PROCEDURES GUIDE
+     SEÇÃO 3.4.5
+     PÁGINAS 51 A 53
+
+     NAVEGAÇÃO: A CIÊNCIA E A ARTE
+     VOLUME I — CAPÍTULO 2
+
+     NÃO FECHAR MAIN, BODY OU HTML.
+===================================================== -->
+
     
