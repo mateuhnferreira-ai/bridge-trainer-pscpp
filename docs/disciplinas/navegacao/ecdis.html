@@ -43580,3 +43580,4912 @@ as informações disponíveis.
      OS SCRIPTS SERÃO INSERIDOS
      NA ÚLTIMA PARTE.
 ===================================================== -->
+
+   <!-- =====================================================
+     PARTE 9
+     ATUALIZAÇÕES, BACKUP E RESILIÊNCIA DO ECDIS
+===================================================== -->
+
+<section class="abertura-parte">
+
+<div class="widget">
+
+<h2>
+PARTE 9 — Atualizações, backup e resiliência
+</h2>
+
+<p>
+<strong>
+Chart Updates, Software Updates,
+Backup Arrangements and Cyber Security
+</strong>
+</p>
+
+<p>
+A capacidade de utilizar o ECDIS como
+instrumento principal de navegação depende
+da manutenção da integridade dos dados
+cartográficos, da disponibilidade do
+equipamento e da existência de meios
+adequados e independentes de backup.
+</p>
+
+<p>
+Nesta parte serão estudados os requisitos
+que asseguram a continuidade da navegação
+em condições normais e diante de falhas
+do sistema principal.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     ATUALIZAÇÃO CARTOGRÁFICA
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="atualizacao-cartas-ecdis"
+    data-topico-id="atualizacao-cartas-ecdis"
+>
+
+<h2>Atualização das informações cartográficas</h2>
+
+<div class="widget">
+
+<p>
+<strong>Provision and Updating.</strong>
+</p>
+
+<p>
+A Seção 4 da MSC.530(106) estabelece
+os requisitos relacionados ao fornecimento,
+à integridade e à atualização das
+informações utilizadas pelo ECDIS.
+</p>
+
+<p>
+Conforme o item 4.2, o conteúdo da
+System Database deve ser adequado
+e atualizado para a viagem pretendida,
+de modo a atender às regras V/19
+e V/27 da SOLAS.
+</p>
+
+<h3>Official Updates — Atualizações oficiais</h3>
+
+<p>
+O item 4.4 estabelece que o ECDIS
+deve ser capaz de aceitar atualizações
+oficiais dos ENDS fornecidas em
+conformidade com os padrões da IHO.
+</p>
+
+<p>
+Essas atualizações devem ser aplicadas
+automaticamente à System Database.
+</p>
+
+<p>
+Independentemente do meio utilizado
+para receber as atualizações,
+o procedimento de implementação
+não deve interferir na apresentação
+cartográfica que estiver em uso.
+</p>
+
+
+<div class="destaque">
+
+<h3>Distinção fundamental</h3>
+
+<p>
+A aplicação automática das atualizações
+oficiais à System Database não significa
+que o ECDIS seja obrigado a realizar
+automaticamente o download de todas
+as atualizações disponíveis.
+</p>
+
+<p>
+O recebimento e a aplicação dos dados
+constituem etapas distintas.
+</p>
+
+</div>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 460"
+    width="100%"
+    role="img"
+    aria-label="Processo de atualização oficial das cartas eletrônicas"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="460"
+    rx="12"
+    fill="#112235"
+/>
+
+<text
+    x="380"
+    y="35"
+    fill="#ffffff"
+    font-size="21"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    OFFICIAL CHART UPDATES
+</text>
+
+<rect
+    x="180"
+    y="60"
+    width="400"
+    height="65"
+    rx="8"
+    fill="#304d67"
+    stroke="#9abbd5"
+/>
+
+<text
+    x="380"
+    y="88"
+    fill="#ffffff"
+    font-size="18"
+    text-anchor="middle"
+>
+    Autoridade hidrográfica
+</text>
+
+<text
+    x="380"
+    y="111"
+    fill="#c9dbea"
+    font-size="14"
+    text-anchor="middle"
+>
+    Official ENDS Updates
+</text>
+
+<path
+    d="M380 125 V155"
+    stroke="#ffffff"
+    stroke-width="2"
+    fill="none"
+/>
+
+<path
+    d="M372 145 L380 155 L388 145"
+    stroke="#ffffff"
+    stroke-width="2"
+    fill="none"
+/>
+
+<rect
+    x="180"
+    y="155"
+    width="400"
+    height="65"
+    rx="8"
+    fill="#304d67"
+/>
+
+<text
+    x="380"
+    y="183"
+    fill="#ffffff"
+    font-size="18"
+    text-anchor="middle"
+>
+    Recebimento dos dados
+</text>
+
+<text
+    x="380"
+    y="206"
+    fill="#c9dbea"
+    font-size="14"
+    text-anchor="middle"
+>
+    Serviço autorizado de distribuição
+</text>
+
+<path
+    d="M380 220 V250"
+    stroke="#ffffff"
+    stroke-width="2"
+    fill="none"
+/>
+
+<path
+    d="M372 240 L380 250 L388 240"
+    stroke="#ffffff"
+    stroke-width="2"
+    fill="none"
+/>
+
+<rect
+    x="180"
+    y="250"
+    width="400"
+    height="65"
+    rx="8"
+    fill="#24573e"
+    stroke="#79dba5"
+/>
+
+<text
+    x="380"
+    y="278"
+    fill="#ffffff"
+    font-size="18"
+    text-anchor="middle"
+>
+    Aplicação automática
+</text>
+
+<text
+    x="380"
+    y="301"
+    fill="#c9f1da"
+    font-size="14"
+    text-anchor="middle"
+>
+    System Database
+</text>
+
+<path
+    d="M380 315 V345 H190 V365"
+    stroke="#ffffff"
+    stroke-width="2"
+    fill="none"
+/>
+
+<path
+    d="M380 345 H570 V365"
+    stroke="#ffffff"
+    stroke-width="2"
+    fill="none"
+/>
+
+<rect
+    x="35"
+    y="365"
+    width="310"
+    height="60"
+    rx="8"
+    fill="#304d67"
+/>
+
+<rect
+    x="415"
+    y="365"
+    width="310"
+    height="60"
+    rx="8"
+    fill="#304d67"
+/>
+
+<g
+    fill="#ffffff"
+    font-size="17"
+    text-anchor="middle"
+>
+
+<text x="190" y="390">
+    Registro da atualização
+</text>
+
+<text x="190" y="412" font-size="13">
+    Update Record
+</text>
+
+<text x="570" y="390">
+    Revisão pelo navegante
+</text>
+
+<text x="570" y="412" font-size="13">
+    Update Review
+</text>
+
+</g>
+
+<text
+    x="380"
+    y="447"
+    fill="#b7c8da"
+    font-size="13"
+    text-anchor="middle"
+>
+    MSC.530(106) — itens 4.4, 4.6 e 4.7
+</text>
+
+</svg>
+
+<figcaption>
+Representação conceitual do processo
+de recebimento, aplicação, registro
+e revisão das atualizações oficiais.
+</figcaption>
+
+</figure>
+
+
+<h3>Gerenciamento das atualizações a bordo</h3>
+
+<p>
+O Bridge Procedures Guide estabelece,
+em seu item 5.13.2, que os procedimentos
+de atualização das ENCs e RNCs
+utilizadas pelo ECDIS devem estar
+incluídos no Safety Management System
+do navio.
+</p>
+
+<p>
+As atualizações devem ser controladas
+e monitoradas por meio do sistema
+de gerenciamento de cartas a bordo.
+</p>
+
+<p>
+Também devem ser observados os
+procedimentos de segurança cibernética.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção do Prático</h3>
+
+<p>
+A existência de uma carta eletrônica
+instalada no ECDIS não comprova
+que ela esteja atualizada.
+</p>
+
+<p>
+A adequação da cobertura cartográfica
+e a situação das atualizações devem
+ser consideradas na avaliação
+da preparação do navio para
+a navegação em águas restritas.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), itens 4.1 a 4.4;
+Bridge Procedures Guide, item 5.13.2,
+página 112; SOLAS, regras V/19 e V/27.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     ATUALIZAÇÕES MANUAIS
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="atualizacoes-manuais-ecdis"
+    data-topico-id="atualizacoes-manuais-ecdis"
+>
+
+<h2>Manual Updates — Atualizações manuais</h2>
+
+<div class="widget">
+
+<p>
+Além das atualizações oficiais,
+a MSC.530(106) estabelece que
+o ECDIS deve ser capaz de aceitar
+atualizações dos dados ENDS
+introduzidas manualmente.
+</p>
+
+<p>
+O item 4.5 determina três
+características fundamentais
+para essas atualizações.
+</p>
+
+<ol>
+
+<li>
+Devem existir meios simples de
+verificação antes da aceitação
+definitiva dos dados;
+</li>
+
+<li>
+As atualizações manuais devem ser
+distinguíveis, na apresentação,
+das informações ENDS e de suas
+atualizações oficiais;
+</li>
+
+<li>
+Não devem prejudicar a legibilidade
+da apresentação cartográfica.
+</li>
+
+</ol>
+
+
+<h3>Integridade dos dados oficiais</h3>
+
+<p>
+O item 4.3 estabelece que não deve
+ser possível alterar o conteúdo
+dos ENDS ou das informações
+da System Database transformadas
+a partir dos ENDS.
+</p>
+
+<p>
+Consequentemente, a possibilidade
+de introduzir uma atualização
+manual não representa autorização
+para modificar diretamente
+os dados cartográficos oficiais.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 390"
+    width="100%"
+    role="img"
+    aria-label="Distinção entre informação oficial e atualização manual"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="390"
+    rx="12"
+    fill="#112235"
+/>
+
+<text
+    x="380"
+    y="34"
+    fill="#ffffff"
+    font-size="20"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    OFFICIAL DATA AND MANUAL UPDATES
+</text>
+
+<rect
+    x="40"
+    y="65"
+    width="680"
+    height="240"
+    rx="8"
+    fill="#b7dbe7"
+/>
+
+<path
+    d="M40 65 H200 L245 125 L185 205 L220 305 H40 Z"
+    fill="#c6b88c"
+    stroke="#6a654c"
+    stroke-width="2"
+/>
+
+<path
+    d="M285 65 Q240 145 300 220 L320 305"
+    stroke="#315c8a"
+    stroke-width="3"
+    fill="none"
+/>
+
+<g fill="#23435c" font-size="18">
+
+<text x="355" y="115">12.5</text>
+
+<text x="510" y="145">14.8</text>
+
+<text x="360" y="255">13.2</text>
+
+<text x="620" y="245">15.1</text>
+
+</g>
+
+<circle
+    cx="490"
+    cy="205"
+    r="38"
+    fill="#ffca5c"
+    fill-opacity="0.4"
+    stroke="#9a451c"
+    stroke-width="3"
+    stroke-dasharray="7 4"
+/>
+
+<path
+    d="M490 185 L507 215 H473 Z"
+    fill="#a43d27"
+/>
+
+<line
+    x1="520"
+    y1="180"
+    x2="600"
+    y2="100"
+    stroke="#9a451c"
+    stroke-width="2"
+/>
+
+<text
+    x="595"
+    y="85"
+    fill="#7b321b"
+    font-size="14"
+    text-anchor="middle"
+>
+    Informação manual
+</text>
+
+<rect
+    x="45"
+    y="325"
+    width="20"
+    height="20"
+    fill="#b7dbe7"
+/>
+
+<text
+    x="77"
+    y="341"
+    fill="#ffffff"
+    font-size="15"
+>
+    Informação cartográfica oficial
+</text>
+
+<rect
+    x="420"
+    y="325"
+    width="20"
+    height="20"
+    fill="#ffca5c"
+/>
+
+<text
+    x="452"
+    y="341"
+    fill="#ffffff"
+    font-size="15"
+>
+    Atualização manual
+</text>
+
+<text
+    x="380"
+    y="373"
+    fill="#b7c8da"
+    font-size="13"
+    text-anchor="middle"
+>
+    Simbologia ilustrativa, não correspondente a um padrão IHO específico
+</text>
+
+</svg>
+
+<figcaption>
+A atualização manual deve ser distinguível
+da informação oficial, sem modificar
+diretamente os dados cartográficos
+originais.
+</figcaption>
+
+</figure>
+
+
+<h3>Aplicação operacional</h3>
+
+<p>
+Uma informação temporária relevante
+à segurança da navegação, ainda
+não incorporada à atualização oficial
+disponível, poderá exigir tratamento
+por meio dos procedimentos previstos
+no SMS e das funções apropriadas
+do equipamento.
+</p>
+
+<p>
+A origem, a validade e a aplicabilidade
+da informação devem ser verificadas
+antes de sua utilização.
+</p>
+
+<p>
+A introdução manual de uma informação
+não lhe confere automaticamente
+a condição de dado hidrográfico oficial.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção PSCPP</h3>
+
+<p>
+As seguintes afirmações são incorretas:
+</p>
+
+<ul>
+
+<li>
+O ECDIS somente pode aceitar
+atualizações oficiais;
+</li>
+
+<li>
+O navegante pode alterar livremente
+o conteúdo oficial da ENC;
+</li>
+
+<li>
+Uma atualização manual deve possuir
+apresentação indistinguível da
+informação oficial.
+</li>
+
+</ul>
+
+<p>
+A resolução admite atualizações manuais,
+mas preserva a integridade e a
+identificação dos dados oficiais.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), itens 4.3 e 4.5.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     REGISTRO E REVISÃO
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="registro-atualizacoes-ecdis"
+    data-topico-id="registro-atualizacoes-ecdis"
+>
+
+<h2>Update Records and Update Review</h2>
+
+<div class="widget">
+
+<h3>Registro das atualizações</h3>
+
+<p>
+O item 4.6 da MSC.530(106)
+estabelece que o ECDIS deve
+manter um registro das atualizações
+aplicadas.
+</p>
+
+<p>
+Esse registro deve:
+</p>
+
+<ul>
+
+<li>
+Estar disponível para apresentação
+mediante solicitação;
+</li>
+
+<li>
+Incluir o momento da aplicação
+da atualização à System Database;
+</li>
+
+<li>
+Incluir as atualizações de cada ENDS
+até que ele seja substituído
+por uma nova edição.
+</li>
+
+</ul>
+
+
+<h3>Update Review — Revisão das atualizações</h3>
+
+<p>
+Conforme o item 4.7, o ECDIS deve
+permitir que o navegante apresente
+as atualizações para revisar seu
+conteúdo e verificar se foram
+incorporadas à System Database.
+</p>
+
+<p>
+O requisito estabelece, portanto,
+uma capacidade de verificação
+posterior à aplicação dos dados.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 340"
+    width="100%"
+    role="img"
+    aria-label="Ciclo de vida de uma edição cartográfica e suas atualizações"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="340"
+    rx="12"
+    fill="#112235"
+/>
+
+<text
+    x="380"
+    y="35"
+    fill="#ffffff"
+    font-size="21"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    EDITION AND UPDATE HISTORY
+</text>
+
+<line
+    x1="75"
+    y1="155"
+    x2="685"
+    y2="155"
+    stroke="#9abbd5"
+    stroke-width="4"
+/>
+
+<g fill="#73b5e5">
+
+<circle cx="75" cy="155" r="11"/>
+
+<circle cx="200" cy="155" r="9"/>
+
+<circle cx="325" cy="155" r="9"/>
+
+<circle cx="450" cy="155" r="9"/>
+
+</g>
+
+<circle
+    cx="575"
+    cy="155"
+    r="13"
+    fill="#79dba5"
+/>
+
+<circle
+    cx="685"
+    cy="155"
+    r="9"
+    fill="#79dba5"
+/>
+
+<g
+    fill="#ffffff"
+    font-size="15"
+    text-anchor="middle"
+>
+
+<text x="75" y="100">Edition 4</text>
+
+<text x="200" y="125">Update 1</text>
+
+<text x="325" y="100">Update 2</text>
+
+<text x="450" y="125">Update 3</text>
+
+<text x="575" y="100">Edition 5</text>
+
+<text x="685" y="125">Update 1</text>
+
+</g>
+
+<path
+    d="M75 185 V210 H450 V185"
+    stroke="#73b5e5"
+    stroke-width="2"
+    fill="none"
+/>
+
+<path
+    d="M575 185 V210 H685 V185"
+    stroke="#79dba5"
+    stroke-width="2"
+    fill="none"
+/>
+
+<text
+    x="262"
+    y="240"
+    fill="#a6d6f5"
+    font-size="16"
+    text-anchor="middle"
+>
+    Histórico da edição 4
+</text>
+
+<text
+    x="630"
+    y="240"
+    fill="#a8e4bd"
+    font-size="15"
+    text-anchor="middle"
+>
+    Nova edição
+</text>
+
+<rect
+    x="95"
+    y="265"
+    width="570"
+    height="45"
+    rx="8"
+    fill="#304d67"
+/>
+
+<text
+    x="380"
+    y="293"
+    fill="#ffffff"
+    font-size="15"
+    text-anchor="middle"
+>
+    Registro obrigatório até a substituição por nova edição
+</text>
+
+</svg>
+
+<figcaption>
+Exemplo hipotético de uma sequência
+de atualizações e da substituição
+de uma edição cartográfica por outra.
+</figcaption>
+
+</figure>
+
+
+<div class="destaque">
+
+<h3>Edition × Update</h3>
+
+<p>
+<strong>Edition:</strong>
+edição da informação cartográfica.
+</p>
+
+<p>
+<strong>Update:</strong>
+atualização aplicada à edição
+correspondente.
+</p>
+
+<p>
+A MSC.530(106) estabelece a manutenção
+do histórico de atualizações de cada
+ENDS até sua substituição por
+uma nova edição.
+</p>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção PSCPP</h3>
+
+<p>
+Não confundir o registro das
+atualizações cartográficas,
+estabelecido pelo item 4.6,
+com os requisitos de registro
+da viagem estabelecidos pelo
+item 11.5.
+</p>
+
+<p>
+O primeiro está relacionado
+à manutenção do histórico
+cartográfico.
+</p>
+
+<p>
+O segundo está relacionado
+à reconstrução da navegação
+e à identificação das informações
+utilizadas durante a viagem.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), itens 4.6, 4.7 e 11.5.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     PROTEÇÃO DOS DADOS
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="protecao-dados-ecdis"
+    data-topico-id="protecao-dados-ecdis"
+>
+
+<h2>IHO Data Protection Scheme</h2>
+
+<div class="widget">
+
+<p>
+O item 4.8 da MSC.530(106)
+estabelece que o ECDIS deve
+ser capaz de aceitar ENDS
+em conformidade com o esquema
+de proteção de dados da IHO.
+</p>
+
+<p>
+A nota de rodapé correspondente
+identifica dois referenciais
+técnicos.
+</p>
+
+
+<h3>IHO S-63 — Data Protection Scheme</h3>
+
+<p>
+Esquema de proteção de dados
+aplicável às ENCs baseadas
+no padrão S-57.
+</p>
+
+
+<h3>IHO S-100 — Part 15</h3>
+
+<p>
+Esquema de proteção de dados
+aplicável aos produtos baseados
+no padrão S-100.
+</p>
+
+
+<h3>Finalidades operacionais</h3>
+
+<p>
+Os mecanismos de proteção
+de dados cartográficos estão
+associados a aspectos como:
+</p>
+
+<ul>
+
+<li>Autenticação da origem dos dados;</li>
+
+<li>Proteção da integridade das informações;</li>
+
+<li>Controle de acesso aos produtos protegidos;</li>
+
+<li>Distribuição controlada das informações.</li>
+
+</ul>
+
+
+<div class="destaque">
+
+<h3>Proteção dos dados × Qualidade hidrográfica</h3>
+
+<p>
+A autenticidade de uma informação
+cartográfica não significa que
+o levantamento hidrográfico
+possua precisão ilimitada.
+</p>
+
+<p>
+A proteção dos dados e a qualidade
+hidrográfica constituem aspectos
+distintos da confiabilidade
+da informação.
+</p>
+
+</div>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção PSCPP</h3>
+
+<p>
+O esquema de proteção de dados
+da IHO não substitui a avaliação
+da qualidade hidrográfica,
+da atualização cartográfica
+ou da adequação das cartas
+à viagem pretendida.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), item 4.8,
+nota de rodapé 3 e Apêndice 1.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     ATUALIZAÇÕES DE SOFTWARE
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="atualizacao-software-ecdis"
+    data-topico-id="atualizacao-software-ecdis"
+>
+
+<h2>ECDIS Software Updates</h2>
+
+<div class="widget">
+
+<p>
+O Bridge Procedures Guide,
+em seu item 5.13.3, estabelece
+orientações relacionadas à
+instalação de atualizações
+do software do ECDIS.
+</p>
+
+<p>
+Assim como outros sistemas
+computacionais, o ECDIS pode
+necessitar de atualizações
+periódicas disponibilizadas
+por seu fabricante.
+</p>
+
+
+<h3>Finalidades das atualizações</h3>
+
+<p>
+Dependendo da atualização
+disponibilizada, sua finalidade
+pode estar relacionada a:
+</p>
+
+<ul>
+
+<li>Correção de anomalias;</li>
+
+<li>Correção de falhas de processamento;</li>
+
+<li>Compatibilidade com padrões aplicáveis;</li>
+
+<li>Melhoria da estabilidade do sistema;</li>
+
+<li>Correção de vulnerabilidades de segurança.</li>
+
+</ul>
+
+<p>
+Essas finalidades são exemplos
+técnicos de possíveis atualizações
+e não uma lista obrigatória
+estabelecida pela MSC.530(106).
+</p>
+
+
+<h3>Momento adequado para atualização</h3>
+
+<p>
+Segundo o Bridge Procedures Guide,
+salvo circunstâncias excepcionais,
+as atualizações do software
+devem ser realizadas quando
+o navio estiver no porto
+ou quando não estiver
+imediatamente dependente
+do ECDIS.
+</p>
+
+<p>
+A instalação deve ser realizada
+em estrita conformidade com
+as instruções e orientações
+do fabricante, por pessoal
+devidamente qualificado.
+</p>
+
+
+<div class="destaque">
+
+<h3>Riscos de uma instalação inadequada</h3>
+
+<p>
+O Bridge Procedures Guide destaca
+que o descumprimento dos procedimentos
+de instalação já resultou em
+mau funcionamento do ECDIS,
+indisponibilidade do sistema
+e consequentes atrasos do navio.
+</p>
+
+</div>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 410"
+    width="100%"
+    role="img"
+    aria-label="Comparação entre atualização cartográfica e atualização de software"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="410"
+    rx="12"
+    fill="#112235"
+/>
+
+<text
+    x="380"
+    y="35"
+    fill="#ffffff"
+    font-size="20"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    CHART UPDATE × SOFTWARE UPDATE
+</text>
+
+<rect
+    x="30"
+    y="65"
+    width="335"
+    height="290"
+    rx="10"
+    fill="#203d55"
+    stroke="#73b5e5"
+    stroke-width="2"
+/>
+
+<rect
+    x="395"
+    y="65"
+    width="335"
+    height="290"
+    rx="10"
+    fill="#203d55"
+    stroke="#e4b85e"
+    stroke-width="2"
+/>
+
+<g
+    fill="#ffffff"
+    text-anchor="middle"
+>
+
+<text x="197" y="100" font-size="20">
+    CHART UPDATE
+</text>
+
+<text x="562" y="100" font-size="20">
+    SOFTWARE UPDATE
+</text>
+
+</g>
+
+<rect
+    x="105"
+    y="125"
+    width="185"
+    height="105"
+    rx="6"
+    fill="#b7dbe7"
+/>
+
+<path
+    d="M105 125 H155 L190 165 L145 230 H105 Z"
+    fill="#c6b88c"
+/>
+
+<path
+    d="M220 125 Q190 180 245 230"
+    stroke="#315c8a"
+    stroke-width="3"
+    fill="none"
+/>
+
+<text
+    x="245"
+    y="180"
+    fill="#23435c"
+    font-size="17"
+>
+    12.5
+</text>
+
+<rect
+    x="470"
+    y="125"
+    width="185"
+    height="105"
+    rx="6"
+    fill="#101d2c"
+    stroke="#e4b85e"
+/>
+
+<g
+    fill="#79dba5"
+    font-size="15"
+    font-family="monospace"
+>
+
+<text x="490" y="155">SYSTEM</text>
+
+<text x="490" y="180">VERSION 2.0</text>
+
+<text x="490" y="205">INSTALLING...</text>
+
+</g>
+
+<g
+    fill="#ffffff"
+    font-size="16"
+    text-anchor="middle"
+>
+
+<text x="197" y="270">
+    Atualização dos dados
+</text>
+
+<text x="197" y="295">
+    cartográficos
+</text>
+
+<text x="562" y="270">
+    Atualização do programa
+</text>
+
+<text x="562" y="295">
+    que executa o sistema
+</text>
+
+<text x="197" y="332" fill="#a6d6f5">
+    MSC.530 — Seção 4
+</text>
+
+<text x="562" y="332" fill="#e9c96c">
+    BPG — item 5.13.3
+</text>
+
+</g>
+
+<text
+    x="380"
+    y="385"
+    fill="#b7c8da"
+    font-size="14"
+    text-anchor="middle"
+>
+    Processos distintos e complementares
+</text>
+
+</svg>
+
+<figcaption>
+A atualização cartográfica modifica
+o conjunto de informações utilizado
+na navegação. A atualização de software
+modifica o programa responsável
+pelo funcionamento do equipamento.
+</figcaption>
+
+</figure>
+
+
+<h3>Verificação posterior à atualização</h3>
+
+<p>
+Em associação com o item 5.1.4
+do Bridge Procedures Guide,
+devem existir procedimentos
+no SMS destinados à verificação
+da apresentação dos dados
+e do desempenho do ECDIS
+após atualizações de software
+ou upgrades do equipamento.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção PSCPP</h3>
+
+<p>
+Um ECDIS com software atualizado
+pode possuir cartas desatualizadas.
+</p>
+
+<p>
+Da mesma forma, um ECDIS com
+cartas atualizadas pode possuir
+software desatualizado ou
+apresentar anomalias de funcionamento.
+</p>
+
+<p>
+A atualização de um componente
+não garante automaticamente
+a atualização do outro.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+Bridge Procedures Guide,
+6ª edição, itens 5.1.4 e 5.13.3,
+páginas 92 e 112.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     SEGURANÇA CIBERNÉTICA
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="seguranca-cibernetica-ecdis"
+    data-topico-id="seguranca-cibernetica-ecdis"
+>
+
+<h2>Cyber Security — Segurança cibernética</h2>
+
+<div class="widget">
+
+<p>
+O item 5.1.5 do Bridge Procedures
+Guide destaca que o aumento
+da troca de dados eletrônicos
+entre navios e organizações
+em terra introduz riscos
+relacionados ao acesso não
+autorizado ou malicioso
+aos sistemas de bordo.
+</p>
+
+<p>
+Essas trocas incluem atualizações
+de sistemas de navegação
+e de seus respectivos softwares.
+</p>
+
+<p>
+A gestão dos riscos cibernéticos
+deve estar incluída no
+Safety Management System
+do navio.
+</p>
+
+
+<h3>Dimensões da segurança da informação</h3>
+
+<p>
+Para compreender as consequências
+operacionais de um incidente
+cibernético, é útil distinguir
+três propriedades fundamentais
+da segurança da informação.
+</p>
+
+<ul>
+
+<li>
+<strong>Confidentiality — Confidencialidade:</strong>
+proteção contra acesso não autorizado;
+</li>
+
+<li>
+<strong>Integrity — Integridade:</strong>
+proteção contra alteração indevida
+das informações;
+</li>
+
+<li>
+<strong>Availability — Disponibilidade:</strong>
+capacidade de acessar e utilizar
+o sistema e suas informações
+quando necessário.
+</li>
+
+</ul>
+
+<p>
+Essa classificação constitui
+complementação conceitual de
+segurança da informação,
+não uma classificação de alertas
+da MSC.530(106).
+</p>
+
+
+<h3>Possíveis consequências operacionais</h3>
+
+<ul>
+
+<li>
+Indisponibilidade do ECDIS;
+</li>
+
+<li>
+Comprometimento de arquivos
+cartográficos;
+</li>
+
+<li>
+Alteração indevida de parâmetros
+ou informações;
+</li>
+
+<li>
+Perda de acesso ao planejamento
+da viagem;
+</li>
+
+<li>
+Comprometimento simultâneo
+de equipamentos interligados.
+</li>
+
+</ul>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 460"
+    width="100%"
+    role="img"
+    aria-label="Fluxos de dados e proteção cibernética do ECDIS"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="460"
+    rx="12"
+    fill="#112235"
+/>
+
+<text
+    x="380"
+    y="35"
+    fill="#ffffff"
+    font-size="20"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    ECDIS — CYBER RISK MANAGEMENT
+</text>
+
+<rect
+    x="30"
+    y="65"
+    width="220"
+    height="65"
+    rx="8"
+    fill="#304d67"
+/>
+
+<rect
+    x="270"
+    y="65"
+    width="220"
+    height="65"
+    rx="8"
+    fill="#304d67"
+/>
+
+<rect
+    x="510"
+    y="65"
+    width="220"
+    height="65"
+    rx="8"
+    fill="#304d67"
+/>
+
+<g
+    fill="#ffffff"
+    font-size="16"
+    text-anchor="middle"
+>
+
+<text x="140" y="92">
+    Dados cartográficos
+</text>
+
+<text x="140" y="114" font-size="13">
+    Chart Updates
+</text>
+
+<text x="380" y="92">
+    Atualizações
+</text>
+
+<text x="380" y="114" font-size="13">
+    Software Updates
+</text>
+
+<text x="620" y="92">
+    Outros sistemas
+</text>
+
+<text x="620" y="114" font-size="13">
+    Data Exchange
+</text>
+
+</g>
+
+<g
+    stroke="#9abbd5"
+    stroke-width="2"
+    fill="none"
+>
+
+<path d="M140 130 V160 H380 V185"/>
+
+<path d="M380 130 V185"/>
+
+<path d="M620 130 V160 H380"/>
+
+</g>
+
+<rect
+    x="110"
+    y="185"
+    width="540"
+    height="90"
+    rx="10"
+    fill="#24573e"
+    stroke="#79dba5"
+    stroke-width="2"
+/>
+
+<text
+    x="380"
+    y="217"
+    fill="#ffffff"
+    font-size="20"
+    text-anchor="middle"
+>
+    Procedimentos de segurança
+</text>
+
+<text
+    x="380"
+    y="242"
+    fill="#c9f1da"
+    font-size="16"
+    text-anchor="middle"
+>
+    Verificação, controle e gestão de riscos
+</text>
+
+<text
+    x="380"
+    y="263"
+    fill="#c9f1da"
+    font-size="13"
+    text-anchor="middle"
+>
+    Safety Management System
+</text>
+
+<path
+    d="M380 275 V310"
+    stroke="#ffffff"
+    stroke-width="2"
+    fill="none"
+/>
+
+<rect
+    x="180"
+    y="310"
+    width="400"
+    height="65"
+    rx="8"
+    fill="#304d67"
+    stroke="#9abbd5"
+/>
+
+<text
+    x="380"
+    y="349"
+    fill="#ffffff"
+    font-size="22"
+    text-anchor="middle"
+>
+    ECDIS
+</text>
+
+<text
+    x="380"
+    y="410"
+    fill="#e9c96c"
+    font-size="15"
+    text-anchor="middle"
+>
+    Confidencialidade • Integridade • Disponibilidade
+</text>
+
+<text
+    x="380"
+    y="442"
+    fill="#b7c8da"
+    font-size="13"
+    text-anchor="middle"
+>
+    Modelo conceitual de gestão de riscos
+</text>
+
+</svg>
+
+<figcaption>
+Representação didática da necessidade
+de controle dos fluxos de dados
+destinados aos sistemas de navegação.
+Não representa uma arquitetura
+obrigatória de rede.
+</figcaption>
+
+</figure>
+
+
+<h3>Medidas preventivas</h3>
+
+<p>
+A aplicação prática dos princípios
+de segurança cibernética pode
+envolver medidas como:
+</p>
+
+<ul>
+
+<li>
+Utilização de fontes autorizadas
+para obtenção de dados e atualizações;
+</li>
+
+<li>
+Controle de dispositivos externos
+de armazenamento;
+</li>
+
+<li>
+Controle de acesso aos equipamentos;
+</li>
+
+<li>
+Observância das instruções
+do fabricante;
+</li>
+
+<li>
+Comunicação de comportamentos
+anormais;
+</li>
+
+<li>
+Preparação para utilização
+dos meios de backup.
+</li>
+
+</ul>
+
+<p>
+A implementação dessas medidas
+deve seguir os procedimentos
+estabelecidos pela companhia,
+as orientações da indústria
+e os requisitos regulamentares
+aplicáveis.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção do Prático</h3>
+
+<p>
+Uma anomalia observada no ECDIS
+não comprova, por si só,
+a ocorrência de um incidente
+cibernético.
+</p>
+
+<p>
+Problemas de software, falhas
+de sensores, erros de configuração
+e incidentes cibernéticos podem
+produzir consequências operacionais
+semelhantes.
+</p>
+
+<p>
+A prioridade operacional é
+preservar a segurança da navegação,
+utilizando meios confiáveis
+e os procedimentos de contingência
+previstos a bordo.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+Bridge Procedures Guide,
+6ª edição, itens 5.1.5 e 5.13.2,
+páginas 92 e 112.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     BACKUP ARRANGEMENTS
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="backup-ecdis"
+    data-topico-id="backup-ecdis"
+>
+
+<h2>Backup Arrangements — Requisitos de backup</h2>
+
+<div class="widget">
+
+<p>
+A Seção 14 da MSC.530(106)
+estabelece que devem existir
+arranjos adequados de backup
+para assegurar a navegação
+segura em caso de falha
+do ECDIS.
+</p>
+
+<p>
+O Apêndice 6 complementa
+esse requisito, estabelecendo
+que os meios de backup
+devem ser adequados e independentes.
+</p>
+
+
+<h3>Primeira finalidade: Safe Takeover</h3>
+
+<p>
+Devem existir recursos que
+permitam assumir com segurança
+as funções anteriormente
+desempenhadas pelo ECDIS,
+de modo que sua falha não
+evolua para uma situação crítica.
+</p>
+
+<p>
+O Apêndice 6 destaca a necessidade
+de transferência em tempo oportuno
+para o sistema de backup durante
+situações críticas de navegação.
+</p>
+
+
+<h3>Segunda finalidade: Remaining Part of the Voyage</h3>
+
+<p>
+O sistema de backup deve
+proporcionar meios para
+a navegação segura durante
+a parte restante da viagem,
+caso ocorra falha do ECDIS.
+</p>
+
+
+<div class="destaque">
+
+<h3>Dois objetivos complementares</h3>
+
+<ul>
+
+<li>
+<strong>Safe Takeover:</strong>
+assumir as funções do ECDIS
+com segurança e em tempo oportuno;
+</li>
+
+<li>
+<strong>Safe Navigation:</strong>
+permitir a navegação segura
+até o término da viagem.
+</li>
+
+</ul>
+
+</div>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 370"
+    width="100%"
+    role="img"
+    aria-label="Continuidade da navegação após falha do ECDIS"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="370"
+    rx="12"
+    fill="#112235"
+/>
+
+<text
+    x="380"
+    y="35"
+    fill="#ffffff"
+    font-size="21"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    SAFE TAKEOVER AND CONTINUITY
+</text>
+
+<line
+    x1="65"
+    y1="170"
+    x2="695"
+    y2="170"
+    stroke="#9abbd5"
+    stroke-width="4"
+/>
+
+<rect
+    x="65"
+    y="110"
+    width="245"
+    height="45"
+    rx="6"
+    fill="#304d67"
+/>
+
+<text
+    x="187"
+    y="138"
+    fill="#ffffff"
+    font-size="17"
+    text-anchor="middle"
+>
+    Primary ECDIS
+</text>
+
+<circle
+    cx="310"
+    cy="170"
+    r="12"
+    fill="#ed626c"
+/>
+
+<line
+    x1="310"
+    y1="85"
+    x2="310"
+    y2="255"
+    stroke="#ed626c"
+    stroke-width="2"
+    stroke-dasharray="6 5"
+/>
+
+<text
+    x="310"
+    y="75"
+    fill="#ffaaaa"
+    font-size="17"
+    text-anchor="middle"
+>
+    ECDIS Failure
+</text>
+
+<rect
+    x="310"
+    y="185"
+    width="385"
+    height="50"
+    rx="6"
+    fill="#24573e"
+    stroke="#79dba5"
+/>
+
+<text
+    x="502"
+    y="215"
+    fill="#ffffff"
+    font-size="18"
+    text-anchor="middle"
+>
+    Independent Backup
+</text>
+
+<path
+    d="M310 255 V280 H695 V255"
+    stroke="#79dba5"
+    stroke-width="2"
+    fill="none"
+/>
+
+<text
+    x="502"
+    y="307"
+    fill="#a8e4bd"
+    font-size="17"
+    text-anchor="middle"
+>
+    Remaining Part of the Voyage
+</text>
+
+<text
+    x="65"
+    y="195"
+    fill="#ffffff"
+    font-size="14"
+>
+    Partida
+</text>
+
+<text
+    x="695"
+    y="155"
+    fill="#ffffff"
+    font-size="14"
+    text-anchor="end"
+>
+    Destino
+</text>
+
+<text
+    x="380"
+    y="345"
+    fill="#b7c8da"
+    font-size="13"
+    text-anchor="middle"
+>
+    Transferência em tempo oportuno, sem intervalo crítico
+</text>
+
+</svg>
+
+<figcaption>
+O backup deve permitir a transferência
+segura das funções de navegação e
+a continuidade da viagem após
+a falha do ECDIS principal.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção PSCPP</h3>
+
+<p>
+O backup não tem como única
+finalidade permitir que o navio
+alcance o porto mais próximo.
+</p>
+
+<p>
+O requisito normativo estabelece
+meios para a navegação segura
+durante a parte restante da viagem.
+</p>
+
+<p>
+Isso não impede que, diante
+das circunstâncias reais,
+o comandante decida interromper
+ou modificar a viagem por razões
+de segurança.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), Seção 14 e
+Apêndice 6, itens 1 e 2.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     REQUISITOS FUNCIONAIS DO BACKUP
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="requisitos-funcionais-backup-ecdis"
+    data-topico-id="requisitos-funcionais-backup-ecdis"
+>
+
+<h2>Requisitos funcionais do sistema de backup</h2>
+
+<div class="widget">
+
+<p>
+O Apêndice 6 da MSC.530(106)
+estabelece as funções que
+devem estar disponíveis
+no sistema de backup.
+</p>
+
+
+<h3>1. Presentation of Chart Information</h3>
+
+<p>
+O sistema deve apresentar,
+em forma gráfica ou cartográfica,
+as informações relevantes
+do ambiente hidrográfico
+e geográfico necessárias
+à navegação segura.
+</p>
+
+<p>
+<strong>Referência:</strong>
+Apêndice 6, item 3.1.1.
+</p>
+
+
+<h3>2. Route Planning</h3>
+
+<p>
+O backup deve permitir:
+</p>
+
+<ul>
+
+<li>
+Assumir o plano de rota
+originalmente elaborado no ECDIS;
+</li>
+
+<li>
+Modificar uma rota planejada
+manualmente ou mediante
+transferência de um dispositivo
+de planejamento de rota.
+</li>
+
+</ul>
+
+<p>
+<strong>Referência:</strong>
+Apêndice 6, item 3.1.2.
+</p>
+
+
+<h3>3. Route Monitoring</h3>
+
+<p>
+O sistema de backup deve
+permitir assumir o monitoramento
+da rota originalmente realizado
+pelo ECDIS.
+</p>
+
+<p>
+Deve proporcionar, pelo menos,
+as seguintes funções:
+</p>
+
+<ul>
+
+<li>
+Plotagem automática ou manual
+da posição do próprio navio
+em uma carta;
+</li>
+
+<li>
+Obtenção de rumos, distâncias
+e marcações a partir da carta;
+</li>
+
+<li>
+Apresentação da rota planejada;
+</li>
+
+<li>
+Apresentação de indicações
+de tempo ao longo da trajetória
+do navio;
+</li>
+
+<li>
+Plotagem de quantidade adequada
+de pontos, linhas de marcação,
+marcadores de distância e
+outros elementos semelhantes.
+</li>
+
+</ul>
+
+<p>
+<strong>Referência:</strong>
+Apêndice 6, item 3.1.3.
+</p>
+
+
+<h3>4. Display Information</h3>
+
+<p>
+Quando o backup for um
+dispositivo eletrônico,
+deve ser capaz de apresentar
+pelo menos as informações
+equivalentes ao Standard Display
+definido pelo padrão de
+desempenho do ECDIS.
+</p>
+
+<p>
+<strong>Referência:</strong>
+Apêndice 6, item 3.1.4.
+</p>
+
+
+<h3>5. Provision of Chart Information</h3>
+
+<p>
+As informações cartográficas
+utilizadas no backup devem
+corresponder à edição mais
+recente, corrigida pelas
+atualizações oficiais.
+</p>
+
+<p>
+Devem ser provenientes de
+autoridades competentes
+e atender aos padrões
+aplicáveis da IHO.
+</p>
+
+<p>
+Não deve ser possível alterar
+o conteúdo das informações
+cartográficas eletrônicas.
+</p>
+
+<p>
+A edição e a data de emissão
+da carta ou dos dados
+cartográficos devem ser indicadas.
+</p>
+
+<p>
+<strong>Referência:</strong>
+Apêndice 6, item 3.1.5.
+</p>
+
+
+<h3>6. Updating</h3>
+
+<p>
+As informações apresentadas
+pelo sistema de backup devem
+estar atualizadas para
+toda a viagem.
+</p>
+
+<p>
+<strong>Referência:</strong>
+Apêndice 6, item 3.1.6.
+</p>
+
+
+<h3>7. Scale</h3>
+
+<p>
+Quando for utilizado um
+dispositivo eletrônico,
+devem existir indicações
+nas seguintes situações:
+</p>
+
+<ul>
+
+<li>
+Quando a informação estiver
+sendo apresentada em escala
+maior que a existente
+na base de dados;
+</li>
+
+<li>
+Quando a posição do próprio
+navio estiver coberta por
+uma carta de maior escala
+que a fornecida pelo sistema.
+</li>
+
+</ul>
+
+<p>
+<strong>Referência:</strong>
+Apêndice 6, item 3.1.7.
+</p>
+
+
+<h3>8. Radar and Other Navigational Information</h3>
+
+<p>
+Caso informações de radar
+ou outras informações de
+navegação sejam adicionadas
+à apresentação eletrônica
+do backup, os requisitos
+correspondentes do padrão
+de desempenho do ECDIS
+devem ser atendidos.
+</p>
+
+<p>
+<strong>Referência:</strong>
+Apêndice 6, item 3.1.8.
+</p>
+
+
+<h3>9. Display Mode and Neighbouring Area</h3>
+
+<p>
+Quando for utilizado um
+dispositivo eletrônico,
+os modos de apresentação
+e a geração da área
+adjacente devem atender
+aos requisitos da Seção 8
+da MSC.530(106).
+</p>
+
+<p>
+<strong>Referência:</strong>
+Apêndice 6, item 3.1.9.
+</p>
+
+
+<h3>10. Voyage Recording</h3>
+
+<p>
+O backup deve ser capaz
+de manter um registro
+da trajetória efetivamente
+percorrida pelo navio,
+incluindo posições e
+os tempos correspondentes.
+</p>
+
+<p>
+<strong>Referência:</strong>
+Apêndice 6, item 3.1.10.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção PSCPP</h3>
+
+<p>
+O Apêndice 6 não estabelece
+que todos os sistemas de
+backup devam reproduzir
+integralmente todas as funções
+de um ECDIS principal.
+</p>
+
+<p>
+São estabelecidos requisitos
+funcionais próprios para
+o backup, incluindo requisitos
+adicionais quando for utilizado
+um dispositivo eletrônico.
+</p>
+
+<p>
+No caso da apresentação
+eletrônica, o requisito mínimo
+de informação corresponde
+ao Standard Display,
+e não somente ao Display Base.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), Apêndice 6,
+itens 3.1.1 a 3.1.10,
+páginas 20 e 21 do Anexo 22.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     REQUISITOS DE DESEMPENHO DO BACKUP
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="desempenho-backup-ecdis"
+    data-topico-id="desempenho-backup-ecdis"
+>
+
+<h2>Confiabilidade, precisão e apresentação do backup</h2>
+
+<div class="widget">
+
+<h3>Reliability — Confiabilidade</h3>
+
+<p>
+O sistema de backup deve
+proporcionar funcionamento
+confiável nas condições
+ambientais existentes e
+nas condições normais
+de operação.
+</p>
+
+<p>
+<strong>Referência:</strong>
+Apêndice 6, item 3.2.1.
+</p>
+
+
+<h3>Accuracy — Precisão</h3>
+
+<p>
+A precisão deve atender
+aos requisitos estabelecidos
+na Seção 12 do padrão
+de desempenho do ECDIS.
+</p>
+
+<p>
+<strong>Referência:</strong>
+Apêndice 6, item 3.2.2.
+</p>
+
+
+<h3>Malfunctions, Alerts and Indications</h3>
+
+<p>
+Quando for utilizado um
+dispositivo eletrônico,
+o backup deve fornecer
+uma advertência ou indicação
+apropriada de mau funcionamento
+do sistema.
+</p>
+
+<p>
+<strong>Referência:</strong>
+Apêndice 6, item 3.3.
+</p>
+
+
+<h3>Ergonomics — Ergonomia</h3>
+
+<p>
+O dispositivo eletrônico
+utilizado como backup deve
+ser projetado de acordo
+com os princípios ergonômicos
+do ECDIS.
+</p>
+
+<p>
+<strong>Referência:</strong>
+Apêndice 6, item 4.1.
+</p>
+
+
+<h3>Presentation of Information</h3>
+
+<p>
+Quando for utilizado um
+dispositivo eletrônico:
+</p>
+
+<ul>
+
+<li>
+As cores e os símbolos
+devem atender aos requisitos
+correspondentes do ECDIS;
+</li>
+
+<li>
+A dimensão efetiva da
+apresentação cartográfica
+não deve ser inferior a
+270 mm × 270 mm ou
+270 mm de diâmetro.
+</li>
+
+</ul>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 370"
+    width="100%"
+    role="img"
+    aria-label="Dimensões mínimas da apresentação cartográfica do backup eletrônico"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="370"
+    rx="12"
+    fill="#112235"
+/>
+
+<text
+    x="380"
+    y="35"
+    fill="#ffffff"
+    font-size="20"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    BACKUP — EFFECTIVE CHART DISPLAY
+</text>
+
+<rect
+    x="65"
+    y="65"
+    width="290"
+    height="245"
+    rx="8"
+    fill="#26394e"
+    stroke="#7c98af"
+/>
+
+<rect
+    x="105"
+    y="85"
+    width="205"
+    height="205"
+    fill="#b7dbe7"
+    stroke="#79dba5"
+    stroke-width="2"
+/>
+
+<path
+    d="M105 85 H155 L185 145 L145 220 L175 290 H105 Z"
+    fill="#c6b88c"
+/>
+
+<line
+    x1="105"
+    y1="320"
+    x2="310"
+    y2="320"
+    stroke="#ffffff"
+    stroke-width="2"
+/>
+
+<path
+    d="M105 312 V328 M310 312 V328"
+    stroke="#ffffff"
+    stroke-width="2"
+/>
+
+<text
+    x="207"
+    y="345"
+    fill="#ffffff"
+    font-size="17"
+    text-anchor="middle"
+>
+    270 mm
+</text>
+
+<line
+    x1="85"
+    y1="85"
+    x2="85"
+    y2="290"
+    stroke="#ffffff"
+    stroke-width="2"
+/>
+
+<path
+    d="M77 85 H93 M77 290 H93"
+    stroke="#ffffff"
+    stroke-width="2"
+/>
+
+<text
+    x="72"
+    y="187"
+    fill="#ffffff"
+    font-size="16"
+    text-anchor="middle"
+    transform="rotate(-90 72 187)"
+>
+    270 mm
+</text>
+
+<circle
+    cx="560"
+    cy="187"
+    r="102.5"
+    fill="#b7dbe7"
+    stroke="#79dba5"
+    stroke-width="2"
+/>
+
+<path
+    d="M475 130 L520 155 L500 210 L480 245"
+    stroke="#315c8a"
+    stroke-width="3"
+    fill="none"
+/>
+
+<line
+    x1="457.5"
+    y1="187"
+    x2="662.5"
+    y2="187"
+    stroke="#23435c"
+    stroke-width="3"
+/>
+
+<path
+    d="M457.5 187 L470 180 V194 Z"
+    fill="#23435c"
+/>
+
+<path
+    d="M662.5 187 L650 180 V194 Z"
+    fill="#23435c"
+/>
+
+<text
+    x="560"
+    y="177"
+    fill="#23435c"
+    font-size="17"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    Ø 270 mm
+</text>
+
+<text
+    x="560"
+    y="345"
+    fill="#ffffff"
+    font-size="17"
+    text-anchor="middle"
+>
+    Apresentação circular
+</text>
+
+</svg>
+
+<figcaption>
+Dimensões mínimas da apresentação
+cartográfica efetiva do backup
+eletrônico, conforme o Apêndice 6,
+item 4.2.2.
+</figcaption>
+
+</figure>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Pegadinha de prova</h3>
+
+<p>
+O item 10.2 da MSC.530(106)
+estabelece para o ECDIS,
+durante o monitoramento da rota,
+uma dimensão efetiva mínima
+de apresentação cartográfica
+de 270 mm × 270 mm.
+</p>
+
+<p>
+Já o Apêndice 6, item 4.2.2,
+prevê expressamente para
+o backup eletrônico:
+</p>
+
+<p>
+<strong>
+270 mm × 270 mm ou
+270 mm de diâmetro.
+</strong>
+</p>
+
+<p>
+Deve-se observar qual equipamento
+está sendo considerado
+no enunciado da questão.
+</p>
+
+</div>
+
+<p>
+<strong>Referência:</strong>
+MSC.530(106), Apêndice 6,
+itens 3.2, 3.3 e 4,
+páginas 21 e 22 do Anexo 22.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     ALTERNATIVAS DE BACKUP
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="alternativas-backup-ecdis"
+    data-topico-id="alternativas-backup-ecdis"
+>
+
+<h2>Alternativas de backup para o ECDIS</h2>
+
+<div class="widget">
+
+<p>
+O Bridge Procedures Guide,
+em seu item 5.13.4, apresenta
+alternativas que potencialmente
+podem atender aos requisitos
+de backup independente.
+</p>
+
+
+<h3>1. Second Type-approved ECDIS</h3>
+
+<p>
+Um segundo ECDIS com aprovação
+de tipo, conectado a uma
+fonte de alimentação independente
+e a um receptor GNSS separado.
+</p>
+
+<p>
+Essa configuração permite
+manter a navegação eletrônica
+em caso de falha do
+equipamento principal,
+desde que o sistema secundário
+permaneça operacional.
+</p>
+
+
+<h3>2. Official Paper Charts</h3>
+
+<p>
+Um conjunto adequado e atualizado
+de cartas náuticas oficiais
+em papel para a viagem pretendida.
+</p>
+
+<p>
+A disponibilidade das cartas
+deve ser acompanhada da
+capacidade operacional de
+utilizá-las para planejamento
+e monitoramento da navegação.
+</p>
+
+
+<h3>3. Type-approved Chart Radar</h3>
+
+<p>
+Um radar cartográfico
+com aprovação de tipo.
+</p>
+
+<p>
+O Chart Radar possui uma
+função integrada de navegação
+capaz de apresentar ENCs
+em conformidade com os
+padrões da IHO e pode
+ser utilizado para planejamento
+e monitoramento da rota
+de maneira semelhante ao ECDIS.
+</p>
+
+<p>
+O Apêndice 6, item 6.2,
+da MSC.530(106) estabelece
+que, quando um radar com
+partes selecionadas das
+informações ENC sobrepostas
+for utilizado como elemento
+do backup, esse radar
+deve atender à MSC.192(79).
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 440"
+    width="100%"
+    role="img"
+    aria-label="Alternativas de backup do ECDIS apresentadas pelo Bridge Procedures Guide"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="440"
+    rx="12"
+    fill="#112235"
+/>
+
+<text
+    x="380"
+    y="35"
+    fill="#ffffff"
+    font-size="20"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    POTENTIAL BACKUP ARRANGEMENTS
+</text>
+
+<rect
+    x="25"
+    y="65"
+    width="225"
+    height="300"
+    rx="10"
+    fill="#203d55"
+/>
+
+<rect
+    x="267"
+    y="65"
+    width="226"
+    height="300"
+    rx="10"
+    fill="#203d55"
+/>
+
+<rect
+    x="510"
+    y="65"
+    width="225"
+    height="300"
+    rx="10"
+    fill="#203d55"
+/>
+
+<g
+    fill="#ffffff"
+    font-size="17"
+    text-anchor="middle"
+>
+
+<text x="137" y="100">
+    Second ECDIS
+</text>
+
+<text x="380" y="100">
+    Paper Charts
+</text>
+
+<text x="622" y="100">
+    Chart Radar
+</text>
+
+</g>
+
+<rect
+    x="50"
+    y="125"
+    width="175"
+    height="125"
+    rx="5"
+    fill="#101d2c"
+    stroke="#9abbd5"
+    stroke-width="3"
+/>
+
+<rect
+    x="60"
+    y="135"
+    width="155"
+    height="105"
+    fill="#b7dbe7"
+/>
+
+<path
+    d="M60 135 H110 L135 180 L100 240 H60 Z"
+    fill="#c6b88c"
+/>
+
+<path
+    d="M175 225 L150 185 L190 150"
+    stroke="#bd2db4"
+    stroke-width="3"
+    fill="none"
+/>
+
+<path
+    d="M295 135 L345 120 L395 135 L465 120 V245 L395 260 L345 245 L295 260 Z"
+    fill="#e6e1ce"
+    stroke="#a6a08b"
+    stroke-width="2"
+/>
+
+<path
+    d="M345 120 V245 M395 135 V260"
+    stroke="#a6a08b"
+    stroke-width="2"
+/>
+
+<path
+    d="M295 135 L330 160 L310 200 L345 245 L295 260 Z"
+    fill="#b6a77e"
+/>
+
+<path
+    d="M365 230 L390 180 L435 150"
+    stroke="#315c8a"
+    stroke-width="3"
+    fill="none"
+/>
+
+<circle
+    cx="622"
+    cy="187"
+    r="73"
+    fill="#101d2c"
+    stroke="#79dba5"
+    stroke-width="2"
+/>
+
+<g
+    fill="none"
+    stroke="#4a916e"
+    stroke-width="1"
+>
+
+<circle cx="622" cy="187" r="25"/>
+
+<circle cx="622" cy="187" r="49"/>
+
+<path d="M549 187 H695 M622 114 V260"/>
+
+</g>
+
+<path
+    d="M622 187 L665 130"
+    stroke="#79dba5"
+    stroke-width="3"
+/>
+
+<path
+    d="M560 150 L590 160 L575 200 L600 245"
+    stroke="#e9c96c"
+    stroke-width="3"
+    fill="none"
+/>
+
+<g
+    fill="#ffffff"
+    font-size="14"
+    text-anchor="middle"
+>
+
+<text x="137" y="290">
+    Alimentação independente
+</text>
+
+<text x="137" y="315">
+    GNSS separado
+</text>
+
+<text x="137" y="340">
+    Aprovação de tipo
+</text>
+
+<text x="380" y="290">
+    Cartas oficiais
+</text>
+
+<text x="380" y="315">
+    Atualizadas
+</text>
+
+<text x="380" y="340">
+    Cobertura adequada
+</text>
+
+<text x="622" y="290">
+    Aprovação de tipo
+</text>
+
+<text x="622" y="315">
+    Funções de navegação
+</text>
+
+<text x="622" y="340">
+    MSC.192(79)
+</text>
+
+</g>
+
+<text
+    x="380"
+    y="397"
+    fill="#e9c96c"
+    font-size="15"
+    text-anchor="middle"
+>
+    A aceitação depende dos requisitos aplicáveis
+</text>
+
+<text
+    x="380"
+    y="422"
+    fill="#b7c8da"
+    font-size="13"
+    text-anchor="middle"
+>
+    Bridge Procedures Guide — item 5.13.4
+</text>
+
+</svg>
+
+<figcaption>
+Alternativas potencialmente capazes
+de atender aos requisitos de backup,
+conforme o Bridge Procedures Guide.
+A aceitação de cada configuração
+depende dos requisitos regulamentares
+aplicáveis ao navio.
+</figcaption>
+
+</figure>
+
+
+<h3>Aplicação da regulamentação brasileira</h3>
+
+<p>
+A NORMAM-511/DHN estabelece
+requisitos específicos relacionados
+à utilização de cartas e publicações
+náuticas em formato digital.
+</p>
+
+<p>
+Entre as configurações previstas
+para as embarcações enquadradas
+nos requisitos correspondentes,
+encontra-se a utilização de ECDIS
+com cartas eletrônicas oficiais
+e de um segundo ECDIS como backup,
+instalado conforme o preconizado
+pela IMO.
+</p>
+
+<p>
+A análise deve considerar
+a categoria da embarcação,
+a navegação realizada e os
+requisitos específicos do
+Capítulo 2 da NORMAM-511.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Precisão normativa</h3>
+
+<p>
+O Bridge Procedures Guide
+apresenta alternativas que
+potencialmente podem atender
+aos requisitos de backup.
+</p>
+
+<p>
+Isso não significa que todas
+as alternativas sejam
+automaticamente aceitas para
+qualquer navio, independentemente
+da regulamentação aplicável.
+</p>
+
+<p>
+Também não significa que um
+radar convencional, simplesmente
+por possuir alguma informação
+cartográfica sobreposta,
+seja necessariamente um
+backup aprovado para o ECDIS.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+Bridge Procedures Guide,
+item 5.13.4, página 112;
+MSC.530(106), Apêndice 6,
+item 6.2;
+MSC.192(79);
+NORMAM-511/DHN, Capítulo 2.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     INDEPENDÊNCIA DO BACKUP
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="independencia-backup-ecdis"
+    data-topico-id="independencia-backup-ecdis"
+>
+
+<h2>Redundância e independência do backup</h2>
+
+<div class="widget">
+
+<p>
+A existência de dois equipamentos
+não garante, isoladamente,
+a independência entre eles.
+</p>
+
+<p>
+Para compreender a finalidade
+dos requisitos de backup,
+é importante distinguir
+redundância de independência.
+</p>
+
+
+<h3>Redundancy — Redundância</h3>
+
+<p>
+Disponibilidade de recursos
+adicionais capazes de
+desempenhar uma função
+quando outro recurso falha.
+</p>
+
+
+<h3>Independence — Independência</h3>
+
+<p>
+Característica que reduz
+a possibilidade de uma
+mesma falha comprometer
+simultaneamente o sistema
+principal e o sistema
+de backup.
+</p>
+
+
+<h3>Single Point of Failure</h3>
+
+<p>
+Ponto único de falha.
+</p>
+
+<p>
+Componente cuja falha pode
+comprometer uma função
+do sistema, inclusive quando
+existem equipamentos redundantes
+dependentes desse mesmo componente.
+</p>
+
+
+<h3>Common Cause Failure</h3>
+
+<p>
+Falha de causa comum.
+</p>
+
+<p>
+Condição em que uma mesma
+causa compromete dois ou
+mais componentes ou sistemas.
+</p>
+
+<p>
+Esses conceitos de engenharia
+de confiabilidade são utilizados
+aqui como complementação
+didática para interpretar
+a finalidade operacional
+do backup independente.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 480"
+    width="100%"
+    role="img"
+    aria-label="Comparação entre redundância dependente e sistemas independentes"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="480"
+    rx="12"
+    fill="#112235"
+/>
+
+<text
+    x="380"
+    y="35"
+    fill="#ffffff"
+    font-size="20"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    REDUNDANCY AND INDEPENDENCE
+</text>
+
+<rect
+    x="20"
+    y="60"
+    width="350"
+    height="350"
+    rx="10"
+    fill="#203448"
+    stroke="#ed626c"
+    stroke-width="2"
+/>
+
+<rect
+    x="390"
+    y="60"
+    width="350"
+    height="350"
+    rx="10"
+    fill="#203448"
+    stroke="#79dba5"
+    stroke-width="2"
+/>
+
+<text
+    x="195"
+    y="90"
+    fill="#ffaaaa"
+    font-size="18"
+    text-anchor="middle"
+>
+    Dependência compartilhada
+</text>
+
+<text
+    x="565"
+    y="90"
+    fill="#a8e4bd"
+    font-size="18"
+    text-anchor="middle"
+>
+    Recursos separados
+</text>
+
+<rect
+    x="95"
+    y="120"
+    width="200"
+    height="55"
+    rx="6"
+    fill="#852f37"
+/>
+
+<text
+    x="195"
+    y="153"
+    fill="#ffffff"
+    font-size="16"
+    text-anchor="middle"
+>
+    Fonte compartilhada
+</text>
+
+<path
+    d="M195 175 V205 H105 V230 M195 205 H285 V230"
+    stroke="#ed626c"
+    stroke-width="3"
+    fill="none"
+/>
+
+<rect
+    x="35"
+    y="230"
+    width="140"
+    height="70"
+    rx="6"
+    fill="#304d67"
+/>
+
+<rect
+    x="215"
+    y="230"
+    width="140"
+    height="70"
+    rx="6"
+    fill="#304d67"
+/>
+
+<g
+    fill="#ffffff"
+    font-size="16"
+    text-anchor="middle"
+>
+
+<text x="105" y="260">ECDIS 1</text>
+
+<text x="105" y="283">Principal</text>
+
+<text x="285" y="260">ECDIS 2</text>
+
+<text x="285" y="283">Backup</text>
+
+</g>
+
+<rect
+    x="410"
+    y="120"
+    width="140"
+    height="55"
+    rx="6"
+    fill="#24573e"
+/>
+
+<rect
+    x="580"
+    y="120"
+    width="140"
+    height="55"
+    rx="6"
+    fill="#24573e"
+/>
+
+<g
+    fill="#ffffff"
+    font-size="15"
+    text-anchor="middle"
+>
+
+<text x="480" y="153">Fonte A</text>
+
+<text x="650" y="153">Fonte B</text>
+
+</g>
+
+<path
+    d="M480 175 V230 M650 175 V230"
+    stroke="#79dba5"
+    stroke-width="3"
+    fill="none"
+/>
+
+<rect
+    x="410"
+    y="230"
+    width="140"
+    height="70"
+    rx="6"
+    fill="#304d67"
+/>
+
+<rect
+    x="580"
+    y="230"
+    width="140"
+    height="70"
+    rx="6"
+    fill="#304d67"
+/>
+
+<g
+    fill="#ffffff"
+    font-size="16"
+    text-anchor="middle"
+>
+
+<text x="480" y="260">ECDIS 1</text>
+
+<text x="480" y="283">Principal</text>
+
+<text x="650" y="260">ECDIS 2</text>
+
+<text x="650" y="283">Backup</text>
+
+</g>
+
+<g
+    font-size="15"
+    text-anchor="middle"
+>
+
+<text x="195" y="345" fill="#ffaaaa">
+    Uma falha pode atingir
+</text>
+
+<text x="195" y="370" fill="#ffaaaa">
+    os dois equipamentos
+</text>
+
+<text x="565" y="345" fill="#a8e4bd">
+    A falha de uma fonte não implica
+</text>
+
+<text x="565" y="370" fill="#a8e4bd">
+    necessariamente a perda da outra
+</text>
+
+</g>
+
+<text
+    x="380"
+    y="442"
+    fill="#e9c96c"
+    font-size="16"
+    text-anchor="middle"
+>
+    Redundância não é sinônimo de independência
+</text>
+
+<text
+    x="380"
+    y="465"
+    fill="#b7c8da"
+    font-size="12"
+    text-anchor="middle"
+>
+    Esquema simplificado — não representa uma instalação elétrica completa
+</text>
+
+</svg>
+
+<figcaption>
+A independência dos recursos
+reduz a possibilidade de
+comprometimento simultâneo
+do equipamento principal
+e do equipamento de backup.
+</figcaption>
+
+</figure>
+
+
+<h3>Limitações da redundância eletrônica</h3>
+
+<p>
+Mesmo quando existem dois ECDIS
+com alimentação independente,
+determinadas dependências comuns
+podem permanecer.
+</p>
+
+<p>
+Por exemplo:
+</p>
+
+<ul>
+
+<li>
+Utilização de informações
+cartográficas provenientes
+da mesma fonte;
+</li>
+
+<li>
+Utilização de versões de software
+sujeitas à mesma anomalia;
+</li>
+
+<li>
+Exposição a interferências
+externas que afetem receptores
+GNSS distintos;
+</li>
+
+<li>
+Configuração incorreta reproduzida
+nos dois equipamentos.
+</li>
+
+</ul>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção do Prático</h3>
+
+<p>
+Dois ECDIS apresentando
+a mesma posição não constituem,
+necessariamente, duas confirmações
+independentes da posição real
+do navio.
+</p>
+
+<p>
+A independência deve ser
+avaliada considerando a origem
+dos dados, a alimentação,
+os sensores e as possíveis
+causas comuns de falha.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), Seção 14 e
+Apêndice 6, itens 1, 5 e 6;
+Bridge Procedures Guide,
+item 5.13.4.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     ALIMENTAÇÃO ELÉTRICA
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="alimentacao-eletrica-ecdis"
+    data-topico-id="alimentacao-eletrica-ecdis"
+>
+
+<h2>Power Supply — Alimentação elétrica</h2>
+
+<div class="widget">
+
+<p>
+A Seção 16 da MSC.530(106)
+estabelece os requisitos
+relacionados à alimentação
+elétrica do ECDIS.
+</p>
+
+
+<h3>Emergency Source of Electrical Power</h3>
+
+<p>
+Conforme o item 16.1,
+deve ser possível operar
+o ECDIS e todos os equipamentos
+necessários ao seu funcionamento
+normal quando alimentados
+por uma fonte de energia
+elétrica de emergência.
+</p>
+
+<p>
+Essa alimentação deve
+atender aos requisitos
+aplicáveis do Capítulo II-1
+da SOLAS.
+</p>
+
+
+<h3>Interrupção de até 45 segundos</h3>
+
+<p>
+O item 16.2 estabelece
+que a mudança de uma fonte
+de alimentação para outra,
+ou qualquer interrupção
+da alimentação por um
+período de até 45 segundos,
+não deve exigir a
+reinicialização manual
+do equipamento.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 350"
+    width="100%"
+    role="img"
+    aria-label="Requisito de interrupção de alimentação por até 45 segundos"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="350"
+    rx="12"
+    fill="#112235"
+/>
+
+<text
+    x="380"
+    y="35"
+    fill="#ffffff"
+    font-size="20"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    POWER SUPPLY INTERRUPTION
+</text>
+
+<line
+    x1="60"
+    y1="240"
+    x2="705"
+    y2="240"
+    stroke="#9abbd5"
+    stroke-width="2"
+/>
+
+<path
+    d="M60 110 H245 V210 H510 V110 H705"
+    fill="none"
+    stroke="#79dba5"
+    stroke-width="4"
+/>
+
+<rect
+    x="245"
+    y="90"
+    width="265"
+    height="150"
+    fill="#ed626c"
+    opacity="0.12"
+/>
+
+<g
+    stroke="#ed626c"
+    stroke-width="2"
+    stroke-dasharray="6 5"
+>
+
+<line x1="245" y1="80" x2="245" y2="265"/>
+
+<line x1="510" y1="80" x2="510" y2="265"/>
+
+</g>
+
+<text
+    x="150"
+    y="85"
+    fill="#a8e4bd"
+    font-size="16"
+    text-anchor="middle"
+>
+    Alimentação normal
+</text>
+
+<text
+    x="610"
+    y="85"
+    fill="#a8e4bd"
+    font-size="16"
+    text-anchor="middle"
+>
+    Alimentação restabelecida
+</text>
+
+<text
+    x="377"
+    y="150"
+    fill="#ffaaaa"
+    font-size="18"
+    text-anchor="middle"
+>
+    Interrupção
+</text>
+
+<text
+    x="377"
+    y="177"
+    fill="#ffaaaa"
+    font-size="21"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    Até 45 segundos
+</text>
+
+<rect
+    x="100"
+    y="280"
+    width="560"
+    height="45"
+    rx="8"
+    fill="#304d67"
+/>
+
+<text
+    x="380"
+    y="308"
+    fill="#ffffff"
+    font-size="16"
+    text-anchor="middle"
+>
+    Não deve exigir reinicialização manual
+</text>
+
+</svg>
+
+<figcaption>
+Representação conceitual de uma
+interrupção da alimentação elétrica
+por período de até 45 segundos,
+conforme o item 16.2.
+</figcaption>
+
+</figure>
+
+
+<div class="destaque">
+
+<h3>Interpretação correta dos 45 segundos</h3>
+
+<p>
+O requisito refere-se à
+ausência de necessidade
+de reinicialização manual
+do equipamento.
+</p>
+
+<p>
+A redação do item 16.2
+não estabelece, isoladamente,
+que a apresentação cartográfica
+deva permanecer ininterrupta
+durante todos os 45 segundos.
+</p>
+
+<p>
+Também não estabelece que
+45 segundos sejam o tempo
+máximo permitido para
+a transferência das funções
+ao sistema de backup.
+</p>
+
+</div>
+
+
+<h3>Alimentação do backup eletrônico</h3>
+
+<p>
+O Apêndice 6, item 5,
+estabelece que, quando
+for utilizado um dispositivo
+eletrônico como backup:
+</p>
+
+<ul>
+
+<li>
+Sua alimentação elétrica
+deve ser separada da
+alimentação do ECDIS;
+</li>
+
+<li>
+Deve atender aos requisitos
+de alimentação estabelecidos
+pelo padrão de desempenho
+do ECDIS.
+</li>
+
+</ul>
+
+<p>
+O Bridge Procedures Guide
+complementa que fontes normais
+e alternativas ou de emergência
+devem estar disponíveis
+para cada ECDIS e sistema
+de backup.
+</p>
+
+<p>
+O oficial encarregado do
+quarto de navegação deve
+saber realizar a transferência
+entre as fontes de alimentação.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Atenção PSCPP</h3>
+
+<p>
+A exigência de alimentação
+por fonte de emergência
+não se limita à unidade
+de apresentação do ECDIS.
+</p>
+
+<p>
+Abrange também os equipamentos
+necessários ao seu funcionamento
+normal, conforme o item 16.1.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), itens 16.1 e 16.2,
+Apêndice 6, item 5;
+Bridge Procedures Guide,
+item 5.13.4.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     CONEXÕES DO BACKUP
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="conexoes-backup-ecdis"
+    data-topico-id="conexoes-backup-ecdis"
+>
+
+<h2>Conexões do backup eletrônico</h2>
+
+<div class="widget">
+
+<p>
+O Apêndice 6, item 6.1,
+estabelece que, quando
+for utilizado um dispositivo
+eletrônico como backup,
+ele deve estar conectado:
+</p>
+
+<ul>
+
+<li>
+Ao sistema de determinação
+da posição do navio;
+</li>
+
+<li>
+À agulha giroscópica;
+</li>
+
+<li>
+Ao dispositivo de medição
+de velocidade e distância.
+</li>
+
+</ul>
+
+<p>
+Para navios não equipados
+com agulha giroscópica,
+deve ser observada a
+conexão a um dispositivo
+marítimo transmissor
+de informação de proa.
+</p>
+
+<p>
+<strong>
+Marine Transmitting Heading Device — THD.
+</strong>
+</p>
+
+<p>
+O dispositivo eletrônico
+de backup não deve degradar
+o desempenho dos equipamentos
+que fornecem informações
+de entrada.
+</p>
+
+
+<div class="destaque">
+
+<h3>Distinção entre as publicações</h3>
+
+<p>
+O Apêndice 6 estabelece
+os requisitos funcionais
+e de conexão do backup
+eletrônico.
+</p>
+
+<p>
+O Bridge Procedures Guide,
+ao apresentar a alternativa
+de um segundo ECDIS aprovado,
+especifica a configuração
+com alimentação independente
+e receptor GNSS separado.
+</p>
+
+<p>
+Essas disposições devem
+ser interpretadas de forma
+complementar, sem atribuir
+ao texto do item 6.1
+uma exigência expressa
+que nele não está formulada.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), Seção 15
+e Apêndice 6, item 6;
+Bridge Procedures Guide,
+item 5.13.4.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     PROCEDIMENTOS DE CONTINGÊNCIA
+========================================= -->
+
+<section
+    class="topico-aula"
+    id="contingencia-ecdis"
+    data-topico-id="contingencia-ecdis"
+>
+
+<h2>Contingency Procedures — Procedimentos de contingência</h2>
+
+<div class="widget">
+
+<p>
+A finalidade operacional
+dos requisitos de backup
+é evitar que uma falha
+do ECDIS evolua para
+uma situação crítica
+de navegação.
+</p>
+
+<p>
+Durante a praticagem,
+o tempo disponível para
+identificar uma falha,
+avaliar suas consequências
+e utilizar meios alternativos
+pode ser significativamente
+reduzido.
+</p>
+
+
+<h3>Preparação anterior à manobra</h3>
+
+<p>
+A preparação operacional
+deve considerar, conforme
+os procedimentos aplicáveis
+ao navio:
+</p>
+
+<ul>
+
+<li>
+Identificação do sistema
+principal e do backup;
+</li>
+
+<li>
+Disponibilidade das informações
+cartográficas necessárias;
+</li>
+
+<li>
+Situação do planejamento
+da rota no backup;
+</li>
+
+<li>
+Disponibilidade das fontes
+de posicionamento;
+</li>
+
+<li>
+Conhecimento dos procedimentos
+de transferência;
+</li>
+
+<li>
+Familiarização da equipe
+com os meios alternativos
+de navegação.
+</li>
+
+</ul>
+
+
+<h3>Falha durante a navegação</h3>
+
+<p>
+Diante de uma falha,
+a prioridade consiste
+em preservar o controle
+da navegação e a segurança
+do navio.
+</p>
+
+<p>
+O tratamento técnico
+do equipamento não deve
+desviar indevidamente
+a atenção da equipe
+do passadiço das necessidades
+imediatas da manobra.
+</p>
+
+
+<figure class="figura-aula">
+
+<svg
+    viewBox="0 0 760 610"
+    width="100%"
+    role="img"
+    aria-label="Modelo conceitual de resposta a falha do ECDIS"
+    xmlns="http://www.w3.org/2000/svg"
+>
+
+<rect
+    width="760"
+    height="610"
+    rx="12"
+    fill="#112235"
+/>
+
+<text
+    x="380"
+    y="35"
+    fill="#ffffff"
+    font-size="21"
+    font-weight="bold"
+    text-anchor="middle"
+>
+    ECDIS FAILURE — CONTINGENCY
+</text>
+
+<rect
+    x="170"
+    y="60"
+    width="420"
+    height="60"
+    rx="8"
+    fill="#852f37"
+/>
+
+<text
+    x="380"
+    y="96"
+    fill="#ffffff"
+    font-size="19"
+    text-anchor="middle"
+>
+    Falha ou perda de confiabilidade
+</text>
+
+<path
+    d="M380 120 V150"
+    stroke="#ffffff"
+    stroke-width="2"
+    fill="none"
+/>
+
+<rect
+    x="170"
+    y="150"
+    width="420"
+    height="65"
+    rx="8"
+    fill="#304d67"
+/>
+
+<text
+    x="380"
+    y="178"
+    fill="#ffffff"
+    font-size="17"
+    text-anchor="middle"
+>
+    Preservar a segurança da navegação
+</text>
+
+<text
+    x="380"
+    y="201"
+    fill="#c9dbea"
+    font-size="14"
+    text-anchor="middle"
+>
+    Informar a equipe do passadiço
+</text>
+
+<path
+    d="M380 215 V245"
+    stroke="#ffffff"
+    stroke-width="2"
+    fill="none"
+/>
+
+<rect
+    x="170"
+    y="245"
+    width="420"
+    height="65"
+    rx="8"
+    fill="#24573e"
+/>
+
+<text
+    x="380"
+    y="273"
+    fill="#ffffff"
+    font-size="18"
+    text-anchor="middle"
+>
+    Transferência segura ao backup
+</text>
+
+<text
+    x="380"
+    y="296"
+    fill="#c9f1da"
+    font-size="14"
+    text-anchor="middle"
+>
+    Safe Takeover
+</text>
+
+<path
+    d="M380 310 V340"
+    stroke="#ffffff"
+    stroke-width="2"
+    fill="none"
+/>
+
+<rect
+    x="170"
+    y="340"
+    width="420"
+    height="65"
+    rx="8"
+    fill="#304d67"
+/>
+
+<text
+    x="380"
+    y="368"
+    fill="#ffffff"
+    font-size="18"
+    text-anchor="middle"
+>
+    Verificar posição e rota
+</text>
+
+<text
+    x="380"
+    y="391"
+    fill="#c9dbea"
+    font-size="14"
+    text-anchor="middle"
+>
+    Confirmar a capacidade de navegação
+</text>
+
+<path
+    d="M380 405 V430 H190 V455 M380 430 H570 V455"
+    stroke="#ffffff"
+    stroke-width="2"
+    fill="none"
+/>
+
+<rect
+    x="30"
+    y="455"
+    width="320"
+    height="90"
+    rx="8"
+    fill="#24573e"
+/>
+
+<rect
+    x="410"
+    y="455"
+    width="320"
+    height="90"
+    rx="8"
+    fill="#79551f"
+/>
+
+<g
+    fill="#ffffff"
+    font-size="16"
+    text-anchor="middle"
+>
+
+<text x="190" y="482">
+    Condições adequadas
+</text>
+
+<text x="190" y="508">
+    Avaliar continuidade
+</text>
+
+<text x="190" y="530">
+    segura da navegação
+</text>
+
+<text x="570" y="482">
+    Condições insuficientes
+</text>
+
+<text x="570" y="508">
+    Adotar medidas de
+</text>
+
+<text x="570" y="530">
+    contingência apropriadas
+</text>
+
+</g>
+
+<text
+    x="380"
+    y="580"
+    fill="#e9c96c"
+    font-size="14"
+    text-anchor="middle"
+>
+    Conforme a situação operacional e o SMS do navio
+</text>
+
+<text
+    x="380"
+    y="598"
+    fill="#b7c8da"
+    font-size="12"
+    text-anchor="middle"
+>
+    Fluxograma didático — não constitui procedimento universal obrigatório
+</text>
+
+</svg>
+
+<figcaption>
+Modelo conceitual de resposta
+operacional à falha do ECDIS.
+A sequência efetiva de ações
+depende das circunstâncias
+da navegação, dos procedimentos
+do navio e da avaliação
+da equipe do passadiço.
+</figcaption>
+
+</figure>
+
+
+<h3>Retorno ao sistema principal</h3>
+
+<p>
+O restabelecimento do funcionamento
+aparente do ECDIS principal
+não garante que a causa
+da falha tenha sido
+definitivamente eliminada.
+</p>
+
+<p>
+Antes de voltar a depender
+do equipamento, devem ser
+consideradas as verificações
+de desempenho e confiabilidade
+previstas nos procedimentos
+aplicáveis.
+</p>
+
+
+<div class="atencao-pratico">
+
+<h3>⚠ Aplicação operacional</h3>
+
+<p>
+Durante uma manobra portuária,
+a simples existência de
+um segundo ECDIS não é
+suficiente se a equipe
+não estiver preparada
+para assumir suas funções
+em tempo oportuno.
+</p>
+
+<p>
+A resiliência depende tanto
+da disponibilidade técnica
+dos equipamentos quanto
+da preparação operacional
+das pessoas responsáveis
+pela navegação.
+</p>
+
+</div>
+
+<p>
+<strong>Referências:</strong>
+MSC.530(106), Seção 14,
+Apêndice 6, itens 1 e 2;
+Bridge Procedures Guide,
+itens 5.1.4 e 5.13.4.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     CONSOLIDAÇÃO NORMATIVA
+========================================= -->
+
+<section>
+
+<h2>📋 Consolidação normativa — Parte 9</h2>
+
+<div class="widget">
+
+<h3>MSC.530(106) — Seção 4</h3>
+
+<ul>
+
+<li>
+<strong>4.2:</strong>
+informações adequadas e atualizadas
+para a viagem pretendida;
+</li>
+
+<li>
+<strong>4.3:</strong>
+proteção contra alteração
+dos dados oficiais;
+</li>
+
+<li>
+<strong>4.4:</strong>
+aplicação automática das
+atualizações oficiais sem
+interferência na apresentação
+em uso;
+</li>
+
+<li>
+<strong>4.5:</strong>
+aceitação de atualizações
+manuais verificáveis e
+distinguíveis;
+</li>
+
+<li>
+<strong>4.6:</strong>
+registro das atualizações
+até a substituição por
+nova edição;
+</li>
+
+<li>
+<strong>4.7:</strong>
+possibilidade de revisão
+das atualizações;
+</li>
+
+<li>
+<strong>4.8:</strong>
+IHO Data Protection Scheme.
+</li>
+
+</ul>
+
+<hr>
+
+
+<h3>MSC.530(106) — Seção 14</h3>
+
+<ul>
+
+<li>Transferência segura das funções;</li>
+
+<li>
+Navegação segura durante
+a parte restante da viagem.
+</li>
+
+</ul>
+
+<hr>
+
+
+<h3>MSC.530(106) — Seção 16</h3>
+
+<ul>
+
+<li>
+Alimentação por fonte
+de emergência;
+</li>
+
+<li>
+Ausência de necessidade
+de reinicialização manual
+em caso de mudança de fonte
+ou interrupção de até
+45 segundos.
+</li>
+
+</ul>
+
+<hr>
+
+
+<h3>MSC.530(106) — Apêndice 6</h3>
+
+<ul>
+
+<li>Backup adequado e independente;</li>
+
+<li>Planejamento e monitoramento da rota;</li>
+
+<li>Informações atualizadas para toda a viagem;</li>
+
+<li>
+Informações equivalentes
+ao Standard Display para
+backup eletrônico;
+</li>
+
+<li>
+Registro de posições e
+tempos da trajetória;
+</li>
+
+<li>
+270 mm × 270 mm ou
+270 mm de diâmetro;
+</li>
+
+<li>Alimentação elétrica separada;</li>
+
+<li>Conexões apropriadas aos sensores;</li>
+
+<li>
+MSC.192(79) quando utilizado
+radar com partes selecionadas
+das informações ENC sobrepostas
+como elemento do backup.
+</li>
+
+</ul>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     TERMINOLOGIA TÉCNICA
+========================================= -->
+
+<section>
+
+<h2>🌐 Terminologia técnica — Parte 9</h2>
+
+<div class="widget">
+
+<div class="termos-tecnicos">
+
+<ul>
+
+<li>
+<strong>Official Update:</strong>
+atualização oficial.
+</li>
+
+<li>
+<strong>Manual Update:</strong>
+atualização introduzida manualmente.
+</li>
+
+<li>
+<strong>Update Record:</strong>
+registro das atualizações.
+</li>
+
+<li>
+<strong>Update Review:</strong>
+revisão das atualizações.
+</li>
+
+<li>
+<strong>Chart Management System:</strong>
+sistema de gerenciamento de cartas.
+</li>
+
+<li>
+<strong>Data Protection Scheme:</strong>
+esquema de proteção de dados.
+</li>
+
+<li>
+<strong>Software Update:</strong>
+atualização do software.
+</li>
+
+<li>
+<strong>Cyber Security:</strong>
+segurança cibernética.
+</li>
+
+<li>
+<strong>Data Integrity:</strong>
+integridade dos dados.
+</li>
+
+<li>
+<strong>Availability:</strong>
+disponibilidade.
+</li>
+
+<li>
+<strong>Backup Arrangement:</strong>
+arranjo de backup.
+</li>
+
+<li>
+<strong>Safe Takeover:</strong>
+transferência segura das funções.
+</li>
+
+<li>
+<strong>Remaining Part of the Voyage:</strong>
+parte restante da viagem.
+</li>
+
+<li>
+<strong>Type-approved ECDIS:</strong>
+ECDIS com aprovação de tipo.
+</li>
+
+<li>
+<strong>Chart Radar:</strong>
+radar cartográfico com funções
+integradas de navegação.
+</li>
+
+<li>
+<strong>Redundancy:</strong>
+redundância.
+</li>
+
+<li>
+<strong>Single Point of Failure:</strong>
+ponto único de falha.
+</li>
+
+<li>
+<strong>Common Cause Failure:</strong>
+falha de causa comum.
+</li>
+
+<li>
+<strong>Emergency Power Supply:</strong>
+alimentação elétrica de emergência.
+</li>
+
+<li>
+<strong>Manual Re-initialization:</strong>
+reinicialização manual.
+</li>
+
+<li>
+<strong>Power Supply Interruption:</strong>
+interrupção da alimentação elétrica.
+</li>
+
+<li>
+<strong>Contingency Procedures:</strong>
+procedimentos de contingência.
+</li>
+
+<li>
+<strong>Resilience:</strong>
+capacidade de preservar ou
+recuperar funções essenciais
+diante de falhas e perturbações.
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     REFERÊNCIAS DA PARTE 9
+========================================= -->
+
+<section>
+
+<h2>📚 Referências bibliográficas — Parte 9</h2>
+
+<div class="widget">
+
+<h3>IMO — Resolution MSC.530(106)</h3>
+
+<p>
+Performance Standards for Electronic
+Chart Display and Information Systems
+(ECDIS), adotada em 7 de novembro
+de 2022.
+</p>
+
+<ul>
+
+<li>Seção 4 — Provision and Updating;</li>
+
+<li>Seção 14 — Backup Arrangements;</li>
+
+<li>
+Seção 15 — Connections with
+Other Equipment;
+</li>
+
+<li>Seção 16 — Power Supply;</li>
+
+<li>
+Apêndice 1 — Documentos
+e padrões de referência;
+</li>
+
+<li>
+Apêndice 6 — Backup Requirements,
+páginas 20 a 22 do Anexo 22.
+</li>
+
+</ul>
+
+
+<h3>ICS — Bridge Procedures Guide</h3>
+
+<p>
+6ª edição, 2022.
+</p>
+
+<ul>
+
+<li>
+5.1.4 — ECDIS Anomalies,
+página 92;
+</li>
+
+<li>
+5.1.5 — Cyber Security,
+página 92;
+</li>
+
+<li>
+5.13.2 — Chart Updates,
+página 112;
+</li>
+
+<li>
+5.13.3 — ECDIS Software Updates,
+página 112;
+</li>
+
+<li>
+5.13.4 — Back-up Requirements,
+página 112.
+</li>
+
+</ul>
+
+
+<h3>International Convention for the Safety of Life at Sea</h3>
+
+<ul>
+
+<li>
+SOLAS, Capítulo V,
+Regra 19 — Requisitos de
+dotação de sistemas e
+equipamentos de navegação;
+</li>
+
+<li>
+SOLAS, Capítulo V,
+Regra 27 — Cartas e
+publicações náuticas.
+</li>
+
+</ul>
+
+<p>
+O Capítulo II-1 da SOLAS
+é referenciado pelo item 16.1
+da MSC.530(106) quanto
+à alimentação elétrica
+de emergência.
+</p>
+
+
+<h3>Marinha do Brasil — NORMAM-511/DHN</h3>
+
+<p>
+Edição de 2026 disponibilizada
+na biblioteca do projeto.
+</p>
+
+<ul>
+
+<li>
+Capítulo 2 — Requisitos
+relacionados à dotação
+e utilização de cartas
+e publicações náuticas.
+</li>
+
+</ul>
+
+
+<h3>Referências técnicas complementares</h3>
+
+<ul>
+
+<li>
+IMO MSC.192(79) —
+Revised Performance Standards
+for Radar Equipment;
+</li>
+
+<li>
+IHO S-63 — Data Protection Scheme;
+</li>
+
+<li>
+IHO S-100, Part 15 —
+Data Protection Scheme.
+</li>
+
+</ul>
+
+<p>
+Os padrões IHO são identificados
+conforme as referências expressas
+na MSC.530(106).
+</p>
+
+
+<h3>Correspondência com o conteúdo programático</h3>
+
+<ul>
+
+<li>
+31.6 — Regulamentação IMO
+para desempenho padrão ECDIS;
+</li>
+
+<li>
+36.3.1.5 — Segurança cibernética;
+</li>
+
+<li>
+36.3.13.2 — Atualizações
+das cartas;
+</li>
+
+<li>
+36.3.13.3 — Atualizações
+do software ECDIS;
+</li>
+
+<li>
+36.3.13.4 — Requisitos
+de backup.
+</li>
+
+</ul>
+
+</div>
+
+</section>
+
+
+<!-- =========================================
+     ENCERRAMENTO DA PARTE 9
+========================================= -->
+
+<section class="dashboard">
+
+<h2>⚓ Síntese da Parte 9</h2>
+
+<p>
+A utilização segura do ECDIS
+depende da manutenção de
+informações cartográficas
+adequadas e atualizadas,
+da integridade dos dados,
+do funcionamento confiável
+do software e da disponibilidade
+de meios independentes
+de backup.
+</p>
+
+<p>
+A resiliência do sistema
+de navegação exige que
+uma falha do ECDIS principal
+não evolua para uma
+situação crítica e que
+existam meios para a
+continuidade segura da viagem.
+</p>
+
+<p>
+O backup deve ser compreendido
+como parte integrante do
+sistema de segurança da
+navegação, e não apenas
+como um equipamento adicional.
+</p>
+
+</section>
+
+
+<!-- =====================================================
+     FIM DA PARTE 9
+
+     PRÓXIMA PARTE:
+
+     PARTE 10 — APLICAÇÃO OPERACIONAL
+     E CONSOLIDAÇÃO FINAL
+
+     ESTUDOS DE CASO
+     RACIOCÍNIO OPERACIONAL
+     PEGADINHAS NORMATIVAS
+     QUESTÕES DE REVISÃO PSCPP
+     GABARITO COMENTADO
+     REFERÊNCIAS BIBLIOGRÁFICAS FINAIS
+     CONCLUSÃO DA AULA
+     FOOTER
+     SCRIPTS OBRIGATÓRIOS
+
+     NÃO FECHAR MAIN, BODY OU HTML.
+
+===================================================== -->
+
+    
